@@ -21,7 +21,7 @@ Relative velocity and reference frames | motion looks different from different m
 Projectile motion | horizontal and vertical motions are independent: constant velocity sideways, free fall up and down | projectile-motion
 Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull
 Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change
-Newton's second law: F = ma | net force causes acceleration in proportion to force and inversely to mass
+Newton's second law: F = ma | net force causes acceleration in proportion to force and inversely to mass | newtons-second-law
 Newton's third law and interaction pairs | forces come in equal and opposite pairs acting on different objects
 Weight, normal force and tension | the everyday forces of gravity, surfaces pushing back and ropes pulling, drawn on free-body diagrams
 Friction | static friction holds up to a limit, kinetic friction is roughly constant, both proportional to normal force
@@ -30,18 +30,18 @@ Drag and terminal velocity | air resistance grows with speed until it balances w
 ## Energy, momentum, rotation and gravity
 Work | a force does work when it moves something along its direction, W = F d cos theta
 Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv²
-Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant
+Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant | energy-conservation
 Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring
 Potential energy diagrams | reading motion from an energy landscape: turning points, stable and unstable equilibria
 Power and efficiency | power is the rate of doing work; efficiency is the useful fraction of energy delivered
 Momentum and impulse | momentum p = mv changes by the impulse, force times time, so softer impacts mean smaller peak forces
-Conservation of momentum and collisions | in a closed system total momentum is conserved; elastic collisions also keep kinetic energy
+Conservation of momentum and collisions | in a closed system total momentum is conserved; elastic collisions also keep kinetic energy | momentum-collisions
 Centre of mass | the average position of mass, which moves as if all external forces acted on it
 Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius
 Torque and static equilibrium | torque is force times lever arm; balanced objects need zero net force and zero net torque
 Moment of inertia and rotational dynamics | rotational inertia depends on how mass is spread from the axis, and torque = I alpha
 Angular momentum and its conservation | spinning things keep L = I omega unless torqued, so pulling mass inward speeds the spin
-Newton's law of universal gravitation | every mass attracts every other with a force proportional to the masses and inverse to the distance squared
+Newton's law of universal gravitation | every mass attracts every other with a force proportional to the masses and inverse to the distance squared | universal-gravitation
 Orbits, Kepler's laws and escape velocity | planets move on ellipses, sweep equal areas in equal times, T² grows as a³, and enough launch speed escapes forever
 Tides | the Moon's pull differs across the Earth, stretching it into two bulges
 

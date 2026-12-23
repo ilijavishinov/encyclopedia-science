@@ -54,6 +54,18 @@ window.TOPICS = [
   { slug: "projectile-motion", cat: "motion", year: 1638, title: "Projectile motion",
     who: "Galileo Galilei (1638)", paper: "Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), Fourth Day",
     blurb: "A thrown ball moves sideways at a constant velocity while it falls freely up and down; together the two motions make a parabola." },
+  { slug: "newtons-second-law", cat: "motion", year: 1687, title: "Newton's second law: F = ma",
+    who: "Isaac Newton (1687)", paper: "Philosophiae Naturalis Principia Mathematica (1687)",
+    blurb: "Add up every force on an object: the net force, divided by the mass, is the acceleration, and it points the same way." },
+  { slug: "energy-conservation", cat: "mech", year: 1847, title: "Potential energy and conservation of energy",
+    who: "Julius Robert Mayer (1842), James Prescott Joule (1843–1850), Hermann von Helmholtz (1847)", paper: "H. von Helmholtz, Über die Erhaltung der Kraft (1847)",
+    blurb: "Height turns into speed and back again; friction turns some of it into heat, but the total amount of energy never changes." },
+  { slug: "momentum-collisions", cat: "mech", year: 1668, title: "Conservation of momentum and collisions",
+    who: "John Wallis, Christopher Wren and Christiaan Huygens (1668–1669)", paper: "A summary account of the general laws of motion, Philosophical Transactions of the Royal Society (1668–1669)",
+    blurb: "In a collision the two bodies push each other equally hard for the same time, so the total momentum never changes; kinetic energy survives only if the collision is elastic." },
+  { slug: "universal-gravitation", cat: "mech", year: 1687, title: "Newton's law of universal gravitation",
+    who: "Isaac Newton (1687); Henry Cavendish (1798)", paper: "Philosophiae Naturalis Principia Mathematica, Book III (1687)",
+    blurb: "Every mass pulls on every other with a force proportional to both masses and falling off with the square of the distance; the same law makes apples fall and keeps the Moon in orbit." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

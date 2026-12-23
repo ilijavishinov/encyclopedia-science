@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newton's law of universal gravitation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="universal-gravitation">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>The force that pulls an apple to the ground is the same force that holds the Moon in its orbit and the planets around the Sun. Every lump of matter pulls on every other lump: you pull on your coffee cup and the cup pulls on you. Between everyday objects the pull is far too weak to notice; it only becomes strong when at least one of the masses is enormous, like the Earth. The pull grows with both masses and weakens quickly with distance: twice as far away, only a quarter of the force, like the light from a lamp spreading over a sphere four times as large.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Every pair of masses attracts each other, along the straight line between their centres.</li>
+    <li>The force is proportional to each mass: double either mass and the force doubles.</li>
+    <li>It falls off with the square of the distance: twice as far gives a quarter of the force, three times as far a ninth.</li>
+    <li>The two bodies pull each other equally hard, in opposite directions; the lighter one gets the larger acceleration.</li>
+    <li>A round planet pulls as if all its mass sat at its centre, so at its surface $g = GM/R^2$; the same law, 60 Earth radii away, holds the Moon in its orbit.</li>
+  </ol>
+</div>
+<h2>From a falling apple to "weighing the Earth"</h2>
+<p>Johannes Kepler had described how the planets move (1609–1619), and by the 1670s Robert Hooke, Christopher Wren and Edmond Halley suspected that a force from the Sun falling off with the square of the distance was behind it; in 1679 Hooke wrote this to Newton. Isaac Newton turned the guess into a law in Book III of his <i>Principia</i> (1687). He proved that an inverse-square force gives Kepler's elliptical orbits, that a round body pulls as if its whole mass sat at its centre, and that the pull holding the Moon is the Earth's gravity, weakened by the distance (the "Moon test" below). His law is universal: the same rule for apples, moons, planets and comets.</p>
+<p>Newton could not measure the constant $G$: the attraction between objects in a laboratory is tiny. Henry Cavendish managed it in 1798 with a torsion balance, a 1.8 m rod carrying two lead balls of 0.73 kg, hung on a thin wire, with two lead balls of 158 kg brought close to them. The rod turned by a fraction of a degree. Cavendish reported the result as the density of the Earth, 5.48 times that of water (his data, recalculated, give 5.45; the modern value is 5.51), which is why his experiment is called "weighing the Earth". The value of $G$ follows from it. Even today $G$ is the least precisely known of the fundamental constants.</p>
+<h2>The law, written down</h2>
+$$ F = G\,\frac{m_1 m_2}{r^2} $$
+<span class="fx"><b>In words:</b> the attraction is the product of the two masses, divided by the square of the distance between their centres, times a very small constant. Because both masses appear, the force on body 1 and the force on body 2 have the same size; they point towards each other. The square in the denominator is the "inverse square": at 2, 3 and 10 times the distance the force is 1/4, 1/9 and 1/100 as strong. The law holds for point masses and, as Newton proved, for round bodies with $r$ measured between their centres.<span class="sym">$F$ — size of the attraction on each body (N); $m_1, m_2$ — the two masses (kg); $r$ — distance between the centres (m); $G = 6.67430 \times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$ — the gravitational constant (CODATA 2022)</span></span>
+$$ g = \frac{F}{m} = \frac{G M}{R^2} $$
+<span class="fx"><b>In words:</b> put a small mass $m$ on the surface of a planet of mass $M$ and radius $R$. The force on it is $GMm/R^2$, and by <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> its acceleration is that force divided by $m$: the small mass cancels. This is why everything falls with the same $g$, and it gives $g$ from the planet's mass and size: $9.82\,\mathrm{m/s^2}$ for the Earth.<span class="sym">$g$ — gravitational acceleration at the surface ($\mathrm{m/s^2}$); $M$ — mass of the planet (kg); $R$ — its radius (m)</span></span>
+$$ g(h) = \frac{G M}{(R + h)^2} = g_0 \left(\frac{R}{R+h}\right)^2 $$
+<span class="fx"><b>In words:</b> climbing above the surface increases the distance from the centre, so $g$ shrinks. On a mountain the change is tiny (0.3 percent at 10 km). At the height of the International Space Station, about 400 km, $g$ is still $8.7\,\mathrm{m/s^2}$, almost 90 percent of its value on the ground; astronauts float because they and their station are falling together around the Earth, not because gravity is missing.<span class="sym">$h$ — height above the surface (m); $g_0$ — the value at the surface ($\mathrm{m/s^2}$)</span></span>
+<h2>The Moon test</h2>
+<p>The Moon is about $384\,400\,\mathrm{km}$ away, 60.3 Earth radii. If the Earth's gravity reaches out there, weakened by the inverse square, it should give the Moon an acceleration of $9.82 / 60.3^2 = 0.00270\,\mathrm{m/s^2}$ towards the Earth. Independently, a body moving on a circle of radius $r$ once every $T$ seconds must be accelerated towards the centre by $4\pi^2 r/T^2$; for the Moon ($T = 27.32$ days) that is $0.00272\,\mathrm{m/s^2}$. The two numbers agree to within 1 percent. Newton did this comparison with the less precise data of his day and wrote that they "answer pretty nearly". (The small difference comes mainly from treating the Earth as fixed: Earth and Moon both circle their common centre of mass.)</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"There is no gravity in space."</b> Gravity reaches everywhere and only weakens with distance. Astronauts in orbit are weightless because they are in free fall, like passengers in a falling lift.</li>
+  <li><b>"The heavy body pulls harder on the light one than the light one pulls back."</b> The two forces are always equal and opposite. The Earth pulls an apple with about 1 N, and the apple pulls the Earth with 1 N too; only the Earth's huge mass makes its acceleration invisible.</li>
+  <li><b>"Only big things like planets have gravity."</b> Every mass attracts every other. Two lead balls do too; the force is just tens of millions of times smaller than the small ball's weight.</li>
+  <li><b>"$g$ is the same everywhere."</b> It depends on the planet's mass and size, falls off with height, and even on Earth it varies from about 9.78 (equator) to 9.83 $\mathrm{m/s^2}$ (poles), because the Earth spins and is slightly flattened.</li>
+</ul></div>
+<p><b>About the lab.</b> The top picture shows two lead spheres (density $11\,340\,\mathrm{kg/m^3}$), drawn to scale. The force arrows grow in proportion to the force, scaled so that they would be longest with the spheres touching. "Let go" puts the two spheres alone in empty space, starting at rest; their approach is computed with the velocity Verlet method and played back fast (the readout gives the real elapsed time). The energy readout checks the computation: kinetic energy plus the gravitational energy $-Gm_1m_2/r$ should stay constant. The planets' masses and mean radii are from NASA's planetary fact sheets; the planets are treated as perfect spheres that do not rotate. Jupiter has no solid surface: its "surface" is the level where the pressure is 1 bar.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (158 kg and 0.73 kg, the masses of Cavendish's lead balls, 0.23 m apart): the force is $1.455 \times 10^{-7}$ N. The small ball's weight is 7.2 N, about 50 million times more.</li>
+  <li>Move the spheres to 0.46 m, then 0.69 m: the force drops to $3.64 \times 10^{-8}$ N (a quarter) and $1.62 \times 10^{-8}$ N (a ninth). The marks on the force graph show the same.</li>
+  <li>Press "Let go" at 0.23 m: in empty space the two spheres would touch after 11.9 minutes, moving towards each other at only 0.17 mm/s. The small sphere covers almost all of the gap. The energy readout stays constant to better than a millionth.</li>
+  <li>Choose each planet at height 0: $GM/R^2$ gives 9.82, 1.62, 3.73 and 25.92 $\mathrm{m/s^2}$, the mean values NASA lists. A 70 kg person weighs 687 N on Earth.</li>
+  <li>Earth, height 0.063 radii (about 400 km, the space station): $g = 8.69\,\mathrm{m/s^2}$. At 1 radius (6371 km up) it is a quarter of the surface value, 2.46 $\mathrm{m/s^2}$.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Book III, Propositions 4–8 (English translation by A. Motte, 1729); H. Cavendish, "Experiments to determine the density of the Earth", Philosophical Transactions of the Royal Society 88, 469–526 (1798); NIST, CODATA 2022 recommended value of the Newtonian constant of gravitation, $6.67430(15) \times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$; NASA Goddard Space Flight Center, Planetary Fact Sheets for Earth, Moon, Mars and Jupiter (masses, mean radii, surface gravity, Moon's semi-major axis 384 400 km and orbital period 27.3217 days); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 13 (Gravitation); OpenStax, "University Physics Volume 1", chapter 13 (Gravitation) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 190, equal: true, xlim: [-0.25, 2.1], ylim: [-0.34, 0.3], pad: { l: 14, r: 14, t: 10, b: 30 } });
+const Q = new L.Plot("#c2", { height: 170, pad: { l: 58, r: 14, t: 12, b: 34 } });
+const W = new L.Plot("#c3", { height: 170, pad: { l: 58, r: 14, t: 12, b: 34 } });
+const GN = 6.6743e-11, RHO = 11340;   // CODATA 2022 gravitational constant (m³ kg⁻¹ s⁻²); density of lead (kg/m³)
+const PL = {   // NASA planetary fact sheets: mass (kg), volumetric mean radius (m), listed mean surface gravity (m/s²)
+  earth: { name: "Earth", M: 5.9722e24, R: 6371.0e3, nasa: 9.82 }, moon: { name: "Moon", M: 7.346e22, R: 1737.4e3, nasa: 1.62 },
+  mars: { name: "Mars", M: 6.4169e23, R: 3389.5e3, nasa: 3.73 }, jupiter: { name: "Jupiter", M: 1.89813e27, R: 69911e3, nasa: 25.92 } };
+const ui = L.controls("#ctl", {
+  m1: { label: "mass of sphere 1 (big)", min: 1, max: 200, step: 1, value: 158, fmt: (v) => v + " kg" },
+  m2: { label: "mass of sphere 2 (small)", min: 0.1, max: 20, step: 0.01, value: 0.73, fmt: (v) => (+v).toFixed(2) + " kg" },
+  r: { label: "distance between the centres r", min: 0.1, max: 2, step: 0.01, value: 0.23, fmt: (v) => (+v).toFixed(2) + " m" },
+  pl: { type: "select", label: "planet", options: { earth: "Earth", moon: "Moon", mars: "Mars", jupiter: "Jupiter (1-bar level)" }, value: "earth" },
+  h: { label: "height above the planet's surface (in planet radii)", min: 0, max: 60, step: 0.001, value: 0, fmt: (v) => (+v).toFixed(3) },
+  btns: { type: "buttons", items: [{ label: "▶ Let go (in empty space)", primary: true, id: "play" }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const radius = (m) => Math.cbrt(3 * m / (4 * Math.PI * RHO));   // radius of a lead sphere (m)
+const force = (m1, m2, r) => GN * m1 * m2 / (r * r);
+let S = null;
+function init() {
+  const m1 = ui.v.m1, m2 = ui.v.m2, R1 = radius(m1), R2 = radius(m2), rt = R1 + R2, r0 = Math.max(ui.v.r, rt), M = m1 + m2;
+  const tEst = Math.PI / 2 * Math.sqrt(r0 ** 3 / (2 * GN * M));   // fall time of two points from rest: sets the step and the playback speed
+  S = { m1, m2, R1, R2, rt, r0, M, d: r0, v: 0, t: 0, dt: tEst / 20000, tEst, touched: r0 <= rt + 1e-12, E0: -GN * m1 * m2 / r0 };
+}
+function energy() { const mu = S.m1 * S.m2 / S.M; return 0.5 * mu * S.v * S.v - GN * S.m1 * S.m2 / S.d; }
+function fallStep() {   // velocity Verlet for the separation d; v is the rate of change of d (negative = closing)
+  const a = (d) => -GN * S.M / (d * d), h = S.dt;
+  const a0 = a(S.d), dn = S.d + S.v * h + 0.5 * a0 * h * h;
+  if (dn <= S.rt) { const f = (S.d - S.rt) / (S.d - dn); S.t += f * h; S.v += a0 * f * h; S.d = S.rt; S.touched = true; return; }
+  S.v += 0.5 * (a0 + a(dn)) * h; S.d = dn; S.t += h;
+}
+function fallUntil(T) { while (!S.touched && S.t < T) fallStep(); }
+const SUP = { "-": "⁻", 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹" };
+const sci = (v, d = 3) => { let e = Math.floor(Math.log10(Math.abs(v))), m = v / 10 ** e; if (+m.toFixed(d) >= 10) { m /= 10; e += 1; } return m.toFixed(d) + " × 10" + String(e).split("").map((c) => SUP[c]).join(""); };
+const nice = (v, d = 3) => (Math.abs(v) >= 1e-2 && Math.abs(v) < 1e5 ? v.toFixed(d) : sci(v, d - 1));
+function draw() {
+  const { m1, m2, R1, R2, rt, M } = S, d = S.d, F = force(m1, m2, d), Ft = force(m1, m2, rt);
+  const xc = m2 * S.r0 / M, x1 = xc - m2 / M * d, x2 = xc + m1 / M * d;   // the centre of mass stays put
+  P.clear().axes({ xlabel: "position (m)", y: false });
+  const circ = (x, R, col) => { const c = P.ctx; c.save(); c.beginPath(); c.arc(P.X(x), P.Y(0), Math.max(2.5, P.sx(R)), 0, 2 * Math.PI); c.fillStyle = col; c.globalAlpha = 0.85; c.fill(); c.globalAlpha = 1; c.strokeStyle = L.col("ink"); c.lineWidth = 1; c.stroke(); c.restore(); };
+  circ(x1, R1, L.col("ink2")); circ(x2, R2, L.col("s7"));
+  P.line([x1, x2], [-0.29, -0.29], { color: L.col("ink2"), width: 1 }); [x1, x2].forEach((x) => P.line([x, x], [-0.315, -0.265], { color: L.col("ink2"), width: 1 }));
+  P.text("r = " + d.toFixed(3) + " m", x2, -0.29, { size: 11, align: "left", dx: 6, color: L.col("ink2") });
+  const len = 130 * F / Ft / P.sx(1), ya = R1 + 0.04;   // arrow length: 130 px with the spheres touching; force on 1 drawn above, on 2 below
+  [x1, x2].forEach((x) => P.line([x, x], [-ya, ya], { color: L.col("ink2"), width: 0.8, dash: [2, 3] }));
+  if (len * P.sx(1) > 1) { P.arrow(x1, ya, x1 + len, ya, { color: L.col("s8"), width: 3, head: 9 }); P.arrow(x2, -ya, x2 - len, -ya, { color: L.col("s8"), width: 3, head: 9 }); }
+  P.text("on sphere 1: F = " + sci(F) + " N", x1 + Math.max(len, 0), ya, { size: 11.5, align: "left", dx: 8, color: L.col("s8"), weight: 600 });
+  P.text("on sphere 2: the same F", x2, -ya, { size: 11.5, align: "left", dx: 8, color: L.col("s8"), weight: 600 });
+  // force against distance
+  const r1 = Math.max(2, 3.2 * S.r0), sc = 1e9;   // force in nanonewtons
+  Q.setLimits([0, r1], [0, Ft * sc * 1.08]);
+  Q.clear().axes({ xlabel: "distance between the centres r (m)", ylabel: "force F (nN)" });
+  Q.fn((r) => force(m1, m2, r) * sc, { from: rt, to: r1, n: 300, color: L.col("s8"), width: 2 });
+  Q.vline(rt, { color: L.col("ink2"), dash: [3, 4] });
+  Q.text("touching", rt, Ft * sc, { size: 11, dx: 5, color: L.col("ink2") });
+  [[2, "F/4"], [3, "F/9"]].forEach(([k, lbl]) => { const r = k * S.r0; if (r <= r1) { Q.marker(r, force(m1, m2, r) * sc, { r: 5, color: L.col("s8") }); Q.text(lbl, r, force(m1, m2, r) * sc, { size: 11, dx: 7, dy: -10, color: L.col("s8") }); } });
+  Q.dot(S.r0, force(m1, m2, S.r0) * sc, { r: 6, color: L.col("s8") });
+  if (S.t > 0) Q.dot(d, F * sc, { r: 4, color: L.col("s7") });
+  // gravity at a planet
+  const pl = PL[ui.v.pl], g0 = GN * pl.M / pl.R ** 2, h = ui.v.h, gh = g0 / (1 + h) ** 2, hx = Math.max(2, 1.4 * h);
+  W.setLimits([0, hx], [0, g0 * 1.12]);
+  W.clear().axes({ xlabel: "height above the surface (planet radii)", ylabel: "g (m/s²)" });
+  W.fn((x) => g0 / (1 + x) ** 2, { from: 0, to: hx, n: 300, color: L.col("s1"), width: 2 });
+  W.dot(0, g0, { r: 5, color: L.col("s1") }); W.dot(h, gh, { r: 6, color: L.col("s2") });
+  W.text(pl.name + ": g = GM/R² = " + g0.toFixed(2) + " m/s²", hx * 0.98, g0 * 1.0, { size: 11.5, align: "right", color: L.col("ink") });
+  const dE = Math.abs(energy() - S.E0) / Math.abs(S.E0);
+  L.readout("#ro", { "force on each sphere": sci(F) + " N", "acceleration of sphere 1": sci(F / m1, 2) + " m/s²", "acceleration of sphere 2": sci(F / m2, 2) + " m/s²",
+    "after letting go": S.t > 0 ? (S.t / 60).toFixed(2) + " min" + (S.touched ? ", touching at " + (Math.abs(S.v) * 1000).toFixed(2) + " mm/s" : "") : "–",
+    "energy drift": S.t > 0 ? sci(dE, 1) : "–",
+    ["g on " + pl.name + " (NASA lists " + pl.nasa + ")"]: g0.toFixed(2) + " m/s²", "g at this height": nice(gh, 3) + " m/s²", "weight of 70 kg here": nice(70 * gh, 1) + " N" });
+}
+P.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+L.legend("#leg", [{ label: "sphere 1 (lead, to scale)", color: L.col("ink2"), kind: "dot" }, { label: "sphere 2", color: L.col("s7"), kind: "dot" }, { label: "gravitational force", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "F = G m₁m₂ / r²", color: L.col("s8"), kind: "line" }, { label: "at the chosen r, and at 2r and 3r", color: L.col("s8"), kind: "dot" }, { label: "now (after letting go)", color: L.col("s7"), kind: "dot" }]);
+L.legend("#leg3", [{ label: "g = GM / (R + h)²", color: L.col("s1"), kind: "line" }, { label: "at the chosen height", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (S.touched) init(); fallUntil(S.t + dt * S.tEst / 5); draw(); if (S.touched) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let go (in empty space)", "⏸ Pause"]);
+
+// mechanism flow: Cavendish's lead spheres, then the Earth and the Moon
+(() => {
+  const m1 = 158, m2 = 0.73, r = 0.23, F = force(m1, m2, r), E = PL.earth, gE = GN * E.M / E.R ** 2, rm = 3.844e8, Tm = 27.3217 * 86400;
+  const aMoon = gE / (rm / E.R) ** 2, aOrbit = 4 * Math.PI ** 2 * rm / Tm ** 2;
+  const pair = (g, rr, mm2, lbl, al = 1) => {   // two spheres on a line, sizes to scale, centre distance rr (m)
+    const s = Math.min((g.W - 200) / 0.75, (g.H - 90) / 0.42), R1 = radius(m1) * s, R2 = radius(mm2) * s, x1 = 30 + R1, y = g.H * 0.48, x2 = x1 + rr * s, f = force(m1, mm2, rr), len = 90 * f / F;
+    g.dot(x1, y, R1, { tone: "ink2", alpha: al }); g.dot(x2, y, Math.max(3, R2), { tone: "s7", alpha: al });
+    g.arrow(x1, y - R1 - 12, x1 + len, y - R1 - 12, { color: "s8", lw: 3, head: 9, alpha: al }); g.arrow(x2, y + R1 + 12, x2 - len, y + R1 + 12, { color: "s8", lw: 3, head: 9, alpha: al });
+    if (lbl) { const right = x2 > g.W * 0.55; g.chip(right ? x2 + 16 : x2 + 14, right ? y - Math.max(R2, 4) - 22 : y, lbl, { tone: "s8", align: right ? "right" : "left", alpha: al }); }
+    return { x1, x2, y, s };
+  };
+  const steps = [
+    { how: 0, title: "Every pair of masses attracts", dur: 3.5,
+      text: "Cavendish's spheres: 158 kg and 0.73 kg, 0.23 m apart. Each pulls the other along the line between their centres with $F = 1.455 \\times 10^{-7}$ N.",
+      draw(g, p) { const o = pair(g, r, m2, "F = 1.455 × 10⁻⁷ N", g.seg(p, 0, 0.5)); g.text(o.x1, o.y, "158 kg", { size: 12, color: "surface", bold: true }); g.text(o.x2, o.y - 22, "0.73 kg", { size: 12, color: "s7" }); } },
+    { how: 1, title: "Twice the mass, twice the force", dur: 3.5,
+      text: "Double the small sphere to 1.46 kg: the force doubles to $2.91 \\times 10^{-7}$ N. Each mass appears once, as a factor, in $G m_1 m_2 / r^2$.",
+      draw(g, p) { const mm = g.lerp(m2, 2 * m2, g.seg(p, 0, 0.6)); pair(g, r, mm, "F = " + sci(force(m1, mm, r), 2) + " N"); } },
+    { how: 2, title: "Twice as far, a quarter of the force", dur: 4.5,
+      text: "Back to 0.73 kg. At 0.46 m the force is $3.64 \\times 10^{-8}$ N, a quarter; at 0.69 m, $1.62 \\times 10^{-8}$ N, a ninth.",
+      draw(g, p) { const rr = p < 0.5 ? g.lerp(r, 2 * r, g.seg(p, 0, 0.4)) : g.lerp(2 * r, 3 * r, g.seg(p, 0.55, 0.95)); pair(g, rr, m2, "r = " + rr.toFixed(2) + " m: F = " + sci(force(m1, m2, rr), 2) + " N"); } },
+    { how: 3, title: "Equal pulls, unequal accelerations", dur: 4,
+      text: "Both feel the same $1.455 \\times 10^{-7}$ N. Divided by the masses: the small sphere accelerates at $2.0 \\times 10^{-7}\\,\\mathrm{m/s^2}$, the big one at only $9.2 \\times 10^{-10}\\,\\mathrm{m/s^2}$. Alone in space they would touch after 11.9 minutes.",
+      draw(g, p) { const o = pair(g, r, m2); g.chip(o.x1, o.y, "a = 9.2 × 10⁻¹⁰ m/s²", { tone: "ink2", alpha: g.seg(p, 0.2, 0.5) }); g.chip(o.x2 + 14, o.y, "a = 2.0 × 10⁻⁷ m/s²", { tone: "s7", align: "left", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 4, title: "At the Earth's surface: g", dur: 4.5,
+      text: "The Earth pulls like a point at its centre, 6371 km below your feet: $g = GM/R^2 = 6.674 \\times 10^{-11} \\times 5.972 \\times 10^{24} / (6.371 \\times 10^{6})^2 = 9.82\\,\\mathrm{m/s^2}$.",
+      draw(g, p) { const cx = g.W * 0.32, cy = g.H * 0.55, R = Math.min(g.H * 0.36, g.W * 0.22);
+        g.dot(cx, cy, R, { tone: "s1", alpha: 0.85 }); g.dot(cx, cy, 3, { tone: "ink" });
+        const ax = cx, ay = cy - R - 9; g.dot(ax, ay, 7, { tone: "s8" }); g.text(ax + 14, ay, "apple", { size: 11.5, align: "left" });
+        g.line([[cx, cy], [ax, ay]], { color: "ink", lw: 1.2, dash: [4, 4], alpha: g.seg(p, 0.1, 0.4) }); g.text(cx + 8, cy - R / 2, "R = 6371 km", { size: 11.5, align: "left", alpha: g.seg(p, 0.1, 0.4) });
+        g.arrow(ax - 22, ay, ax - 22, ay + 34, { color: "s8", lw: 3, head: 9, p: g.seg(p, 0.4, 0.7) });
+        g.chip(g.W * 0.75, g.H * 0.4, "g = 9.82 m/s²", { tone: "s1", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 4, title: "The Moon test", dur: 5,
+      text: "The Moon is 60.3 Earth radii away, so Earth's pull there is $9.82 / 60.3^2 = 0.00270\\,\\mathrm{m/s^2}$. Its orbit (27.32 days) needs $4\\pi^2 r / T^2 = 0.00272\\,\\mathrm{m/s^2}$: the same law, within 1 percent.",
+      draw(g, p) { const cx = 60, cy = g.H * 0.74, x = g.W - 70, Re = Math.max(6, (x - cx) / 60.3);
+        g.dot(cx, cy, Re, { tone: "s1" }); g.text(cx, cy + Re + 14, "Earth", { size: 11.5 });
+        g.line([[cx, cy], [x, cy]], { color: "grid", lw: 1, dash: [4, 4] }); g.text((cx + x) / 2, cy + 16, "384 400 km = 60.3 Earth radii", { size: 11.5, color: "ink2" });
+        const u = g.seg(p, 0, 0.6) * 0.26, mx = cx + (x - cx) * Math.cos(u), my = cy - (x - cx) * Math.sin(u);
+        g.line(L.linspace(0, 0.26, 40).map((a) => [cx + (x - cx) * Math.cos(a), cy - (x - cx) * Math.sin(a)]), { color: "ink2", lw: 1.2 });
+        g.dot(mx, my, 6, { tone: "ink2" }); g.text(mx + 10, my, "Moon", { size: 11.5, align: "left" }); g.arrow(mx, my, mx - 44 * Math.cos(u), my + 44 * Math.sin(u), { color: "s8", lw: 2.5, head: 8 });
+        g.chip(g.W * 0.4, g.H * 0.2, "gravity there: " + aMoon.toFixed(5) + " m/s²", { tone: "s1", alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(g.W * 0.4, g.H * 0.2 + 26, "orbit needs: " + aOrbit.toFixed(5) + " m/s²", { tone: "s8", alpha: g.seg(p, 0.7, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch the same law at three scales", steps, height: (w) => Math.max(280, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potential energy and conservation of energy</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="energy-conservation">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A skater drops into a bowl from its rim. She speeds up on the way down, slows down on the way up, and without friction she rises to exactly the height she started from, no higher. Something is being traded: height for speed, and speed back for height. That something is energy. It can change its form, from stored energy of position to energy of motion and on into heat, but it is never created or destroyed. Like money moved between accounts, the total stays the same; only the split changes.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>At the top, at rest, all the energy is potential energy, stored by height: $E_p = m g h$.</li>
+    <li>On the way down, height turns into speed: the potential energy falls and the kinetic energy $\tfrac12 m v^2$ rises by exactly the same amount.</li>
+    <li>At the bottom the potential energy is smallest and the kinetic energy largest; the speed is $\sqrt{2 g h}$, whatever the mass and whatever the shape of the slope.</li>
+    <li>Climbing the other side turns the kinetic energy back into potential energy. Without friction the skater stops at the starting height, turns and repeats for ever.</li>
+    <li>With friction, every pass turns some energy into thermal energy (warm wheels, track and air). The total is still the same, but less is left for motion and height: the swings shrink until the skater rests at the bottom.</li>
+  </ol>
+</div>
+<h2>From "living force" to the conservation of energy</h2>
+<p>In 1686 Gottfried Wilhelm Leibniz argued that the true measure of a body's motion is its <i>vis viva</i>, "living force", mass times speed squared. Willem 's Gravesande dropped brass balls into soft clay and found that a ball falling with twice the speed made a dent four times as deep, and Émilie du Châtelet used such results in her <i>Institutions de physique</i> (1740) to defend the square of the speed. But motion seemed to vanish in every real machine, through friction, and nobody could say where it went.</p>
+<p>The answer came in the 1840s from three directions. The physician Julius Robert Mayer (1842) argued that heat and motion are two forms of one indestructible quantity. James Prescott Joule measured it: in his best-known experiment a falling weight turned a paddle wheel in water, and the water warmed by an amount fixed by the height the weight had fallen. His 1850 result, 772 foot-pounds of work for each British thermal unit of heat, is within one percent of the modern value. Hermann von Helmholtz (1847) set out the general principle for mechanics, heat, electricity and magnetism. Today energy is measured in joules ($1\,\mathrm{J} = 1\,\mathrm{kg\,m^2/s^2}$, see <a href="../../01-foundations/si-units/index.html">SI units</a>), and its conservation is one of the most thoroughly tested laws of physics.</p>
+<h2>Energy of position and energy of motion</h2>
+$$ E_p = m g h $$
+<span class="fx"><b>In words:</b> lifting a mass $m$ by a height $h$ against its <a href="../../02-motion-forces/newtons-second-law/index.html">weight</a> $mg$ stores this much energy; letting it come back down releases the same amount. Only differences in height matter: you choose where $h = 0$ is (here, the bottom of the bowl), and the physics does not change. The formula assumes that $g$ is the same at all heights involved, which is excellent for a skate park.<span class="sym">$E_p$ — gravitational potential energy (J); $m$ — mass (kg); $g$ — gravitational acceleration ($9.81\,\mathrm{m/s^2}$); $h$ — height above the chosen zero level (m)</span></span>
+$$ E_k = \tfrac12 m v^2 $$
+<span class="fx"><b>In words:</b> the energy of motion grows with the square of the speed: twice as fast means four times the kinetic energy (the four-times-deeper dent in the clay, or a car's four-times-longer <a href="../../02-motion-forces/constant-acceleration/index.html">braking distance</a>). It never depends on the direction of motion, only on the speed.<span class="sym">$E_k$ — kinetic energy (J); $v$ — speed (m/s)</span></span>
+$$ E_k + E_p + E_{\text{th}} = \text{constant} $$
+<span class="fx"><b>In words:</b> the sum of all the forms stays fixed. Without friction, $E_{\text{th}}$ stays zero and kinetic and potential energy simply trade with each other. Friction is a force that always opposes the sliding; the energy it removes, friction force times distance slid, reappears as thermal energy. It is not lost, but it cannot flow back into motion by itself.<span class="sym">$E_{\text{th}}$ — thermal energy produced by friction since the start (J)</span></span>
+$$ \tfrac12 m v^2 = m g h \quad\Longrightarrow\quad v = \sqrt{2 g h} $$
+<span class="fx"><b>In words:</b> setting the kinetic energy at the bottom equal to the potential energy at the top gives the speed after dropping a height $h$. The mass cancels, so a heavy and a light skater reach the same speed, as for a <a href="../../02-motion-forces/projectile-motion/index.html">falling ball</a>. Nothing about the shape of the slope appears either: steep or gentle, straight or curved, only the drop in height counts (as long as there is no friction). Four times the height gives twice the speed.<span class="sym">$v$ — speed after a drop $h$ (m/s)</span></span>
+<p>This is the great advantage of energy over forces: to know the speed at the bottom you do not need to follow the motion step by step with <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a>, which would require the force and the acceleration at every point of a curved track. Energy bookkeeping skips the whole journey and compares only the start and the end. The lab still follows the journey (to draw it), and you can check that both ways agree.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Energy gets used up."</b> It changes form. When the skater finally stops, her energy has not disappeared: it is thermal energy in the wheels, the track and the air. What gets "used up" is the useful, organised form of energy.</li>
+  <li><b>"A heavier skater goes faster down the slope."</b> Without friction both reach $\sqrt{2gh}$: the heavier one has more potential energy, but needs exactly that much more kinetic energy for the same speed.</li>
+  <li><b>"A steeper slope gives a higher speed at the bottom."</b> A steeper slope gets you there sooner, not faster: the speed at the bottom depends only on the height dropped.</li>
+  <li><b>"Potential energy belongs to the object."</b> It belongs to the object and the Earth together, and its value depends on where you put the zero level. Only changes in potential energy are physical.</li>
+</ul></div>
+<p><b>About the lab.</b> The bowl has the shape $y = 0.08\,x^2$ (20 m wide, 8 m deep). The skater is a point that stays on the track; the motion along the track is integrated with the fourth-order Runge–Kutta method (RK4) in steps of 1 ms. Friction is modelled as a force $\mu N$ against the motion, where $N$ is the track's push on the skater; that push includes the extra force needed to follow the curve, so it is largest at the bottom. This lumps rolling resistance and air resistance into one simple rule; real air resistance grows with the speed instead. The skater stops for good once the slope is too gentle for gravity to beat friction. $g = 9.81\,\mathrm{m/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (60 kg from 5 m, no friction): the total energy is 2943 J. At the bottom the speed is 9.90 m/s and all of it is kinetic; on the far side the skater rises back to 5.00 m. After 12 s of motion the total still reads 2943 J (the readout shows how little the computed total drifts).</li>
+  <li>Halve the mass to 30 kg: every energy halves (total 1471.5 J), but the speed at the bottom is still 9.90 m/s.</li>
+  <li>Start from 8 m and from 2 m: the bottom speeds are 12.53 m/s and 6.26 m/s. Four times the height, twice the speed.</li>
+  <li>Back to 5 m, set friction to 0.020: the skater turns at 4.44 m on the far side, then 3.94 m, then 3.49 m; the red thermal slice grows and the pie's total stays 2943 J. After about 69 s she comes to rest at the bottom with all of the energy turned into heat.</li>
+</ul></div>
+<div class="refs">References: H. von Helmholtz, "Über die Erhaltung der Kraft" (Berlin, 1847); J. R. Mayer, "Bemerkungen über die Kräfte der unbelebten Natur", Annalen der Chemie und Pharmacie 42 (1842); J. P. Joule, "On the mechanical equivalent of heat", Philosophical Transactions of the Royal Society 140, 61–82 (1850); É. du Châtelet, "Institutions de physique" (Paris, 1740); R. P. Feynman, R. B. Leighton and M. Sands, "The Feynman Lectures on Physics", Vol. I, chapter 4 (Conservation of energy) (1963); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 7 and 8; OpenStax, "University Physics Volume 1", chapter 8 (Potential energy and conservation of energy) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 300, equal: true, xlim: [-10.6, 10.6], ylim: [-0.5, 8.7], pad: { l: 40, r: 12, t: 12, b: 30 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [0, 12], ylim: [0, 1], pad: { l: 56, r: 12, t: 10, b: 34 } });
+const G = 9.81, KQ = 0.08, DT = 0.001, TMAX = 120;   // track y = KQ x², time step (s), longest run (s)
+const CE = { pe: "s1", ke: "s3", th: "s8" };
+let st = null, hist = [];
+const ui = L.controls("#ctl", {
+  h: { label: "start height h", min: 1, max: 8, step: 0.5, value: 5, fmt: (v) => v + " m" },
+  m: { label: "mass of skater and board", min: 20, max: 100, step: 5, value: 60, fmt: (v) => v + " kg" },
+  mu: { label: "friction coefficient μ", min: 0, max: 0.1, step: 0.005, value: 0, fmt: (v) => (+v).toFixed(3) },
+  btns: { type: "buttons", items: [{ label: "▶ Release", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const yT = (x) => KQ * x * x, dyT = (x) => 2 * KQ * x;
+// rates of change along the track, per kilogram: dx/dt, dv/dt, d(thermal)/dt
+function deriv(x, v, mu) {
+  const s = dyT(x), q = Math.sqrt(1 + s * s), kap = 2 * KQ / (q * q * q);   // kap: curvature of the track (1/m)
+  const n = Math.max(0, G / q + v * v * kap), fr = mu * n;                 // normal force and friction per kg
+  return [v / q, -G * s / q - Math.sign(v) * fr, fr * Math.abs(v)];
+}
+function rk4(s, mu) {   // one RK4 step of 1 ms; s = {x, v, e (thermal J/kg), t, stopped, turns}
+  const f = (x, v) => deriv(x, v, mu), h = DT;
+  const k1 = f(s.x, s.v), k2 = f(s.x + h / 2 * k1[0], s.v + h / 2 * k1[1]), k3 = f(s.x + h / 2 * k2[0], s.v + h / 2 * k2[1]), k4 = f(s.x + h * k3[0], s.v + h * k3[1]);
+  const v0 = s.v;
+  s.x += h / 6 * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]); s.v += h / 6 * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]); s.e += h / 6 * (k1[2] + 2 * k2[2] + 2 * k3[2] + k4[2]); s.t += h;
+  if (v0 * s.v < 0) s.turns.push(yT(s.x));                                   // turning point: the speed passed through zero
+  if (mu > 0 && Math.abs(s.v) < 0.03 && Math.abs(dyT(s.x)) <= mu) { s.e += 0.5 * s.v * s.v; s.v = 0; s.stopped = true; }   // too gentle to slide: friction holds (the last bit of motion becomes heat)
+  s.vmax = Math.max(s.vmax, Math.abs(s.v));
+}
+const fresh = (h) => ({ x: -Math.sqrt(h / KQ), v: 0, e: 0, t: 0, stopped: false, turns: [], vmax: 0 });
+const energies = (s, m) => ({ pe: m * G * yT(s.x), ke: 0.5 * m * s.v * s.v, th: m * s.e });
+function init() { st = fresh(ui.v.h); hist = [[0, energies(st, ui.v.m)]]; }
+function advance(T) {   // simulate up to time T, recording the energies every 0.05 s
+  const mu = ui.v.mu, m = ui.v.m;
+  while (st.t < T - 1e-9 && !st.stopped && st.t < TMAX) { rk4(st, mu); if (Math.round(st.t / DT) % 50 === 0) hist.push([st.t, energies(st, m)]); }
+  if (st.stopped && hist[hist.length - 1][0] < st.t) hist.push([st.t, energies(st, m)]);
+}
+function pie(cx, cy, r, parts) {
+  const c = P.ctx, tot = L.sum(parts.map((p) => p[0])) || 1; let a0 = -Math.PI / 2;
+  c.save();
+  parts.forEach(([v, col]) => { const a1 = a0 + 2 * Math.PI * v / tot; if (v > tot * 1e-4) { c.beginPath(); c.moveTo(cx, cy); c.arc(cx, cy, r, a0, a1); c.closePath(); c.fillStyle = col; c.fill(); } a0 = a1; });
+  c.beginPath(); c.arc(cx, cy, r, 0, 2 * Math.PI); c.strokeStyle = L.col("ink2"); c.lineWidth = 1; c.stroke(); c.restore();
+}
+function draw() {
+  const h = ui.v.h, m = ui.v.m, E = energies(st, m), tot0 = m * G * h, tot = E.pe + E.ke + E.th;
+  P.clear().axes({ xlabel: "x (m)", ylabel: "height (m)" });
+  const xs = L.linspace(-10.4, 10.4, 161);
+  P.line(xs, xs.map(yT), { color: L.col("ink2"), width: 4 });
+  P.hline(h, { color: L.col("s1"), dash: [5, 5], width: 1.2 });
+  const x = st.x, y = yT(x), s = dyT(x), q = Math.sqrt(1 + s * s), off = 9 / P.sx(1);   // draw the skater just above the track
+  P.dot(x - s / q * off, y + off / q, { r: 8, color: L.col("ink") });
+  const cx = P.X(0), cy = P.Y(5.3), r = Math.min(46, P.sy(1) * 1.9);
+  pie(cx, cy, r, [[E.pe, L.col(CE.pe)], [E.ke, L.col(CE.ke)], [E.th, L.col(CE.th)]]);
+  P.text("total " + tot.toFixed(0) + " J", 0, 5.3, { size: 11.5, color: L.col("ink"), dy: r + 12, align: "center" });
+  const T = Math.max(12, st.t);
+  Q.setLimits([0, T], [0, tot0 * 1.12]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "energy (J)" });
+  const ts = hist.map((p) => p[0]);
+  [["pe", 2], ["ke", 2], ["th", 2]].forEach(([k, w]) => Q.line(ts, hist.map((p) => p[1][k]), { color: L.col(CE[k]), width: w }));
+  Q.line(ts, hist.map((p) => p[1].pe + p[1].ke + p[1].th), { color: L.col("ink"), width: 1.5, dash: [6, 4] });
+  const turn = st.turns.length ? st.turns[st.turns.length - 1].toFixed(2) + " m" : "–";
+  L.readout("#ro", { "height": y.toFixed(2) + " m", "speed": Math.abs(st.v).toFixed(2) + " m/s", "potential mgh": E.pe.toFixed(0) + " J", "kinetic ½mv²": E.ke.toFixed(0) + " J",
+    "thermal": E.th.toFixed(0) + " J", "total": tot.toFixed(1) + " J", "total drift": L.fmt(Math.abs(tot - tot0) / tot0 * 100, 7) + " %",
+    "last turning height": turn, "time": st.t.toFixed(1) + " s" + (st.stopped ? " (at rest)" : "") });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "potential", color: L.col(CE.pe), kind: "box" }, { label: "kinetic", color: L.col(CE.ke), kind: "box" }, { label: "thermal", color: L.col(CE.th), kind: "box" }, { label: "start height", color: L.col("s1"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "potential", color: L.col(CE.pe), kind: "line" }, { label: "kinetic", color: L.col(CE.ke), kind: "line" }, { label: "thermal", color: L.col(CE.th), kind: "line" }, { label: "total", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => { advance(st.t + dt); draw(); if (st.stopped || st.t >= TMAX - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Release", "⏸ Pause"]);
+
+// mechanism flow: 60 kg from 5 m, first without friction, then with mu = 0.02
+(() => {
+  const m = 60, h = 5, tot = m * G * h, f0 = (v) => String(Math.round(v * 10) / 10);
+  const sim = fresh(h); while (sim.turns.length < 4 && sim.t < 60) rk4(sim, 0.02);
+  const T = sim.turns.slice(0, 4), xh = (y) => Math.sqrt(y / KQ);
+  const frame = (g) => {   // track on the left, energy bars on the right
+    const w = g.W * 0.6, s = Math.min((w - 30) / 21, (g.H - 60) / 9), x0 = 15 + w / 2 - 0 * s, y0 = g.H - 30, M = (x, y) => [x0 + x * s, y0 - y * s];
+    g.line(L.linspace(-10.3, 10.3, 80).map((x) => M(x, yT(x))), { color: "ink2", lw: 4 });
+    return M;
+  };
+  const bars = (g, pe, ke, th) => {
+    const bx = g.W * 0.66, bw = g.W * 0.08, top = 46, bh = g.H - 110, y1 = top + bh;
+    [[pe, "pe", "potential"], [ke, "ke", "kinetic"], [th, "th", "thermal"]].forEach(([v, k, lbl], i) => {
+      const x = bx + i * (bw + 10), hh = bh * v / tot;
+      g.box(x, y1 - hh, bw, Math.max(0.5, hh), { fill: CE[k], stroke: CE[k], r: 3, lw: 1 });
+      g.text(x + bw / 2, y1 + 14, lbl, { size: 11, color: "ink2" }); g.text(x + bw / 2, y1 - hh - 10, f0(v) + " J", { size: 11.5, color: CE[k], bold: true });
+    });
+    g.line([[bx - 6, y1], [bx + 3 * bw + 26, y1]], { color: "axis", lw: 1.5 });
+    g.text(bx + 1.5 * bw + 10, 22, "total " + f0(pe + ke + th) + " J", { size: 12.5, bold: true });
+  };
+  const at = (g, M, x, tone = "ink") => { const [px, py] = M(x, yT(x)); g.dot(px, py - 9, 8, { tone }); return [px, py - 9]; };
+  const slide = (x1, x2) => (g, p, label) => { const M = frame(g), x = g.lerp(x1, x2, g.seg(p, 0, 0.85)), y = yT(x), v = Math.sqrt(2 * G * (h - y));
+    at(g, M, x); bars(g, m * G * y, tot - m * G * y, 0); g.chip(...M(0, 8.2), "h = " + y.toFixed(2) + " m, v = " + v.toFixed(2) + " m/s", { tone: "ink2", alpha: g.seg(p, 0.85, 1) }); };
+  const steps = [
+    { how: 0, title: "At the top: all potential", dur: 3.5,
+      text: "A 60 kg skater waits at the rim, 5 m above the bottom: $E_p = 60 \\times 9.81 \\times 5 = 2943$ J. Not moving, so no kinetic energy.",
+      draw(g, p) { const M = frame(g); at(g, M, -xh(h), "s1"); g.line([M(-10.3, h), M(10.3, h)], { color: "s1", lw: 1.2, dash: [5, 5], alpha: g.seg(p, 0.3, 0.6) }); bars(g, tot * g.seg(p, 0, 0.5), 0, 0); } },
+    { how: 1, title: "Going down: height becomes speed", dur: 4,
+      text: "Halfway down, at 2.5 m, the energy is split evenly: 1471.5 J potential and 1471.5 J kinetic, so $v = \\sqrt{2 \\times 1471.5 / 60} = 7.00$ m/s.",
+      draw: slide(-xh(h), -xh(2.5)) },
+    { how: 2, title: "At the bottom: all kinetic", dur: 3.5,
+      text: "At the bottom all 2943 J are kinetic: $v = \\sqrt{2 g h} = 9.90$ m/s. A 30 kg skater would get the same speed.",
+      draw: slide(-xh(2.5), 0) },
+    { how: 3, title: "Up again: speed becomes height", dur: 4,
+      text: "Climbing the other side, kinetic energy turns back into potential. Without friction the skater stops exactly at 5 m, turns, and the whole swing repeats for ever.",
+      draw(g, p) { slide(0, xh(h))(g, p); const M = frame(g); g.line([M(-10.3, h), M(10.3, h)], { color: "s1", lw: 1.2, dash: [5, 5] }); } },
+    { how: 4, title: "With friction: heat takes a share", dur: 5,
+      text: "With friction μ = 0.02 the turning heights shrink: " + T.map((y) => y.toFixed(2)).join(", ") + " m. The thermal share grows, the total stays 2943 J.",
+      draw(g, p) { const M = frame(g); g.line([M(-10.3, h), M(10.3, h)], { color: "s1", lw: 1.2, dash: [5, 5] });
+        const k = Math.min(T.length, Math.floor(g.seg(p, 0, 0.9) * T.length + 1e-9) + (p > 0 ? 1 : 0)), last = k ? T[k - 1] : h;
+        T.slice(0, k).forEach((y, i) => { const x = (i % 2 ? -1 : 1) * xh(y), [px, py] = M(x, y); g.dot(px, py, 5, { tone: "s8" });
+          g.text(px + (i % 2 ? -9 : 9), py, String(i + 1), { size: 11, color: "s8", align: i % 2 ? "right" : "left", bold: true });
+          g.text(18, 22 + 17 * i, "turn " + (i + 1) + ": " + y.toFixed(2) + " m", { size: 12, color: "s8", align: "left", bold: true }); });
+        at(g, M, (k % 2 ? 1 : -1) * xh(last)); bars(g, m * G * last, 0, tot - m * G * last); } },
+  ];
+  L.flow({ title: "Watch the energy change form", steps, height: (w) => Math.max(280, Math.min(350, w * 0.55)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(12); draw(); }, init);
+</script>
+</body></html>

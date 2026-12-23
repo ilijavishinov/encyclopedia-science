@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newton's second law: F = ma</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="newtons-second-law">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Push a shopping trolley: push harder and it speeds up faster; load it with water bottles and the same push speeds it up only slowly. A force does not keep things moving, it changes how they move. What counts is the total of all the pushes and pulls together, the net force, and the mass decides how stubbornly the object resists the change. Twice the net force gives twice the acceleration; twice the mass gives half.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Find every force acting on the object. Each is an arrow with a size, measured in newtons (N), and a direction.</li>
+    <li>Add the arrows tip to tail (or add their components): the sum is the net force. Forces that cancel each other add nothing.</li>
+    <li>Divide the net force by the mass: $a = F_{\text{net}}/m$. The acceleration points the same way as the net force.</li>
+    <li>The acceleration changes the velocity: every second the velocity changes by $a$, in the direction of the net force.</li>
+    <li>The changing velocity moves the object. Starting from rest, the distance grows with the square of the time; an object that is already moving has its path bent towards the net force.</li>
+  </ol>
+</div>
+<h2>From "force keeps things moving" to Newton's law</h2>
+<p>For two thousand years the common view, going back to Aristotle, was that a moving body needs a mover: stop pushing a cart and it stops. Galileo saw that the cart stops because friction pushes back, and that a ball on a smooth level surface would roll on for ever. Isaac Newton built on this in his <i>Principia</i> (1687). His first law says that without a net force a body keeps its velocity; his second law says what a net force does: "The change of motion is proportional to the motive force impressed, and takes place along the straight line in which that force is impressed." By "motion" Newton meant mass times velocity, today called momentum. The compact form $F = ma$, written separately for each direction, is due to Leonhard Euler (1750).</p>
+<p>The law turns forces into motion, and it is the starting point for nearly all of mechanics: a car braking, a rocket, a planet in orbit, a bridge that must not move at all (net force zero). The unit of force is named after Newton: one newton is the force that gives one kilogram an acceleration of one metre per second squared, $1\,\mathrm{N} = 1\,\mathrm{kg\,m/s^2}$ (see <a href="../../01-foundations/si-units/index.html">SI units</a>). It holds for speeds far below the speed of light and in a frame of reference that is not itself accelerating.</p>
+<h2>The law, written down</h2>
+$$ \vec F_{\text{net}} = \vec F_1 + \vec F_2 + \vec F_3 + \dots = m\,\vec a $$
+<span class="fx"><b>In words:</b> add all the forces on the object as <a href="../../01-foundations/vectors/index.html">vectors</a>; the result equals the mass times the acceleration. It is a vector equation: the acceleration has the direction of the net force, whatever way the object happens to be moving. Only forces acting <i>on</i> this object count, not the forces it exerts on others.<span class="sym">$\vec F_{\text{net}}$ — net force (N); $\vec F_1, \vec F_2, \dots$ — the individual forces (N); $m$ — mass (kg); $\vec a$ — acceleration ($\mathrm{m/s^2}$)</span></span>
+$$ a_x = \frac{F_{1x} + F_{2x} + F_{3x}}{m}, \qquad a_y = \frac{F_{1y} + F_{2y} + F_{3y}}{m}, \qquad F_{ix} = F_i\cos\theta_i,\;\; F_{iy} = F_i\sin\theta_i $$
+<span class="fx"><b>In words:</b> in practice the arrows are added through their components. Each force is split into a sideways part and an up-and-down part; the parts are added separately; each sum divided by the mass is the acceleration in that direction. The two directions do not influence each other, exactly as in <a href="../../02-motion-forces/projectile-motion/index.html">projectile motion</a>.<span class="sym">$F_i$ — size of force $i$ (N); $\theta_i$ — its direction, measured from the $x$ axis; $a_x, a_y$ — components of the acceleration ($\mathrm{m/s^2}$)</span></span>
+<p>When the forces stay constant, the acceleration is constant too, and the <a href="../../02-motion-forces/constant-acceleration/index.html">constant-acceleration equations</a> give the motion: from rest, the speed after a time $t$ is $v = a t$ and the distance is $d = \tfrac12 a t^2$. On the <a href="../../02-motion-forces/motion-graphs/index.html">velocity–time graph</a> the net force divided by the mass is the slope.</p>
+$$ W = m g \quad\Longrightarrow\quad a = \frac{W}{m} = g $$
+<span class="fx"><b>In words:</b> the weight of an object, the pull of gravity on it, is its mass times $g$. If weight is the only force, the second law divides by the same mass again, so every object falls with the same acceleration $g$. A heavier stone is pulled harder, but it is also harder to speed up, by exactly the same factor. <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">Newton's law of gravitation</a> explains where $g$ comes from.<span class="sym">$W$ — weight (N); $g$ — gravitational acceleration, $9.81\,\mathrm{m/s^2}$ near Earth's surface</span></span>
+$$ \vec F_{\text{net}} = \frac{\Delta (m\vec v)}{\Delta t} $$
+<span class="fx"><b>In words:</b> this is closer to Newton's own form: the net force is the rate at which the momentum $m\vec v$ changes. For an object whose mass stays the same it is the same as $m\vec a$, because the change of velocity per second is the acceleration. The momentum form is the one that carries over to collisions and to systems of many bodies, and it leads to the <a href="../../03-energy-momentum-rotation/momentum-collisions/index.html">conservation of momentum</a>. (For a body that gains or loses mass, such as a rocket, the momentum carried away by the exhaust must be counted too; that is a topic of its own.)<span class="sym">$m\vec v$ — momentum (kg m/s); $\Delta$ — "change of"; $\Delta t$ — the time over which it changes (s)</span></span>
+<div class="callout"><b>Mass is not weight</b>Mass, in kilograms, says how hard an object is to speed up; it is the same everywhere. Weight, in newtons, is the force of gravity on it and depends on where you are. A 2 kg bag weighs $2 \times 9.81 = 19.6\,\mathrm{N}$ on Earth and $2 \times 1.62 = 3.2\,\mathrm{N}$ on the Moon, but pushing it sideways along a smooth floor takes the same force for the same acceleration in both places.</div>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A moving object needs a force to keep it moving."</b> With no net force it keeps its velocity (tick the push box and balance the forces: the puck glides on in a straight line). Things on Earth slow down because friction and air resistance are forces too.</li>
+  <li><b>"Objects move in the direction of the force."</b> The <i>acceleration</i> points along the net force; the velocity can point anywhere. A ball thrown sideways moves sideways while gravity pulls it down.</li>
+  <li><b>"The biggest force decides."</b> Only the vector sum counts: two 10 N forces in opposite directions cancel completely, and a small third force then decides the motion alone.</li>
+  <li><b>"Heavier objects fall faster."</b> Without air resistance every object falls with the same $g$: weight and mass grow together. A feather falls slowly only because the air pushes back on it.</li>
+</ul></div>
+<p><b>About the lab.</b> A puck on a frictionless horizontal table seen from above, like an air-hockey puck. Its weight and the table's upward push cancel and are not drawn. The three forces keep their size and direction during the run (think of small rocket thrusters that do not turn), so the acceleration is constant and the positions come from the exact constant-acceleration formulas. Dots mark every half second. The force arrows share one scale (the bar in the corner); the velocity arrow uses its own scale. The puck is treated as a point: it does not spin.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (2 kg, 10 N to the right, 6 N upwards): the net force is 11.66 N at 31.0°, the acceleration 5.83 m/s². After 3 s the puck moves at 17.49 m/s and is 26.24 m from the start; the dots spread further apart every half second.</li>
+  <li>Double the mass to 4 kg: the acceleration halves to 2.92 m/s², and after 3 s the puck has gone only 13.12 m.</li>
+  <li>Set force 3 to 10 N at 180°: forces 1 and 3, the two biggest, cancel. The net force is just the 6 N upwards, the acceleration 3.00 m/s² straight up.</li>
+  <li>Now set force 2 to 0 N: the net force is zero and the puck stays where it is. Tick "start with a push": it glides straight up at a constant 4.00 m/s and is 12.00 m away after 3 s. No force is needed to keep it moving.</li>
+  <li>Back to the defaults, with the push ticked: the path curves to the right, because the acceleration points along the net force, not along the velocity. After 3 s the puck is at x = 22.50 m, y = 25.50 m.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Axioms or Laws of Motion, Law II (English translation by A. Motte, 1729); L. Euler, "Découverte d'un nouveau principe de mécanique", Mémoires de l'Académie des sciences de Berlin 6 (1752), written 1750; D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 5 (Force and motion I); OpenStax, "University Physics Volume 1", sections 5.1–5.4 (2016); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), table of derived units (newton); NASA Goddard, Moon Fact Sheet (surface gravity 1.62 m/s²).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 340, equal: true, pad: { l: 44, r: 12, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 170, xlim: [0, 10], ylim: [0, 1], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const TR = 3, PUSH = 4, FT = ["s1", "s2", "s7"];   // run time (s), push speed (m/s), force colours
+let S = null, tNow = TR;
+const ui = L.controls("#ctl", {
+  m: { label: "mass m", min: 0.5, max: 10, step: 0.5, value: 2, fmt: (v) => v + " kg" },
+  F1: { label: "force 1: size", min: 0, max: 20, step: 1, value: 10, fmt: (v) => v + " N" },
+  d1: { label: "force 1: direction (0° right, 90° up)", min: -180, max: 180, step: 5, value: 0, fmt: (v) => v + "°" },
+  F2: { label: "force 2: size", min: 0, max: 20, step: 1, value: 6, fmt: (v) => v + " N" },
+  d2: { label: "force 2: direction", min: -180, max: 180, step: 5, value: 90, fmt: (v) => v + "°" },
+  F3: { label: "force 3: size", min: 0, max: 20, step: 1, value: 0, fmt: (v) => v + " N" },
+  d3: { label: "force 3: direction", min: -180, max: 180, step: 5, value: 180, fmt: (v) => v + "°" },
+  push: { type: "check", label: "start with a push: 4 m/s upwards", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Run 3 s", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+
+const rad = (d) => d * Math.PI / 180, clean = (v) => (Math.abs(v) < 1e-9 ? 0 : v);
+function state() {
+  const fs = [1, 2, 3].map((k) => { const F = ui.v["F" + k], d = ui.v["d" + k]; return { F, d, x: clean(F * Math.cos(rad(d))), y: clean(F * Math.sin(rad(d))) }; });
+  const nx = clean(L.sum(fs.map((f) => f.x))), ny = clean(L.sum(fs.map((f) => f.y))), m = ui.v.m;
+  return { fs, m, nx, ny, N: Math.hypot(nx, ny), ax: nx / m, ay: ny / m, v0: ui.v.push ? [0, PUSH] : [0, 0] };
+}
+const pos = (t) => [S.v0[0] * t + 0.5 * S.ax * t * t, S.v0[1] * t + 0.5 * S.ay * t * t];
+const vel = (t) => [S.v0[0] + S.ax * t, S.v0[1] + S.ay * t];
+function init() {
+  S = state(); tNow = TR;
+  const pts = L.linspace(0, TR, 61).map(pos), xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), mg = 0.15 * Math.max(4, x1 - x0, y1 - y0);
+  P.setLimits([x0 - mg, x1 + mg], [y0 - mg, y1 + mg]);
+  const room = mg + 130 / P.sx(1);   // leave room for the arrows (about 130 px) around the path
+  P.setLimits([x0 - room, x1 + room], [y0 - room, y1 + room]);
+  S.pxv = Math.min(5, 100 / Math.max(1, Math.hypot(...vel(TR))));   // pixels per (m/s) for the velocity arrow
+}
+function draw() {
+  const [x, y] = pos(tNow), [vx, vy] = vel(tNow), k = P.sx(1);   // k: pixels per metre
+  const pxn = Math.min(8, 120 / Math.max(1, S.N, ...S.fs.map((f) => f.F)));   // pixels per newton, same for every force arrow
+  P.clear().axes({ xlabel: "x (m)", ylabel: "y (m)" });
+  P.clip(true);
+  P.polyline(L.linspace(0, TR, 90).map(pos), { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  if (tNow > 0) P.polyline(L.linspace(0, tNow, 90).map(pos), { color: L.col("ink"), width: 2 });
+  for (let i = 0; i * 0.5 <= tNow + 1e-9; i++) { const [px, py] = pos(i * 0.5); P.dot(px, py, { r: 3.5, color: L.col("ink2") }); }
+  const arr = (fx, fy, color, width) => { const n = Math.hypot(fx, fy); if (n < 1e-9) return;
+    P.arrow(x, y, x + fx * pxn / k, y + fy * pxn / k, { color, width, head: 11 }); return [x + fx * pxn / k, y + fy * pxn / k, fx / n, fy / n]; };
+  S.fs.forEach((f, i) => { const e = f.F > 0 && arr(f.x, f.y, L.col(FT[i]), 2.5);
+    if (e) P.text("F" + (i + 1), e[0], e[1], { size: 12, weight: 700, color: L.col(FT[i]), dx: e[2] * 14, dy: -e[3] * 14, align: "center" }); });
+  const en = arr(S.nx, S.ny, L.col("s8"), 4.5);
+  if (en) P.text("net", en[0], en[1], { size: 12, weight: 700, color: L.col("s8"), dx: en[2] * 20, dy: -en[3] * 20, align: "center" });
+  if (Math.hypot(vx, vy) > 1e-9) P.arrow(x, y, x + vx * S.pxv / k, y + vy * S.pxv / k, { color: L.col("s3"), width: 2.2, dash: [6, 4], head: 9 });
+  P.dot(x, y, { r: 9, color: L.col("ink") });
+  P.clip(false);
+  const bx = P.ix(P.pl + 14), by = P.iy(P.pt + 16);   // scale bar for the force arrows
+  P.line([bx, bx + 10 * pxn / k], [by, by], { color: L.col("ink"), width: 3 });
+  P.text("10 N", bx + 10 * pxn / k, by, { size: 11.5, align: "left", dx: 6, color: L.col("ink") });
+  const A = S.N / S.m, top = Math.max(1, S.N / 0.5) * 1.1;
+  Q.setLimits([0, 10], [0, top]);
+  Q.clear().axes({ xlabel: "mass m (kg)", ylabel: "a (m/s²)" });
+  Q.fn((m) => S.N / m, { from: 0.5, to: 10, n: 200, color: L.col("s8"), width: 2 });
+  Q.dot(S.m, A, { r: 6, color: L.col("s8") });
+  Q.text("net force " + S.N.toFixed(2) + " N for every mass", 9.8, top * 0.85, { align: "right", size: 11.5, color: L.col("ink2") });
+  const dir = Math.atan2(S.ny, S.nx) * 180 / Math.PI;
+  L.readout("#ro", { "net force": S.N > 0 ? S.N.toFixed(2) + " N at " + dir.toFixed(1) + "°" : "0 N (balanced)", "acceleration a = F/m": A.toFixed(2) + " m/s²",
+    "time": tNow.toFixed(2) + " s", "speed": Math.hypot(vx, vy).toFixed(2) + " m/s", "distance from start": Math.hypot(x, y).toFixed(2) + " m" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "force 1", color: L.col("s1"), kind: "line" }, { label: "force 2", color: L.col("s2"), kind: "line" }, { label: "force 3", color: L.col("s7"), kind: "line" },
+  { label: "net force", color: L.col("s8"), kind: "line" }, { label: "velocity", color: L.col("s3"), kind: "dash" }, { label: "path (dots every 0.5 s)", color: L.col("ink2"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "acceleration a = F_net / m for every mass", color: L.col("s8"), kind: "line" }, { label: "this puck", color: L.col("s8"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (tNow >= TR - 1e-9) tNow = 0; tNow = Math.min(TR, tNow + dt); draw(); if (tNow >= TR - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run 3 s", "⏸ Pause"]);
+
+// mechanism flow: a 2 kg puck, 10 N to the right and 6 N upwards
+(() => {
+  const m = 2, F1 = [10, 0], F2 = [0, 6], N = [10, 6], Nm = Math.hypot(10, 6), a = Nm / m, dir = Math.atan2(6, 10), deg = (dir * 180 / Math.PI).toFixed(1);
+  const f2 = (v) => v.toFixed(2);
+  const puck = (g, x, y, lbl) => { g.dot(x, y, 11, { tone: "ink" }); if (lbl) g.text(x, y + 24, lbl, { size: 11.5, color: "ink2" }); };
+  const steps = [
+    { how: 0, title: "List the forces", dur: 3.5,
+      text: "A 2 kg puck on a smooth table. Two forces act sideways: 10 N to the right and 6 N upwards. Its weight and the table's push cancel and play no part.",
+      draw(g, p) { const s = Math.min(20, g.H / 12), x = g.W * 0.32, y = g.H * 0.66; puck(g, x, y, "2 kg");
+        g.arrow(x, y, x + 10 * s, y, { color: "s1", lw: 3.5, head: 12, p: g.seg(p, 0, 0.35) });
+        g.arrow(x, y, x, y - 6 * s, { color: "s2", lw: 3.5, head: 12, p: g.seg(p, 0.35, 0.7) });
+        g.text(x + 10 * s + 10, y, "F₁ = 10 N", { size: 13, color: "s1", align: "left", bold: true, alpha: g.seg(p, 0.2, 0.4) });
+        g.text(x, y - 6 * s - 14, "F₂ = 6 N", { size: 13, color: "s2", bold: true, alpha: g.seg(p, 0.55, 0.75) });
+        g.chip(g.W * 0.5, g.H * 0.12, "weight and table's push: cancel (up/down out of the table)", { tone: "ink2", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 1, title: "Add them tip to tail", dur: 4,
+      text: "Slide the 6 N arrow to the tip of the 10 N arrow. The arrow from the start to the end is the net force: $\\sqrt{10^2 + 6^2} = 11.66$ N, pointing 31.0° above the horizontal.",
+      draw(g, p) { const s = Math.min(20, g.H / 12), x = g.W * 0.32, y = g.H * 0.66; puck(g, x, y);
+        g.arrow(x, y, x + 10 * s, y, { color: "s1", lw: 3, head: 11 });
+        const u = g.seg(p, 0, 0.4), ox = g.lerp(x, x + 10 * s, u);
+        g.arrow(ox, y, ox, y - 6 * s, { color: "s2", lw: 3, head: 11 });
+        g.arrow(x, y, x + 10 * s, y - 6 * s, { color: "s8", lw: 4.5, head: 13, p: g.seg(p, 0.45, 0.8) });
+        g.chip(x + 5 * s, y + 26, "net force 11.66 N at " + deg + "°", { tone: "s8", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 2, title: "Divide by the mass", dur: 4,
+      text: "$a = 11.66 / 2 = 5.83\\,\\mathrm{m/s^2}$ along the net force. The same net force would give a 4 kg puck only 2.92 m/s².",
+      draw(g, p) { const s = Math.min(18, g.W / 40), y = g.H * 0.55;
+        [[g.W * 0.22, 2, "s8"], [g.W * 0.62, 4, "s8"]].forEach(([x, mm, t], i) => { const al = i ? g.seg(p, 0.45, 0.65) : 1, aa = Nm / mm;
+          g.dot(x, y, i ? 15 : 11, { tone: "ink", alpha: al }); g.text(x, y + 30, mm + " kg", { size: 12, color: "ink2", alpha: al });
+          g.arrow(x, y, x + aa * s * Math.cos(dir), y - aa * s * Math.sin(dir), { color: t, lw: 4, head: 12, p: i ? g.seg(p, 0.55, 0.85) : g.seg(p, 0, 0.4), alpha: al });
+          g.chip(x + aa * s * Math.cos(dir) / 2, y - aa * s * Math.sin(dir) - 26, "a = " + f2(aa) + " m/s²", { tone: "s8", alpha: i ? g.seg(p, 0.8, 1) : g.seg(p, 0.3, 0.5) }); }); } },
+    { how: 3, title: "The velocity grows", dur: 4.5,
+      text: "Every second the velocity gains 5.83 m/s along the net force: 0, 5.83, 11.66 and 17.49 m/s after 0, 1, 2 and 3 s.",
+      draw(g, p) { const s = Math.min(8, g.W * 0.011), y = g.H * 0.72;
+        [0, 1, 2, 3].forEach((t) => { const al = g.seg(p, t * 0.22, t * 0.22 + 0.15), x = g.W * (0.1 + 0.2 * t), v = a * t;
+          g.dot(x, y, 8, { tone: "ink", alpha: al }); if (v > 0) g.arrow(x, y, x + v * s * Math.cos(dir), y - v * s * Math.sin(dir), { color: "s3", lw: 3, head: 10, alpha: al });
+          g.text(x, y + 22, "t = " + t + " s", { size: 11.5, color: "ink2", alpha: al }); g.text(x, y + 38, f2(v) + " m/s", { size: 12, color: "s3", bold: true, alpha: al }); }); } },
+    { how: 4, title: "The puck moves", dur: 4.5,
+      text: "From rest the distance is $\\tfrac12 a t^2$: 2.92 m after 1 s, 11.66 m after 2 s, 26.24 m after 3 s. Equal half-seconds, ever longer gaps.",
+      draw(g, p) { const s = Math.min((g.W - 120) / 23, (g.H - 70) / 14), x0 = 50, y0 = g.H - 36, M = (d) => [x0 + d * Math.cos(dir) * s, y0 - d * Math.sin(dir) * s];
+        g.line([M(0), M(26.24)], { color: "grid", lw: 1.5, dash: [4, 4] });
+        for (let i = 0; i <= 6; i++) { const t = i * 0.5, d = 0.5 * a * t * t, al = g.seg(p, i * 0.13, i * 0.13 + 0.1); g.dot(...M(d), i === 6 ? 9 : 5, { tone: i === 6 ? "ink" : "ink2", alpha: al });
+          if (i % 2 === 0 && i) g.text(M(d)[0] + 10, M(d)[1] + 14, t + " s: " + f2(d) + " m", { size: 11.5, color: "ink", align: "left", alpha: al }); } } },
+    { how: 4, title: "Force bends a moving path", dur: 4.5,
+      text: "Give the puck 4 m/s upwards first. The net force still points 31° up to the right, so the path curves towards it; after 3 s the puck is at (22.50 m, 25.50 m).",
+      draw(g, p) { const s = Math.min((g.W - 260) / 24, (g.H - 50) / 27), x0 = 150, y0 = g.H - 22, M = (t) => [x0 + 2.5 * t * t * s, y0 - (4 * t + 1.5 * t * t) * s], u = g.seg(p, 0, 0.8) * 3;
+        g.line([M(0), [x0, y0 - 12 * s]], { color: "grid", lw: 1.5, dash: [4, 4] }); g.text(x0 - 8, y0 - 12 * s, "without the force", { size: 11.5, color: "ink2", align: "right" });
+        g.line(L.linspace(0, u, 50).map(M), { color: "ink", lw: 2.5 });
+        const [px, py] = M(u), vx = 5 * u, vy = 4 + 3 * u; g.dot(px, py, 9, { tone: "ink" });
+        g.arrow(px, py, px + vx * 4, py - vy * 4, { color: "s3", lw: 2.5, head: 9, dash: [6, 4] });
+        g.arrow(px, py, px + 60 * Math.cos(dir), py - 60 * Math.sin(dir), { color: "s8", lw: 4, head: 12 });
+        g.text(px + 64 * Math.cos(dir) + 4, py - 64 * Math.sin(dir) + 8, "net force", { size: 11.5, color: "s8", align: "left", bold: true }); } },
+  ];
+  L.flow({ title: "Watch two forces move a puck", steps, height: (w) => Math.max(280, Math.min(360, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

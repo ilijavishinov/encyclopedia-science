@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conservation of momentum and collisions</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="momentum-collisions">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Roll one billiard ball straight at another that is standing still: the first one stops dead and the second rolls off with its speed. Something was handed over. That something is momentum, mass times velocity. When two bodies collide, whatever one loses, the other gains, because during the contact they push on each other equally hard and for exactly the same time. So the total momentum of the pair is the same after the collision as before, whether they bounce apart, crumple or stick together. Kinetic energy is less faithful: some of it can turn into heat, sound and dents.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Each body carries momentum $p = m v$. Direction matters: motion to the left counts as negative.</li>
+    <li>During the contact the two bodies push on each other with equal and opposite forces for the same short time, so one gains exactly the momentum the other loses.</li>
+    <li>Therefore the total momentum after the collision equals the total before, whatever the bodies are made of.</li>
+    <li>Kinetic energy is different: an elastic collision keeps it all, any other turns part of it into heat, sound and deformation.</li>
+    <li>The elasticity $e$ decides how fast the bodies separate: the speed of separation is $e$ times the speed of approach. With $e = 0$ they stick together.</li>
+  </ol>
+</div>
+<h2>A prize question for the Royal Society</h2>
+<p>René Descartes, in his <i>Principles of Philosophy</i> (1644), had claimed that the "quantity of motion", size times speed, is conserved, and gave seven rules for collisions; most of them were wrong, because he ignored the direction of motion. In 1668 the new Royal Society in London asked for the true laws of impact. Three answers arrived within weeks: John Wallis treated bodies that stick together, Christopher Wren and Christiaan Huygens treated perfectly elastic bodies, and all three were printed in the <i>Philosophical Transactions</i> (1668–1669). Their rules agree with what is taught today: the sum of mass times velocity, counted with its sign, never changes, and for hard elastic bodies Huygens noticed that the sum of mass times speed squared is conserved as well. Isaac Newton made the first rule general in his <i>Principia</i> (1687) and measured how much real balls lose in a collision: glass balls separated at about 15/16 of their approach speed, balls of tightly wound wool at about 5/9.</p>
+<p>Conservation of momentum is used for car-crash reconstruction, rocket and jet propulsion (the exhaust's momentum one way, the rocket's the other), the recoil of a gun, and particle physics, where momentum bookkeeping revealed the neutrino. It follows from <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> in its momentum form, $F = \Delta p/\Delta t$, together with the third law: forces between two bodies come in equal and opposite pairs.</p>
+<h2>The rules of a collision</h2>
+$$ p = m v $$
+<span class="fx"><b>In words:</b> momentum is mass times velocity. A slow truck and a fast tennis ball can carry the same momentum. Because velocity has a direction, so does momentum: on a straight track, motion to the right is positive and to the left negative, and two equal momenta in opposite directions add up to zero.<span class="sym">$p$ — momentum (kg m/s); $m$ — mass (kg); $v$ — velocity (m/s, with sign)</span></span>
+$$ m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2' $$
+<span class="fx"><b>In words:</b> total momentum before equals total momentum after (primes mark velocities after the collision). It holds for every collision in an isolated system, one where no outside force such as friction or a push from the side acts during the collision. During the short contact, body 1 pushes body 2 with a force $F$ and body 2 pushes back with $-F$ for the same time $\Delta t$; the momentum changes $F\Delta t$ and $-F\Delta t$ cancel.<span class="sym">$v_1, v_2$ — velocities before (m/s); $v_1', v_2'$ — velocities after (m/s); $F\Delta t$ — impulse, the momentum handed over (N s = kg m/s)</span></span>
+$$ e = \frac{v_2' - v_1'}{v_1 - v_2} $$
+<span class="fx"><b>In words:</b> the coefficient of restitution compares the speed at which the bodies separate with the speed at which they approached. $e = 1$ is a perfectly elastic collision (hard steel balls come close); $e = 0$ is perfectly inelastic: the bodies stick together and move on as one. Real collisions lie in between, and $e$ depends on the materials and even on the speed.<span class="sym">$e$ — coefficient of restitution, between 0 and 1 (no unit)</span></span>
+$$ v_1' = \frac{m_1 v_1 + m_2 v_2 - m_2\, e\,(v_1 - v_2)}{m_1 + m_2}, \qquad v_2' = \frac{m_1 v_1 + m_2 v_2 + m_1\, e\,(v_1 - v_2)}{m_1 + m_2} $$
+<span class="fx"><b>In words:</b> solving the two rules above together gives the velocities after the collision. The first part, total momentum divided by total mass, is the velocity of the centre of mass, which the collision cannot change; the second part is how the elasticity kicks the bodies apart, the lighter one more. For equal masses and $e = 1$ the bodies simply swap velocities.<span class="sym">$m_1 + m_2$ — total mass (kg)</span></span>
+$$ \Delta E_k = \tfrac12\,\frac{m_1 m_2}{m_1 + m_2}\,(1 - e^2)\,(v_1 - v_2)^2 $$
+<span class="fx"><b>In words:</b> this much kinetic energy is lost (into heat, sound and permanent dents). It is zero only when $e = 1$, and largest when the bodies stick together. Only the approach speed counts, not the speed of the pair as a whole: the energy that goes into moving the centre of mass can never be lost in the collision, because momentum must be kept. Energy is not destroyed, as the page on <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a> explains; it only leaves the motion.<span class="sym">$\Delta E_k$ — kinetic energy turned into other forms (J)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Momentum is lost when bodies stick together."</b> Momentum is never lost in an isolated system; it is kinetic energy that is lost. Set $e$ to 0: the kinetic-energy bars shrink, the momentum bars do not.</li>
+  <li><b>"In a collision the heavier body pushes harder."</b> The two forces are always equal and opposite. The lighter body's velocity changes more only because the same impulse is divided by a smaller mass.</li>
+  <li><b>"Momentum and kinetic energy are the same thing."</b> Two equal gliders approaching each other at the same speed have zero total momentum but plenty of kinetic energy; when they stick together, all that energy goes and the momentum is still zero.</li>
+  <li><b>"A light ball hit by a heavy one can at most reach the heavy one's speed."</b> In an elastic collision it leaves at up to twice that speed: try a 2 kg glider hitting a 0.5 kg one.</li>
+</ul></div>
+<p><b>About the lab.</b> Two gliders on a level air track, which makes friction negligible. They interact only during the collision, which is treated as instantaneous; before and after, each glides at constant velocity. The velocities after the collision come from the two rules above. The faint copies show the gliders every 0.25 s, like a strobe photograph; the black dot below the track is the centre of mass of the pair. Right is positive.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (two 0.5 kg gliders, 0.6 m/s into one at rest, $e = 1$): glider 1 stops dead and glider 2 leaves at 0.60 m/s, like a Newton's cradle. Momentum 0.300 kg m/s and kinetic energy 0.090 J, before and after.</li>
+  <li>Set $e$ to 0: the gliders stick and move on together at 0.30 m/s. Momentum is still 0.300 kg m/s, but the kinetic energy drops to 0.045 J: half of it is lost.</li>
+  <li>Back to $e = 1$, make glider 2 heavier, 2 kg: glider 1 bounces back at −0.36 m/s, glider 2 moves off at 0.24 m/s. Total momentum still 0.300 kg m/s, total kinetic energy still 0.090 J.</li>
+  <li>Now glider 1 heavy (2 kg) and glider 2 light (0.5 kg), $e = 1$: glider 1 carries on at 0.36 m/s and glider 2 shoots off at 0.96 m/s, faster than anything before the collision.</li>
+  <li>Two 0.5 kg gliders head-on, 0.6 m/s and −0.6 m/s, with $e = 0$: total momentum is 0 before, so both stop dead after, and all 0.180 J of kinetic energy is lost. The centre of mass never moves.</li>
+</ul></div>
+<div class="refs">References: J. Wallis, C. Wren, "A summary account of the general laws of motion", Philosophical Transactions of the Royal Society 3, 864–868 (1668/1669); C. Huygens, "A summary account of the laws of motion", Philosophical Transactions 4, 925–928 (1669); C. Huygens, "De motu corporum ex percussione" (1703, posthumous); R. Descartes, "Principia philosophiae" (Amsterdam, 1644), part II; I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687), Laws of Motion, Corollary III and Scholium; D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 9 (Centre of mass and linear momentum); OpenStax, "University Physics Volume 1", chapter 9 (Linear momentum and collisions) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 210, xlim: [0, 2.6], ylim: [-0.14, 0.56], pad: { l: 16, r: 16, t: 8, b: 30 } });
+const Q = new L.Plot("#c2", { height: 160, pad: { l: 60, r: 12, t: 16, b: 26 } });
+const K = new L.Plot("#c3", { height: 160, pad: { l: 60, r: 12, t: 16, b: 26 } });
+const GW = 0.2, X1 = 0.35, X2 = 1.25;   // glider length (m), starting centres (m)
+let S = null, tNow = 0;
+const ui = L.controls("#ctl", {
+  m1: { label: "mass of glider 1 (blue)", min: 0.1, max: 2, step: 0.1, value: 0.5, fmt: (v) => (+v).toFixed(1) + " kg" },
+  v1: { label: "velocity of glider 1", min: -1, max: 1, step: 0.05, value: 0.6, fmt: (v) => (+v).toFixed(2) + " m/s" },
+  m2: { label: "mass of glider 2 (orange)", min: 0.1, max: 2, step: 0.1, value: 0.5, fmt: (v) => (+v).toFixed(1) + " kg" },
+  v2: { label: "velocity of glider 2", min: -1, max: 1, step: 0.05, value: 0, fmt: (v) => (+v).toFixed(2) + " m/s" },
+  e: { label: "elasticity e (0 = stick together, 1 = perfectly elastic)", min: 0, max: 1, step: 0.05, value: 1, fmt: (v) => (+v).toFixed(2) },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+
+function collide(m1, v1, m2, v2, e) {   // velocities after a 1-D collision with coefficient of restitution e
+  const M = m1 + m2, p = m1 * v1 + m2 * v2, c = v1 - v2;
+  return [(p - m2 * e * c) / M, (p + m1 * e * c) / M];
+}
+function init() {
+  const { m1, m2, v1, v2, e } = ui.v, close = v1 - v2, tc = close > 1e-12 ? (X2 - X1 - GW) / close : Infinity;
+  const hit = isFinite(tc) && tc < 30, [u1, u2] = hit ? collide(m1, v1, m2, v2, e) : [v1, v2];
+  S = { m1, m2, v1, v2, e, tc, hit, u1, u2, TR: hit ? Math.max(3, tc + 1.5) : 3 };
+  tNow = S.TR;
+}
+const pos = (t) => (!S.hit || t <= S.tc ? [X1 + S.v1 * t, X2 + S.v2 * t]
+  : [X1 + S.v1 * S.tc + S.u1 * (t - S.tc), X2 + S.v2 * S.tc + S.u2 * (t - S.tc)]);
+const hgt = (m) => 0.07 + 0.08 * Math.sqrt(m);   // drawn glider height grows with the mass
+function glider(x, m, col, alpha, label) {
+  P.rect(x - GW / 2, 0, x + GW / 2, hgt(m), { fill: col, alpha, stroke: alpha > 0.5 ? L.col("ink") : null, width: 1 });
+  if (label) P.text(label, x, hgt(m) / 2, { size: 10.5, weight: 700, color: L.col("surface"), halo: false, align: "center" });
+}
+function barPanel(Pl, before, after, ylabel, digits) {
+  const all = [...before, ...after, 0], hi = Math.max(...all), lo = Math.min(...all), span = Math.max(hi - lo, 1e-6);
+  Pl.setLimits([-0.7, 6.7], [lo < 0 ? lo - 0.28 * span : 0, hi > 0 ? hi + 0.28 * span : 0.28 * span]);
+  Pl.clear().axes({ ylabel, xticks: [1, 5], xfmt: (t) => (t === 1 ? "before" : "after") });
+  Pl.hline(0, { color: L.col("ink2"), width: 1 });
+  const cols = [L.col("s1"), L.col("s2"), L.col("ink2")];
+  [[before, 0], [after, 4]].forEach(([vals, x0]) => vals.forEach((v, i) => {
+    Pl.bars([x0 + i], [v], 0.8, { color: cols[i] });
+    Pl.text(v.toFixed(digits), x0 + i, v, { size: 11, dy: v >= 0 ? -8 : 9, color: L.col("ink"), align: "center" }); }));
+}
+function draw() {
+  const [x1, x2] = pos(tNow), { m1, m2 } = S, after = S.hit && tNow > S.tc;
+  P.clear().axes({ xlabel: "position on the track (m)", y: false, grid: false });
+  P.rect(0, -0.035, 2.6, 0, { fill: L.col("ink2"), alpha: 0.35 });
+  P.clip(true);
+  for (let t = 0; t < tNow - 1e-9; t += 0.25) { const [a, b] = pos(t); glider(a, m1, L.col("s1"), 0.13); glider(b, m2, L.col("s2"), 0.13); }
+  glider(x1, m1, L.col("s1"), 0.9, m1.toFixed(1) + " kg"); glider(x2, m2, L.col("s2"), 0.9, m2.toFixed(1) + " kg");
+  const vv = after ? [S.u1, S.u2] : [S.v1, S.v2];
+  [[x1, m1, vv[0], "s1"], [x2, m2, vv[1], "s2"]].forEach(([x, m, v, c]) => { const y = hgt(m) + 0.09;
+    if (Math.abs(v) > 1e-9) P.arrow(x, y, x + 0.3 * v, y, { color: L.col(c), width: 2.5, head: 8 });
+    P.text((Math.abs(v) < 5e-4 ? "0.00" : v.toFixed(2)) + " m/s", x, y + 0.07, { size: 11, color: L.col(c), align: "center" }); });
+  const xc = (m1 * x1 + m2 * x2) / (m1 + m2);
+  P.dot(xc, -0.09, { r: 5, color: L.col("ink") });
+  P.clip(false);
+  const p0 = [m1 * S.v1, m2 * S.v2], p1 = [m1 * S.u1, m2 * S.u2], k0 = [0.5 * m1 * S.v1 ** 2, 0.5 * m2 * S.v2 ** 2], k1 = [0.5 * m1 * S.u1 ** 2, 0.5 * m2 * S.u2 ** 2];
+  barPanel(Q, [...p0, p0[0] + p0[1]], [...p1, p1[0] + p1[1]], "momentum (kg m/s)", 3);
+  barPanel(K, [...k0, k0[0] + k0[1]], [...k1, k1[0] + k1[1]], "kinetic energy (J)", 3);
+  const K0 = k0[0] + k0[1], K1 = k1[0] + k1[1];
+  L.readout("#ro", { "after: glider 1": S.u1.toFixed(2) + " m/s", "after: glider 2": S.u2.toFixed(2) + " m/s",
+    "total momentum": (p0[0] + p0[1]).toFixed(3) + " → " + (p1[0] + p1[1]).toFixed(3) + " kg m/s",
+    "kinetic energy": K0.toFixed(3) + " → " + K1.toFixed(3) + " J", "energy lost": S.hit ? (K0 > 1e-12 ? L.pct((K0 - K1) / K0) : "0 %") : "no collision",
+    "centre of mass speed": ((p0[0] + p0[1]) / (m1 + m2)).toFixed(3) + " m/s", "time": tNow.toFixed(2) + " s" + (S.hit ? (after ? " (after the hit)" : "") : ", they never meet") });
+}
+P.ondraw = draw; Q.ondraw = draw; K.ondraw = draw;
+L.legend("#leg", [{ label: "glider 1", color: L.col("s1"), kind: "box" }, { label: "glider 2", color: L.col("s2"), kind: "box" }, { label: "positions every 0.25 s (faint)", color: L.rgba(L.col("ink2"), 0.4), kind: "box" }, { label: "centre of mass", color: L.col("ink"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "glider 1", color: L.col("s1"), kind: "box" }, { label: "glider 2", color: L.col("s2"), kind: "box" }, { label: "total", color: L.col("ink2"), kind: "box" }]);
+const loop = L.loop((dt) => { if (tNow >= S.TR - 1e-9) tNow = 0; tNow = Math.min(S.TR, tNow + dt); draw(); if (tNow >= S.TR - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: 0.5 kg at 0.6 m/s hits 1.0 kg at rest; elastic, then sticking together
+(() => {
+  const m1 = 0.5, m2 = 1.0, v1 = 0.6, [u1, u2] = collide(m1, v1, m2, 0, 1), [w1] = collide(m1, v1, m2, 0, 0), f2 = (v) => (Math.abs(v) < 5e-4 ? 0 : v).toFixed(2), f3 = (v) => (Math.abs(v) < 5e-5 ? 0 : v).toFixed(3);
+  const track = (g) => { const y = g.H * 0.5; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 }); return y; };
+  const gl = (g, x, y, m, tone, v, alpha = 1) => { const w = 54, h = 24 + 18 * Math.sqrt(m);
+    g.box(x - w / 2, y - h - 2, w, h, { tone, text: m.toFixed(1) + " kg", size: 12, alpha, r: 4 });
+    if (Math.abs(v) > 1e-9) g.arrow(x, y - h - 16, x + 90 * v, y - h - 16, { color: tone, lw: 2.5, head: 8, alpha });
+    g.text(x, y - h - 30, f2(v) + " m/s", { size: 11.5, color: tone, bold: true, alpha }); };
+  const pbars = (g, vals, labels, unit, d, max, tones = ["s1", "s2", "ink2"]) => { const x = g.W * 0.12, w = g.W * 0.76, y = g.H * 0.56, h = g.H * 0.34, bw = w / vals.length, mid = y + h / 2;
+    vals.forEach((v, k) => { const hh = (v / max) * h / 2, tone = tones[k % tones.length];
+      g.box(x + k * bw + 8, hh >= 0 ? mid - hh : mid, bw - 16, Math.max(1, Math.abs(hh)), { fill: tone, stroke: tone, r: 2, lw: 1 });
+      g.text(x + (k + 0.5) * bw, hh >= 0 ? mid - hh - 9 : mid - hh + 10, f3(v) + " " + unit, { size: 11, color: "ink" });
+      g.text(x + (k + 0.5) * bw, y + h + 14, labels[k], { size: 10.5, color: "ink2" }); });
+    g.line([[x, mid], [x + w, mid]], { color: "axis", lw: 1 }); };
+  const L6 = ["p₁ before", "p₂ before", "total before", "p₁ after", "p₂ after", "total after"];
+  const steps = [
+    { how: 0, title: "Before: momentum p = m v", dur: 3.5,
+      text: "Glider 1 (0.5 kg) moves right at 0.6 m/s: $p_1 = 0.5 \\times 0.6 = 0.30$ kg m/s. Glider 2 (1.0 kg) is at rest: $p_2 = 0$. Total 0.30 kg m/s.",
+      draw(g, p) { const y = g.H * 0.4; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 }); const x = g.lerp(g.W * 0.15, g.W * 0.38, p);
+        gl(g, x, y, m1, "s1", v1); gl(g, g.W * 0.62, y, m2, "s2", 0); pbars(g, [m1 * v1, 0, m1 * v1], L6, "", 3, 0.45); } },
+    { how: 1, title: "Contact: equal and opposite pushes", dur: 4,
+      text: "While they touch, each pushes the other with the same force for the same time. Glider 2 gains 0.40 kg m/s; glider 1 loses exactly 0.40 kg m/s (from 0.30 to −0.10).",
+      draw(g, p) { const y = g.H * 0.4; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 }); const xm = g.W * 0.5;
+        gl(g, xm - 28, y, m1, "s1", g.lerp(v1, u1, g.seg(p, 0.2, 0.8))); gl(g, xm + 28, y, m2, "s2", g.lerp(0, u2, g.seg(p, 0.2, 0.8)));
+        const a = 40 + 30 * Math.sin(Math.PI * g.seg(p, 0.1, 0.9));
+        g.arrow(xm, y + 22, xm + a, y + 22, { color: "s2", lw: 3, head: 9 }); g.arrow(xm, y + 22, xm - a, y + 22, { color: "s1", lw: 3, head: 9 });
+        g.text(xm + a + 8, y + 22, "+F on 2", { size: 11.5, color: "s2", align: "left", bold: true }); g.text(xm - a - 8, y + 22, "−F on 1", { size: 11.5, color: "s1", align: "right", bold: true });
+        const k = g.seg(p, 0.2, 0.8); pbars(g, [m1 * g.lerp(v1, u1, k), m2 * g.lerp(0, u2, k), m1 * v1], ["p₁ now", "p₂ now", "total"], "", 3, 0.45); } },
+    { how: 2, title: "After: the total is unchanged", dur: 4,
+      text: "Glider 1 bounces back at −0.20 m/s ($p_1 = -0.10$), glider 2 moves off at 0.40 m/s ($p_2 = 0.40$). Total: $-0.10 + 0.40 = 0.30$ kg m/s, as before.",
+      draw(g, p) { const y = g.H * 0.4; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 }); const xm = g.W * 0.5;
+        gl(g, xm - 28 - 130 * p * 0.2 / 0.4, y, m1, "s1", u1); gl(g, xm + 28 + 130 * p, y, m2, "s2", u2);
+        pbars(g, [m1 * v1, 0, m1 * v1, m1 * u1, m2 * u2, m1 * u1 + m2 * u2], L6, "", 3, 0.45); } },
+    { how: 3, title: "Elastic: kinetic energy kept too", dur: 4,
+      text: "Kinetic energy before: $\\tfrac12 \\times 0.5 \\times 0.6^2 = 0.090$ J. After: 0.010 J + 0.080 J = 0.090 J. With $e = 1$ nothing is lost.",
+      draw(g, p) { const y = g.H * 0.4; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 });
+        gl(g, g.W * 0.36, y, m1, "s1", u1); gl(g, g.W * 0.72, y, m2, "s2", u2);
+        const k = g.seg(p, 0, 0.6), K0 = 0.5 * m1 * v1 * v1, a1 = 0.5 * m1 * u1 * u1, a2 = 0.5 * m2 * u2 * u2;
+        pbars(g, [K0, 0, K0, a1 * k, a2 * k, (a1 + a2) * k], ["KE₁ before", "KE₂ before", "total before", "KE₁ after", "KE₂ after", "total after"], "J", 3, 0.11); } },
+    { how: 4, title: "Stick together: e = 0", dur: 4.5,
+      text: "With $e = 0$ the gliders lock and move on together at $0.30 / 1.5 = 0.20$ m/s. Momentum is still 0.30 kg m/s, but the kinetic energy is only 0.030 J: 0.060 J became heat and sound.",
+      draw(g, p) { const y = g.H * 0.4; g.line([[20, y], [g.W - 20, y]], { color: "axis", lw: 3 }); const x = g.W * 0.5 + 120 * p * w1 / 0.4;
+        gl(g, x - 27, y, m1, "s1", w1); gl(g, x + 27, y, m2, "s2", w1);
+        g.chip(x, y + 22, "e = 0: stuck", { tone: "ink2", alpha: g.seg(p, 0.1, 0.3) });
+        pbars(g, [m1 * v1, (m1 + m2) * w1, 0.5 * m1 * v1 * v1, 0.5 * (m1 + m2) * w1 * w1], ["momentum before", "momentum after", "KE before (J)", "KE after (J)"], "", 3, 0.36, ["ink2", "ink2", "s8", "s8"]); } },
+  ];
+  L.flow({ title: "Watch momentum being handed over", steps, height: (w) => Math.max(300, Math.min(380, w * 0.6)) });
+})();
+init(); draw();
+</script>
+</body></html>
