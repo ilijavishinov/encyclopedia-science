@@ -1,0 +1,2 @@
+# Topic wishlist: "## Area" headings, then "Name | description | slug" lines (slug = the page, once built).
+# Written by tools/import_curriculum.py from research/curriculum.md; tools/newpage.py fills in the slugs.

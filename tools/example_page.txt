@@ -1,0 +1,82 @@
+@@page kit-example-ohm
+cat: selftest
+year: 1827
+title: Ohm's law: voltage, current and resistance (kit example)
+who: Georg Simon Ohm (1827)
+paper: Die galvanische Kette, mathematisch bearbeitet (1827)
+blurb: The kit's example page: a battery pushes, a resistor holds back, and the current is the ratio of the two.
+item: Ohm's law
+@@lesson
+<div class="callout safety"><b>Safety first</b>This lab uses a small battery. Mains electricity (230 V in Europe, 120 V in North America) can kill: never experiment on it. Work on a building's wiring is a job for a licensed professional electrician.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Think of water in a pipe: the pump's pressure pushes, a narrow section holds the flow back, and how much water passes each second depends on both. In a circuit the battery's voltage is the push, the resistor is the narrow section, and the current is the flow.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The battery keeps a fixed voltage $V$ between its two ends.</li>
+    <li>The resistor, with resistance $R$, holds the moving charges back.</li>
+    <li>A current $I = V / R$ flows around the whole loop, the same everywhere.</li>
+    <li>The resistor turns electrical energy into heat at the rate $P = V I$.</li>
+  </ol>
+</div>
+<h2>Ohm (1827) → every circuit since</h2>
+<p>Georg Simon Ohm measured how the current through wires of different lengths depended on the driving voltage, and found a simple proportion. It holds very well for metals at a steady temperature, and it is the first tool for every circuit calculation.</p>
+$$ I = \frac{V}{R} $$
+<span class="fx"><b>In words:</b> the current grows in proportion to the push and shrinks in proportion to the resistance. Double the voltage and twice as much current flows; double the resistance and half as much flows.<span class="sym">$I$ — current in amperes (A); $V$ — voltage in volts (V); $R$ — resistance in ohms (Ω)</span></span>
+$$ P = V I = I^2 R $$
+<span class="fx"><b>In words:</b> the power turned into heat is the push times the flow. Because the current appears squared, a current twice as large heats a wire four times as fast: this is why thin wires on a big load get hot.<span class="sym">$P$ — power in watts (W)</span></span>
+<div class="callout pro"><b>Job for a licensed professional</b>Changing a building's fixed wiring or working inside its breaker panel. This page explains how circuits behave; it is not a guide to doing that work.</div>
+<p><b>About the data.</b> The lab is an ideal circuit: a perfect battery and a resistor whose resistance does not change as it warms up.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Set the voltage to 12 V and the resistance to 10 Ω: the current reads 1.2 A and the power 14.4 W.</li>
+  <li>Now double the resistance to 20 Ω: the current halves to 0.6 A.</li>
+  <li>Back at 10 Ω, halve the voltage to 6 V: the current halves, but the power drops to a quarter (3.6 W).</li>
+</ul></div>
+<div class="refs">References: G. S. Ohm, "Die galvanische Kette, mathematisch bearbeitet" (1827); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter on current and resistance.</div>
+@@script
+const P = new L.Plot("#c", { height: 300, xlim: [0, 24], ylim: [0, 3], pad: { l: 48, b: 34 } });
+const ui = L.controls("#ctl", {
+  V: { label: "battery voltage V (volts)", min: 0, max: 24, step: 0.5, value: 12, fmt: (v) => v + " V" },
+  R: { label: "resistance R (ohms)", min: 2, max: 40, step: 1, value: 10, fmt: (v) => v + " Ω" },
+  btns: { type: "buttons", items: [{ label: "▶ Sweep the voltage", primary: true, id: "play" }] },
+}, () => draw());
+const current = (V, R) => V / R;
+let sweep = 0;
+function draw() {
+  const V = ui.v.V, R = ui.v.R, I = current(V, R);
+  P.clear().axes({ xlabel: "voltage V (volts)", ylabel: "current I (amperes)" });
+  [R / 2, R, 2 * R].forEach((r, k) => P.fn((v) => current(v, r), { from: 0, to: 24, color: L.series(k), width: k === 1 ? 2.5 : 1.5, dash: k === 1 ? null : [5, 4] }));
+  P.vline(V, { color: L.col("ink2"), dash: [3, 3] });
+  P.dot(V, I, { r: 6, color: L.col("s2") });
+  L.readout("#ro", { "current I": L.fmt(I, 2) + " A", "power P": L.fmt(V * I, 1) + " W" });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "R / 2", color: L.series(0), kind: "dash" }, { label: "R", color: L.series(1), kind: "line" }, { label: "2 R", color: L.series(2), kind: "dash" }, { label: "now", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => { sweep = Math.min(24, sweep + 8 * dt); ui.set("V", Math.round(sweep * 2) / 2, false); draw(); if (sweep >= 24) { sweep = 0; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Sweep the voltage", "⏸ Pause"]);
+function init() { sweep = 0; }
+
+// mechanism flow: charges going round the loop
+(() => {
+  const V = 12, R = 10, I = V / R;
+  const loopPts = (g) => { const x0 = g.W * 0.18, x1 = g.W * 0.82, y0 = g.H * 0.22, y1 = g.H * 0.78; return [[x0, y1], [x0, y0], [x1, y0], [x1, y1], [x0, y1]]; };
+  const frame = (g, hl) => {
+    const pts = loopPts(g), [x0, y1] = pts[0], [x1, y0] = pts[2];
+    g.line(pts, { color: "axis", lw: 3 });
+    g.box(x0 - 34, (y0 + y1) / 2 - 30, 68, 60, { tone: hl === 0 ? "s4" : null, text: "battery", sub: V + " V", glow: hl === 0 ? 1 : 0 });
+    g.box(x1 - 34, (y0 + y1) / 2 - 30, 68, 60, { tone: hl === 1 ? "s8" : null, text: "resistor", sub: R + " Ω", glow: hl === 1 ? 1 : 0 });
+    return pts;
+  };
+  const steps = [
+    { how: 0, title: "The battery pushes", dur: 3, text: "The battery holds 12 V between its ends: the push that drives charges around the loop.",
+      draw(g, p) { const pts = frame(g, 0); g.arrow(pts[0][0] + 50, g.H * 0.6, pts[0][0] + 50, g.H * 0.4, { p, color: "s4", lw: 2.5 }); } },
+    { how: 1, title: "The resistor holds back", dur: 3, text: "The 10 Ω resistor limits how fast charges can pass.",
+      draw(g, p) { frame(g, 1); g.chip(g.W * 0.82, g.H * 0.22 - 22, "R = 10 Ω", { tone: "s8", alpha: p }); } },
+    { how: 2, title: "The current flows", dur: 4, text: "The current is $I = V/R = 12/10 = 1.2$ A, the same at every point of the loop.",
+      draw(g, p) { const pts = frame(g, -1); for (let k = 0; k < 10; k++) { const [x, y] = g.along(pts, (k / 10 + p * 0.5) % 1); g.dot(x, y, 5, { tone: "s1" }); } g.chip(g.W / 2, g.H / 2, "I = 1.2 A", { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 3, title: "Energy becomes heat", dur: 3, text: "The resistor turns $P = V I = 14.4$ W into heat.",
+      draw(g, p) { frame(g, 1); g.chip(g.W * 0.82, g.H * 0.78 + 22, "P = " + (V * I).toFixed(1) + " W", { tone: "s2", alpha: p }); } },
+  ];
+  L.flow({ title: "Watch the circuit run", steps, height: (w) => Math.max(260, Math.min(340, w * 0.5)) });
+})();
+init(); draw();
+@@end

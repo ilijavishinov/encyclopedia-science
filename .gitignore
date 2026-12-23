@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+tools/.lock
+tools/.claims
+tools/.claims.new
+tools/.selftest-backup/
+*.new
