@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Current, resistance and Ohm's law</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ohms-law">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>Mains electricity (230 V in Europe, 120 V in North America) can kill: never experiment on it. Even a small battery can be dangerous if you connect its two ends with a thick wire: the current is limited only by the battery itself, the wire gets hot fast, and lithium cells can catch fire. Any change to a building's wiring is a job for a licensed electrician.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A metal wire is full of loose electrons that already rattle around in all directions at enormous speed, but on average go nowhere. Connect a battery and it pushes all of them gently towards its plus end. Each electron gains a little speed, crashes into a vibrating atom, loses it, and gains it again: the result is a slow, steady drift, a fraction of a millimetre per second, like a crowd shuffling through a packed hall. Because the wire is full of electrons from end to end, the whole column starts moving at once, so a lamp lights the instant you flip the switch. The more strongly the battery pushes, the faster the drift; a longer, thinner or hotter wire holds the electrons back more. For a metal at a steady temperature the current is simply proportional to the push: that is Ohm's law.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A metal is full of free electrons moving randomly in all directions: no battery, no net flow.</li>
+    <li>A battery's voltage pushes every free electron towards its plus end; collisions with the vibrating atoms keep the drift slow.</li>
+    <li>The current is the charge passing a cross-section each second, the same at every point of the loop.</li>
+    <li>For a metal at steady temperature the current is proportional to the voltage, $I = V/R$, with $R = \rho L / A$ set by the material, length and thickness.</li>
+    <li>Heat makes the atoms vibrate harder and raises the resistance; a lamp filament, which heats itself, does not follow a straight line.</li>
+  </ol>
+</div>
+<h2>Charge on the move</h2>
+<p>An electric current is moving charge (see <a href="../../06-electricity-magnetism/coulombs-law/index.html">Coulomb's law</a> for what charge is). In a metal the moving charges are electrons; in salt water and in a battery's inside they are ions. The size of a current is how much charge passes through a cross-section of the wire each second.</p>
+$$ I = \frac{\Delta Q}{\Delta t} $$
+<span class="fx"><b>In words:</b> count the charge that crosses an imaginary cut through the wire during a short time and divide by that time. One ampere is one coulomb per second, about $6.24 \times 10^{18}$ electrons each second. Charge is never created or destroyed on the way, so in a single loop the same current flows through the battery, the wires and the lamp: the lamp uses up energy, not current.<span class="sym">$I$ — current in amperes (A); $\Delta Q$ — charge passing in the time $\Delta t$ (C); $\Delta t$ — time (s)</span></span>
+<p>The push comes from the battery's voltage. A battery separates charge chemically and gives every coulomb that passes through it a fixed amount of energy: a voltage of one volt means one joule per coulomb ($1\,\mathrm{V} = 1\,\mathrm{J/C}$). That energy is handed on to the wire and the lamp as heat and light, in the way the <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">first law of thermodynamics</a> describes.</p>
+<h2>Ohm's experiments</h2>
+<p>Batteries of the 1820s faded while you used them, so measurements of current gave different results every time. In 1826 the German schoolteacher Georg Simon Ohm took a thermocouple instead, two metals joined at two points, one junction in boiling water and one in ice, which gives a small but very steady voltage. He measured the current with a torsion galvanometer (a magnetic needle hung on a twisted wire) for wires of different lengths and found that it followed $X = a/(b + x)$: $x$ is the length of the test wire, $b$ stands for the rest of the circuit, and $a$ for the strength of the source. In today's words: current equals voltage divided by total resistance. His book "Die galvanische Kette, mathematisch bearbeitet" (1827) was received coldly at first; by 1841 the Royal Society gave him its Copley Medal, and the unit of resistance, the ohm (Ω), is named after him.</p>
+$$ I = \frac{V}{R} $$
+<span class="fx"><b>In words:</b> the current grows in proportion to the voltage that pushes it and shrinks in proportion to the resistance. Double the voltage and twice as much current flows; double the resistance and half as much. Ohm's law is not a law of nature like the conservation of energy, but a property of many materials: it holds very well for metals at a steady temperature, and not at all for a diode or a glowing lamp filament.<span class="sym">$V$ — voltage across the wire in volts (V); $R$ — its resistance in ohms (Ω, 1 Ω = 1 V/A)</span></span>
+$$ R = \rho\,\frac{L}{A}, \qquad \rho(T) \approx \rho_{20}\,\bigl[1 + \alpha\,(T - 20\,{}^\circ\mathrm{C})\bigr] $$
+<span class="fx"><b>In words:</b> a wire twice as long is like two wires one after the other, so its resistance doubles; a wire with twice the cross-section is like two wires side by side, so its resistance halves. The material sets the resistivity $\rho$: silver and copper conduct best, iron about six times worse. In metals $\rho$ rises with temperature, for copper by about 0.4 percent per degree, because hotter atoms vibrate more and scatter the electrons more often. The straight-line rule with $\alpha$ is good over a range of a few hundred degrees.<span class="sym">$\rho$ — resistivity (Ω·m); $\rho_{20}$ — its value at 20 °C; $L$ — length of the wire (m); $A$ — cross-section ($\mathrm{m^2}$); $\alpha$ — temperature coefficient (1/K); $T$ — temperature (°C)</span></span>
+<h2>Slow electrons, fast signal</h2>
+$$ v_d = \frac{I}{n\,e\,A} $$
+<span class="fx"><b>In words:</b> the current is the number of free electrons per cubic metre, times the charge of each, times the cross-section, times how fast they drift. Turned round, this gives the drift speed. Copper has $8.47 \times 10^{28}$ free electrons per cubic metre, one per atom, so even a strong current needs only a tiny drift: in the lab's default wire, less than a millimetre per second. The electrons' random motion is a million times faster, about $1.6 \times 10^{6}\,\mathrm{m/s}$, but it carries no current because it goes equally in all directions.<span class="sym">$v_d$ — drift speed (m/s); $n$ — free electrons per $\mathrm{m^3}$; $e = 1.602176634 \times 10^{-19}\,\mathrm{C}$ — elementary charge; $A$ — cross-section ($\mathrm{m^2}$)</span></span>
+<p>So why does a light come on at once? The wire is already full of electrons. When the switch closes, the push (the electric field) spreads along the wire at a large fraction of the speed of light, and the electrons everywhere start drifting together, like water in a full hose: the water that comes out first was already at the nozzle.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Current is used up in a lamp."</b> The same current goes in and comes out; the lamp turns electrical energy into heat and light.</li>
+  <li><b>"Electrons race from the battery to the lamp at the speed of light."</b> They drift at well under a millimetre per second; only the push travels fast.</li>
+  <li><b>"The battery supplies the electrons."</b> They are already in the wire. The battery supplies energy and keeps them moving round the loop.</li>
+  <li><b>"Ohm's law holds for everything."</b> It describes metals at a steady temperature. A lamp filament's resistance rises about fourteen-fold as it heats up, so its current-voltage curve bends.</li>
+  <li><b>"Electrons flow from plus to minus."</b> The conventional current direction, chosen long before electrons were known, is from plus to minus outside the battery; the electrons themselves drift the other way.</li>
+</ul></div>
+<p><b>About the lab.</b> The wire is an ideal resistor connected to an ideal battery (a real battery's own internal resistance would limit very large currents). Resistivities and temperature coefficients at 20 °C are textbook values (Giancoli, via HyperPhysics); free-electron densities from Ashcroft and Mermin. The picture is a cartoon of a few electrons among the metal ions: the electrons' random motion is slowed down enormously and their drift sped up so that both show; the drift you see is proportional to the real drift speed, and collisions are more frequent in a worse conductor or a hotter wire. The lamp is a simple model of a 12 V, 21 W tungsten filament (like a car's brake light): its resistance grows roughly as $T^{1.2}$, it loses heat mainly by radiation ($\propto T^4$, 90 percent at full power) and a little by conduction to its supports ($\propto T$), and it reaches about 2700 K at 12 V. Its curve is computed by balancing electrical power against that heat loss at each voltage.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default wire is 10 m of copper, 0.05 mm² (thin wire about 0.25 mm across), on a 1.5 V cell: $R = 3.36\,\Omega$, $I = 0.446$ A. The electrons drift at 0.66 mm/s: one of them would need 4.2 hours to get from one end of the wire to the other.</li>
+  <li>Raise the voltage to 3 V: the current doubles to 0.893 A and so does the drift, 1.32 mm/s. The point moves along a straight line.</li>
+  <li>Back at 1.5 V, double the cross-section to 0.1 mm²: the current doubles (0.893 A), but the drift speed stays 0.66 mm/s, because twice as many electrons now share the current. Double the length to 20 m instead: current and drift both halve.</li>
+  <li>Heat the copper wire to 100 °C: its resistance rises to 4.40 Ω and the current falls to 0.341 A, almost a quarter less. Nichrome-like alloys are made to avoid this; iron changes even more (resistance up 52 percent).</li>
+  <li>Look at the lamp curve: at 12 V the filament draws 1.75 A (6.86 Ω), but at 6 V, half the voltage, it still draws 1.24 A, far more than half, because the cooler filament has less resistance. At 0.1 V it is almost cold: 0.52 Ω. Switched on cold at 12 V it would first draw about 25 A for a split second: this inrush is why lamps usually fail at the moment they are switched on.</li>
+</ul></div>
+<div class="refs">References: G. S. Ohm, "Die galvanische Kette, mathematisch bearbeitet" (Berlin, 1827); D. C. Giancoli, "Physics", 4th edition (Prentice Hall, 1995), table of resistivities and temperature coefficients, as reproduced by HyperPhysics (Georgia State University), "Resistivity and temperature coefficient at 20 C"; N. W. Ashcroft and N. D. Mermin, "Solid State Physics" (Saunders, 1976), table 1.1 (free electron densities: Cu 8.47, Ag 5.86, Al 18.1, Fe 17.0 × 10²⁸ m⁻³); NIST, CODATA 2022 value of the elementary charge (exact since the 2019 SI); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 26 (Current and Resistance); OpenStax, "University Physics Volume 2", chapter 9 (Current and Resistance) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const QE = 1.602176634e-19;   // elementary charge, C (exact)
+const MAT = {   // resistivity at 20 °C (Ω·m), temperature coefficient (1/K): Giancoli; free electrons per m³: Ashcroft & Mermin
+  ag: { name: "silver", rho: 1.59e-8, a: 0.0038, n: 5.86e28 }, cu: { name: "copper", rho: 1.68e-8, a: 0.00386, n: 8.47e28 },
+  al: { name: "aluminium", rho: 2.65e-8, a: 0.00429, n: 18.1e28 }, fe: { name: "iron", rho: 9.71e-8, a: 0.00651, n: 17.0e28 } };
+const P = new L.Plot("#c", { height: 170, xlim: [0, 1], ylim: [0, 1], pad: { l: 10, r: 10, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 230, pad: { l: 52, r: 14, t: 12, b: 34 } });
+const ui = L.controls("#ctl", {
+  V: { label: "battery voltage V", min: 0, max: 12, step: 0.1, value: 1.5, fmt: (v) => (+v).toFixed(1) + " V" },
+  mat: { type: "select", label: "material", options: { ag: "silver", cu: "copper", al: "aluminium", fe: "iron" }, value: "cu" },
+  len: { label: "length L", min: 0.5, max: 20, step: 0.5, value: 10, fmt: (v) => (+v).toFixed(1) + " m" },
+  area: { label: "cross-section A", min: 0.01, max: 1, step: 0.01, value: 0.05, fmt: (v) => (+v).toFixed(2) + " mm²" },
+  T: { label: "temperature of the wire", min: -50, max: 200, step: 1, value: 20, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the electrons", primary: true, id: "play" }] },
+}, () => { draw(); });
+
+function wire() {   // everything about the wire at the knob settings
+  const m = MAT[ui.v.mat], rho = m.rho * (1 + m.a * (ui.v.T - 20)), A = ui.v.area * 1e-6, R = rho * ui.v.len / A, I = ui.v.V / R;
+  return { m, rho, A, R, I, vd: I / (m.n * QE * A), P: ui.v.V * I };
+}
+// lamp model: 12 V / 21 W tungsten filament, R ∝ T^1.2, 2700 K at 12 V; heat loss 90 % radiation (∝ T^4 - T0^4), 10 % conduction (∝ T - T0)
+const T0 = 293, TH = 2700, RH = 12 * 12 / 21, RC = RH / (TH / T0) ** 1.2;
+const lampR = (T) => RC * (T / T0) ** 1.2, lampLoss = (T) => 21 * (0.9 * (T ** 4 - T0 ** 4) / (TH ** 4 - T0 ** 4) + 0.1 * (T - T0) / (TH - T0));
+function lampT(V) { let lo = T0, hi = 4000; for (let k = 0; k < 60; k++) { const m = (lo + hi) / 2; if (V * V / lampR(m) > lampLoss(m)) lo = m; else hi = m; } return (lo + hi) / 2; }
+const LAMP = L.linspace(0, 12, 241).map((V) => { const T = lampT(V); return { V, T, I: V / lampR(T) }; });
+const lampAt = (V) => { const T = lampT(V); return { T, R: lampR(T), I: V / lampR(T) }; };
+
+// cartoon of electrons among ions (normalised coordinates, x wraps)
+const R = L.Random(7), NE = 70, IONS = [];
+for (let i = 0; i < 15; i++) for (let j = 0; j < 4; j++) IONS.push([0.04 + i * 0.066 + (j % 2) * 0.033, 0.3 + j * 0.13]);
+let E = [];
+function init() { E = L.range(NE).map(() => { const a = R.u() * 2 * Math.PI; return { x: R.u(), y: 0.27 + R.u() * 0.46, vx: 0.25 * Math.cos(a), vy: 0.25 * Math.sin(a) }; }); }
+const VREF = 0.66e-3, VTH = 0.25;   // a drift of 0.66 mm/s is shown as 0.05 wire-widths per second
+function visual() { const w = wire(), ref = MAT.cu.rho * MAT.cu.n; return { drift: Math.min(0.6, 0.05 * w.vd / VREF), rate: L.clamp(8 * w.rho * w.m.n / ref, 3, 80) }; }
+function step(dt) {
+  const vis = visual(), acc = vis.drift * vis.rate;   // mean drift = acceleration × mean time between collisions
+  for (const e of E) {
+    e.vx += acc * dt;
+    if (R.u() < vis.rate * dt) { const a = R.u() * 2 * Math.PI; e.vx = VTH * Math.cos(a); e.vy = VTH * Math.sin(a); e.hit = 0.12; }
+    e.x += e.vx * dt; e.y += e.vy * dt; e.hit = Math.max(0, (e.hit || 0) - dt);
+    if (e.x > 1) e.x -= 1; if (e.x < 0) e.x += 1;
+    if (e.y < 0.27) { e.y = 0.54 - e.y; e.vy = -e.vy; } if (e.y > 0.73) { e.y = 1.46 - e.y; e.vy = -e.vy; }
+  }
+}
+let tAnim = 0;
+function draw() {
+  const w = wire(), c = P.ctx, TK = ui.v.T + 273.15, amp = 0.006 * Math.sqrt(TK / 293);
+  P.clear();
+  P.rect(0, 0.22, 1, 0.78, { fill: L.col("s4"), alpha: 0.12, stroke: L.col("ink2"), width: 1 });
+  const RJ = L.Random(Math.floor(tAnim * 30));
+  IONS.forEach(([x, y]) => P.dot(x + amp * RJ.n(), y + amp * RJ.n(), { r: 6, color: L.col("ink2"), alpha: 0.55 }));
+  E.forEach((e) => P.dot(e.x, e.y, { r: 3.2, color: e.hit > 0 ? L.col("s2") : L.col("s1") }));
+  P.text("− end of the battery", 0.01, 0.12, { size: 11.5, align: "left", color: L.col("ink2") });
+  P.text("+ end of the battery", 0.99, 0.12, { size: 11.5, align: "right", color: L.col("ink2") });
+  if (ui.v.V > 0) {
+    P.arrow(0.3, 0.9, 0.45, 0.9, { color: L.col("s1"), width: 2.5, head: 8 }); P.text("electrons drift", 0.47, 0.9, { size: 11.5, align: "left", color: L.col("s1") });
+    P.arrow(0.7, 0.12, 0.55, 0.12, { color: L.col("s8"), width: 2.5, head: 8 }); P.text("current I", 0.53, 0.12, { size: 11.5, align: "right", color: L.col("s8") });
+  }
+  // current against voltage
+  const Imax = Math.max(2, 1.12 * Math.max(12 / w.R, 1.75));
+  Q.setLimits([0, 12], [0, Imax]);
+  Q.clear().axes({ xlabel: "voltage V (volts)", ylabel: "current I (amperes)" });
+  Q.clip(true);
+  Q.fn((v) => v / w.R, { from: 0, to: 12, color: L.col("s1"), width: 2.5 });
+  Q.line(LAMP.map((p) => p.V), LAMP.map((p) => p.I), { color: L.col("s2"), width: 2.5 });
+  Q.clip(false);
+  const la = lampAt(ui.v.V);
+  Q.vline(ui.v.V, { color: L.col("ink2"), dash: [3, 3] });
+  if (w.I <= Imax) Q.dot(ui.v.V, w.I, { r: 6, color: L.col("s1") });
+  Q.dot(ui.v.V, la.I, { r: 5, color: L.col("s2") });
+  const fs = (s) => (s < 60 ? s.toFixed(1) + " s" : s < 3600 ? (s / 60).toFixed(1) + " min" : s < 86400 * 2 ? (s / 3600).toFixed(1) + " h" : (s / 86400).toFixed(1) + " days");
+  L.readout("#ro", { "resistance R": L.fmt(w.R, w.R < 0.1 ? 4 : 2) + " Ω", "current I = V/R": L.fmt(w.I, 3) + " A" + (w.I > 10 ? " (a real battery could not deliver this)" : ""),
+    "electrons per second": w.I > 0 ? (w.I / QE).toExponential(2).replace(/e\+?(-?\d+)/, (m, e) => " × 10" + e.split("").map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[c] || "⁻").join("")) : "0",
+    "drift speed": (w.vd * 1000).toFixed(2) + " mm/s", "time for an electron to cross the wire": w.vd > 0 ? fs(ui.v.len / w.vd) : "–",
+    "heat in the wire P = VI": L.fmt(w.P, 2) + " W", "lamp at this voltage": L.fmt(la.I, 3) + " A, " + L.fmt(la.R, 2) + " Ω, " + la.T.toFixed(0) + " K" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "free electron", color: L.col("s1"), kind: "dot" }, { label: "just collided", color: L.col("s2"), kind: "dot" }, { label: "metal ion (vibrates more when hot)", color: L.col("ink2"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "the wire: straight line I = V/R", color: L.col("s1"), kind: "line" }, { label: "12 V / 21 W filament lamp (model)", color: L.col("s2"), kind: "line" }, { label: "at the chosen voltage", color: L.col("ink2"), kind: "dot" }]);
+const loop = L.loop((dt) => { const h = Math.min(dt, 0.05); tAnim += h; for (let k = 0; k < 4; k++) step(h / 4); draw(); });
+L.playButton(ui.els.play, loop, ["▶ Run the electrons", "⏸ Pause"]);
+
+// mechanism flow: electrons in the lab's default copper wire
+(() => {
+  const RF = L.Random(3), N = 26, w0 = { R: 1.68e-8 * 10 / 5e-8 }, I0 = 1.5 / w0.R, vd = I0 / (8.47e28 * QE * 5e-8);
+  const els = L.range(N).map(() => ({ x: RF.u(), y: 0.1 + 0.8 * RF.u(), ax: 0.02 + 0.03 * RF.u(), ay: 0.05 + 0.08 * RF.u(), f: 3 + 4 * RF.u(), ph: RF.u() * 6.3 }));
+  const ions = []; for (let i = 0; i < 12; i++) for (let j = 0; j < 3; j++) ions.push([(i + 0.5 + (j % 2) * 0.5) / 12, 0.2 + j * 0.3]);
+  const wireBox = (g, o = {}) => {   // wire band with ions and electrons; drift = how far the electrons moved along
+    const x0 = 40, x1 = g.W - 40, y0 = g.H * 0.28, y1 = g.H * 0.68, X = (u) => x0 + u * (x1 - x0), Y = (v) => y0 + v * (y1 - y0);
+    g.box(x0, y0, x1 - x0, y1 - y0, { fill: "s4", alpha: 0.12 });
+    const jig = o.hot ? 4 : 1.5;
+    ions.forEach(([u, v], k) => g.dot(X(u) + jig * Math.sin(o.t * 9 + k), Y(v) + jig * Math.cos(o.t * 7 + k * 1.3), 6, { tone: "ink2", alpha: 0.55 }));
+    els.forEach((e, k) => { const u = (e.x + e.ax * Math.sin(e.f * o.t + e.ph) + (o.drift || 0) + 1) % 1, v = L.clamp(e.y + e.ay * Math.cos(e.f * 1.3 * o.t + e.ph), 0.03, 0.97);
+      g.dot(X(u), Y(v), 4, { tone: o.count && Math.abs(u - 0.5) < 0.02 ? "s2" : "s1" }); });
+    return { x0, x1, y0, y1, X, Y };
+  };
+  const steps = [
+    { how: 0, title: "Free electrons, no battery", dur: 3.5,
+      text: "Copper has $8.47 \\times 10^{28}$ free electrons in every cubic metre. Without a battery they dart about in all directions: as many cross any cut to the right as to the left, so there is no current.",
+      draw(g, p) { wireBox(g, { t: p * 3 }); g.text(g.W / 2, g.H * 0.15, "no battery: random motion only", { size: 13, bold: true }); } },
+    { how: 1, title: "The battery pushes, collisions hold back", dur: 4.5,
+      text: "A 1.5 V cell across 10 m of wire pushes every electron towards the plus end. Each one speeds up, hits an ion, and starts again: the net drift is only " + (vd * 1000).toFixed(2) + " mm/s.",
+      draw(g, p) { const o = wireBox(g, { t: p * 3, drift: 0.18 * p }); g.text(o.x0, o.y0 - 16, "− end", { size: 12, align: "left", color: "ink2" }); g.text(o.x1, o.y0 - 16, "+ end", { size: 12, align: "right", color: "ink2" });
+        g.arrow(g.W * 0.35, o.y1 + 26, g.W * 0.6, o.y1 + 26, { p: g.seg(p, 0.1, 0.5), color: "s1", lw: 2.5 }); g.text(g.W * 0.62, o.y1 + 26, "drift " + (vd * 1000).toFixed(2) + " mm/s", { size: 12, align: "left", color: "s1" }); } },
+    { how: 2, title: "Current: charge through a cut each second", dur: 4.5,
+      text: "Count the electrons crossing the orange cut: $I = " + I0.toFixed(3) + "$ A means $" + (I0 / QE / 1e18).toFixed(2) + " \\times 10^{18}$ electrons per second, at every cut of the loop.",
+      draw(g, p) { const o = wireBox(g, { t: p * 3, drift: 0.25 * p, count: true }); g.line([[g.W / 2, o.y0 - 8], [g.W / 2, o.y1 + 8]], { color: "s2", lw: 2.5, dash: [5, 4] });
+        g.chip(g.W / 2, o.y1 + 30, "I = " + I0.toFixed(3) + " A = " + (I0 / QE / 1e18).toFixed(2) + " × 10¹⁸ electrons/s", { tone: "s2", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 3, title: "Ohm's law sets the size", dur: 4.5,
+      text: "Resistance $R = \\rho L / A = 1.68 \\times 10^{-8} \\times 10 / (5 \\times 10^{-8}) = 3.36\\,\\Omega$; current $I = V/R = 1.5 / 3.36 = 0.446$ A. Twice the voltage, twice the current.",
+      draw(g, p) { const x0 = 60, x1 = g.W - 60, y0 = g.H * 0.15, y1 = g.H * 0.8, X = (v) => x0 + v / 3 * (x1 - x0), Y = (i) => y1 - i / 1.0 * (y1 - y0);
+        g.line([[x0, y1], [x1, y1]], { color: "axis", lw: 1 }); g.line([[x0, y1], [x0, y0]], { color: "axis", lw: 1 });
+        g.text((x0 + x1) / 2, y1 + 20, "voltage (V)", { size: 11.5, color: "ink2" }); g.text(x0 - 8, y0, "I (A)", { size: 11.5, align: "right", color: "ink2" });
+        const vv = 3 * g.seg(p, 0, 0.8); g.line([[X(0), Y(0)], [X(vv), Y(vv / w0.R)]], { color: "s1", lw: 3 });
+        [[1.5, "1.5 V → 0.446 A"], [3, "3 V → 0.893 A"]].forEach(([v, s]) => { if (vv >= v - 1e-9) { g.dot(X(v), Y(v / w0.R), 6, { tone: "s1" }); g.text(X(v) - 8, Y(v / w0.R) - 14, s, { size: 12, align: "right" }); } }); } },
+    { how: 4, title: "Heat raises the resistance", dur: 4.5,
+      text: "At 100 °C the ions vibrate harder and copper's resistance rises from 3.36 to 4.40 Ω. A lamp filament heats itself to about 2700 K and its resistance grows about fourteen-fold: its curve bends away from a straight line.",
+      draw(g, p) { const o = wireBox(g, { t: p * 3, drift: 0.14 * p, hot: true }); g.chip(g.W * 0.28, o.y1 + 30, "20 °C: 3.36 Ω", { tone: "s1" }); g.chip(g.W * 0.72, o.y1 + 30, "100 °C: 4.40 Ω", { tone: "s8", alpha: g.seg(p, 0.3, 0.6) }); } },
+  ];
+  L.flow({ title: "Watch the electrons drift", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

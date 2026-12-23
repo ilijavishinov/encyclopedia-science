@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Young's double slit and interference</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="double-slit">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>If you try this with a laser pointer, never look into the beam or at its mirror-like reflections, and never point it at people, animals, cars or aircraft. Use only a low-power pointer (class 2, under 1 mW): stronger "class 3" pointers sold online can damage the eye's retina in a fraction of a second.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Drop two pebbles into a pond side by side: two sets of ripples spread out and cross. Where a crest from one meets a crest from the other the water rises twice as high; where a crest meets a trough the two cancel and the water stays flat. Light does the same. Shine one colour of light through two narrow slits close together and each slit sends out its own waves. On a screen behind them you do not see two bright lines but a whole row of bright and dark stripes, called fringes. In the dark ones, light from one slit cancels light from the other: adding light to light gives darkness. Particles could never do that, which is why Young's experiment convinced physicists that light is a wave, and why the stripe spacing tells you the wavelength.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A single colour of light, a wave of one wavelength, falls on two narrow slits a distance $d$ apart.</li>
+    <li>Each slit acts as a new source, sending out waves in all forward directions, exactly in step with the other slit.</li>
+    <li>At a point on the screen the two waves arrive after different path lengths; the difference decides whether they are in step or out of step.</li>
+    <li>In step (path difference $0, \lambda, 2\lambda, \dots$) they add: a bright fringe. Out of step by half a wavelength they cancel: a dark fringe.</li>
+    <li>The fringes are evenly spaced by $\Delta y = \lambda L / d$ on a screen at distance $L$: measure the spacing and you have measured the wavelength.</li>
+  </ol>
+</div>
+<h2>Waves or particles?</h2>
+<p>Around 1700 there were two pictures of light. Isaac Newton thought of it as a stream of tiny particles; Christiaan Huygens as a wave in an all-filling medium. Newton's authority kept the particle picture on top for a century. Thomas Young, an English physician and scholar who also helped decipher the Rosetta Stone, argued for waves in his Bakerian Lecture to the Royal Society on 12 November 1801. He explained the coloured rings Newton had seen between two glass surfaces as interference, the adding and cancelling of waves, and from Newton's own measurements he worked out the wavelengths of the colours, in inches; in today's units about 676 nm for the extreme red and 424 nm for the extreme violet. In 1803 he showed fringes behind a narrow strip of card held in a thin beam of sunlight, and that they vanished when the light on one side of the card was blocked. The familiar two-slit version appears in his "Course of Lectures on Natural Philosophy" (1807). His work was widely rejected at first; it won only after Augustin Fresnel's wave theory of diffraction (1818) predicted the patterns exactly.</p>
+<p>Today the double slit is the textbook entry to wave optics (see <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">travelling waves</a> for wavelength and frequency). It reaches further: in the twentieth century the same fringes were built up from single photons and even single electrons arriving one at a time, the starting point of quantum mechanics.</p>
+<h2>Where the fringes are</h2>
+$$ \Delta s = d \sin\theta $$
+<span class="fx"><b>In words:</b> seen from far away, the two slits look at a point on the screen along almost parallel lines. The ray from the far slit travels an extra distance, the path difference, which is the slit spacing times the sine of the angle to the point. Straight ahead ($\theta = 0$) both paths are equal, so there is always a bright fringe in the middle.<span class="sym">$\Delta s$ — path difference (m); $d$ — distance between the slit centres (m); $\theta$ — angle from the straight-ahead direction to the point on the screen</span></span>
+$$ d \sin\theta = m\,\lambda \;\;\text{(bright)}, \qquad d \sin\theta = \left(m + \tfrac12\right)\lambda \;\;\text{(dark)} $$
+<span class="fx"><b>In words:</b> where the path difference is a whole number of wavelengths, crests meet crests: bright. Where it is a whole number plus a half, crests meet troughs: dark. The whole number $m$ counts the fringes out from the middle and is called the order.<span class="sym">$m$ — order of the fringe ($0, \pm1, \pm2, \dots$); $\lambda$ — wavelength of the light (m)</span></span>
+$$ \Delta y = \frac{\lambda L}{d} \qquad (L \gg d,\ \text{small angles}) $$
+<span class="fx"><b>In words:</b> for small angles $\sin\theta \approx \tan\theta = y / L$, so the bright fringes sit at $y = m \lambda L / d$, evenly spaced. Longer wavelength or a more distant screen spreads them out; slits further apart squeeze them together. With green light (532 nm), slits 0.25 mm apart and a screen 2 m away, the spacing is 4.3 mm, easy to see although the wavelength is half a millionth of a metre: the geometry magnifies it about 8000 times.<span class="sym">$\Delta y$ — distance between neighbouring bright fringes on the screen (m); $L$ — distance from the slits to the screen (m)</span></span>
+$$ I(\theta) = I_0 \cos^2\!\left(\frac{\pi d \sin\theta}{\lambda}\right) \left[\frac{\sin \beta}{\beta}\right]^2, \quad \beta = \frac{\pi a \sin\theta}{\lambda} $$
+<span class="fx"><b>In words:</b> the brightness pattern is a product. The first factor is the interference of the two slits: it swings between full and zero, in fringes. The second factor is the spreading of light by each slit on its own (diffraction): a broad central hump of width set by the slit width $a$, which dims the outer fringes. Where a zero of the hump falls on a bright fringe, that fringe goes missing.<span class="sym">$I$ — intensity (brightness) on the screen; $I_0$ — intensity in the middle; $a$ — width of each slit (m); $\beta$ — half the phase difference across one slit</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Two slits make two bright lines."</b> That is what particles would do. Waves make many evenly spaced fringes, brightest in the middle, where no straight line from a slit even points.</li>
+  <li><b>"In the dark fringes the light has been destroyed."</b> Energy is only moved: the bright fringes are twice as bright on average as the two slits would be separately, and the dark ones are darker.</li>
+  <li><b>"Opening a second slit can only add light."</b> At the dark fringes, opening the second slit turns light into darkness.</li>
+  <li><b>"Any two lamps make fringes."</b> The two sources must stay exactly in step; two separate bulbs flicker randomly in phase and the fringes wash out. Young got two in-step sources by splitting one beam.</li>
+</ul></div>
+<p><b>About the lab.</b> The top picture is a snapshot of the waves, computed from two sources in step (a plane wave arrives from the left). Real light has a wavelength a few hundred times smaller than the slit spacing, so the picture shrinks the ratio $d/\lambda$ a hundred times: the angles are spread a hundred times wider, but the pattern of in-step and out-of-step lines is the same. In the picture each slit is a point source. The strip on its right edge is the time-averaged brightness there. The bottom plot is the real pattern on a screen at distance $L$, with the slit width included; the strip above it shows the screen as you would see it. Both use the formula above (Fraunhofer, far-field), which is excellent when the screen is far compared with $a^2/\lambda$ (under 8 cm for every setting here) and for fringes not too far from the middle.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (532 nm, slits 0.25 mm apart, screen at 2 m): the fringes are 4.26 mm apart, and the first bright fringe beside the middle is 2.13 mrad (0.122°) off-axis.</li>
+  <li>Move the screen to 4 m: the spacing doubles to 8.51 mm. Back at 2 m, set the slits 0.5 mm apart: it halves to 2.13 mm.</li>
+  <li>Change the colour: red 650 nm gives 5.20 mm, violet 405 nm gives 3.24 mm. Red light has the longer waves.</li>
+  <li>Choose "one slit only": the fringes vanish and only the broad hump remains. At 2.13 mm from the middle, the first dark fringe with both slits, one slit alone gives 24 percent of the double slit's peak brightness: opening the second slit makes that spot dark.</li>
+  <li>With the default slit width 0.05 mm, the hump's first zero is at $\lambda L/a = 21.3$ mm, exactly where the 5th bright fringe should be: it goes missing, because $d = 5a$.</li>
+</ul></div>
+<div class="refs">References: T. Young, "On the theory of light and colours" (Bakerian Lecture, read 12 November 1801), Philosophical Transactions of the Royal Society 92, 12–48 (1802); T. Young, "Experiments and calculations relative to physical optics", Philosophical Transactions 94, 1–16 (1804); T. Young, "A Course of Lectures on Natural Philosophy and the Mechanical Arts" (London, 1807); E. Hecht, "Optics", 5th edition (Pearson, 2017), chapter 9 (Interference) and 10 (Diffraction); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 35 (Interference); OpenStax, "University Physics Volume 3", chapter 3 (Interference) (2016); U.S. Food and Drug Administration, "Important Information for Laser Pointer Manufacturers" and laser product classes (21 CFR 1040.10).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 230, xlim: [-3, 32], ylim: [-12, 12], pad: { l: 10, r: 10, t: 8, b: 26 } });
+const Q = new L.Plot("#c2", { height: 230, pad: { l: 48, r: 14, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  lam: { label: "wavelength λ (colour)", min: 380, max: 750, step: 1, value: 532, fmt: (v) => v + " nm" },
+  d: { label: "distance between the slits d", min: 0.05, max: 1, step: 0.01, value: 0.25, fmt: (v) => (+v).toFixed(2) + " mm" },
+  L: { label: "distance to the screen L", min: 0.5, max: 5, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) + " m" },
+  a: { label: "width of each slit a", min: 0.01, max: 0.2, step: 0.005, value: 0.05, fmt: (v) => (+v).toFixed(3) + " mm" },
+  open: { type: "select", label: "slits open", options: { both: "both slits", one: "one slit only" }, value: "both" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the waves", primary: true, id: "play" }] },
+}, () => draw());
+
+function wlRGB(nm) {   // approximate colour of a wavelength (after D. Bruton), as [r, g, b] 0..255
+  let r = 0, g = 0, b = 0;
+  if (nm < 440) { r = (440 - nm) / 60; b = 1; } else if (nm < 490) { g = (nm - 440) / 50; b = 1; } else if (nm < 510) { g = 1; b = (510 - nm) / 20; }
+  else if (nm < 580) { r = (nm - 510) / 70; g = 1; } else if (nm < 645) { r = 1; g = (645 - nm) / 65; } else r = 1;
+  const f = nm < 420 ? 0.3 + 0.7 * (nm - 380) / 40 : nm > 700 ? 0.3 + 0.7 * (750 - nm) / 50 : 1;
+  return [r, g, b].map((c) => Math.round(255 * (c * f) ** 0.8));
+}
+const sinc = (x) => (Math.abs(x) < 1e-9 ? 1 : Math.sin(x) / x);
+function intensity(y, o) {   // relative to the double slit's central peak; y and L in m, lam, d, a in m
+  const s = y / Math.hypot(y, o.L), beta = Math.PI * o.a * s / o.lam, env = sinc(beta) ** 2;
+  return o.both ? env * Math.cos(Math.PI * o.d * s / o.lam) ** 2 : 0.25 * env;
+}
+const opts = () => ({ lam: ui.v.lam * 1e-9, d: ui.v.d * 1e-3, L: ui.v.L, a: Math.min(ui.v.a, 0.9 * ui.v.d) * 1e-3, both: ui.v.open === "both" });   // slits may not overlap: a ≤ 0.9 d
+let phase = 0;
+function draw() {
+  const o = opts(), col = wlRGB(ui.v.lam), dv = Math.max(0.6, o.d / o.lam / 100), k = 2 * Math.PI;   // view: wavelength = 1 unit
+  const srcs = o.both ? [dv / 2, -dv / 2] : [dv / 2];
+  P.clear();
+  P.field((x, y) => {
+    let psi;
+    if (x < 0) psi = Math.abs(y) < 11 ? Math.cos(k * x - phase) : 0;
+    else { psi = 0; for (const sy of srcs) { const r = Math.hypot(x, y - sy) + 1e-6; psi += Math.cos(k * r - phase) / Math.sqrt(r + 0.5) * 1.3; } }
+    const c = L.div(L.clamp(psi * 0.75, -1, 1)); return c;
+  }, { res: 3 });
+  // barrier with the slits
+  const sw = 0.35, segs = [[-12, (o.both ? -dv / 2 : dv / 2) - sw]];
+  if (o.both) segs.push([-dv / 2 + sw, dv / 2 - sw]); else segs.push([-dv / 2 - sw, dv / 2 - sw]);
+  segs.push([dv / 2 + sw, 12]);
+  segs.forEach(([y0, y1]) => { if (y1 > y0) P.rect(-0.25, y0, 0.25, y1, { fill: L.col("ink"), alpha: 1 }); });
+  // time-averaged brightness at the right edge, from the same two sources
+  const xs = 30.5;
+  for (let y = -12; y < 12; y += 0.12) {
+    let re = 0, im = 0; for (const sy of srcs) { const r = Math.hypot(xs, y - sy); re += Math.cos(k * r) / Math.sqrt(r); im += Math.sin(k * r) / Math.sqrt(r); }
+    const I = (re * re + im * im) / (4 / xs);
+    P.rect(xs, y, 32, y + 0.12, { fill: "rgb(" + col.join(",") + ")", alpha: L.clamp(I, 0, 1) });
+  }
+  P.text(o.both ? "two slits" : "one slit", 0.6, 11, { size: 11, align: "left", color: L.col("ink") });
+  P.text("not to scale: angles ×100", 29.8, -11, { size: 11, align: "right", color: L.col("ink") });
+  // the real pattern on the screen
+  const dy = o.lam * o.L / o.d, yEnv = o.lam * o.L / o.a, ymax = Math.min(1.2 * yEnv, 12 * dy) * 1000;
+  Q.setLimits([-ymax, ymax], [0, 1.32]);
+  Q.clear().axes({ xlabel: "position on the screen y (mm)", ylabel: "brightness" });
+  const n = 1600, ys = L.linspace(-ymax, ymax, n), Is = ys.map((y) => intensity(y / 1000, o));
+  for (let i = 0; i < n - 1; i++) Q.rect(ys[i], 1.1, ys[i + 1], 1.3, { fill: "#000", alpha: 1 });
+  for (let i = 0; i < n - 1; i++) Q.rect(ys[i], 1.1, ys[i + 1], 1.3, { fill: "rgb(" + col.join(",") + ")", alpha: L.clamp(Is[i] * 1.6, 0, 1) });
+  Q.fn((y) => (o.both ? 1 : 0.25) * sinc(Math.PI * o.a * (y / 1000) / Math.hypot(y / 1000, o.L) / o.lam) ** 2, { from: -ymax, to: ymax, n: 600, color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  Q.line(ys, Is, { color: L.col("s1"), width: 2 });
+  if (o.both && dy * 1000 < ymax) { const y1 = dy * 1000, h = 1.03; Q.line([0, y1], [h, h], { color: L.col("s8"), width: 2 }); [0, y1].forEach((x) => Q.line([x, x], [h - 0.03, h + 0.03], { color: L.col("s8"), width: 2 })); Q.text("Δy = λL/d", y1, h, { size: 11, align: "left", dx: 6, color: L.col("s8") }); }
+  const nIn = Math.floor(o.a > 0 ? o.d / o.a - 1e-9 : 0);
+  L.readout("#ro", { "fringe spacing Δy = λL/d": (dy * 1000).toFixed(2) + " mm", "angle of the first bright fringe": (Math.asin(Math.min(1, o.lam / o.d)) * 1000).toFixed(2) + " mrad (" + (Math.asin(Math.min(1, o.lam / o.d)) * 180 / Math.PI).toFixed(3) + "°)",
+    "first zero of the hump λL/a": (yEnv * 1000).toFixed(1) + " mm", "bright fringes inside the hump": o.both ? String(2 * nIn + 1) : "–", "d / λ": (o.d / o.lam).toFixed(0),
+    "brightness at y = Δy/2": intensity(dy / 2, o).toFixed(3), "slit width used": (o.a * 1000).toFixed(3) + " mm" + (ui.v.a > 0.9 * ui.v.d ? " (limited to 0.9 d: wider slits would overlap)" : "") });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "crest", color: L.rgbStr(L.div(1)), kind: "box" }, { label: "trough", color: L.rgbStr(L.div(-1)), kind: "box" }, { label: "time-averaged brightness (right edge)", color: L.col("s3"), kind: "box" }]);
+L.legend("#leg2", [{ label: "brightness on the screen", color: L.col("s1"), kind: "line" }, { label: "one slit's spreading (the hump)", color: L.col("ink2"), kind: "dash" }, { label: "the screen as you see it", color: L.col("ink"), kind: "box" }]);
+const loop = L.loop((dt) => { phase += 2 * Math.PI * 0.8 * Math.min(dt, 0.05); draw(); });
+L.playButton(ui.els.play, loop, ["▶ Run the waves", "⏸ Pause"]);
+function init() { phase = 0; }
+
+// mechanism flow: two in-step waves meeting at points of the screen (view units, the lab's default d/λ shrunk 100-fold)
+(() => {
+  const lam = 532e-9, d = 0.25e-3, Ls = 2, dy = lam * Ls / d;
+  const geo = (g) => { const x0 = g.W * 0.16, x1 = g.W * 0.7, cy = g.H * 0.5, sep = g.H * 0.3; return { x0, x1, cy, s1: [x0, cy - sep / 2], s2: [x0, cy + sep / 2] }; };
+  const base = (g, o = {}) => {
+    const G = geo(g);
+    g.line([[G.x0, 18], [G.x0, G.s1[1] - 6]], { color: "ink", lw: 4 }); g.line([[G.x0, G.s1[1] + 6], [G.x0, G.s2[1] - 6]], { color: "ink", lw: 4 }); g.line([[G.x0, G.s2[1] + 6], [G.x0, g.H - 18]], { color: "ink", lw: 4 });
+    g.line([[G.x1, 18], [G.x1, g.H - 18]], { color: "ink2", lw: 2 }); g.text(G.x1 + 6, 24, "screen", { size: 11.5, align: "left", color: "ink2" });
+    g.text(G.x0 - 8, G.cy, "d", { size: 12, align: "right", color: "ink2" });
+    return G;
+  };
+  const rings = (g, G, p, o = {}) => { const ctx = g.ctx, wl = WL; [G.s1, G.s2].forEach((s, i) => { if (o.only === 0 && i === 1) return;
+    for (let r = (p * 3 * wl) % wl; r < (G.x1 - G.x0) * 1.05; r += wl) { ctx.beginPath(); ctx.arc(s[0], s[1], r, -1.2, 1.2); ctx.strokeStyle = g.a(i ? "s2" : "s1", 0.45); ctx.lineWidth = 1.5; ctx.stroke(); } }); };
+  const wave = (g, x, y, w, ph, tone, alpha) => { const pts = []; for (let i = 0; i <= 60; i++) { const u = i / 60; pts.push([x + u * w, y - 12 * Math.sin(2 * Math.PI * 2 * u + ph)]); } g.line(pts, { color: tone, lw: 2, alpha }); };
+  const WL = 14;   // wavelength in the picture (px)
+  const fringeY = (G, m) => {   // where the path difference to the screen is m wavelengths (picture geometry)
+    const f = (y) => Math.hypot(G.x1 - G.s2[0], y - G.s2[1]) - Math.hypot(G.x1 - G.s1[0], y - G.s1[1]) - m * WL;
+    let lo = G.cy - 2000, hi = G.cy; for (let k = 0; k < 60; k++) { const mid = (lo + hi) / 2; if (f(mid) > 0) lo = mid; else hi = mid; } return (lo + hi) / 2; };
+  const steps = [
+    { how: 0, title: "One colour hits two slits", dur: 3.5, text: "Green laser light, wavelength 532 nm, falls on two slits 0.25 mm apart: about 470 wavelengths. (The picture shrinks that ratio so the waves show.)",
+      draw(g, p) { const G = base(g); for (let r = 0; r < 9; r++) { const x = 20 + ((p * 3 * WL + r * WL) % (G.x0 - 20)); g.line([[x, 30], [x, g.H - 30]], { color: "s3", lw: 2, alpha: 0.6 }); } } },
+    { how: 1, title: "Each slit is a new source", dur: 4, text: "From each slit a set of circular waves spreads out. Both slits are lit by the same wave, so their crests leave in step.",
+      draw(g, p) { const G = base(g); rings(g, G, p); g.dot(G.s1[0], G.s1[1], 5, { tone: "s1" }); g.dot(G.s2[0], G.s2[1], 5, { tone: "s2" }); } },
+    { how: 2, title: "Different paths to the screen", dur: 4.5, text: "To a point off the middle, the path from one slit is longer. At the first bright fringe, 4.26 mm from the middle of a screen 2 m away, the difference is exactly one wavelength.",
+      draw(g, p) { const G = base(g); rings(g, G, 0.2); const Y = fringeY(G, 1), u = g.seg(p, 0, 0.6);
+        g.line([G.s1, [G.s1[0] + u * (G.x1 - G.s1[0]), G.s1[1] + u * (Y - G.s1[1])]], { color: "s1", lw: 2.5 }); g.line([G.s2, [G.s2[0] + u * (G.x1 - G.s2[0]), G.s2[1] + u * (Y - G.s2[1])]], { color: "s2", lw: 2.5 });
+        g.dot(G.x1, Y, 6, { tone: "s3", alpha: g.seg(p, 0.6, 0.8) }); g.chip(G.x1 - 10, Y - 22, "path difference = 1 λ", { tone: "s3", align: "right", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 3, title: "Add or cancel", dur: 5, text: "In step, crest meets crest and the waves add: bright. Half a wavelength out of step, at 2.13 mm, crest meets trough and they cancel: dark.",
+      draw(g, p) { const G = base(g); const x = G.x1 - 230, w = 120, show = g.seg(p, 0, 0.4), mix = g.seg(p, 0.4, 0.8);
+        const yb = g.H * 0.3, yd = g.H * 0.7;
+        g.text(x - 10, yb, "bright", { size: 12, align: "right", bold: true }); g.text(x - 10, yd, "dark", { size: 12, align: "right", bold: true });
+        wave(g, x, yb, w, 0, "s1", show * (1 - mix)); wave(g, x, yb, w, 0, "s2", show * (1 - mix)); wave(g, x, yd, w, 0, "s1", show * (1 - mix)); wave(g, x, yd, w, Math.PI, "s2", show * (1 - mix));
+        if (mix > 0) { const pts = []; for (let i = 0; i <= 60; i++) { const u = i / 60; pts.push([x + u * w, yb - 24 * Math.sin(2 * Math.PI * 2 * u)]); } g.line(pts, { color: "s3", lw: 2.5, alpha: mix }); g.line([[x, yd], [x + w, yd]], { color: "ink2", lw: 2.5, alpha: mix }); }
+        g.text(x + w + 12, yb, "= double height", { size: 11.5, align: "left", alpha: mix }); g.text(x + w + 12, yd, "= nothing", { size: 11.5, align: "left", alpha: mix }); } },
+    { how: 4, title: "Evenly spaced fringes", dur: 4.5, text: "Bright fringes repeat every $\\Delta y = \\lambda L/d = 532\\,\\mathrm{nm} \\times 2\\,\\mathrm{m} / 0.25\\,\\mathrm{mm} = 4.26$ mm. Measure the spacing and you know the wavelength.",
+      draw(g, p) { const G = base(g); rings(g, G, 0.2); const y1 = fringeY(G, 1);
+        for (let m = 0; m <= 3; m++) { const ym = fringeY(G, m); [ym, 2 * G.cy - ym].forEach((y) => { if (y > 20 && y < g.H - 20) g.box(G.x1 + 2, y - 4, 14, 8, { fill: "s3", alpha: g.seg(p, 0, 0.5) }); }); }
+        g.line([[G.x1 + 30, G.cy], [G.x1 + 30, y1]], { color: "s8", lw: 2, alpha: g.seg(p, 0.5, 0.8) }); g.text(G.x1 + 36, (G.cy + y1) / 2, "Δy = 4.26 mm (lab)", { size: 12, align: "left", color: "s8", alpha: g.seg(p, 0.5, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch two waves make fringes", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

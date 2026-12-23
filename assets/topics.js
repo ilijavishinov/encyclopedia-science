@@ -81,6 +81,21 @@ window.TOPICS = [
   { slug: "entropy-second-law", cat: "thermo", year: 1865, title: "Entropy and the second law",
     who: "Rudolf Clausius (1865), Ludwig Boltzmann (1877)", paper: "R. Clausius, Über verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie (1865)",
     blurb: "A gas spreads into an empty space and never gathers back by itself, simply because spread-out arrangements outnumber gathered ones beyond imagination." },
+  { slug: "coulombs-law", cat: "em", year: 1785, title: "Coulomb's law",
+    who: "Charles-Augustin de Coulomb (1785)", paper: "Premier mémoire sur l'électricité et le magnétisme (1785)",
+    blurb: "Two charges push or pull each other with a force that grows with both charges and falls with the square of the distance, and it dwarfs gravity." },
+  { slug: "ohms-law", cat: "em", year: 1827, title: "Current, resistance and Ohm's law",
+    who: "Georg Simon Ohm (1827)", paper: "Die galvanische Kette, mathematisch bearbeitet (1827)",
+    blurb: "Current is charge flowing past a point each second; in a metal wire it is proportional to the voltage, I = V/R, with a resistance set by the material, the length, the thickness and the temperature." },
+  { slug: "faradays-law", cat: "em", year: 1831, title: "Electromagnetic induction: Faraday's and Lenz's laws",
+    who: "Michael Faraday (1831), Heinrich Lenz (1834)", paper: "Experimental Researches in Electricity, first series (1832)",
+    blurb: "A changing magnetic flux through a coil induces a voltage in it, and the current it drives always opposes the change." },
+  { slug: "double-slit", cat: "optics", year: 1801, title: "Young's double slit and interference",
+    who: "Thomas Young (1801–1807)", paper: "On the theory of light and colours (Bakerian Lecture, 1801)",
+    blurb: "Light through two narrow slits makes a row of bright and dark fringes on a screen, because waves from the two slits add up or cancel: the classic proof that light is a wave." },
+  { slug: "time-dilation", cat: "quantum", year: 1905, title: "Time dilation and length contraction",
+    who: "Albert Einstein (1905)", paper: "Zur Elektrodynamik bewegter Körper (1905)",
+    blurb: "A clock moving past you ticks slower and a moving ruler is shorter, both by the Lorentz factor; fast muons from the sky reach the ground only because of it." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

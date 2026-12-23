@@ -82,12 +82,12 @@ Blackbody radiation and the greenhouse effect | hot objects glow with a spectrum
 
 ## Electricity, magnetism and circuits
 Electric charge and static electricity | charge comes in plus and minus, is conserved, and moves by rubbing, conduction and induction
-Coulomb's law | the force between two charges grows with the charges and falls with distance squared
+Coulomb's law | the force between two charges grows with the charges and falls with distance squared | coulombs-law
 Electric field and field lines | a charge fills the space around it with a field that tells any test charge which way to go and how hard
 Electric flux and Gauss's law | the field lines leaving any closed surface count the charge inside
 Electric potential and voltage | voltage is potential energy per charge, like height in a gravity landscape, and fields point downhill
 Capacitors and dielectrics | two plates store separated charge; capacitance grows with area, shrinks with gap and grows with an insulator inside
-Current, resistance and Ohm's law | current is charge flow per second (slow electron drift, fast signal), and in many materials it is proportional to voltage, I = V/R, with resistance set by material, length and width
+Current, resistance and Ohm's law | current is charge flow per second (slow electron drift, fast signal), and in many materials it is proportional to voltage, I = V/R, with resistance set by material, length and width | ohms-law
 Electric power and energy | power is voltage times current; energy bills count kilowatt-hours
 Series and parallel circuits | resistors in series share the voltage, in parallel they share the current
 Kirchhoff's rules | charge is conserved at every junction and voltage sums to zero around every loop
@@ -96,7 +96,7 @@ Magnets and magnetic fields | magnets have north and south poles and fill space 
 Magnetic force on moving charges | a magnetic field pushes a moving charge sideways, making it circle
 Currents make magnetic fields: Ampère and Biot–Savart | a current-carrying wire is wrapped in circular field lines, and coils make strong uniform fields
 Force on wires and electric motors | a current in a magnetic field feels a force, and a commutator turns that into steady rotation
-Electromagnetic induction: Faraday's and Lenz's laws | a changing magnetic flux induces a voltage, which drives currents that oppose the change
+Electromagnetic induction: Faraday's and Lenz's laws | a changing magnetic flux induces a voltage, which drives currents that oppose the change | faradays-law
 Generators and transformers | spinning coils make alternating current, and transformers trade voltage for current using turns ratios
 AC circuits, reactance and RLC resonance | capacitors and inductors respond to frequency, and an RLC circuit has a resonant frequency used for tuning
 Maxwell's equations | four laws tie charges, currents and changing fields into one theory, predicting light
@@ -110,7 +110,7 @@ Dispersion, prisms and rainbows | the refractive index depends on colour, so whi
 Thin lenses and image formation | converging and diverging lenses bend rays to form images described by the thin-lens equation
 Optical instruments: magnifier, microscope and telescope | combining lenses multiplies magnification, letting us see the tiny and the far away
 Huygens' principle and diffraction | every point on a wavefront acts like a new source, so waves spread around obstacles and through gaps
-Young's double slit and interference | light through two slits makes bright and dark fringes, proof that light is a wave
+Young's double slit and interference | light through two slits makes bright and dark fringes, proof that light is a wave | double-slit
 Diffraction gratings and single-slit patterns | many slits make sharp bright lines used to measure wavelengths; one wide slit makes a central bright band
 Thin-film interference | soap bubbles and oil slicks shine in colours because reflections from the top and bottom of a film interfere
 Polarisation | light's electric field points in a direction, and filters, reflections and scattering select it
@@ -118,7 +118,7 @@ Lasers | stimulated emission in a pumped medium between mirrors builds an intens
 
 ## Relativity and quantum mechanics
 The postulates of special relativity | the laws of physics, and the speed of light, are the same for every steadily moving observer
-Time dilation and length contraction | moving clocks run slow and moving rulers shrink by the Lorentz factor
+Time dilation and length contraction | moving clocks run slow and moving rulers shrink by the Lorentz factor | time-dilation
 Simultaneity and spacetime diagrams | events simultaneous for one observer are not for another; the Lorentz transformation tilts spacetime axes
 Relativistic energy and E = mc² | mass is a form of energy, and pushing toward light speed needs ever more energy
 General relativity: gravity as curved spacetime | mass curves spacetime, bending light, slowing clocks low in gravity and making black holes

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Coulomb's law</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="coulombs-law">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Rub a balloon on a jumper and it can lift your hair: the rubbing has moved a few electrons, and the balloon and your hair now carry electric charge. Charge comes in two kinds, called plus and minus. Two charges of the same kind push each other away; a plus and a minus pull together. The push or pull works across empty space, grows with the amount of charge on each body, and fades with distance in the same way as gravity: twice as far away, a quarter of the force. The difference is the size. Between two protons the electric push is about $10^{36}$ times stronger than their gravitational pull. We hardly notice it in daily life only because almost all matter has exactly as much plus as minus charge, so the pushes and pulls cancel.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Charge comes in two kinds, plus and minus: like charges repel, unlike charges attract.</li>
+    <li>The force is proportional to each charge: halve one charge and the force halves.</li>
+    <li>It falls with the square of the distance: twice as far gives a quarter of the force, three times as far a ninth.</li>
+    <li>Both bodies feel forces of the same size, in opposite directions, along the line between them.</li>
+    <li>The electric force is enormously stronger than gravity: between two protons by a factor of $1.2 \times 10^{36}$, at any distance.</li>
+  </ol>
+</div>
+<h2>A twisted wire measures a tiny push</h2>
+<p>By the 1760s it was known that rubbed amber, glass and sealing wax attract or repel each other, and that there are two kinds of electricity. In 1767 Joseph Priestley guessed that the electric force falls off with the square of the distance, like gravity. John Robison measured an exponent of 2.06 in 1769, and Henry Cavendish found 2 to within a few percent in the early 1770s, but never published it (James Clerk Maxwell found his notes a century later).</p>
+<p>The law is named after the French engineer Charles-Augustin de Coulomb, who in 1785 built an electric torsion balance: a light arm carrying a pith ball, hung from a silver wire about 76 cm long and 0.04 mm thick. A second charged ball pushed the first one away and twisted the wire, and the twist angle measured the force (the wire's resisting torque is proportional to its twist, which Coulomb had studied before). He reported three readings. With the balls 36° apart on the scale, the wire was twisted 36°. Turning the head of the wire to push them to 18° apart needed a total twist of 144°, four times as much. At about 8.5° apart the total twist was 576°, sixteen times the first. Half the distance, four times the force: the inverse square. Historians who rebuilt the balance found it hard to get such clean results; Coulomb's three readings were probably his best ones. Later experiments confirm the exponent 2 to better than one part in $10^{15}$.</p>
+<h2>The law, written down</h2>
+$$ F = k\,\frac{|q_1\, q_2|}{r^2}, \qquad k = \frac{1}{4\pi\varepsilon_0} = 8.988 \times 10^{9}\,\mathrm{N\,m^2/C^2} $$
+<span class="fx"><b>In words:</b> the size of the force is the product of the two charges, divided by the square of the distance between them, times a constant. It has exactly the shape of <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">Newton's law of gravitation</a>, with charges in place of masses. Each charge appears once as a factor, so doubling one doubles the force; the distance is squared, so at 2, 3 and 10 times the distance the force is 1/4, 1/9 and 1/100 as strong. The law is exact for point charges and for charged spheres whose charge stays evenly spread, with $r$ measured between the centres.<span class="sym">$F$ — size of the force on each charge (N); $q_1, q_2$ — the two charges, in coulombs (C); $r$ — distance between them (m); $k$ — the Coulomb constant, $8.9875517862 \times 10^{9}\,\mathrm{N\,m^2\,C^{-2}}$; $\varepsilon_0 = 8.8541878188 \times 10^{-12}\,\mathrm{F/m}$ — the vacuum permittivity (CODATA 2022)</span></span>
+<p>The unit of charge is the coulomb (C): the charge that a current of one ampere carries past a point in one second (see <a href="../../01-foundations/si-units/index.html">SI units</a>). It is a huge amount for static electricity. A rubbed balloon carries a few tens of nanocoulombs ($1\,\mathrm{nC} = 10^{-9}\,\mathrm{C}$). The smallest free charge in nature is the elementary charge, $e = 1.602176634 \times 10^{-19}\,\mathrm{C}$, exactly, by the definition of the SI: a proton carries $+e$, an electron $-e$. One coulomb is the charge of about $6.24 \times 10^{18}$ electrons.</p>
+$$ F_{\text{signed}} = k\,\frac{q_1\, q_2}{r^2} \quad \begin{cases} > 0 & \text{repulsion (like charges)} \\ &lt; 0 & \text{attraction (unlike charges)} \end{cases} $$
+<span class="fx"><b>In words:</b> keep the signs of the charges and the formula also tells the direction. Plus times plus and minus times minus are positive: the bodies push apart. Plus times minus is negative: they pull together. The force acts along the line between the two charges, and by <a href="../../03-energy-momentum-rotation/momentum-collisions/index.html">Newton's third law</a> the force on charge 1 and the force on charge 2 have the same size and opposite directions, even if one charge is much larger than the other.<span class="sym">$F_{\text{signed}}$ — the force with its sign (N), positive pushing apart</span></span>
+<h2>Why gravity rules the sky anyway</h2>
+$$ \frac{F_{\text{electric}}}{F_{\text{gravity}}} = \frac{k\, e^2}{G\, m_p^2} \approx 1.24 \times 10^{36} \quad\text{(two protons)} $$
+<span class="fx"><b>In words:</b> both forces fall off as $1/r^2$, so the distance cancels: the ratio is the same at every distance. For two protons the electric push beats their gravitational pull by 36 powers of ten; for a proton and an electron (a hydrogen atom) by $2.27 \times 10^{39}$. Gravity still shapes planets and galaxies because it only ever attracts and it adds up over every atom, while the electric forces of the plus and the minus charges in ordinary matter cancel almost perfectly.<span class="sym">$e$ — elementary charge (C); $G = 6.67430 \times 10^{-11}\,\mathrm{m^3\,kg^{-1}\,s^{-2}}$ — the gravitational constant; $m_p = 1.67262192595 \times 10^{-27}\,\mathrm{kg}$ — proton mass (CODATA 2022)</span></span>
+<p>Coulomb's law holds the world together at the small scale. It binds the electron of a hydrogen atom to its proton with a force of $8.2 \times 10^{-8}\,\mathrm{N}$ at their typical distance of $5.29 \times 10^{-11}\,\mathrm{m}$, and it is behind every chemical bond, friction, the stiffness of solids and the <a href="../../02-motion-forces/newtons-second-law/index.html">normal force</a> of a table. Inside a nucleus it pushes the protons apart; only the much stronger, but short-ranged, nuclear force holds them together.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A neutral object has no charges."</b> It has huge numbers of both kinds, in equal amounts. A gram of water holds about $5 \times 10^{4}$ C of electrons and the same of protons.</li>
+  <li><b>"The bigger charge pushes harder on the small one than the small one pushes back."</b> The two forces are always equal and opposite. The bigger charge just moves less if it is also heavier.</li>
+  <li><b>"Gravity is the strongest force, it holds planets together."</b> Gravity is by far the weakest; it wins at large scales only because electric charges cancel and masses do not.</li>
+  <li><b>"Charges must touch to push each other."</b> The force acts across empty space, falling off as $1/r^2$; touching only matters when charge moves from one body to the other.</li>
+</ul></div>
+<p><b>About the lab.</b> Two small metal-coated balls, each of mass 1 g and radius 1 cm, carry the charges you set. They are treated as point charges at their centres; real conducting balls this close also shift charge towards or away from each other, which changes the force by a few percent at the shortest distances. The charges stop at 30 nC because a 1 cm ball with more charge would make the air around it spark (air breaks down near $3 \times 10^{6}\,\mathrm{V/m}$). Arrows are drawn to scale (the scale bar is 1 mN). "Let go" puts the two balls alone in empty space, starting at rest; their motion is computed with the velocity Verlet method and shown slowed down or sped up (the readout gives the real time). The energy readout checks the computation: kinetic energy plus the electric energy $k q_1 q_2 / r$ should stay constant. The bottom plot compares the electric and the gravitational force for the chosen pair at the same distance, on a scale of powers of ten.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (+20 nC and +20 nC, 5 cm apart) the balls repel with 1.438 mN, about 15 percent of a ball's weight (9.81 mN).</li>
+  <li>Move them to 10 cm, then 15 cm: the force falls to 0.360 mN (a quarter) and 0.160 mN (a ninth).</li>
+  <li>Set charge 2 to −20 nC: the same 1.438 mN, now an attraction. Set it to +10 nC: half the force, 0.719 mN.</li>
+  <li>Press "Let go" with the defaults: the balls fly apart and are 50 cm apart after 1.05 s, each moving at 25 cm/s; the energy drift stays below one part in a million.</li>
+  <li>Choose the pairs in the comparison: for the two balls the electric force beats gravity by $5.4 \times 10^{10}$; for two protons by $1.24 \times 10^{36}$, for a proton and an electron by $2.27 \times 10^{39}$. Move the distance slider: the ratio does not change.</li>
+</ul></div>
+<div class="refs">References: C.-A. Coulomb, "Premier mémoire sur l'électricité et le magnétisme", Histoire de l'Académie Royale des Sciences, année 1785 (Paris, 1788), 569–577 (English translation in A. K. T. Assis, "Coulomb's Memoirs on Torsion, Electricity, and Magnetism Translated into English", Apeiron, 2017); NIST, CODATA 2022 recommended values of the vacuum electric permittivity, elementary charge, proton and electron masses and gravitational constant; BIPM, "The International System of Units (SI Brochure)", 9th edition (2019) (the exact value of $e$); APS News, "June 1785: Coulomb Measures the Electric Force" (2016); P. Heering, "On Coulomb's inverse square law", American Journal of Physics 60, 988–994 (1992); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 21 (Coulomb's Law); OpenStax, "University Physics Volume 2", chapter 5 (Electric Charges and Fields) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const KC = 8.9875517862e9, GN = 6.6743e-11, QE = 1.602176634e-19, MP = 1.67262192595e-27, ME = 9.1093837139e-31;   // CODATA 2022
+const MB = 1e-3, RB = 0.01, GRAV = 9.80665;   // each ball: mass (kg), radius (m); standard gravity for its weight
+const P = new L.Plot("#c", { height: 170, xlim: [-0.02, 0.56], ylim: [-0.06, 0.05], pad: { l: 14, r: 14, t: 8, b: 30 } });
+const Q = new L.Plot("#c2", { height: 170, pad: { l: 52, r: 14, t: 12, b: 34 } });
+const W = new L.Plot("#c3", { height: 150, pad: { l: 120, r: 14, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  q1: { label: "charge of ball 1", min: -30, max: 30, step: 1, value: 20, fmt: (v) => (v > 0 ? "+" : "") + v + " nC" },
+  q2: { label: "charge of ball 2", min: -30, max: 30, step: 1, value: 20, fmt: (v) => (v > 0 ? "+" : "") + v + " nC" },
+  r: { label: "distance between the centres r", min: 2, max: 50, step: 0.5, value: 5, fmt: (v) => (+v).toFixed(1) + " cm" },
+  pair: { type: "select", label: "pair for the electric-vs-gravity comparison", options: { balls: "the two balls (1 g each)", pp: "two protons", pe: "proton and electron", ee: "two electrons" }, value: "balls" },
+  btns: { type: "buttons", items: [{ label: "▶ Let go (in empty space)", primary: true, id: "play" }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const fSigned = (q1, q2, r) => KC * q1 * q2 / (r * r);   // N, positive = repulsion
+let S = null;
+function init() {
+  const q1 = ui.v.q1 * 1e-9, q2 = ui.v.q2 * 1e-9, r0 = Math.max(ui.v.r / 100, 2 * RB), mu = MB / 2, c = KC * q1 * q2;
+  const tc = c === 0 ? 1 : Math.sqrt(mu * r0 ** 3 / Math.abs(c));   // characteristic time of the motion (s)
+  S = { q1, q2, r0, d: r0, v: 0, t: 0, mu, c, tc, dt: tc / 4000, rate: L.clamp(tc / 0.6, 0.02, 50), done: false, why: "", E0: c / r0 };
+}
+const energy = () => 0.5 * S.mu * S.v * S.v + S.c / S.d;
+function step() {   // velocity Verlet for the separation d (relative motion with the reduced mass m/2)
+  if (S.done) return;
+  if (S.c === 0) { S.done = true; S.why = "no force"; return; }
+  const a = (d) => S.c / (S.mu * d * d), a0 = a(S.d);
+  let h = S.dt * Math.min(1, (S.d / S.r0) ** 1.5);   // smaller steps when the balls are close and fast
+  let dn = S.d + S.v * h + 0.5 * a0 * h * h;
+  if (dn <= 2 * RB) {   // last, shortened step that ends at contact
+    h *= (S.d - 2 * RB) / (S.d - dn); dn = S.d + S.v * h + 0.5 * a0 * h * h;
+    S.v += 0.5 * (a0 + a(dn)) * h; S.t += h; S.d = Math.max(dn, 2 * RB); S.done = true; S.why = "touching"; return;
+  }
+  S.v += 0.5 * (a0 + a(dn)) * h; S.d = dn; S.t += h;
+  if (S.d >= 0.5) { S.done = true; S.why = "50 cm apart"; }
+}
+function runUntil(T) { let n = 0; while (!S.done && S.t < T && n++ < 200000) step(); }
+const SUP = { "-": "⁻", 0: "⁰", 1: "¹", 2: "²", 3: "³", 4: "⁴", 5: "⁵", 6: "⁶", 7: "⁷", 8: "⁸", 9: "⁹" };
+const sci = (v, d = 2) => { if (v === 0) return "0"; let e = Math.floor(Math.log10(Math.abs(v))), m = v / 10 ** e; if (+Math.abs(m).toFixed(d) >= 10) { m /= 10; e += 1; } return m.toFixed(d) + " × 10" + String(e).split("").map((c) => SUP[c]).join(""); };
+const PAIRS = { pp: { q: [QE, QE], m: [MP, MP], name: "two protons" }, pe: { q: [QE, -QE], m: [MP, ME], name: "proton and electron" }, ee: { q: [-QE, -QE], m: [ME, ME], name: "two electrons" } };
+function pairNow() {
+  if (ui.v.pair === "balls") return { q: [S.q1, S.q2], m: [MB, MB], name: "the two balls" };
+  return PAIRS[ui.v.pair];
+}
+const PXMN = 40;   // arrow length: 40 px per millinewton
+function draw() {
+  const d = S.d, Fs = fSigned(S.q1, S.q2, d), F = Math.abs(Fs), x1 = 0.26 - d / 2, x2 = 0.26 + d / 2;
+  const col = (q) => (q > 0 ? L.col("s8") : q < 0 ? L.col("s1") : L.col("ink2"));
+  P.clear().axes({ xlabel: "position (m)", y: false });
+  const ball = (x, q, side) => { const c = P.ctx; c.save(); c.beginPath(); c.arc(P.X(x), P.Y(0), P.sx(RB), 0, 2 * Math.PI); c.fillStyle = col(q); c.globalAlpha = 0.85; c.fill(); c.globalAlpha = 1; c.strokeStyle = L.col("ink"); c.lineWidth = 1; c.stroke(); c.restore();
+    P.text(q > 0 ? "+" : q < 0 ? "−" : "0", x, 0, { size: 13, weight: 700, color: L.col("surface"), halo: false }); P.text((q > 0 ? "+" : "") + (q * 1e9).toFixed(0) + " nC", x, 0.028, { size: 11, align: side, dx: side === "right" ? 8 : -8, color: L.col("ink2") }); };
+  ball(x1, S.q1, "right"); ball(x2, S.q2, "left");
+  P.line([x1, x2], [-0.04, -0.04], { color: L.col("ink2"), width: 1 }); [x1, x2].forEach((x) => P.line([x, x], [-0.045, -0.035], { color: L.col("ink2"), width: 1 }));
+  P.text("r = " + (d * 100).toFixed(1) + " cm", (x1 + x2) / 2, -0.04, { size: 11, dy: -9, color: L.col("ink2") });
+  const lenPx = Math.min(170, PXMN * F * 1e3), off = lenPx >= 170, len = lenPx / P.sx(1), dir = Fs > 0 ? 1 : -1;   // repulsion: arrows point outwards
+  if (lenPx > 1) {
+    const ca = L.col("s3"), y1 = dir < 0 ? 0.012 : 0, y2 = dir < 0 ? -0.012 : 0;   // attraction: arrows point inwards, drawn above and below so they don't overlap
+    P.arrow(x1 - dir * RB, y1, x1 - dir * (RB + len), y1, { color: ca, width: 3, head: 9 });
+    P.arrow(x2 + dir * RB, y2, x2 + dir * (RB + len), y2, { color: ca, width: 3, head: 9 });
+    if (off) P.text("off scale", x2 + dir * (RB + len), y2, { size: 10.5, dy: -12, color: ca });
+  }
+  const sb = 1 / P.sx(1) * PXMN, xs = 0.53 - sb;   // scale bar 1 mN
+  P.line([xs, 0.53], [0.04, 0.04], { color: L.col("s3"), width: 3 }); P.text("1 mN", 0.53, 0.04, { size: 10.5, align: "right", dy: -10, color: L.col("s3") });
+  // force against distance
+  const k12 = Math.abs(KC * S.q1 * S.q2) * 1e3;   // mN·m²
+  const top = k12 > 0 ? k12 / Math.max(2 * RB, 0.6 * S.r0) ** 2 * 1.05 : 1;
+  Q.setLimits([0, 0.5], [0, top]);
+  Q.clear().axes({ xlabel: "distance between the centres r (m)", ylabel: "force F (mN)" });
+  Q.clip(true);
+  if (k12 > 0) Q.fn((r) => k12 / (r * r), { from: 2 * RB, to: 0.5, n: 300, color: Fs > 0 ? L.col("s8") : L.col("s1"), width: 2 });
+  Q.clip(false);
+  Q.vline(2 * RB, { color: L.col("ink2"), dash: [3, 4] });
+  if (k12 > 0) {
+    [[2, "F/4"], [3, "F/9"]].forEach(([k, lbl]) => { const r = k * S.r0; if (r <= 0.5) { Q.marker(r, k12 / (r * r), { r: 5, color: L.col("ink") }); Q.text(lbl, r, k12 / (r * r), { size: 11, dx: 8, dy: -10, color: L.col("ink") }); } });
+    Q.dot(S.r0, k12 / S.r0 ** 2, { r: 6, color: L.col("ink") });
+    if (S.t > 0) Q.dot(d, k12 / (d * d), { r: 4, color: L.col("s3") });
+  }
+  // electric versus gravity, powers of ten
+  const pr = pairNow(), Fe = Math.abs(KC * pr.q[0] * pr.q[1]) / (d * d), Fg = GN * pr.m[0] * pr.m[1] / (d * d);
+  W.setLimits([-72, 0], [0, 2]);
+  W.clear().axes({ xlabel: "force (N), as a power of ten: −30 means 10⁻³⁰ N", y: false, xticks: [-70, -60, -50, -40, -30, -20, -10, 0] });
+  const bar = (yc, v, c, lbl) => { const e = v > 0 ? Math.log10(v) : -72; W.rect(-72, yc - 0.32, e, yc + 0.32, { fill: c, alpha: 0.85 }); W.text(lbl, -72, yc, { size: 11.5, align: "right", dx: -6, color: L.col("ink") }); const inside = e > -50; W.text(v > 0 ? sci(v) + " N" : "0", e, yc, { size: 11.5, weight: 600, align: inside ? "right" : "left", dx: inside ? -8 : 6, color: inside ? L.col("surface") : L.col("ink"), halo: !inside }); };
+  bar(1.45, Fe, L.col("s8"), "electric"); bar(0.55, Fg, L.col("s1"), "gravitational");
+  const ratio = Fg > 0 ? Fe / Fg : 0;
+  const dE = S.t > 0 && S.E0 !== 0 ? Math.abs(energy() - S.E0) / Math.abs(S.E0) : null;
+  L.readout("#ro", { "force on each ball": (F * 1e3).toFixed(3) + " mN, " + (Fs > 0 ? "repulsion" : Fs < 0 ? "attraction" : "none"),
+    "weight of one ball": (MB * GRAV * 1e3).toFixed(2) + " mN", "gravity between the balls": sci(GN * MB * MB / (d * d)) + " N",
+    ["electric ÷ gravity (" + pr.name + ")"]: ratio > 0 ? sci(ratio) : "0",
+    "after letting go": S.t > 0 ? S.t.toFixed(3) + " s (shown at " + (S.rate >= 1 ? S.rate.toFixed(1) + "× speed" : "1/" + (1 / S.rate).toFixed(0) + " speed") + ")" + (S.done ? ", " + S.why : "") : "–",
+    "speed of each ball": S.t > 0 ? (Math.abs(S.v) / 2 * 100).toFixed(1) + " cm/s" : "–", "energy drift": dE === null ? "–" : sci(dE, 1) });
+}
+P.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+P.interact({ down: (x) => Math.abs(x - (0.26 + S.d / 2)) < 0.03 || Math.abs(x - (0.26 - S.d / 2)) < 0.03, drag: (x) => { loop.stop(); ui.set("r", L.clamp(Math.round(2 * Math.abs(x - 0.26) * 200) / 2, 2, 50), false); init(); draw(); } });
+L.legend("#leg", [{ label: "positive charge", color: L.col("s8"), kind: "dot" }, { label: "negative charge", color: L.col("s1"), kind: "dot" }, { label: "electric force (drag a ball)", color: L.col("s3"), kind: "line" }]);
+L.legend("#leg2", [{ label: "F = k|q₁q₂| / r², repulsion", color: L.col("s8"), kind: "line" }, { label: "attraction", color: L.col("s1"), kind: "line" }, { label: "at the chosen r, and at 2r and 3r", color: L.col("ink"), kind: "dot" }, { label: "now (after letting go)", color: L.col("s3"), kind: "dot" }]);
+L.legend("#leg3", [{ label: "electric force", color: L.col("s8"), kind: "box" }, { label: "gravitational force, same pair, same distance", color: L.col("s1"), kind: "box" }]);
+const loop = L.loop((dt) => { if (S.done) init(); runUntil(S.t + Math.min(dt, 0.05) * S.rate); draw(); if (S.done) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let go (in empty space)", "⏸ Pause"]);
+
+// mechanism flow: Coulomb's torsion balance, then the comparison with gravity
+(() => {
+  const F0 = KC * 20e-9 * 20e-9 / 0.05 ** 2 * 1e3;   // mN, the lab's default pair
+  const balance = (g, sep, twist, o = {}) => {   // top view: scale circle, fixed ball at 0°, arm ball at sep degrees
+    const cx = g.W * 0.3, cy = g.H * 0.52, R = Math.min(g.H * 0.38, g.W * 0.22);
+    g.ring(cx, cy, R, { tone: "grid", lw: 1.5 });
+    for (let a = 0; a < 360; a += 10) { const t = -a * Math.PI / 180, r2 = a % 30 ? R - 5 : R - 10; g.line([[cx + R * Math.cos(t), cy + R * Math.sin(t)], [cx + r2 * Math.cos(t), cy + r2 * Math.sin(t)]], { color: "ink2", lw: 1 }); }
+    const t = -sep * Math.PI / 180, bx = cx + (R - 16) * Math.cos(t), by = cy + (R - 16) * Math.sin(t);
+    g.line([[cx - (R - 16) * Math.cos(t), cy - (R - 16) * Math.sin(t)], [bx, by]], { color: "ink", lw: 2 });
+    g.dot(cx - (R - 16) * Math.cos(t), cy - (R - 16) * Math.sin(t), 5, { tone: "ink2" });
+    g.dot(cx + R - 16, cy, 6, { tone: o.q2 === 0 ? "ink2" : "s8", label: o.q2 === 0 ? "" : "+" });
+    g.dot(bx, by, 5, { tone: "s8", label: "+" });
+    g.dot(cx, cy, 4, { tone: "ink" });
+    if (o.arrow) { const s = sep * Math.PI / 180; g.arrow(bx, by, bx - 30 * Math.sin(s), by - 30 * Math.cos(s), { color: "s3", lw: 2.5, head: 8 }); }
+    const dx = g.W * 0.72;
+    g.text(dx, g.H * 0.2, "balls apart: " + sep.toFixed(1) + "°", { size: 13, bold: true });
+    g.text(dx, g.H * 0.2 + 22, "total twist of the wire: " + twist.toFixed(0) + "°", { size: 13, color: "s3", bold: true });
+    return { cx, cy, R, dx };
+  };
+  const steps = [
+    { how: 0, title: "Like charges repel", dur: 3.5,
+      text: "Coulomb's balance from above: a fixed ball and a ball on a hanging arm, both given plus charge. The arm swings away until the twisted wire holds it: 36° apart, 36° of twist.",
+      draw(g, p) { const s = g.lerp(2, 36, g.seg(p, 0.1, 0.8)); balance(g, s, s, { arrow: true }); } },
+    { how: 1, title: "Half the charge, half the force", dur: 4,
+      text: "Touch a charged ball to an identical uncharged one and the charge splits in two. With charge 1 halved, the force is halved: in the lab, +20 nC and +20 nC at 5 cm give " + F0.toFixed(3) + " mN, +10 nC and +20 nC give " + (F0 / 2).toFixed(3) + " mN.",
+      draw(g, p) { const o = balance(g, 36, 36); const u = g.seg(p, 0.2, 0.7);
+        g.bars(o.dx - 90, g.H * 0.42, 180, g.H * 0.4, [F0, g.lerp(F0, F0 / 2, u)], { tone: "s3", labels: ["+20 / +20 nC", (u > 0.5 ? "+10" : "+20") + " / +20 nC"] }); } },
+    { how: 2, title: "Half the distance, four times the force", dur: 5,
+      text: "Coulomb twisted the top of the wire to push the balls closer. At 18° apart the total twist was 144°, four times as much; at about 8.5° apart, 576°, sixteen times. The force grows as $1/r^2$.",
+      draw(g, p) { const u = g.seg(p, 0, 0.45), w = g.seg(p, 0.55, 1); const sep = p < 0.5 ? g.lerp(36, 18, u) : g.lerp(18, 8.5, w), tw = p < 0.5 ? g.lerp(36, 144, u) : g.lerp(144, 576, w);
+        const o = balance(g, sep, tw); g.bars(o.dx - 90, g.H * 0.42, 180, g.H * 0.4, [36, u > 0.98 ? 144 : 0, w > 0.98 ? 576 : 0], { tone: "s3", labels: ["36° apart", "18°", "8.5°"] }); } },
+    { how: 3, title: "Equal and opposite", dur: 3.5,
+      text: "The lab's balls at 5 cm: each feels " + F0.toFixed(3) + " mN, pointing away from the other. A bigger charge on one ball raises both forces equally; it never makes them unequal.",
+      draw(g, p) { const y = g.H * 0.5, x1 = g.W * 0.38, x2 = g.W * 0.62, L0 = 60 * g.seg(p, 0, 0.6);
+        g.dot(x1, y, 18, { tone: "s8", label: "+20" }); g.dot(x2, y, 18, { tone: "s8", label: "+20" });
+        if (L0 > 2) { g.arrow(x1 - 20, y, x1 - 20 - L0, y, { color: "s3", lw: 3, head: 9 }); g.arrow(x2 + 20, y, x2 + 20 + L0, y, { color: "s3", lw: 3, head: 9 }); }
+        g.chip(x1 - 50, y + 40, F0.toFixed(3) + " mN", { tone: "s3", alpha: g.seg(p, 0.5, 0.8) }); g.chip(x2 + 50, y + 40, F0.toFixed(3) + " mN", { tone: "s3", alpha: g.seg(p, 0.5, 0.8) });
+        g.text(g.W / 2, y - 50, "5 cm", { size: 12, color: "ink2" }); } },
+    { how: 4, title: "Electric force versus gravity", dur: 5,
+      text: "Two protons 5 cm apart: the electric push is $9.2 \\times 10^{-26}$ N, their gravity $7.5 \\times 10^{-62}$ N. The ratio, $1.24 \\times 10^{36}$, is the same at any distance, because both forces fall as $1/r^2$.",
+      draw(g, p) { const Fe = KC * QE * QE / 0.0025, Fg = GN * MP * MP / 0.0025, x0 = 130, x1 = g.W - 40, sc = (x1 - x0) / 72, y = g.H * 0.35;
+        const len = (v) => (Math.log10(v) + 72) * sc;
+        g.text(x0 - 10, y, "electric", { size: 12, align: "right" }); g.text(x0 - 10, y + 50, "gravity", { size: 12, align: "right" });
+        g.ctx.globalAlpha = 0.85; g.ctx.fillStyle = g.c("s8"); g.ctx.fillRect(x0, y - 14, len(Fe) * g.seg(p, 0, 0.4), 28); g.ctx.fillStyle = g.c("s1"); g.ctx.fillRect(x0, y + 36, len(Fg) * g.seg(p, 0.2, 0.6), 28); g.ctx.globalAlpha = 1;
+        g.line([[x0, y + 80], [x1, y + 80]], { color: "axis", lw: 1 });
+        [-70, -50, -30, -10].forEach((e) => { const x = x0 + (e + 72) * sc; g.line([[x, y + 76], [x, y + 84]], { color: "axis", lw: 1 }); g.text(x, y + 96, "10" + String(e).split("").map((c) => SUP[c]).join("") + " N", { size: 11, color: "ink2" }); });
+        g.chip(g.W * 0.6, g.H * 0.85, "ratio 1.24 × 10³⁶", { tone: "s8", alpha: g.seg(p, 0.6, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch Coulomb's balance measure the law", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time dilation and length contraction</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="time-dilation">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Imagine a clock made of a flash of light bouncing between two mirrors, one tick per round trip. Put the clock on a fast spaceship. For the crew nothing changes: the light goes straight up and down. Watched from the Earth, though, the ship moves sideways while the light is under way, so the light has to travel a longer, slanted zig-zag path. Light travels at the same speed for everybody (that is the experimental fact Einstein built on), so the longer path takes longer: the moving clock ticks slow. All the ship's clocks, the crew's hearts and their ageing slow down together, so on board nothing feels different. And since the crew and the Earth must agree on how fast the ship goes, the crew, with fewer seconds on their clocks, must find the distance to the star shorter: moving lengths contract. Both effects are tiny at everyday speeds and enormous close to the speed of light.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Light travels at the same speed $c$ for every observer moving steadily, however fast they go.</li>
+    <li>A light clock moving past you sends its light along a longer, slanted path, so in your time each tick takes longer.</li>
+    <li>The stretch factor is the Lorentz factor $\gamma = 1/\sqrt{1 - v^2/c^2}$: 1.0000000001 for a jet, 2.29 at 90 percent of light speed, 10 at 99.5 percent.</li>
+    <li>Lengths along the direction of motion shrink by the same factor: for the travellers the distance to the star is shorter, so their trip takes less of their time.</li>
+    <li>Muons made high in the atmosphere live only 2.2 μs on their own clocks, yet many reach the ground: a direct measurement of time dilation.</li>
+  </ol>
+</div>
+<h2>Einstein's two starting points</h2>
+<p>By 1900 light was known to be an electromagnetic wave, and physicists assumed it travelled through a medium, the "aether". But the experiment of Albert Michelson and Edward Morley (1887) found no sign of the Earth moving through any aether: light had the same speed in every direction. Hendrik Lorentz and George FitzGerald proposed that objects moving through the aether shrink, and Lorentz and Henri Poincaré worked out the mathematics. In 1905 Albert Einstein, then a clerk at the Swiss patent office, turned the problem round. He started from two principles: the laws of physics are the same for every observer moving steadily (in any <a href="../../02-motion-forces/newtons-second-law/index.html">inertial frame</a>), and the speed of light in empty space is the same for all of them, $c = 299\,792\,458\,\mathrm{m/s}$ (today exact, by the definition of the metre; see <a href="../../01-foundations/si-units/index.html">SI units</a>). Time dilation and length contraction follow from these two, with no aether at all.</p>
+<h2>The light clock</h2>
+$$ \Delta t = \frac{\Delta \tau}{\sqrt{1 - v^2/c^2}} = \gamma\,\Delta\tau $$
+<span class="fx"><b>In words:</b> on board, the light crosses the gap $h$ and back in $\Delta\tau = 2h/c$. Seen from Earth, during one tick $\Delta t$ the ship moves $v\Delta t$ sideways, so each half of the light's path is the slanted side of a right triangle: by Pythagoras, $(c\Delta t/2)^2 = h^2 + (v\Delta t/2)^2$. Solving for $\Delta t$ gives this formula. The moving clock's tick, as you measure it, is longer by $\gamma$. The time a clock shows in its own frame, $\tau$, is called its proper time.<span class="sym">$\Delta t$ — time between two ticks measured on Earth (s); $\Delta\tau$ — the same interval on the moving clock, its proper time (s); $v$ — speed of the clock (m/s); $c$ — speed of light (m/s); $\gamma$ — the Lorentz factor (no unit, always ≥ 1)</span></span>
+<p>The factor $\gamma$ is extremely close to 1 at everyday speeds: for an airliner at 250 m/s it is $1 + 3.5 \times 10^{-13}$. It reaches 2 at 86.6 percent of light speed and grows without limit as $v$ approaches $c$. The effect is symmetric: the crew see the Earth's clocks running slow too. This is not a contradiction, because the two sides disagree about which events happen "at the same time"; the twin who turns round to come home changes frame and ends up younger (the "twin paradox", which has no paradox in it).</p>
+$$ L = \frac{L_0}{\gamma} = L_0\sqrt{1 - v^2/c^2} $$
+<span class="fx"><b>In words:</b> an object, or a distance, that moves past you is shorter along the direction of motion than in its own rest frame. A ship 100 m long, passing at 90 percent of light speed, measures 43.6 m. For the crew it is the Earth and the star that move, so the 4.25 light years to Proxima Centauri shrink to 1.85 light years: at 0.9c that takes them only 2.06 years, exactly the time the Earth says their clocks show. Sideways sizes do not change.<span class="sym">$L$ — length measured by an observer who sees the object move (m); $L_0$ — proper length, in the object's own frame (m)</span></span>
+<h2>Muons from the sky</h2>
+<p>When cosmic rays hit the upper atmosphere they make muons, heavy cousins of the electron, which rain down at almost the speed of light. A muon at rest decays with a mean lifetime of $2.197\,\mu\mathrm{s}$. In 1941 Bruno Rossi and David Hall measured how many survive to lower altitudes. In 1962–1963 David Frisch and James Smith counted muons moving at 0.9950–0.9954$c$ on the summit of Mount Washington, New Hampshire, and at sea level in Cambridge, Massachusetts, about 1900 m lower: about 563 per hour at the top and 412 at the bottom. The trip takes about 6.4 μs, three lifetimes, so without time dilation only about 27 would have survived (their figure, which includes the muons' slowing in the air). The muons' clocks ran slow by a factor of $8.8 \pm 0.8$, as relativity predicts for their speed.</p>
+$$ N = N_0\, e^{-t/(\gamma \tau)} $$
+<span class="fx"><b>In words:</b> a population of unstable particles halves again and again; the fraction left after a time $t$ is $e^{-t/\tau}$, with $\tau$ the mean lifetime measured in the particle's own frame. A moving muon's clock runs slow, so in Earth time its lifetime is $\gamma\tau$. Seen from the muon, its clock is normal but the mountain is $\gamma$ times shorter: both views give the same count.<span class="sym">$N$ — muons left; $N_0$ — muons at the start; $t$ — flight time in the Earth frame (s); $\tau = 2.1969811\,\mu\mathrm{s}$ — the muon's mean lifetime at rest (Particle Data Group)</span></span>
+<p>Time dilation is now routine engineering. GPS satellites move at about 3.9 km/s, which slows their clocks by about 7 μs per day; the weaker gravity at their height speeds them up by about 46 μs per day (a general-relativity effect); the net 38 μs per day is corrected for, otherwise positions would drift by kilometres each day. In 1971 Joseph Hafele and Richard Keating flew atomic clocks around the world on airliners and saw the predicted differences of tens to hundreds of nanoseconds. Particle accelerators keep short-lived particles alive for thousands of times their rest lifetime.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"It is just an illusion caused by the light delay."</b> The effect remains after the travel time of the signals is accounted for, and moving clocks brought back show less elapsed time.</li>
+  <li><b>"Fast motion damages clocks."</b> Every process slows by the same factor, atomic clocks, muon decay and heartbeats alike; on board, everything is normal.</li>
+  <li><b>"Length contraction is a squeeze."</b> No force compresses the object; space and time intervals themselves differ between frames.</li>
+  <li><b>"With a long enough push you can pass the speed of light."</b> As $v \to c$, $\gamma$ grows without limit, and so does the energy needed.</li>
+</ul></div>
+<p><b>About the lab.</b> The trip is the simplest case: the ship already moves at the chosen steady speed when it passes the Earth, and the clocks are compared on the way out (no acceleration, no turning round). Distances in light years (1 ly = $9.4607 \times 10^{15}$ m, the distance light travels in a Julian year); Proxima Centauri is 4.25 ly away. The ship's picture is 100 m long at rest. The muon panel follows Frisch and Smith: 563 muons start at the height you set and fall at the chosen speed; each one is given a random decay time in its own frame (exponential with mean 2.197 μs; seeded, so the run is repeatable), and the same decay times are used in both columns. The model ignores the muons' slowing in the air, so with no time dilation it gives about 31 survivors where Frisch and Smith estimated 27.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (0.9c, 4.25 ly to Proxima Centauri): $\gamma = 2.294$. The Earth clock shows 4.72 years for the trip, the ship clock 2.06 years. For the crew the distance is only 1.85 ly, and the ship is 43.6 m long as seen from Earth.</li>
+  <li>Set 0.995c, Frisch and Smith's muon speed: $\gamma = 10.01$. The fall from 1900 m takes 6.37 μs in Earth time but only 0.64 μs on the muons' clocks; of 563 muons, 421 are expected to arrive with time dilation (the random run counts 419), only 31 without (the run: 35). Frisch and Smith counted 412.</li>
+  <li>Set 0.5c: $\gamma = 1.155$, a 15 percent effect. At 0.1c it is only half a percent ($\gamma = 1.005$).</li>
+  <li>Push to 0.999c: $\gamma = 22.4$. The crew cross 4.25 ly in 0.19 years of their own time, about 10 weeks; the Earth waits 4.25 years.</li>
+</ul></div>
+<div class="refs">References: A. Einstein, "Zur Elektrodynamik bewegter Körper", Annalen der Physik 17, 891–921 (1905); A. A. Michelson and E. W. Morley, "On the relative motion of the Earth and the luminiferous ether", American Journal of Science 34, 333–345 (1887); B. Rossi and D. B. Hall, "Variation of the rate of decay of mesotrons with momentum", Physical Review 59, 223–228 (1941); D. H. Frisch and J. H. Smith, "Measurement of the relativistic time dilation using μ-mesons", American Journal of Physics 31, 342–355 (1963); J. C. Hafele and R. E. Keating, "Around-the-world atomic clocks", Science 177, 166–170 (1972); Particle Data Group, "Review of Particle Physics" (muon mean life $2.1969811 \pm 0.0000022\,\mu\mathrm{s}$); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019) (exact speed of light); N. Ashby, "Relativity in the Global Positioning System", Living Reviews in Relativity 6, 1 (2003); E. F. Taylor and J. A. Wheeler, "Spacetime Physics", 2nd edition (Freeman, 1992); OpenStax, "University Physics Volume 3", chapter 5 (Relativity) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const C = 299792458, LY = 9.4607304725808e15, YEAR = 365.25 * 86400, TAU = 2.1969811e-6, N0 = 563, SHIP = 100;   // SI; muon lifetime (PDG)
+const P = new L.Plot("#c", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const M = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [-0.12, 1.08], pad: { l: 58, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c3", { height: 160, xlim: [0, 1], ylim: [0, 12], pad: { l: 44, r: 14, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  beta: { label: "speed v (fraction of the speed of light)", min: 0, max: 0.999, step: 0.001, value: 0.9, fmt: (v) => (+v).toFixed(3) + " c" },
+  D: { label: "trip distance (Earth frame)", min: 0.1, max: 50, step: 0.05, value: 4.25, fmt: (v) => (+v).toFixed(2) + " ly" },
+  H: { label: "muons' starting height above the detector", min: 200, max: 15000, step: 100, value: 1900, fmt: (v) => v + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Start the trip and the muons", primary: true, id: "play" }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const gamma = (b) => 1 / Math.sqrt(1 - b * b);
+const RM = L.Random(11), MU = L.range(N0).map(() => ({ tp: -Math.log(1 - RM.u()) * TAU, x: RM.u(), dy: RM.u() }));   // proper decay times
+let u = 1;   // progress of the run, 0..1 (the page opens on a finished run)
+function init() { u = 1; }
+function state() {
+  const b = Math.max(ui.v.beta, 1e-6), g = gamma(ui.v.beta), D = ui.v.D, TE = D / b, TS = TE / g;   // years
+  const tf = ui.v.H / (b * C);   // muons' flight time, Earth frame (s)
+  return { b, g, D, TE, TS, Dship: D / g, Lship: SHIP / g, tf, tfm: tf / g, rel: N0 * Math.exp(-tf / (g * TAU)), newt: N0 * Math.exp(-tf / TAU) };
+}
+function dial(cx, cy, r, years, label, tone) {
+  const c = P.ctx, X = P.X(cx), Y = P.Y(cy), R = r;
+  c.save(); c.beginPath(); c.arc(X, Y, R, 0, 2 * Math.PI); c.fillStyle = L.col("surface"); c.fill(); c.strokeStyle = L.col("ink"); c.lineWidth = 2; c.stroke();
+  for (let k = 0; k < 12; k++) { const a = k / 12 * 2 * Math.PI; c.beginPath(); c.moveTo(X + 0.82 * R * Math.sin(a), Y - 0.82 * R * Math.cos(a)); c.lineTo(X + R * Math.sin(a), Y - R * Math.cos(a)); c.strokeStyle = L.col("ink2"); c.lineWidth = 1; c.stroke(); }
+  const a = (years % 1) * 2 * Math.PI;   // one turn of the hand = one year
+  c.beginPath(); c.moveTo(X, Y); c.lineTo(X + 0.78 * R * Math.sin(a), Y - 0.78 * R * Math.cos(a)); c.strokeStyle = tone; c.lineWidth = 3; c.stroke(); c.restore();
+  P.text(label, cx, cy, { size: 11.5, dy: R + 14, color: L.col("ink") });
+  P.text(years.toFixed(2) + " years", cx, cy, { size: 13, weight: 700, dy: R + 30, color: tone });
+}
+function draw() {
+  const s = state(), tE = u * s.TE;
+  P.clear();
+  // track from Earth to the star with the ship
+  const x0 = 0.06, x1 = 0.94, yT = 0.86;
+  P.line([x0, x1], [yT, yT], { color: L.col("ink2"), width: 1, dash: [4, 4] });
+  P.dot(x0, yT, { r: 7, color: L.col("s1") }); P.text("Earth", x0, yT, { size: 11, dy: -14, color: L.col("ink") });
+  P.dot(x1, yT, { r: 6, color: L.col("s4") }); P.text("star, " + s.D.toFixed(2) + " ly", x1, yT, { size: 11, dy: -14, align: "right", color: L.col("ink") });
+  const xs = x0 + (x1 - x0) * u, w0 = 0.12, w = w0 / s.g;   // ship drawn 0.12 wide at rest, shortened by gamma
+  P.rect(xs - w0, yT - 0.035, xs, yT + 0.035, { fill: L.col("neutral"), alpha: 0, stroke: L.col("ink2"), width: 1 });
+  P.rect(xs - w, yT - 0.035, xs, yT + 0.035, { fill: L.col("s2"), alpha: 0.9, stroke: L.col("ink"), width: 1 });
+  const right = xs > 0.55; P.text("ship: " + s.Lship.toFixed(1) + " m (100 m at rest, outline)", right ? xs : Math.max(xs - w0, 0.02), yT - 0.035, { size: 11, align: right ? "right" : "left", dy: 14, color: L.col("ink2") });
+  dial(0.28, 0.42, 52, tE, "Earth clock", L.col("s1"));
+  dial(0.72, 0.42, 52, tE / s.g, "ship clock", L.col("s2"));
+  P.text("γ = " + s.g.toFixed(3), 0.5, 0.42, { size: 15, weight: 700, color: L.col("ink") });
+  // muons: two columns, same random decay times
+  M.clear();
+  const tE_mu = u * s.tf, colW = 0.38, cols = [[0.05, true, "with time dilation (measured)"], [0.55, false, "without (Newton)"]];
+  M.line([0, 1], [0, 0], { color: L.col("ink"), width: 2 });
+  [0, 0.5, 1].forEach((f) => M.text((ui.v.H * f).toFixed(0) + " m", 0, f, { size: 10.5, align: "right", dx: -4, color: L.col("ink2") }));
+  cols.forEach(([cx, rel, label]) => {
+    let arrived = 0;
+    for (const m of MU) {
+      const tdec = rel ? m.tp * s.g : m.tp, x = cx + m.x * colW;   // decay time in the Earth frame
+      if (tdec < tE_mu) { const h = 1 - tdec / s.tf; M.dot(x, h, { r: 1.6, color: L.col("ink2"), alpha: 0.35 }); }
+      else { const h = Math.max(0, 1 - tE_mu / s.tf) + 0.0 * m.dy; M.dot(x, h + (u >= 1 ? -0.06 * m.dy : 0), { r: 2.2, color: rel ? L.col("s3") : L.col("s8") }); if (u >= 1) arrived++; }
+    }
+    M.text(label, cx + colW / 2, 1.05, { size: 11.5, color: L.col("ink") });
+    M.text(u >= 1 ? "arrived: " + arrived + " of " + N0 : "falling…", cx + colW / 2, -0.1, { size: 12, weight: 700, color: rel ? L.col("s3") : L.col("s8") });
+  });
+  // gamma against speed
+  const gmax = Math.max(12, s.g * 1.1);
+  Q.setLimits([0, 1], [0, gmax]);
+  Q.clear().axes({ xlabel: "speed v / c", ylabel: "γ" });
+  Q.fn((b) => gamma(b), { from: 0, to: 0.9995, n: 400, color: L.col("s7"), width: 2 });
+  Q.hline(1, { color: L.col("ink2"), dash: [3, 4] });
+  Q.dot(ui.v.beta, s.g, { r: 6, color: L.col("s7") });
+  const sci = (v) => (v < 1e-3 ? (v * 1e6).toFixed(2) + " μs" : v.toFixed(2) + " s");
+  L.readout("#ro", { "Lorentz factor γ": s.g.toFixed(4), "trip time, Earth clock": s.TE.toFixed(2) + " years", "trip time, ship clock": s.TS.toFixed(2) + " years",
+    "distance for the crew": s.Dship.toFixed(2) + " ly", "ship length seen from Earth": s.Lship.toFixed(1) + " m",
+    "muons' fall, Earth clock": sci(s.tf), "muons' fall, muon clock": sci(s.tfm), "expected arrivals (with / without)": s.rel.toFixed(0) + " / " + s.newt.toFixed(1) });
+}
+P.ondraw = draw; M.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "Earth clock", color: L.col("s1"), kind: "line" }, { label: "ship clock and ship", color: L.col("s2"), kind: "line" }]);
+L.legend("#leg2", [{ label: "muon, relativity", color: L.col("s3"), kind: "dot" }, { label: "muon, no time dilation", color: L.col("s8"), kind: "dot" }, { label: "where a muon decayed", color: L.col("ink2"), kind: "dot" }]);
+L.legend("#leg3", [{ label: "γ = 1/√(1 − v²/c²)", color: L.col("s7"), kind: "line" }]);
+const loop = L.loop((dt) => { if (u >= 1) u = 0; u = Math.min(1, u + Math.min(dt, 0.05) / 6); draw(); if (u >= 1) return false; });   // a run lasts 6 s
+L.playButton(ui.els.play, loop, ["▶ Start the trip and the muons", "⏸ Pause"]);
+
+// mechanism flow: a light clock at rest and moving at 0.9c, then the muons
+(() => {
+  const b = 0.9, g = gamma(b);
+  const clock = (g2, cx, yb, h, ph, o = {}) => {   // two mirrors and a light pulse; ph = 0..1 of a tick
+    const dx = o.v ? o.v : 0, w = 46, x = cx + dx * ph, up = ph < 0.5, f = up ? ph * 2 : 2 - ph * 2;
+    g2.line([[x - w / 2, yb], [x + w / 2, yb]], { color: "ink", lw: 3 }); g2.line([[x - w / 2, yb - h], [x + w / 2, yb - h]], { color: "ink", lw: 3 });
+    if (o.trail) g2.line(o.trail, { color: "s4", lw: 2, alpha: 0.8 });
+    g2.dot(o.v ? x : cx, yb - h * f, 5, { tone: "s4" });
+  };
+  const steps = [
+    { how: 0, title: "Light has one speed for everyone", dur: 3.5, text: "Light leaves a lamp at $c = 299\\,792\\,458$ m/s whether you stand still or race towards it. Every measurement since Michelson and Morley (1887) agrees.",
+      draw(g2, p) { const y = g2.H * 0.5; g2.box(40, y - 20, 50, 40, { text: "lamp" }); g2.arrow(95, y, 95 + (g2.W - 180) * p, y, { color: "s4", lw: 3 }); g2.chip(g2.W * 0.55, y - 40, "c for every observer", { tone: "s4", alpha: g2.seg(p, 0.3, 0.6) }); } },
+    { how: 1, title: "A moving clock's light takes the long way", dur: 5, text: "Left: a light clock at rest, one tick = up and down. Right: the same clock moving at 0.9c, as seen from Earth. Its light must follow a slanted zig-zag, so each tick takes longer.",
+      draw(g2, p) { const yb = g2.H * 0.8, h = g2.H * 0.55; clock(g2, g2.W * 0.15, yb, h, (p * 2) % 1);
+        const x0 = g2.W * 0.38, run = g2.W * 0.5, ph = Math.min(1, p * 2 / g), xNow = x0 + run * ph, f = ph < 0.5 ? ph * 2 : 2 - ph * 2;
+        const trail = ph < 0.5 ? [[x0, yb], [xNow, yb - h * f]] : [[x0, yb], [x0 + run * 0.5, yb - h], [xNow, yb - h * f]];
+        clock(g2, x0, yb, h, ph, { v: run, trail }); g2.text(g2.W * 0.15, yb + 18, "at rest", { size: 11.5 }); g2.text(x0 + run / 2, yb + 18, "moving at 0.9c →", { size: 11.5 }); } },
+    { how: 2, title: "The Lorentz factor", dur: 4, text: "By Pythagoras, the slanted path makes each tick $\\gamma = 1/\\sqrt{1 - 0.9^2} = 2.294$ times longer. While the Earth clock counts 4.72 years, the ship clock counts 2.06.",
+      draw(g2, p) { const y = g2.H * 0.45; [[0.3, "Earth clock", "s1", 4.72], [0.7, "ship clock", "s2", 2.06]].forEach(([fx, lbl, t, yr]) => { const v = yr * g2.seg(p, 0, 0.9); g2.ring(g2.W * fx, y, 50, { tone: "ink", lw: 2 });
+        const a = (v % 1) * 2 * Math.PI; g2.line([[g2.W * fx, y], [g2.W * fx + 40 * Math.sin(a), y - 40 * Math.cos(a)]], { color: t, lw: 3 }); g2.text(g2.W * fx, y + 68, lbl, { size: 12 }); g2.text(g2.W * fx, y + 86, v.toFixed(2) + " years", { size: 13, bold: true, color: t }); });
+        g2.chip(g2.W * 0.5, y, "γ = 2.294", { tone: "s7" }); } },
+    { how: 3, title: "For the crew, the distance shrinks", dur: 4.5, text: "The crew see Earth and star rush past at 0.9c, and the 4.25 light years between them contracted to $4.25/2.294 = 1.85$ ly: $1.85 / 0.9 = 2.06$ years, matching their clock. A 100 m ship looks 43.6 m long from Earth.",
+      draw(g2, p) { const y1 = g2.H * 0.35, y2 = g2.H * 0.7, x0 = 50, x1 = g2.W - 50, Lc = (x1 - x0) / g, s = g2.seg(p, 0.2, 0.8);
+        g2.line([[x0, y1], [x1, y1]], { color: "ink2", lw: 2 }); g2.text((x0 + x1) / 2, y1 - 16, "Earth frame: 4.25 ly", { size: 12 });
+        g2.line([[x0, y2], [x0 + g2.lerp(x1 - x0, Lc, s), y2]], { color: "s2", lw: 3 }); g2.text(x0 + g2.lerp(x1 - x0, Lc, s) / 2, y2 - 16, "crew's frame: " + g2.lerp(4.25, 4.25 / g, s).toFixed(2) + " ly", { size: 12, color: "s2" });
+        [x0].forEach((x) => { g2.dot(x, y1, 6, { tone: "s1" }); g2.dot(x, y2, 6, { tone: "s1" }); }); g2.dot(x1, y1, 6, { tone: "s4" }); g2.dot(x0 + g2.lerp(x1 - x0, Lc, s), y2, 6, { tone: "s4" }); } },
+    { how: 4, title: "Muons prove it", dur: 5, text: "563 muons start 1900 m up at 0.995c ($\\gamma = 10.0$). The fall takes 6.4 μs, almost three lifetimes: without time dilation about 31 would survive. Their clocks show only 0.64 μs, so about 421 arrive (419 in this random run). Frisch and Smith counted 412.",
+      draw(g2, p) { const yt = g2.H * 0.12, yb = g2.H * 0.82, R = L.Random(5), s = g2.seg(p, 0, 0.85), gm = gamma(0.995), tf = 1900 / (0.995 * C);
+        [[0.3, true, "s3", "with time dilation"], [0.72, false, "s8", "without"]].forEach(([fx, rel, tone, lbl]) => { let n = 0;
+          for (const m of MU) { const x = g2.W * fx + (m.x - 0.5) * g2.W * 0.34, td = rel ? m.tp * gm : m.tp, t = s * tf;   // the lab's own 563 muons
+            if (td < t) g2.dot(x, yt + (yb - yt) * td / tf, 1.4, { tone: "ink2", alpha: 0.4 }); else { g2.dot(x, yt + (yb - yt) * s - (s >= 1 ? 6 * m.dy : 0), 2, { tone }); n++; } }
+          g2.text(g2.W * fx, yb + 18, lbl + (s >= 1 ? ": " + n + " of 563" : ""), { size: 12, bold: true, color: tone }); });
+        g2.line([[20, yb + 4], [g2.W - 20, yb + 4]], { color: "ink", lw: 2 }); } },
+  ];
+  L.flow({ title: "Watch a moving clock run slow", steps, height: (w) => Math.max(290, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

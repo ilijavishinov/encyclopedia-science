@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electromagnetic induction: Faraday's and Lenz's laws</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="faradays-law">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Push a magnet into a coil of wire connected to a meter and the needle kicks; hold the magnet still and the needle falls back to zero; pull it out and the needle kicks the other way. It is not the magnet that makes the voltage but the change: how quickly the amount of magnetic field passing through the coil grows or shrinks. More turns of wire, a stronger magnet or a faster push all give a bigger kick. And the coil fights back: the current it drives turns the coil itself into a magnet that pushes against the approaching magnet and pulls on the departing one. Moving the magnet costs a little work, and that work is where the electrical energy comes from. Every power station generator, transformer, induction hob and electric guitar pickup works this way.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A magnet fills the space around it with a magnetic field; the amount of field passing through the coil's turns is the magnetic flux.</li>
+    <li>Moving the magnet towards the coil makes the flux through every turn grow.</li>
+    <li>A changing flux induces a voltage in each turn, adding up over all turns: $\mathcal{E} = -N\,\Delta\Phi/\Delta t$.</li>
+    <li>In a closed circuit the induced current makes the coil a magnet that opposes the change: it pushes the approaching magnet back (Lenz's law).</li>
+    <li>As the magnet leaves, the flux shrinks, the voltage reverses and the coil pulls the magnet back; the work you do becomes heat in the wire.</li>
+  </ol>
+</div>
+<h2>From a current making magnetism to magnetism making a current</h2>
+<p>In 1820 Hans Christian Ørsted found that an electric current deflects a compass needle: currents make magnetic fields. Many people then tried the reverse, placing magnets next to wires, and saw nothing, because a steady magnet does nothing. On 29 August 1831 Michael Faraday wound two coils on an iron ring. Connecting a battery to the first coil made the needle of a meter on the second coil jump, then settle at zero; disconnecting it made the needle jump the other way. Only the switching on and off, the change, produced a current. On 17 October 1831 he got the same effect by pushing a bar magnet into a coil and pulling it out. He presented his results to the Royal Society on 24 November 1831 (published 1832). Joseph Henry in the United States found the effect independently at about the same time. In 1834 Heinrich Lenz stated the rule for the direction of the induced current, and Franz Neumann wrote the law as a formula in 1845.</p>
+<h2>Field, flux and the law</h2>
+<p>The strength of a magnetic field, $B$, is measured in tesla (T). The Earth's field is about $50\,\mu\mathrm{T}$; close to a small neodymium magnet it is around $0.5\,\mathrm{T}$. The magnetic flux through a loop counts how much field passes through it: for a uniform field perpendicular to a flat loop it is simply $\Phi = B A$, and in general one adds up $B$ over the loop's area. Its unit is the weber ($1\,\mathrm{Wb} = 1\,\mathrm{T\,m^2} = 1\,\mathrm{V\,s}$).</p>
+$$ \mathcal{E} = -N\,\frac{d\Phi}{dt} $$
+<span class="fx"><b>In words:</b> the voltage induced in a coil equals the number of turns times how fast the flux through one turn changes. "$d\Phi/dt$" is the rate of change, the flux change in a short time divided by that time, as on a <a href="../../02-motion-forces/motion-graphs/index.html">motion graph</a>: the slope of the flux curve. A steady flux, however large, gives zero voltage. Each turn contributes its own voltage and the turns are in series, so they add up: 200 turns give 200 times the voltage of one. The minus sign is Lenz's law: the voltage drives current in the direction that opposes the change of flux.<span class="sym">$\mathcal{E}$ — induced voltage (the electromotive force, EMF) in volts (V); $N$ — number of turns; $\Phi$ — magnetic flux through one turn in webers (Wb); $t$ — time (s)</span></span>
+<h2>Lenz's law and energy</h2>
+<p>Why does the induced current always oppose the change? Suppose it helped instead: the approaching magnet would be pulled in faster, which would raise the current, which would pull harder, and you would get ever more electrical energy and motion out of nothing. <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">Conservation of energy</a> forbids it. So when you push a magnet towards a closed coil you feel a slight push back, and the work you do against it reappears as heat in the wire. A generator is the same thing turned round: an engine or turbine does the work, and the push back is why a generator gets harder to turn as more current is drawn from it.</p>
+$$ \Phi_1(z) = \frac{\mu_0\, m\, a^2}{2\,(a^2 + z^2)^{3/2}}, \qquad \mathcal{E}(t) = -N\,\frac{d\Phi_1}{dz}\,v $$
+<span class="fx"><b>In words:</b> this is the flux through one circular turn of radius $a$ from a small magnet on the coil's axis, a distance $z$ from it. It is largest with the magnet in the middle of the coil and falls off quickly once the magnet is a few coil radii away. A magnet moving at speed $v$ changes $z$ by $v$ every second, so the rate of change of flux is the slope of this curve times $v$. The voltage is largest not with the magnet in the middle (there the flux is largest but momentarily not changing) but half a coil radius before and after, where the flux changes fastest.<span class="sym">$\Phi_1$ — flux through one turn (Wb); $\mu_0 = 1.25663706127 \times 10^{-6}\,\mathrm{N/A^2}$ — the vacuum magnetic permeability (CODATA 2022); $m$ — the magnet's magnetic moment ($\mathrm{A\,m^2}$); $a$ — coil radius (m); $z$ — distance of the magnet from the coil's centre along the axis (m); $v$ — the magnet's speed (m/s)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A strong magnet near a coil makes a current."</b> Only a change of flux does. A magnet resting in a coil gives zero voltage, however strong it is.</li>
+  <li><b>"The voltage is biggest when the magnet is in the middle of the coil."</b> The flux is biggest there; the voltage is biggest where the flux changes fastest, just before and just after.</li>
+  <li><b>"Induction gives free energy."</b> The current's magnetic field always resists the motion; the electrical energy is exactly the extra work done against it.</li>
+  <li><b>"Faster motion produces more total flux change."</b> It produces a bigger but shorter pulse; the area under the voltage curve, $N\,\Delta\Phi$, depends only on where the magnet starts and ends.</li>
+</ul></div>
+<p><b>About the lab.</b> The magnet is a small neodymium magnet moved along the axis of a short, thin coil of radius 2 cm at a steady speed. It is treated as a point magnetic dipole, which is accurate when the magnet is small compared with the coil; a 10 mm × 10 mm neodymium magnet (remanence about 1.2 T) has a moment of about $0.75\,\mathrm{A\,m^2}$. All turns are taken to lie in one plane. The coil is wound from copper wire 0.2 mm thick, so its resistance grows with the number of turns (0.067 Ω per turn); with the circuit closed, the coil's two ends are joined. The coil's own self-induction is neglected: its time constant is well under a millisecond, much shorter than the pulses here. The field lines drawn are those of the magnet alone. Positive voltage means a current that would make the coil's own field point to the right.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (0.75 A·m², 200 turns, 1 m/s): the voltage reaches −0.202 V when the magnet is 1 cm before the coil's centre, is zero as it passes the centre, and +0.202 V 1 cm after. The flux, meanwhile, is largest exactly at the centre.</li>
+  <li>Double the speed to 2 m/s: the peak doubles to 0.405 V but each pulse lasts half as long. The readout "area of the first pulse" stays at 4.70 mWb: $N$ times the change of flux from the start to the centre, almost exactly $N\Phi_{\max} = 4.71$ mWb.</li>
+  <li>Double the turns to 400: the peak voltage doubles to 0.405 V. With the circuit closed, though, the peak current stays the same (15.1 mA), because the coil's resistance doubles too.</li>
+  <li>With the circuit closed (the default), watch the coil's own field (the arrow at its centre): it points against the magnet as it approaches and towards it as it leaves. The braking force on the magnet peaks at 3.05 mN, and the whole pass turns 0.091 mJ of your work into heat. Untick "circuit closed": the voltage is the same, but no current, no braking, no heat.</li>
+  <li>Set the speed close to zero: the pulse shrinks towards nothing, although the magnet passes through the same coil.</li>
+</ul></div>
+<div class="refs">References: M. Faraday, "Experimental Researches in Electricity, first series", Philosophical Transactions of the Royal Society 122, 125–162 (1832); H. F. E. Lenz, "Ueber die Bestimmung der Richtung der durch elektrodynamische Vertheilung erregten galvanischen Ströme", Annalen der Physik und Chemie 107, 483–494 (1834); NIST, CODATA 2022 recommended value of the vacuum magnetic permeability; D. J. Griffiths, "Introduction to Electrodynamics", 4th edition (2013), chapter 7 (field of a magnetic dipole, Faraday's law); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 30 (Induction and Inductance); OpenStax, "University Physics Volume 2", chapter 13 (Electromagnetic Induction) (2016); HyperPhysics (Georgia State University), "Resistivity and temperature coefficient at 20 C" (copper).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const MU0 = 1.25663706127e-6, AC = 0.02, ZS = 0.15;   // vacuum permeability (CODATA 2022); coil radius (m); start/end distance (m)
+const RTURN = 1.68e-8 * 2 * Math.PI * AC / (Math.PI * 1e-4 ** 2);   // ohms per turn: copper wire 0.2 mm thick
+const P = new L.Plot("#c", { height: 240, equal: true, xlim: [-0.1, 0.1], ylim: [-0.03, 0.03], pad: { l: 14, r: 14, t: 8, b: 30 } });
+const Q = new L.Plot("#c2", { height: 150, pad: { l: 58, r: 14, t: 10, b: 34 } });
+const W = new L.Plot("#c3", { height: 170, pad: { l: 58, r: 14, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  m: { label: "magnet strength (magnetic moment)", min: 0.1, max: 2, step: 0.05, value: 0.75, fmt: (v) => (+v).toFixed(2) + " A·m²" },
+  N: { label: "number of turns N", min: 10, max: 1000, step: 10, value: 200, fmt: (v) => v },
+  v: { label: "speed of the magnet", min: 0.05, max: 3, step: 0.05, value: 1, fmt: (v) => (+v).toFixed(2) + " m/s" },
+  closed: { type: "check", label: "circuit closed (current flows)", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Push the magnet through", primary: true, id: "play" }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const flux1 = (z, m) => MU0 * m * AC * AC / (2 * (AC * AC + z * z) ** 1.5);                      // Wb, one turn
+const dflux1 = (z, m) => -3 * MU0 * m * AC * AC * z / (2 * (AC * AC + z * z) ** 2.5);            // Wb per m
+let S = null;
+function init() {
+  const m = ui.v.m, N = ui.v.N, v = ui.v.v, R = N * RTURN, T = 2 * ZS / v, n = 1200;
+  const ts = L.linspace(0, T, n + 1), z = ts.map((t) => -ZS + v * t);
+  const emf = z.map((zz) => -N * dflux1(zz, m) * v), I = emf.map((e) => e / R);
+  let heat = 0, area = 0;
+  for (let k = 0; k < n; k++) { const h = T / n; heat += 0.5 * h * (emf[k] ** 2 + emf[k + 1] ** 2) / R; if (z[k + 1] <= 0) area += 0.5 * h * (emf[k] + emf[k + 1]); }
+  S = { m, N, v, R, T, ts, z, emf, I, link: z.map((zz) => N * flux1(zz, m)), heat, area, t: T, done: true, closed: ui.v.closed };
+}
+const at = (arr) => { const k = Math.min(S.ts.length - 1, Math.round(S.t / S.T * (S.ts.length - 1))); return arr[k]; };
+function draw() {
+  const k = Math.min(S.ts.length - 1, Math.round(S.t / S.T * (S.ts.length - 1))), z = S.z[k], emf = S.emf[k], I = S.closed ? S.I[k] : 0;
+  P.clear().axes({ xlabel: "position along the coil's axis (m)", y: false });
+  // field lines of the magnet: r = C sin²θ around a point dipole
+  P.clip(true);
+  [0.01, 0.018, 0.03, 0.05, 0.09].forEach((C) => [1, -1].forEach((s) => {
+    const xs = [], ys = []; for (let i = 1; i < 120; i++) { const th = Math.PI * i / 120, r = C * Math.sin(th) ** 2; xs.push(z + r * Math.cos(th)); ys.push(s * r * Math.sin(th)); }
+    P.line(xs, ys, { color: L.col("s7"), width: 1, alpha: 0.5 });
+  }));
+  P.clip(false);
+  // coil: cross-sections of the winding above and below the axis
+  const cw = 0.005, ch = 0.003 + 0.003 * Math.min(1, S.N / 1000);
+  [1, -1].forEach((s) => P.rect(-cw / 2, s * AC - ch / 2, cw / 2, s * AC + ch / 2, { fill: L.col("s2"), alpha: 0.9, stroke: L.col("ink"), width: 1 }));
+  P.line([0, 0], [-AC, AC], { color: L.col("s2"), width: 1, dash: [3, 3] });
+  const sym = (y, out) => { if (out) P.dot(0, y, { r: 2.5, color: L.col("ink") }); else P.cross(0, y, { size: 5, color: L.col("ink") }); };
+  if (Math.abs(I) > 1e-5) { sym(AC, I > 0); sym(-AC, I < 0); }   // current: dot = out of the page, cross = into it
+  // the coil's own field (closed circuit only), arrow proportional to the current
+  if (Math.abs(I) > 1e-5) { const imax = Math.max(...S.I.map(Math.abs)), len = 0.035 * I / imax; P.arrow(0, 0, len, 0, { color: L.col("s2"), width: 3, head: 9 }); P.text(I > 0 ? "coil's field →" : "← coil's field", 0, AC, { size: 11, dy: -16, color: L.col("s2") }); }
+  // magnet: 10 mm long, north half (red) leading to the right
+  const ml = 0.01, mh = 0.01;
+  P.clip(true);
+  P.rect(z - ml / 2, -mh / 2, z, mh / 2, { fill: L.col("s1"), alpha: 0.95, stroke: L.col("ink"), width: 1 });
+  P.rect(z, -mh / 2, z + ml / 2, mh / 2, { fill: L.col("s8"), alpha: 0.95, stroke: L.col("ink"), width: 1 });
+  P.text("S", z - ml / 4, 0, { size: 10.5, weight: 700, color: L.col("surface"), halo: false }); P.text("N", z + ml / 4, 0, { size: 10.5, weight: 700, color: L.col("surface"), halo: false });
+  P.arrow(z - 0.012, -0.026, z + 0.008, -0.026, { color: L.col("ink2"), width: 2, head: 7 }); P.text(S.v.toFixed(2) + " m/s", z + 0.008, -0.026, { size: 11, align: "left", dx: 5, color: L.col("ink2") });
+  P.clip(false);
+  // flux linkage and voltage against time (ms)
+  const tm = S.ts.map((t) => t * 1000), kk = k + 1, lmax = S.N * flux1(0, S.m) * 1000, emax = Math.max(...S.emf.map(Math.abs));
+  Q.setLimits([0, S.T * 1000], [0, lmax * 1.12]);
+  Q.clear().axes({ xlabel: "time (ms)", ylabel: "NΦ (mWb)" });
+  Q.line(tm, S.link.map((x) => x * 1000), { color: L.col("ink2"), width: 1, dash: [3, 4] });
+  Q.line(tm.slice(0, kk), S.link.slice(0, kk).map((x) => x * 1000), { color: L.col("s7"), width: 2.5 });
+  Q.dot(tm[k], S.link[k] * 1000, { r: 5, color: L.col("s7") });
+  W.setLimits([0, S.T * 1000], [-emax * 1.15, emax * 1.15]);
+  W.clear().axes({ xlabel: "time (ms)", ylabel: "voltage (V)", xAxisAt0: true });
+  W.line(tm, S.emf, { color: L.col("ink2"), width: 1, dash: [3, 4] });
+  W.line(tm.slice(0, kk), S.emf.slice(0, kk), { color: L.col("s2"), width: 2.5 });
+  W.dot(tm[k], emf, { r: 5, color: L.col("s2") });
+  const F = S.closed ? Math.abs(emf * S.I[k] / S.v) : 0, Fmax = S.closed ? Math.max(...S.emf.map((e, i) => Math.abs(e * S.I[i] / S.v))) : 0;
+  L.readout("#ro", { "magnet position": (z * 100).toFixed(1) + " cm", "induced voltage now": (Math.abs(emf) < 5e-4 ? 0 : emf).toFixed(3) + " V", "peak voltage": emax.toFixed(3) + " V",
+    "area of the first pulse": (Math.abs(S.area) * 1000).toFixed(2) + " mWb (= NΦmax " + lmax.toFixed(2) + ")", "coil resistance": S.R.toFixed(1) + " Ω",
+    "current now": S.closed ? (I * 1000).toFixed(1) + " mA (peak " + (emax / S.R * 1000).toFixed(1) + ")" : "0 (circuit open)",
+    "braking force on the magnet": S.closed ? (F * 1000).toFixed(2) + " mN (peak " + (Fmax * 1000).toFixed(2) + ")" : "0",
+    "heat from the whole pass": S.closed ? (S.heat * 1000).toFixed(3) + " mJ" : "0" });
+}
+P.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+L.legend("#leg", [{ label: "magnet (N red, S blue)", color: L.col("s8"), kind: "box" }, { label: "its field lines", color: L.col("s7"), kind: "line" }, { label: "coil, its current (• out, × in) and field", color: L.col("s2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "flux through all turns, NΦ", color: L.col("s7"), kind: "line" }]);
+L.legend("#leg3", [{ label: "induced voltage 𝓔 = −N dΦ/dt", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop((dt) => { if (S.t >= S.T) S.t = 0; S.t = Math.min(S.T, S.t + dt * S.T / 4); draw(); if (S.t >= S.T) return false; });   // each pass is shown in 4 s
+L.playButton(ui.els.play, loop, ["▶ Push the magnet through", "⏸ Pause"]);
+
+// mechanism flow: the default magnet through the default coil, closed circuit
+(() => {
+  const m = 0.75, N = 200, v = 1, R = N * RTURN, link = (z) => N * flux1(z, m), emf = (z) => -N * dflux1(z, m) * v;
+  const Lmax = link(0), Emax = Math.abs(emf(-AC / 2));
+  const scene = (g, z, o = {}) => {   // side view: coil at the centre, magnet at z (m), scale 1 m = s px
+    const s = Math.min(g.W * 0.5 / 0.12, g.H * 0.5 / 0.06), cx = g.W * 0.42, cy = g.H * 0.5, X = (u) => cx + u * s, Y = (u) => cy - u * s;
+    if (o.lines) [0.012, 0.022, 0.04].forEach((C) => [1, -1].forEach((sg) => { const pts = []; for (let i = 1; i < 80; i++) { const th = Math.PI * i / 80, r = C * Math.sin(th) ** 2; pts.push([X(z + r * Math.cos(th)), Y(sg * r * Math.sin(th))]); } g.line(pts, { color: "s7", lw: 1.2, alpha: 0.6 }); }));
+    [1, -1].forEach((sg) => g.box(X(0) - 6, Y(sg * AC) - 7, 12, 14, { fill: "s2", alpha: 0.9 }));
+    g.line([[X(0), Y(AC)], [X(0), Y(-AC)]], { color: "s2", lw: 1, dash: [3, 3] });
+    const w = 0.005 * s; g.box(X(z) - w, Y(0) - w, w, 2 * w, { fill: "s1" }); g.box(X(z), Y(0) - w, w, 2 * w, { fill: "s8" });
+    g.text(X(z) - w / 2, Y(0), "S", { size: 11, color: "surface", bold: true }); g.text(X(z) + w / 2, Y(0), "N", { size: 11, color: "surface", bold: true });
+    if (o.coil) { const L0 = 40 * o.coil; g.arrow(X(0), Y(0) + 0.6 * w + 18, X(0) + L0, Y(0) + 0.6 * w + 18, { color: "s2", lw: 3, head: 8 }); g.text(X(0), Y(-AC) + 24, o.coil < 0 ? "coil's N pole faces the magnet's N: repels" : "coil's N pole faces the magnet's S: attracts", { size: 11.5, color: "s2" }); }
+    return { X, Y, s };
+  };
+  const panel = (g, rows) => { const x = g.W * 0.75; rows.forEach(([a, b, tone], i) => { g.text(x, g.H * 0.22 + i * 40, a, { size: 11.5, color: "ink2", align: "left" }); g.text(x, g.H * 0.22 + i * 40 + 17, b, { size: 13, bold: true, color: tone || "ink", align: "left" }); }); };
+  const steps = [
+    { how: 0, title: "Field and flux", dur: 3.5,
+      text: "The magnet's field lines spread out from its north pole and return to its south pole. With the magnet 6 cm away, only a little of its field passes through the 2 cm coil: the flux through all 200 turns is " + (link(-0.06) * 1000).toFixed(3) + " mWb.",
+      draw(g, p) { scene(g, -0.06, { lines: true }); panel(g, [["magnet", "6 cm before the coil"], ["flux NΦ", (link(-0.06) * 1000).toFixed(3) + " mWb", "s7"]]); } },
+    { how: 1, title: "The magnet approaches", dur: 4,
+      text: "Pushed at 1 m/s, the magnet gets closer and more of its field threads the coil: at 1 cm the flux is " + (link(-0.01) * 1000).toFixed(2) + " mWb, and at the centre it peaks at " + (Lmax * 1000).toFixed(2) + " mWb.",
+      draw(g, p) { const z = g.lerp(-0.06, -0.01, g.seg(p, 0, 0.9)); scene(g, z, { lines: true }); panel(g, [["magnet", (z * 100).toFixed(1) + " cm from the centre"], ["flux NΦ", (link(z) * 1000).toFixed(2) + " mWb", "s7"]]); } },
+    { how: 2, title: "Changing flux, induced voltage", dur: 4,
+      text: "The flux rises fastest half a coil radius before the centre. There the voltage is $\\mathcal{E} = -N\\,d\\Phi/dt = -" + Emax.toFixed(3) + "$ V. It is the rate of change that counts, not the amount.",
+      draw(g, p) { const z = g.lerp(-0.03, -0.01, g.seg(p, 0, 0.7)); scene(g, z, { lines: true }); panel(g, [["flux NΦ", (link(z) * 1000).toFixed(2) + " mWb", "s7"], ["voltage", emf(z).toFixed(3) + " V", "s2"]]); } },
+    { how: 3, title: "Lenz: the coil pushes back", dur: 4.5,
+      text: "With the circuit closed the voltage drives " + (Emax / R * 1000).toFixed(1) + " mA round the " + R.toFixed(1) + " Ω coil. Its own field points against the magnet: a north pole faces the approaching north pole and pushes it back, with up to " + (Emax * Emax / R / v * 1000).toFixed(1) + " mN.",
+      draw(g, p) { const o = scene(g, -0.01, { lines: true, coil: -g.seg(p, 0.1, 0.5) }); panel(g, [["current", (Emax / R * 1000).toFixed(1) + " mA", "s2"], ["braking force", (Emax * Emax / R / v * 1000).toFixed(1) + " mN", "s8"]]);
+        g.arrow(o.X(-0.01) + 10, o.Y(0.022), o.X(-0.01) - 24, o.Y(0.022), { p: g.seg(p, 0.4, 0.8), color: "s8", lw: 2.5 }); } },
+    { how: 4, title: "Leaving: reversed voltage, pull back", dur: 4.5,
+      text: "Past the centre the flux shrinks, so the voltage reverses (+" + Emax.toFixed(3) + " V at 1 cm beyond) and the coil's field now pulls the departing magnet back. The whole pass turns your work into " + ((() => { let h = 0; for (let i = 0; i < 3000; i++) { const z = -ZS + 2 * ZS * (i + 0.5) / 3000; h += emf(z) ** 2 / R * (2 * ZS / v / 3000); } return (h * 1000).toFixed(3); })()) + " mJ of heat.",
+      draw(g, p) { const z = g.lerp(0.0, 0.01, g.seg(p, 0, 0.8)); scene(g, z, { lines: true, coil: z > 0.002 ? 1 : 0 }); panel(g, [["flux NΦ", (link(z) * 1000).toFixed(2) + " mWb", "s7"], ["voltage", "+" + emf(z).toFixed(3) + " V", "s2"]]); } },
+  ];
+  L.flow({ title: "Watch a magnet induce a voltage", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

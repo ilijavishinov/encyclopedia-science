@@ -155,5 +155,61 @@
   G("arrow of time", "The one-way direction of everyday processes (eggs break, ink spreads), explained by the rise of entropy from an improbable start.", "entropy-second-law");
   G("Shannon entropy|information entropy", "The same logarithmic count used to measure information, introduced by Claude Shannon in 1948.", "entropy-second-law");
 
+  G("electric charge", "A property of particles that makes them push or pull each other electrically; it comes in two kinds, positive and negative, and is measured in coulombs (C).", "coulombs-law");
+  G("Coulomb's law", "The rule for the electric force between two charges: proportional to each charge and to one over the distance squared, repulsive for like charges and attractive for unlike ones.", "coulombs-law");
+  G("Coulomb constant|Coulomb's constant", "The constant k = 1/(4πε₀) ≈ 8.988 × 10⁹ N·m²/C² in Coulomb's law.", "coulombs-law");
+  G("vacuum permittivity|electric constant|permittivity of free space", "The constant ε₀ ≈ 8.854 × 10⁻¹² F/m that sets the strength of electric forces in empty space.", "coulombs-law");
+  G("elementary charge", "The charge of one proton, 1.602176634 × 10⁻¹⁹ C exactly; an electron carries minus this amount.", "coulombs-law");
+  G("electron|electrons", "A very light particle with negative elementary charge; electrons form the outer part of every atom and carry current in metals.", "coulombs-law");
+  G("proton|protons", "A particle in the atomic nucleus with positive elementary charge and a mass 1836 times that of an electron.", "coulombs-law");
+
+  G("electric current", "The amount of electric charge passing a point each second, measured in amperes (one ampere is one coulomb per second).", "ohms-law");
+  G("voltage|potential difference", "The energy a source gives each coulomb of charge, or the energy each coulomb releases between two points; one volt is one joule per coulomb.", "ohms-law");
+  G("resistance|electrical resistance", "How strongly a part of a circuit holds back current: voltage divided by current, measured in ohms (Ω).", "ohms-law");
+  G("Ohm's law", "For many materials at a steady temperature, the current is proportional to the voltage: I = V/R.", "ohms-law");
+  G("ohm", "The SI unit of resistance: one volt per ampere (Ω).", "ohms-law");
+  G("resistivity", "The resistance of a material itself, independent of the wire's shape: a 1 m cube between opposite faces; in ohm-metres (Ω·m).", "ohms-law");
+  G("drift speed|drift velocity", "The slow average speed at which free electrons move along a wire carrying a current, usually under a millimetre per second.", "ohms-law");
+  G("free electron|free electrons|conduction electron", "An electron in a metal that is not tied to one atom and can wander through the whole crystal; these electrons carry the current.", "ohms-law");
+  G("temperature coefficient of resistance|temperature coefficient", "The fractional rise in resistance per degree of warming; about 0.004 per kelvin for copper.", "ohms-law");
+  G("non-ohmic", "Describes a component whose current is not proportional to the voltage, such as a lamp filament or a diode.", "ohms-law");
+  G("conventional current", "The direction of current agreed on before electrons were known: from plus to minus outside the source, opposite to the electrons' drift.", "ohms-law");
+  G("thermocouple", "Two different metals joined at two points; a temperature difference between the junctions produces a small, steady voltage.", "ohms-law");
+
+  G("electromagnetic induction", "The production of a voltage in a circuit by a changing magnetic flux through it.", "faradays-law");
+  G("Faraday's law|Faraday's law of induction", "The induced voltage in a coil equals minus the number of turns times the rate of change of the magnetic flux through each turn.", "faradays-law");
+  G("Lenz's law", "The current induced by a changing magnetic flux always flows so that its own magnetic field opposes the change.", "faradays-law");
+  G("magnetic flux|flux linkage", "The amount of magnetic field passing through a loop: field strength times area for a uniform perpendicular field; measured in webers (Wb).", "faradays-law");
+  G("magnetic field", "The field around magnets and currents that pushes on other magnets and on moving charges; its strength is measured in tesla (T).", "faradays-law");
+  G("tesla", "The SI unit of magnetic field strength; the Earth's field is about 50 microtesla.", "faradays-law");
+  G("weber", "The SI unit of magnetic flux: one tesla through one square metre, equal to one volt-second.", "faradays-law");
+  G("electromotive force|EMF", "The voltage produced by a source such as a battery, generator or changing magnetic flux, which can drive a current round a circuit.", "faradays-law");
+  G("magnetic moment|magnetic dipole moment", "A measure of a magnet's strength and direction, in A·m²; a small magnet acts like a tiny current loop with this moment.", "faradays-law");
+  G("vacuum permeability|magnetic constant", "The constant μ₀ ≈ 1.2566 × 10⁻⁶ N/A² that sets the strength of magnetic forces in empty space.", "faradays-law");
+
+  G("interference", "The adding up of two or more overlapping waves: where crests meet crests they reinforce, where crests meet troughs they cancel.", "double-slit");
+  G("interference fringe|fringe|fringes", "One of the alternating bright and dark bands produced where two waves interfere.", "double-slit");
+  G("path difference", "The difference in the distances two waves travel to reach the same point; it decides whether they arrive in step or out of step.", "double-slit");
+  G("diffraction", "The spreading of a wave as it passes through an opening or around an edge, strongest when the opening is close to the wavelength in size.", "double-slit");
+  G("coherent|coherence", "Describes waves that keep a fixed phase relation, such as light from one laser split in two; only coherent waves make steady fringes.", "double-slit");
+  G("constructive interference", "Overlapping waves arriving in step, so their crests add up to a larger wave.", "double-slit");
+  G("destructive interference", "Overlapping waves arriving half a wavelength out of step, so they cancel.", "double-slit");
+  G("order of a fringe|interference order", "The whole number m that counts bright fringes out from the central one: the path difference there is m wavelengths.", "double-slit");
+
+  G("time dilation", "The slowing of a moving clock, as measured by an observer it moves past, by the Lorentz factor γ.", "time-dilation");
+  G("length contraction|Lorentz contraction", "The shortening of a moving object, or a distance, along its direction of motion by the Lorentz factor γ.", "time-dilation");
+  G("Lorentz factor", "γ = 1/√(1 − v²/c²): the factor by which moving clocks run slow and moving lengths shrink; 1 at rest, without limit near the speed of light.", "time-dilation");
+  G("proper time", "The time shown by a clock that travels with the object, measured in its own rest frame.", "time-dilation");
+  G("proper length", "The length of an object measured in the frame where it is at rest.", "time-dilation");
+  G("speed of light", "The speed of light in empty space, c = 299 792 458 m/s exactly; the same for every observer moving steadily.", "time-dilation");
+  G("special relativity|theory of special relativity", "Einstein's 1905 theory built on two principles: the laws of physics and the speed of light are the same for every steadily moving observer.", "time-dilation");
+  G("light clock", "A thought-experiment clock in which a light pulse bounces between two mirrors, one tick per round trip.", "time-dilation");
+  G("muon|muons", "An unstable heavier cousin of the electron (about 207 times its mass) that decays with a mean lifetime of 2.2 microseconds at rest.", "time-dilation");
+  G("mean lifetime", "The average time an unstable particle survives before it decays; after one mean lifetime a fraction 1/e (about 37 percent) is left.", "time-dilation");
+  G("light year|light-year", "The distance light travels in a Julian year, about 9.46 × 10¹⁵ m.", "time-dilation");
+  G("twin paradox", "The puzzle that a travelling twin returns younger although each twin sees the other's clock run slow; it is resolved because only the traveller changes frame.", "time-dilation");
+
+  G("rolling resistance", "The force that slows a rolling wheel or ball, mostly because the tyre and the ground squash a little and do not spring fully back.", "energy-conservation");
+
   window.GLOSSARY = out;
 })();
