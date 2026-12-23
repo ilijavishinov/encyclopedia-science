@@ -9,9 +9,9 @@ from scipy.integrate import solve_ivp
 V0 = 20.0          # launch speed in m/s (1 .. 40)
 ANGLE = 45.0       # launch angle in degrees (0 .. 90)
 H = 0.0            # launch height in m (0 .. 50)
-PLANET = "earth"   # "earth" (9.81 m/s^2), "mars" (3.71) or "moon" (1.62)
+PLANET = "earth"   # "earth" (9.81 m/s^2), "mars" (3.73) or "moon" (1.62)
 
-G = {"earth": 9.81, "mars": 3.71, "moon": 1.62}[PLANET]
+G = {"earth": 9.81, "mars": 3.73, "moon": 1.62}[PLANET]
 
 
 def rhs(t, s):

@@ -185,7 +185,7 @@ L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
         if (p >= 0.5) { g.arrow(wx, yy, wx + 34 * (1 - w2 * 0.3), yy, { color: "s8", lw: 3 }); g.chip(wx + 30, yy + 26, "kick on the wall", { tone: "s8" }); }
         g.text(g.W * 0.62, 60, p < 0.5 ? "before: v_x = +400 m/s" : "after: v_x = −400 m/s", { size: 13, bold: true, align: "left" }); g.text(g.W * 0.62, 84, "Δp = 2 m v_x = 5.3 × 10⁻²³ kg·m/s", { size: 12, align: "left", color: "ink2" }); } },
     { how: 2, title: "Kicks add up to a steady push", dur: 5,
-      text: "The 200 atoms hit the right wall about 2.5 times per picosecond. Single kicks are spiky, but their running average settles near $NkT/V = 8.28$ bar.",
+      text: "The 200 atoms hit the right wall about 2 times per picosecond. Single kicks are spiky, but their running average settles near $NkT/V = 8.28$ bar.",
       draw(g, p) { const t = Math.max(0.5, TH * p), x0 = 50, x1 = g.W - 20, yb = g.H - 40, yt = 40, X = (s) => x0 + (x1 - x0) * s / TH, top = 2 * pid, Y = (q) => yb - (yb - yt) * Math.min(q, top) / top;
         g.line([[x0, yb], [x1, yb]], { color: "axis", lw: 1.2 }); g.line([[x0, yb], [x0, yt]], { color: "axis", lw: 1.2 });
         g.line([[x0, Y(pid)], [x1, Y(pid)]], { color: "ink2", lw: 1.2, dash: [6, 4] }); g.text(x1, Y(pid) + 14, "NkT/V = " + pid.toFixed(2) + " bar", { size: 11, color: "ink2", align: "right" });
