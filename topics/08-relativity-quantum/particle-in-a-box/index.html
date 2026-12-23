@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Schrödinger equation and particle in a box</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="particle-in-a-box">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Pluck a guitar string: it can only vibrate in patterns that fit between its two fixed ends, one half-wave, two half-waves, three, and never anything in between. Each pattern has its own pitch. Quantum mechanics says that an electron also behaves as a wave. Trap it in a tiny box and its wave must fit the box in the same way, so only certain wavelengths are allowed. For a particle, a shorter wavelength means more momentum and more energy, so the trapped electron can only have certain energies, a ladder of levels. This is where "quantum" comes from: nothing forces the energy to be lumpy except the confinement. The smaller the box, the shorter the waves that fit and the further apart the rungs; the lowest rung is never zero, so a trapped particle can never sit completely still.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A particle is described by a wave, the wavefunction $\psi(x)$; where $|\psi|^2$ is large, the particle is likely to be found.</li>
+    <li>In a box with walls it cannot enter, $\psi$ must be zero at both walls, like a string fixed at both ends.</li>
+    <li>So only whole numbers of half-wavelengths fit: $\lambda_n = 2L/n$, with $n = 1, 2, 3, \dots$</li>
+    <li>A shorter wavelength means a larger momentum $p = h/\lambda$, so the energy $p^2/2m$ comes in levels $E_n = n^2 h^2/(8mL^2)$; the lowest is above zero.</li>
+    <li>With walls of finite height the wave leaks a little into them: the levels sit a bit lower, and only a few levels stay trapped.</li>
+    <li>A mix of two levels is not stationary: its probability cloud sloshes from side to side with period $h/(E_2 - E_1)$.</li>
+  </ol>
+</div>
+<h2>From matter waves to Schrödinger's equation</h2>
+<p>By 1913 the <a href="../../09-atoms-nuclei-cosmos/bohr-hydrogen/index.html">Bohr model</a> had explained the colours of hydrogen with a strange rule: only certain electron orbits are allowed. Nobody knew why. In 1924 Louis de Broglie proposed that electrons, like the <a href="../../08-relativity-quantum/photoelectric-effect/index.html">photons</a> of light, have a wave side, with wavelength $\lambda = h/p$. Two years later, in a series of four papers in the Annalen der Physik (1926), Erwin Schrödinger wrote down the equation such a matter wave obeys, and found that the allowed energies of the hydrogen atom drop out of it the way the notes of a drum follow from its shape. In the same year Max Born explained what the wave means: $|\psi|^2$ is the probability of finding the particle at each place. The particle in a box is the simplest case of Schrödinger's equation, the first one every student solves.</p>
+$$ -\frac{\hbar^2}{2m}\frac{d^2\psi}{dx^2} + V(x)\,\psi = E\,\psi $$
+<span class="fx"><b>In words:</b> the time-independent Schrödinger equation is energy bookkeeping for a wave: kinetic energy plus potential energy equals the total energy $E$. The kinetic-energy term measures how sharply the wave curves: a wave that wiggles fast (short wavelength) has a large second derivative, so a lot of kinetic energy. Only some values of $E$ give a wave that behaves well everywhere (stays finite and fits the walls): these are the allowed energy levels, and each comes with its own wave, its eigenfunction. The second derivative $d^2\psi/dx^2$ is the "curvature" of the wave, how quickly its slope changes; see <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">travelling waves</a> for wavelength.<span class="sym">$\psi(x)$ — the wavefunction ($|\psi|^2$ in 1/m in one dimension); $\hbar = h/2\pi = 1.054571817 \times 10^{-34}\,\mathrm{J\,s}$ — reduced Planck constant; $m$ — mass of the particle (kg; electron $9.1093837139 \times 10^{-31}$ kg, CODATA 2022); $V(x)$ — <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">potential energy</a> at each place (J or eV); $E$ — total energy (J or eV)</span></span>
+<h2>The box with hard walls</h2>
+<p>Inside the box the potential energy is zero, and at the walls it is infinite, so the particle can never be outside and $\psi$ must vanish at both walls. The solutions are sine waves with a whole number of half-wavelengths across the box, exactly the standing waves of a string.</p>
+$$ \psi_n(x) = \sqrt{\tfrac{2}{L}}\,\sin\!\left(\frac{n\pi x}{L}\right), \qquad E_n = \frac{n^2 h^2}{8 m L^2} = n^2\,\frac{\pi^2\hbar^2}{2mL^2} $$
+<span class="fx"><b>In words:</b> level $n$ has $n$ half-waves and $n - 1$ nodes, places where the particle is never found. Its wavelength is $2L/n$, so its momentum is $p = h/\lambda = nh/2L$ and its kinetic energy $p^2/2m$ grows with the square of $n$: the levels are spaced 1, 4, 9, 16, … times the lowest. They also grow as $1/L^2$: halve the box and every level rises four times. For an electron in a box 1 nm wide (about four atoms across), $E_1 = 0.376$ eV, the same size as the energies of light and chemistry. For a 1 g marble in a 10 cm box, $E_1$ is about $10^{-60}$ J: far too small ever to notice, which is why everyday objects show no levels. The factor $\sqrt{2/L}$ makes the total probability inside the box equal to 1. (Here $x$ runs from 0 to $L$; the lab puts $x = 0$ at the centre of the box.)<span class="sym">$n$ — quantum number, 1, 2, 3, … (no unit); $L$ — width of the box (m); $E_n$ — energy of level $n$ (J; divide by $1.602176634 \times 10^{-19}$ for eV); $h$ — Planck's constant</span></span>
+<p>The lowest level is not zero: a confined particle always keeps a "zero-point" energy. This is the uncertainty principle at work: squeezing a particle into a width $L$ makes its momentum uncertain by about $h/L$, so it cannot be at rest. </p>
+<h2>Real walls leak, and levels slosh</h2>
+<p>Real traps have walls of finite height $V_0$, such as an electron held in a small crystal. The wave then does not stop at the wall: it dies away exponentially inside it, over a distance $1/\kappa$, so there is some chance of finding the particle where a ball with the same energy could never be. The waves fit a slightly wider box, so the levels sit a little lower than in the hard box, and only a limited number of levels are trapped at all: the rest escape over the top.</p>
+$$ \psi \propto e^{-\kappa |x|} \ \text{in the wall}, \qquad \kappa = \frac{\sqrt{2m(V_0 - E)}}{\hbar} $$
+<span class="fx"><b>In words:</b> inside the wall the wave does not wiggle but fades, faster the further the level lies below the top of the wall. Matching the wave and its slope smoothly at both walls gives the allowed energies (the lab solves these matching conditions numerically). This leak is also what lets particles tunnel through thin barriers.<span class="sym">$\kappa$ — decay constant of the wave in the wall (1/m); $V_0$ — height of the walls (eV); $E$ — energy of the level, below $V_0$</span></span>
+<p>Each level by itself is a "stationary state": its probability cloud $|\psi_n|^2$ does not change in time at all, although the wave's phase turns at a rate $E_n/\hbar$. A mixture of two levels is different: the two phases turn at different rates, so the two waves add up alternately on the left and on the right, and the cloud sloshes back and forth with period $T = h/(E_2 - E_1)$. A sloshing charge radiates, which is how a jump between levels gives out light of frequency $(E_2 - E_1)/h$, the same rule as for photons.</p>
+<p>Boxes like this are real. Semiconductor nanocrystals a few nanometres across, "quantum dots", trap electrons so tightly that their colour depends on their size: smaller dots have more widely spaced levels and glow bluer. They are used in display screens and as markers in biology, and their discovery and synthesis earned Moungi Bawendi, Louis Brus and Alexei Ekimov the 2023 Nobel Prize in Chemistry. Thin layers of semiconductor ("quantum wells") set the colour of many laser diodes. The same equation, with the electric pull of the nucleus as $V(x)$, gives the energy levels of atoms and the shapes of the orbitals in chemistry.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The electron bounces back and forth inside the box like a ball."</b> In a single level nothing moves: the probability cloud is frozen. Only a mix of levels sloshes.</li>
+  <li><b>"The lowest energy is zero."</b> A confined particle always has the zero-point energy $E_1 > 0$.</li>
+  <li><b>"At a node the electron cannot get past, so how does it get from one side to the other?"</b> The electron is not a small ball travelling through the box; the wave fills the whole box at once, and $|\psi|^2$ only gives the chance of finding it at each place when you look.</li>
+  <li><b>"A particle can never be found inside a wall that is higher than its energy."</b> With finite walls it can: the wave leaks in, and for an electron this is a measurable effect.</li>
+</ul></div>
+<p><b>About the model.</b> One dimension, one electron (mass $9.1093837139 \times 10^{-31}$ kg), and walls that switch on sharply; real traps have smooth walls and three dimensions, and in a semiconductor the electron moves with a smaller "effective mass". The hard box uses the formulas above; for the finite well the lab finds the energies by solving the matching conditions at the walls (bisection, to 12 digits), and the Python script checks them with an independent finite-difference calculation. The superposition is an equal mix of level $n$ and level $n+1$. Times in femtoseconds (1 fs = $10^{-15}$ s).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (hard walls, $L = 1$ nm): $E_1 = 0.376$ eV, $E_2 = 1.504$ eV, $E_3 = 3.384$ eV, in the ratio 1 : 4 : 9. Step the level up and count the nodes: level $n$ has $n - 1$.</li>
+  <li>Halve the width to 0.5 nm: $E_1$ rises four times, to 1.504 eV. Double it to 2 nm: $E_1$ falls to 0.094 eV.</li>
+  <li>Switch to finite walls of 5 eV: only 4 levels are trapped. The ground level drops to 0.272 eV, and its wave leaks into the walls: there is a 0.8 percent chance of finding the electron outside the well. Level 4 (4.06 eV, close to the top) has a 23 percent chance of being found outside.</li>
+  <li>Back to hard walls, choose "levels n and n + 1" with $n = 1$ and press ▶: the cloud sloshes from side to side every 3.67 fs, which is $h/(E_2 - E_1)$. A jump from level 2 to level 1 gives a photon of 1099 nm, in the infrared.</li>
+</ul></div>
+<div class="refs">References: E. Schrödinger, "Quantisierung als Eigenwertproblem (Erste Mitteilung)", Annalen der Physik 79, 361–376 (1926), and the following parts in volumes 79–81 (1926); L. de Broglie, "Recherches sur la théorie des quanta", thesis, Paris (1924); M. Born, "Zur Quantenmechanik der Stoßvorgänge", Zeitschrift für Physik 37, 863–867 (1926); D. J. Griffiths and D. F. Schroeter, "Introduction to Quantum Mechanics", 3rd edition (Cambridge University Press, 2018), sections 2.2 and 2.6; OpenStax, "University Physics Volume 3", chapter 7 (Quantum Mechanics) (2016); NIST CODATA 2022 (electron mass, $\hbar$); NobelPrize.org, "The Nobel Prize in Chemistry 2023" (quantum dots).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const HBAR = 1.054571817e-34, ME = 9.1093837139e-31, EV = 1.602176634e-19, H_EVFS = 4.135667696;   // SI; h in eV fs
+const K2 = HBAR * HBAR / (2 * ME) / EV * 1e18;   // ħ²/2m for an electron = 0.0381 eV nm²
+const P = new L.Plot("#c", { height: 300, xlim: [-1, 1], ylim: [0, 1], pad: { l: 50, r: 12, t: 10, b: 36 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [-1, 1], ylim: [0, 1], pad: { l: 50, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  well: { type: "select", label: "walls", options: { inf: "hard walls (infinite well)", fin: "finite walls of height V₀" }, value: "inf" },
+  Lw: { label: "box width L", min: 0.3, max: 3, step: 0.05, value: 1, fmt: (v) => (+v).toFixed(2) + " nm" },
+  V0: { label: "wall height V₀ (finite walls)", min: 0.5, max: 20, step: 0.1, value: 5, fmt: (v) => (+v).toFixed(1) + " eV" },
+  n: { label: "level n", min: 1, max: 8, step: 1, value: 1 },
+  mode: { type: "select", label: "state", options: { one: "one level n (stationary)", two: "levels n and n + 1 (superposition)" }, value: "one" },
+  btns: { type: "buttons", items: [{ label: "▶ Run time", primary: true, id: "play" }, { label: "Reset time", onClick: () => { t = 0; draw(); } }] },
+}, () => draw());
+let t = 0;   // femtoseconds
+
+function levels() {   // all trapped levels: {E (eV), k, kap (1/nm), parity, A (inside amplitude), out (probability outside)}
+  const Lw = ui.v.Lw, out = [];
+  if (ui.v.well === "inf") {
+    for (let n = 1; n <= 9; n++) { const k = n * Math.PI / Lw; out.push({ n, E: K2 * k * k, k, kap: Infinity, even: n % 2 === 1, A: Math.sqrt(2 / Lw), out: 0 }); }
+    return out;
+  }
+  const V0 = ui.v.V0, z0 = (Lw / 2) * Math.sqrt(V0 / K2);
+  for (let n = 1; (n - 1) * Math.PI / 2 < z0 && n <= 80; n++) {
+    const even = n % 2 === 1, lo = (n - 1) * Math.PI / 2 + 1e-12, hi = Math.min(n * Math.PI / 2 - 1e-12, z0);
+    const f = (z) => (even ? z * Math.tan(z) : -z / Math.tan(z)) - Math.sqrt(Math.max(0, z0 * z0 - z * z));
+    let a = lo, b = hi; for (let i = 0; i < 80; i++) { const m = (a + b) / 2; if (f(m) > 0) b = m; else a = m; }
+    const z = (a + b) / 2, k = 2 * z / Lw, E = K2 * k * k, kap = Math.sqrt(Math.max(1e-12, V0 - E) / K2);
+    const inside = even ? Lw / 2 + Math.sin(k * Lw) / (2 * k) : Lw / 2 - Math.sin(k * Lw) / (2 * k);
+    const edge = even ? Math.cos(k * Lw / 2) : Math.sin(k * Lw / 2), outside = edge * edge / kap;
+    out.push({ n, E, k, kap, even, A: 1 / Math.sqrt(inside + outside), out: outside / (inside + outside) });
+  }
+  return out;
+}
+function psi(lv, x) {   // x in nm, box from −L/2 to L/2
+  const h = ui.v.Lw / 2, ax = Math.abs(x);
+  if (ax <= h) return lv.A * (lv.even ? Math.cos(lv.k * x) : Math.sin(lv.k * x));
+  if (!isFinite(lv.kap)) return 0;
+  const edge = lv.even ? Math.cos(lv.k * h) : Math.sin(lv.k * h) * Math.sign(x);
+  return lv.A * edge * Math.exp(-lv.kap * (ax - h));
+}
+function state() {
+  const lv = levels(), n = Math.min(ui.v.n, lv.length), two = ui.v.mode === "two" && n < lv.length;
+  return { lv, n, a: lv[n - 1], b: two ? lv[n] : null, two };
+}
+const Tslosh = (s) => (s.two ? H_EVFS / (s.b.E - s.a.E) : NaN);
+function density(s, x) {
+  const p = psi(s.a, x);
+  if (!s.two) return p * p;
+  const q = psi(s.b, x), w = 2 * Math.PI * t / Tslosh(s);
+  return 0.5 * (p * p + q * q + 2 * p * q * Math.cos(w));
+}
+function draw() {
+  const s = state(), Lw = ui.v.Lw, h = Lw / 2, fin = ui.v.well === "fin", xr = h * 1.9;
+  const top = fin ? ui.v.V0 * 1.18 : s.lv[Math.max(3, Math.min(s.lv.length, s.n + 1)) - 1].E * 1.12;
+  P.setLimits([-xr, xr], [-0.04 * top, top]);
+  P.clear().axes({ xlabel: "position x (nm)", ylabel: "energy (eV)" });
+  // potential
+  if (fin) { P.line([-xr, -h, -h, h, h, xr], [ui.v.V0, ui.v.V0, 0, 0, ui.v.V0, ui.v.V0], { color: L.col("ink"), width: 2.2 }); P.rect(-xr, ui.v.V0, -h, top, { fill: L.col("neutral"), alpha: 0.5 }); P.rect(h, ui.v.V0, xr, top, { fill: L.col("neutral"), alpha: 0.5 }); }
+  else { P.rect(-xr, -0.04 * top, -h, top, { fill: L.col("neutral"), alpha: 0.8 }); P.rect(h, -0.04 * top, xr, top, { fill: L.col("neutral"), alpha: 0.8 }); P.line([-h, -h, h, h], [top, 0, 0, top], { color: L.col("ink"), width: 2.2 }); }
+  // levels with their waves drawn at their energy
+  const xs = L.linspace(-xr, xr, 301);
+  s.lv.forEach((lv, i) => {
+    if (lv.E > top) return;
+    const prev = i > 0 ? lv.E - s.lv[i - 1].E : Infinity, next = i < s.lv.length - 1 && s.lv[i + 1].E <= top ? s.lv[i + 1].E - lv.E : Infinity;
+    const amp = Math.min(0.45 * Math.min(prev, next), 0.85 * (top - lv.E), 0.45 * lv.E * 3) / lv.A, sel = lv.n === s.n || (s.two && lv.n === s.n + 1);
+    P.line(fin ? [-xr, xr] : [-h, h], [lv.E, lv.E], { color: L.col("ink2"), width: 1, dash: [3, 3], alpha: 0.7 });
+    P.line(xs, xs.map((x) => lv.E + amp * psi(lv, x)), { color: sel ? (lv.n === s.n ? L.col("s1") : L.col("s2")) : L.col("ink2"), width: sel ? 2.4 : 1, alpha: sel ? 1 : 0.5 });
+    P.text("n = " + lv.n + ": " + lv.E.toFixed(3) + " eV", xr, lv.E, { size: 10.5, align: "right", dy: -7, color: sel ? L.col("ink") : L.col("ink2") });
+  });
+  if (fin) P.text("V₀ = " + ui.v.V0.toFixed(1) + " eV", -xr, ui.v.V0, { size: 10.5, align: "left", dx: 4, dy: -8, color: L.col("ink") });
+  // probability density now
+  const ys = xs.map((x) => density(s, x)), ymax = Math.max(...ys) * 1.25 + 1e-9;
+  Q.setLimits([-xr, xr], [0, ymax]);
+  Q.clear().axes({ xlabel: "position x (nm)", ylabel: "probability density |Ψ|² (1/nm)" });
+  Q.rect(-xr, 0, -h, ymax, { fill: L.col("neutral"), alpha: fin ? 0.35 : 0.8 }); Q.rect(h, 0, xr, ymax, { fill: L.col("neutral"), alpha: fin ? 0.35 : 0.8 });
+  Q.area(xs, ys, { color: L.col("s1"), alpha: 0.25 }); Q.line(xs, ys, { color: L.col("s1"), width: 2.2 });
+  if (!fin) Q.hline(1 / Lw, { color: L.col("ink2"), dash: [5, 4], width: 1 });
+  let mx = 0, sw = 0; xs.forEach((x, i) => { mx += x * ys[i]; sw += ys[i]; }); mx /= sw;
+  Q.dot(mx, ymax * 0.06, { r: 6, color: L.col("s2") });
+  Q.text(s.two ? "t = " + t.toFixed(2) + " fs" : "t = " + t.toFixed(2) + " fs: a single level does not change in time", -xr, ymax * 0.93, { size: 11, align: "left", dx: 6, color: L.col("ink") });
+  const ro = {
+    ["energy of level " + s.n]: s.a.E.toFixed(3) + " eV",
+    "levels trapped": fin ? String(s.lv.length) : "all (∞ walls)",
+    "wavelength inside": (2 * Math.PI / s.a.k).toFixed(3) + " nm",
+    "chance outside the well": (100 * s.a.out).toFixed(1) + " %",
+  };
+  if (s.n < s.lv.length) { const dE = s.lv[s.n].E - s.a.E; ro["photon for a jump " + (s.n + 1) + " → " + s.n] = (1239.84198 / dE).toFixed(0) + " nm (" + dE.toFixed(3) + " eV)"; ro["slosh period h/ΔE"] = (H_EVFS / dE).toFixed(3) + " fs"; }
+  if (ui.v.n > s.lv.length) ro["note"] = "only " + s.lv.length + " levels are trapped";
+  L.readout("#ro", ro);
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "level n: wave ψ drawn at its energy", color: L.col("s1"), kind: "line" }, { label: "level n + 1 (superposition)", color: L.col("s2"), kind: "line" }, { label: "other levels", color: L.col("ink2"), kind: "line" }, { label: "walls", color: L.col("neutral"), kind: "box" }]);
+L.legend("#leg2", [{ label: "|Ψ|² now", color: L.col("s1"), kind: "line" }, { label: "average position", color: L.col("s2"), kind: "dot" }, { label: "classical ball (even spread 1/L)", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { const T = Tslosh(state()); t += (isFinite(T) ? T : 1) * dt / 3; draw(); });   // one slosh every 3 s of real time (1 fs per 3 s for a single level)
+L.playButton(ui.els.play, loop, ["▶ Run time", "⏸ Pause"]);
+function init() { t = 0; }
+
+// mechanism flow: fitting waves into a 1 nm box
+(() => {
+  const E1 = K2 * Math.PI * Math.PI;   // 0.376 eV for L = 1 nm
+  const geo = (g) => ({ x0: g.W * 0.08, x1: g.W * 0.56, yb: g.H * 0.86, yt: g.H * 0.1 });
+  const box = (g, o = {}) => {
+    const b = geo(g);
+    if (o.finite) { g.line([[4, b.yt + 40], [b.x0, b.yt + 40], [b.x0, b.yb], [b.x1, b.yb], [b.x1, b.yt + 40], [g.W * 0.6, b.yt + 40]], { color: "ink", lw: 2.5 }); }
+    else { g.box(4, b.yt, b.x0 - 4, b.yb - b.yt, { fill: "neutral", stroke: "axis", r: 2 }); g.box(b.x1, b.yt, 14, b.yb - b.yt, { fill: "neutral", stroke: "axis", r: 2 }); }
+    g.text((b.x0 + b.x1) / 2, b.yb + 14, "L = 1 nm", { size: 11, color: "ink2" });
+    return b;
+  };
+  const wave = (g, b, yc, amp, f, o = {}) => {   // f(u) for u = 0..1 across the box, drawn around height yc
+    const pts = []; const ext = o.ext || 0;
+    for (let k = 0; k <= 120; k++) { const u = -ext + (1 + 2 * ext) * k / 120; pts.push([g.lerp(b.x0, b.x1, u), yc - amp * f(u)]); }
+    g.line(pts, { color: o.color || "s1", lw: o.lw || 2.4, alpha: o.alpha ?? 1 });
+  };
+  const ladder = (g, upto, hl) => {   // energy ladder at the right: levels n²·E1
+    const x0 = g.W * 0.66, x1 = g.W * 0.96, yb = g.H * 0.86, yt = g.H * 0.1, Y = (E) => yb - (E / (16.5 * E1)) * (yb - yt);
+    g.line([[x0, yb], [x0, yt]], { color: "axis", lw: 1.2 }); g.text(x0 - 4, yt - 2, "energy", { size: 10.5, align: "left", color: "ink2" });
+    for (let n = 1; n <= upto; n++) { const on = n === hl; g.line([[x0 + 6, Y(n * n * E1)], [x1 - 60, Y(n * n * E1)]], { color: on ? "s1" : "ink2", lw: on ? 3 : 1.5 }); g.text(x1, Y(n * n * E1), "n=" + n + ": " + (n * n * E1).toFixed(2) + " eV", { size: 11, align: "right", color: on ? "s1" : "ink2", bold: on }); }
+    g.text((x0 + x1) / 2, yb + 14, "0 eV", { size: 10.5, color: "ink2" });
+    return Y;
+  };
+  const steps = [
+    { how: 0, title: "An electron is a wave", dur: 3.5,
+      text: "Quantum mechanics describes the electron by a wavefunction $\\psi$. Where $|\\psi|^2$ is large, the electron is likely to be found. Here is a box 1 nm wide (about four atoms) with walls the electron cannot enter.",
+      draw(g, p) { const b = box(g), yc = (b.yt + b.yb) / 2; wave(g, b, yc, 40, (u) => Math.sin(Math.PI * u) ** 2, { alpha: g.seg(p, 0, 0.6), color: "s1" }); g.chip((b.x0 + b.x1) / 2, b.yt + 16, "|ψ|²: where it is likely to be", { tone: "s1", alpha: g.seg(p, 0.3, 0.8) }); } },
+    { how: 1, title: "The wave must vanish at the walls", dur: 4,
+      text: "A wave of just any wavelength does not fit: it would have to jump at the right wall. Only waves that are zero at both walls are allowed, like a string fixed at both ends.",
+      draw(g, p) { const b = box(g), yc = (b.yt + b.yb) / 2, lam = 0.8 + 0.4 * Math.sin(p * Math.PI * 2), ok = Math.abs(Math.sin(Math.PI * 2 / lam)) < 0.05;
+        wave(g, b, yc, 50, (u) => Math.sin(2 * Math.PI * u / lam), { color: ok ? "s3" : "s8" });
+        const endY = yc - 50 * Math.sin(2 * Math.PI / lam); g.dot(b.x1, endY, 6, { tone: ok ? "s3" : "s8" });
+        g.chip(b.x1 - 6, b.yt + 16, ok ? "fits" : "does not fit: ψ ≠ 0 at the wall", { tone: ok ? "s3" : "s8", align: "right" }); } },
+    { how: 2, title: "Whole numbers of half-waves", dur: 4.5,
+      text: "Only $\\lambda_n = 2L/n$ fits: 2 nm for $n = 1$, 1 nm for $n = 2$, 0.67 nm for $n = 3$. Level $n$ has $n - 1$ nodes.",
+      draw(g, p) { const b = box(g), m = Math.min(3, 1 + Math.floor(p * 3.2));
+        for (let n = 1; n <= m; n++) { const yc = b.yb - (b.yb - b.yt) * (n - 0.5) / 3; wave(g, b, yc, 24, (u) => Math.sin(n * Math.PI * u), { color: ["s1", "s2", "s3"][n - 1] }); g.text(b.x1 + 18, yc, "n = " + n + ", λ = " + (2 / n).toFixed(2) + " nm", { size: 11, align: "left", color: "ink" }); } } },
+    { how: 3, title: "Shorter wave, higher energy", dur: 4.5,
+      text: "Momentum is $p = h/\\lambda$, so the energy $p^2/2m$ grows as $n^2$: 0.376, 1.50, 3.38, 6.02 eV for an electron in a 1 nm box. The lowest level is not zero.",
+      draw(g, p) { const b = box(g), n = Math.min(4, 1 + Math.floor(p * 4.2)), Y = ladder(g, n, n);
+        wave(g, b, (b.yt + b.yb) / 2, 50, (u) => Math.sin(n * Math.PI * u), { color: "s1" }); g.chip((b.x0 + b.x1) / 2, b.yt + 16, "n = " + n + ": E = " + n * n + " × 0.376 eV", { tone: "s1" }); } },
+    { how: 4, title: "Finite walls: the wave leaks", dur: 4,
+      text: "With walls 5 eV high the ground wave fades into the walls instead of stopping. It fits a slightly wider box, so its energy drops from 0.376 to 0.272 eV, and there is a 0.8 percent chance of finding the electron inside a wall. Only 4 levels stay trapped.",
+      draw(g, p) { const b = box(g, { finite: true }), yc = b.yb - 40;
+        const kz = 1.3355, kap = 1.0;   // shape of the 5 eV ground state (z = kL/2 = 1.3355 rad at the wall)
+        const f = (u) => { const x = u - 0.5; return Math.abs(x) <= 0.5 ? Math.cos(2 * kz * x) : Math.cos(kz) * Math.exp(-(Math.abs(x) - 0.5) * 2 * kz * Math.tan(kz) * kap); };
+        wave(g, b, yc, 60 * g.seg(p, 0, 0.5) + 1, f, { ext: 0.12, color: "s1" });
+        wave(g, b, yc, 60, (u) => (u >= 0 && u <= 1 ? Math.sin(Math.PI * u) : 0), { ext: 0.12, color: "ink2", lw: 1.2, alpha: 0.6 });
+        g.chip(b.x0 - 4, b.yt + 20, "leaks into the wall", { tone: "s2", align: "left", alpha: g.seg(p, 0.5, 0.9) });
+        g.text((b.x0 + b.x1) / 2, b.yt + 60, "grey: hard-wall wave", { size: 11, color: "ink2" }); } },
+    { how: 5, title: "A mix of two levels sloshes", dur: 5,
+      text: "Mix levels 1 and 2: their phases turn at different rates, so the cloud $|\\Psi|^2$ swings from side to side, once every $h/(E_2 - E_1) = 3.67$ fs. Two and a half swings are shown.",
+      draw(g, p) { const b = box(g), w = 2 * Math.PI * 2.5 * p;
+        const f = (u) => 0.5 * (Math.sin(Math.PI * u) ** 2 + Math.sin(2 * Math.PI * u) ** 2 + 2 * Math.sin(Math.PI * u) * Math.sin(2 * Math.PI * u) * Math.cos(w));
+        wave(g, b, b.yb - 8, 110, f, { color: "s1" }); g.chip((b.x0 + b.x1) / 2, b.yt + 16, "t = " + (2.5 * p * 3.666).toFixed(2) + " fs", { tone: "s2" });
+        ladder(g, 2, 0); } },
+  ];
+  L.flow({ title: "Watch waves fit a box", steps, height: (w) => Math.max(290, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

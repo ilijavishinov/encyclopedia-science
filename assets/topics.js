@@ -96,6 +96,21 @@ window.TOPICS = [
   { slug: "time-dilation", cat: "quantum", year: 1905, title: "Time dilation and length contraction",
     who: "Albert Einstein (1905)", paper: "Zur Elektrodynamik bewegter Körper (1905)",
     blurb: "A clock moving past you ticks slower and a moving ruler is shorter, both by the Lorentz factor; fast muons from the sky reach the ground only because of it." },
+  { slug: "photoelectric-effect", cat: "quantum", year: 1905, title: "The photoelectric effect",
+    who: "Albert Einstein (1905); Philipp Lenard (1902); Robert Millikan (1916)", paper: "A. Einstein, \"Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt\", Annalen der Physik 17 (1905)",
+    blurb: "Light knocks electrons out of a metal only above a threshold frequency, however bright it is: light arrives in packets, photons." },
+  { slug: "particle-in-a-box", cat: "quantum", year: 1926, title: "The Schrödinger equation and particle in a box",
+    who: "Erwin Schrödinger (1926); Louis de Broglie (1924); Max Born (1926)", paper: "E. Schrödinger, \"Quantisierung als Eigenwertproblem\", Annalen der Physik 79 (1926)",
+    blurb: "A wave trapped in a box can only fit certain wavelengths, so a confined electron can only have certain energies: the energy comes in levels." },
+  { slug: "bohr-hydrogen", cat: "nuclear", year: 1913, title: "Atomic spectra and the Bohr model",
+    who: "Niels Bohr (1913); Johann Balmer (1885); Johannes Rydberg (1888)", paper: "N. Bohr, \"On the Constitution of Atoms and Molecules\", Philosophical Magazine 26 (1913)",
+    blurb: "Electrons in atoms sit on energy levels, and each jump between two levels emits or absorbs light of one exact colour." },
+  { slug: "half-life", cat: "nuclear", year: 1900, title: "Half-life and exponential decay",
+    who: "Ernest Rutherford (1900); Ernest Rutherford and Frederick Soddy (1902–1903)", paper: "E. Rutherford, \"A radio-active substance emitted from thorium compounds\", Philosophical Magazine 49 (1900)",
+    blurb: "Each unstable nucleus decays at random, yet a large sample halves in a fixed time, the half-life, whatever its size or age." },
+  { slug: "periodic-table", cat: "atoms", year: 1869, title: "The periodic table",
+    who: "Dmitri Mendeleev (1869); Lothar Meyer (1870); Henry Moseley (1913)", paper: "D. Mendeleev, \"On the relationship of the properties of the elements to their atomic weights\", Zhurnal Russkogo Khimicheskogo Obshchestva 1 (1869)",
+    blurb: "Arranged by atomic number, the elements fall into rows and columns, and the members of each column behave alike." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

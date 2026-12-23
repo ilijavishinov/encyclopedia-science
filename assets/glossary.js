@@ -211,5 +211,73 @@
 
   G("rolling resistance", "The force that slows a rolling wheel or ball, mostly because the tyre and the ground squash a little and do not spring fully back.", "energy-conservation");
 
+  G("photon|photons|light quantum|light quanta", "A packet of light energy. Light of frequency f is absorbed and emitted in whole photons of energy hf, never in fractions of one.", "photoelectric-effect");
+  G("photoelectric effect|photoemission", "The release of electrons from a material when light falls on it; it happens only if each photon has more energy than the work function.", "photoelectric-effect");
+  G("work function", "The least energy needed to pull one electron out through the surface of a material, typically 2 to 6 eV for metals.", "photoelectric-effect");
+  G("threshold frequency|cut-off frequency", "The lowest frequency of light whose photons have enough energy to free electrons from a given surface: the work function divided by Planck's constant.", "photoelectric-effect");
+  G("stopping voltage|stopping potential", "The reverse voltage that just stops the fastest photoelectrons; in volts it equals their maximum kinetic energy in electronvolts.", "photoelectric-effect");
+  G("Planck constant|Planck's constant", "The constant h = 6.62607015 × 10⁻³⁴ J s (exact) that links a photon's energy to its frequency, E = hf; it sets the scale of all quantum effects.", "photoelectric-effect");
+  G("electronvolt|electron volt|electronvolts", "A unit of energy: what one electron gains when it moves through a voltage of one volt, 1.602176634 × 10⁻¹⁹ J.", "photoelectric-effect");
+  G("photoelectron|photoelectrons", "An electron knocked out of a material by a photon.", "photoelectric-effect");
+  G("quantum efficiency", "The share of absorbed or incident photons that actually free an electron; well below 1 for clean metals.", "photoelectric-effect");
+  G("photomultiplier|photomultiplier tube", "A vacuum tube that turns single photons into measurable pulses: a photon frees an electron, which is multiplied into millions by a chain of electrodes.", "photoelectric-effect");
+
+  G("wavefunction|wave function|wavefunctions", "The wave ψ that describes a quantum particle; the square of its size, |ψ|², gives the probability of finding the particle at each place.", "particle-in-a-box");
+  G("Schrödinger equation|Schrödinger's equation", "The basic equation of quantum mechanics (1926): it says how a particle's wavefunction curves and changes in time for a given potential energy, and which energies are allowed.", "particle-in-a-box");
+  G("eigenfunction|eigenstate|energy eigenstate", "A wave that solves the Schrödinger equation for one allowed energy; its probability pattern does not change in time.", "particle-in-a-box");
+  G("energy level|energy levels", "One of the allowed energies of a confined quantum system, such as an electron in an atom or in a box.", "particle-in-a-box");
+  G("quantum number", "A whole number that labels an allowed state, such as n = 1, 2, 3 for the levels of a particle in a box or an atom.", "particle-in-a-box");
+  G("zero-point energy", "The lowest energy a confined quantum particle can have; it is never zero, because a trapped wave must wiggle at least a little.", "particle-in-a-box");
+  G("stationary state", "A state of a single energy level: its probability cloud stays the same for all time.", "particle-in-a-box");
+  G("quantum superposition", "A mix of two or more quantum states at once; a mix of energy levels has a probability cloud that changes in time.", "particle-in-a-box");
+  G("infinite square well|infinite potential well|particle in a box", "The simplest quantum model: a particle trapped between two walls it cannot enter, with energies proportional to n².", "particle-in-a-box");
+  G("finite potential well|finite well", "A trap whose walls have a finite height; the wave leaks into the walls and only a limited number of levels are trapped.", "particle-in-a-box");
+  G("quantum dot|quantum dots", "A semiconductor crystal a few nanometres across that traps electrons so tightly that its colour depends on its size.", "particle-in-a-box");
+  G("reduced Planck constant|h-bar", "Planck's constant divided by 2π, ħ = 1.054571817 × 10⁻³⁴ J s.", "particle-in-a-box");
+  G("probability density", "Probability per unit length (or volume): multiplied by a small length it gives the chance of finding the particle there.", "particle-in-a-box");
+  G("femtosecond|femtoseconds", "One millionth of a billionth of a second, 10⁻¹⁵ s.", "si-units");
+
+  G("Bohr model|Bohr atom", "Niels Bohr's 1913 picture of hydrogen: the electron can only be on certain levels and gives out or takes in light only when it jumps between them.", "bohr-hydrogen");
+  G("Bohr radius", "The radius of the lowest Bohr orbit of hydrogen, a₀ = 5.29177210544 × 10⁻¹¹ m (CODATA 2022), the natural size of atoms.", "bohr-hydrogen");
+  G("line spectrum|emission spectrum|emission line|spectral line|spectral lines", "Light made of a few sharp colours: each line comes from electrons jumping between two energy levels of an atom.", "bohr-hydrogen");
+  G("absorption line|absorption lines|absorption spectrum", "A dark line in a spectrum where atoms have taken out photons whose energy matches one of their steps.", "bohr-hydrogen");
+  G("Balmer series", "The lines of hydrogen from jumps down to level 2; four of them (656, 486, 434, 410 nm) are visible.", "bohr-hydrogen");
+  G("Lyman series", "The ultraviolet lines of hydrogen from jumps down to the ground level, 121.6 nm and shorter.", "bohr-hydrogen");
+  G("Paschen series", "The infrared lines of hydrogen from jumps down to level 3, 1876 nm and shorter.", "bohr-hydrogen");
+  G("Rydberg constant|Rydberg formula", "The constant in the formula 1/λ = R (1/n_f² − 1/n_i²) for hydrogen's lines; R∞ = 10 973 731.568157 per metre (CODATA 2022).", "bohr-hydrogen");
+  G("ground state|ground level", "The lowest energy level of an atom or other quantum system.", "bohr-hydrogen");
+  G("excited state|excited level", "Any energy level above the ground state; an atom in it can drop down and emit a photon.", "bohr-hydrogen");
+  G("ionisation energy|ionization energy", "The energy needed to remove an electron completely from an atom: 13.6 eV from hydrogen's ground state.", "bohr-hydrogen");
+  G("principal quantum number", "The number n = 1, 2, 3, … that labels the energy levels of hydrogen.", "bohr-hydrogen");
+
+  G("half-life|half-lives", "The time in which half of the nuclei of a radioactive sample decay; it is the same whatever the size or age of the sample.", "half-life");
+  G("exponential decay", "A fall in which the amount shrinks in proportion to itself, so it is multiplied by the same factor in equal times.", "half-life");
+  G("decay constant", "The probability per unit time that one unstable nucleus decays; the half-life is ln 2 divided by it.", "half-life");
+  G("radioactivity|radioactive|radioactive decay", "The spontaneous change of an unstable atomic nucleus into another, giving out radiation (alpha or beta particles, gamma rays).", "half-life");
+  G("nucleus|nuclei|atomic nucleus", "The tiny, dense centre of an atom, made of protons and neutrons, which holds almost all of its mass.", "bohr-hydrogen");
+  G("radioactive activity", "The number of radioactive decays per second in a sample, measured in becquerels.", "half-life");
+  G("becquerel", "The SI unit of radioactivity: one decay per second (Bq).", "half-life");
+  G("curie", "An older unit of radioactivity, 3.7 × 10¹⁰ decays per second, about the activity of one gram of radium.", "half-life");
+  G("radiocarbon dating|carbon dating|carbon-14 dating", "Finding the age of once-living material from how much of its carbon-14 (half-life 5700 years) has decayed.", "half-life");
+  G("Geiger counter", "A detector that clicks for each ionising particle or gamma ray that passes through its gas-filled tube.", "half-life");
+
+  G("periodic table|periodic table of the elements", "The chart of all chemical elements in order of atomic number, arranged in rows (periods) and columns (groups) so that elements in a column behave alike.", "periodic-table");
+  G("atomic number", "The number of protons in an atom's nucleus, Z; it decides which element the atom is and its place in the periodic table.", "periodic-table");
+  G("noble gas|noble gases", "The elements of group 18 (helium, neon, argon, krypton, xenon, radon): gases that hardly react, because their outer electron shells are full.", "periodic-table");
+  G("alkali metal|alkali metals", "The soft, very reactive metals of group 1 (lithium, sodium, potassium, rubidium, caesium, francium).", "periodic-table");
+  G("alkaline earth metal|alkaline earth metals", "The metals of group 2 (beryllium, magnesium, calcium, strontium, barium, radium).", "periodic-table");
+  G("halogen|halogens", "The elements of group 17 (fluorine, chlorine, bromine, iodine, astatine), which take one electron to form salts.", "periodic-table");
+  G("transition metal|transition metals", "The metals of groups 3 to 12, the wide middle block of the periodic table, such as iron, copper and gold.", "periodic-table");
+  G("metalloid|metalloids", "An element between metals and non-metals in its properties, such as silicon or arsenic.", "periodic-table");
+  G("lanthanide|lanthanides", "The 15 elements from lanthanum to lutetium, drawn as the first row underneath the periodic table.", "periodic-table");
+  G("actinide|actinides", "The 15 elements from actinium to lawrencium, drawn as the second row underneath the periodic table; all are radioactive.", "periodic-table");
+  G("standard atomic weight|atomic weight|relative atomic mass", "The average mass of an element's atoms in nature, in daltons, averaged over its isotopes (values from IUPAC's CIAAW).", "periodic-table");
+  G("isotope|isotopes", "Atoms of the same element (same number of protons) with different numbers of neutrons, so different masses.", "periodic-table");
+  G("melting point", "The temperature at which a solid turns into a liquid (here at normal atmospheric pressure).", "periodic-table");
+  G("boiling point", "The temperature at which a liquid boils into a gas at a given pressure (here normal atmospheric pressure, 101.325 kPa).", "periodic-table");
+  G("sublimation|sublimes", "Turning straight from a solid into a gas without becoming liquid, as carbon and arsenic do at atmospheric pressure.", "periodic-table");
+  G("s block|p block|d block|f block", "The four parts of the periodic table named after the kind of electron orbital (s, p, d, f) that fills along each part of a row.", "periodic-table");
+  G("neutron|neutrons", "The uncharged particle in the atomic nucleus, slightly heavier than the proton.", "periodic-table");
+
   window.GLOSSARY = out;
 })();

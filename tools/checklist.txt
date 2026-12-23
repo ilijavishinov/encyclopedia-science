@@ -123,24 +123,24 @@ Simultaneity and spacetime diagrams | events simultaneous for one observer are n
 Relativistic energy and E = mc² | mass is a form of energy, and pushing toward light speed needs ever more energy
 General relativity: gravity as curved spacetime | mass curves spacetime, bending light, slowing clocks low in gravity and making black holes
 Blackbody radiation and Planck's quanta | the glow of hot objects can only be explained if light energy comes in lumps E = hf
-The photoelectric effect | light knocks out electrons only above a threshold frequency, however bright, proving light comes in photons
+The photoelectric effect | light knocks out electrons only above a threshold frequency, however bright, proving light comes in photons | photoelectric-effect
 Matter waves and electron diffraction | electrons and atoms also behave as waves with wavelength h/p
 Wave–particle duality: single particles through two slits | particles arrive one dot at a time, yet the dots build an interference pattern; which-path information destroys it
 The wavefunction and probability | a quantum state is a wave whose squared size gives the probability of finding the particle there
 The uncertainty principle | the narrower a wave packet in position, the wider its spread of momentum
-The Schrödinger equation and particle in a box | confined waves can only fit certain wavelengths, so energy comes in discrete levels
+The Schrödinger equation and particle in a box | confined waves can only fit certain wavelengths, so energy comes in discrete levels | particle-in-a-box
 Quantum tunnelling | a particle can cross a barrier it classically cannot climb, with a probability that falls exponentially with barrier width
 Spin and the Stern–Gerlach experiment | electrons carry a built-in magnetic arrow, spin, that measures only "up" or "down" along any chosen axis
 Entanglement and Bell's inequality | measurements on entangled pairs are correlated more strongly than any local hidden-variable story allows
 
 ## Atoms, nuclei, particles and the cosmos
 Discovering the electron and the nucleus | Thomson's cathode rays and Rutherford's gold foil showed atoms are mostly empty space around a tiny dense nucleus
-Atomic spectra and the Bohr model | electrons in atoms occupy energy levels, and jumps between them emit or absorb light of exact colours
+Atomic spectra and the Bohr model | electrons in atoms occupy energy levels, and jumps between them emit or absorb light of exact colours | bohr-hydrogen
 The quantum hydrogen atom: orbitals and quantum numbers | the electron is a standing wave cloud labelled by n, l and m, giving s, p, d and f orbitals
 The nucleus: protons, neutrons and the strong force | nuclei are held together by a short-range strong force that beats proton repulsion only for the right neutron mix
 Binding energy and mass defect | a nucleus weighs less than its parts; the missing mass is the binding energy, peaking near iron
 Radioactive decay: alpha, beta and gamma | unstable nuclei emit particles or gamma rays, changing into other elements in balanced nuclear equations
-Half-life and exponential decay | each nucleus decays at random, but a large sample halves at a fixed rate
+Half-life and exponential decay | each nucleus decays at random, but a large sample halves at a fixed rate | half-life
 Radiation dose and its biological effects | ionising radiation is measured by energy absorbed and damage done, and protection relies on time, distance and shielding
 Nuclear fission and reactors | a neutron splits a heavy nucleus, releasing energy and more neutrons that can sustain a chain reaction
 Nuclear fusion | light nuclei fuse when hot and dense enough to beat their repulsion, powering the Sun
@@ -156,7 +156,7 @@ States and kinds of matter | solids, liquids and gases as particle arrangements,
 Physical and chemical changes, and separating mixtures | a physical change keeps the substances; a chemical change makes new ones, and mixtures can be separated by boiling point, size or solubility
 Dalton's atoms and the laws of combination | fixed mass ratios in compounds led to the idea that matter is made of indivisible atoms that combine in whole numbers
 Protons, neutrons, electrons and isotopes | an atom's proton count fixes the element, neutrons give isotopes, and the atomic mass is an abundance-weighted average
-The periodic table | elements arranged by atomic number fall into periods and groups whose members behave alike
+The periodic table | elements arranged by atomic number fall into periods and groups whose members behave alike | periodic-table
 Electron configuration and the Pauli principle | electrons fill orbitals from low to high energy, at most two per orbital with opposite spins, which explains the table's blocks
 Periodic trends: size, ionisation energy and electronegativity | across a period the nucleus pulls harder, so atoms shrink and hold electrons tighter; down a group they grow
 Ions and ionic charges | atoms gain or lose electrons to reach a stable shell, giving predictable charges by group

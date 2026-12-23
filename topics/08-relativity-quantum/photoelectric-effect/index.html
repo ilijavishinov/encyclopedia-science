@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The photoelectric effect</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="photoelectric-effect" data-noterms="field">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture a ball lying in a ditch and a crowd of children who may each give it exactly one kick. If every kick is too weak, the ball never gets out, however many children line up: a crowd of weak kickers is no better than one. A single strong kick gets it out at once, and whatever strength is left over sends it rolling. Light does the same to the electrons in a metal. It arrives in packets, photons, and each photon gives all its energy to one electron in one go. Blue and ultraviolet photons carry more energy than red ones. If one photon's energy is not enough to free an electron, nothing comes out, however bright the light; if it is enough, electrons fly out at once, even in very dim light. Brighter light only means more photons, so more electrons, not faster ones.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Light comes in photons, each with energy $E = hf$: about 3.1 eV for violet light of 400 nm, only 1.9 eV for red light of 650 nm.</li>
+    <li>When light hits a metal, one photon is absorbed by one electron and gives it all of its energy at once.</li>
+    <li>The electron must spend at least the metal's work function $\varphi$ to get out; the rest is its kinetic energy, at most $hf - \varphi$.</li>
+    <li>Below the threshold frequency $f_0 = \varphi / h$ no electron gets out, however bright the light; brighter light above it frees more electrons, each with the same maximum energy.</li>
+    <li>A reverse voltage stops even the fastest electrons when $eV_s = hf - \varphi$: plotting $V_s$ against $f$ gives a straight line whose slope is $h/e$.</li>
+  </ol>
+</div>
+<h2>A puzzle for the wave theory of light</h2>
+<p>In 1887 Heinrich Hertz noticed that sparks jumped more easily between two metal balls when ultraviolet light fell on them. A year later Wilhelm Hallwachs showed that ultraviolet light drains the charge of a negatively charged zinc plate but not of a positively charged one: the light was knocking out negative charge. In 1899 J. J. Thomson identified it as <a href="../../06-electricity-magnetism/coulombs-law/index.html">electrons</a>. Then Philipp Lenard (1902) found the strange part. The number of electrons grew with the brightness of the light, but their maximum energy did not change at all; it depended only on the colour. This made no sense if light were only a wave, like the one that makes the fringes of <a href="../../07-light-optics/double-slit/index.html">Young's double slit</a>: a brighter wave carries more energy, so it should shake electrons out faster, and very dim light should need time to build up enough energy, yet the electrons appear at once.</p>
+<p>In 1905 Albert Einstein, building on Max Planck's idea of 1900 that light is emitted and absorbed in fixed portions, proposed that light itself travels as packets of energy, now called photons. A photon is absorbed whole by one electron, or not at all. Einstein's equation was not trusted at first. Robert Millikan spent ten years testing it, partly hoping to disprove it, and in 1916 confirmed it in every detail; his straight lines gave Planck's constant to within about one percent. Einstein's 1921 Nobel Prize was awarded "especially for his discovery of the law of the photoelectric effect", not for relativity.</p>
+$$ E = hf = \frac{hc}{\lambda} $$
+<span class="fx"><b>In words:</b> a photon's energy is proportional to the frequency of the light, or inversely proportional to its wavelength. Halving the wavelength doubles the energy of every photon. With energies in electronvolts and wavelengths in nanometres, $E \approx 1240/\lambda$: 400 nm violet light has 3.10 eV photons, 650 nm red light 1.91 eV.<span class="sym">$E$ — energy of one photon (J, or eV; 1 eV = $1.602176634 \times 10^{-19}$ J, the energy one electron gains across 1 V); $h = 6.62607015 \times 10^{-34}\,\mathrm{J\,s}$ — Planck's constant (exact by the definition of the kilogram, see <a href="../../01-foundations/si-units/index.html">SI units</a>); $f$ — frequency (Hz); $c$ — speed of light (m/s); $\lambda$ — wavelength (m)</span></span>
+$$ K_\text{max} = hf - \varphi $$
+<span class="fx"><b>In words:</b> the energy brought by one photon pays first the "exit fee" of the metal, its work function, and whatever is left over is the electron's <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">kinetic energy</a>. This is simply conservation of energy for one photon and one electron. The fastest electrons are those that started right at the surface and lost nothing on the way out; others lose some energy inside the metal and come out slower, which is why it is a maximum. If $hf$ is smaller than $\varphi$, the equation gives a negative number: no electron gets out.<span class="sym">$K_\text{max}$ — maximum kinetic energy of the emitted electrons (eV); $\varphi$ — work function of the metal surface (eV): about 2.1 eV for caesium, 2.4 eV for sodium, 4.3 eV for zinc</span></span>
+$$ f_0 = \frac{\varphi}{h}, \qquad e V_s = h f - \varphi $$
+<span class="fx"><b>In words:</b> the threshold frequency is the frequency at which a photon has exactly the work function and the electron leaves with nothing to spare. Light of lower frequency (longer wavelength) frees no electrons at all. The maximum energy is measured with a reverse voltage: make the collecting electrode negative, so the electrons must climb an electric "hill" of height $eV$ to reach it, and raise $V$ until even the fastest stop (see <a href="../../06-electricity-magnetism/ohms-law/index.html">voltage and current</a>). That stopping voltage $V_s$, in volts, equals $K_\text{max}$ in electronvolts, and it rises along a straight line with frequency, with the same slope $h/e$ for every metal.<span class="sym">$f_0$ — threshold frequency (Hz); $e = 1.602176634 \times 10^{-19}$ C — elementary charge; $V_s$ — stopping voltage (V)</span></span>
+<h2>What it means and where it is used</h2>
+<p>The photoelectric effect, together with the double slit, is the core of wave–particle duality: light spreads and interferes like a wave, yet it gives up its energy in lumps, one photon at a time. The same rule $E = hf$ explains why ultraviolet light causes sunburn while much brighter red light does not, and why photographic darkroom lamps can be red.</p>
+<p>Today the effect is the working principle of photomultiplier tubes, which detect single photons in particle detectors and medical scanners, of the image intensifiers in night-vision devices, and of photoelectron spectroscopy, which measures the binding energies of electrons in a sample by measuring how fast they leave it. Solar cells and camera sensors use a close cousin inside semiconductors: there too a photon must have enough energy (the band gap) to free an electron, which then stays inside the material and drives a current.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Brighter light gives faster electrons."</b> Brightness sets how many photons arrive each second, so it sets how many electrons come out (the current), not their maximum energy. The colour sets the energy.</li>
+  <li><b>"Dim light just needs longer to charge the electrons up."</b> An electron cannot collect energy from several photons (with ordinary light): below the threshold, waiting does not help; above it, electrons appear at once even in dim light.</li>
+  <li><b>"The photon bounces off and the electron is pushed."</b> The photon disappears completely; all of its energy goes into the one electron.</li>
+  <li><b>"Light is a stream of particles, so the wave picture was wrong."</b> Both pictures are needed: the photon's energy $hf$ is set by the frequency of the wave.</li>
+</ul></div>
+<p><b>About the model.</b> The work functions are typical values for clean surfaces (CRC Handbook); real surfaces vary by a few tenths of an electronvolt with the crystal face and with oxide or dirt. The lab assumes every photon frees one electron (100 percent quantum efficiency; clean metals manage far less, typically well under one electron per hundred photons, so real currents are much smaller). The emitted electrons' energies are spread evenly between 0 and $K_\text{max}$ and they all fly straight across; real energy spreads are rounder, so real current–voltage curves bend smoothly towards the stopping voltage instead of falling along a straight line. The small contact voltage between the two different metals of plate and collector (which Millikan had to correct for) is ignored. The animation shows one dot for many photons and electrons; electron speeds are not to scale.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults: a sodium plate ($\varphi = 2.36$ eV) under 2 μW of violet light, $f = 7.5 \times 10^{14}$ Hz (400 nm). Each photon carries 3.10 eV, so the fastest electrons leave with 0.74 eV, about 510 km/s; the current is 0.645 μA.</li>
+  <li>Slide the retarding voltage up: the current falls (0.210 μA at 0.50 V), is down to 0.002 μA at 0.74 V and is zero from 0.75 V on. That stopping voltage, 0.74 V, is $K_\text{max}$ in electronvolts.</li>
+  <li>Lower the frequency to $4.6 \times 10^{14}$ Hz (652 nm, red): each photon has only 1.90 eV, less than sodium's 2.36 eV. Nothing comes out, even at 10 μW, five times the power.</li>
+  <li>Back at violet, double the power to 4 μW: the current doubles to 1.29 μA, but the stopping voltage stays at 0.74 V. Switch to zinc: violet light frees nothing; zinc needs ultraviolet above $1.04 \times 10^{15}$ Hz (below 288 nm), which is what Hertz and Hallwachs used. All the metals' lines have the same slope, $h = 4.14 \times 10^{-15}$ eV per Hz.</li>
+</ul></div>
+<div class="refs">References: A. Einstein, "Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt", Annalen der Physik 17, 132–148 (1905); P. Lenard, "Über die lichtelektrische Wirkung", Annalen der Physik 8, 149–198 (1902); R. A. Millikan, "A direct photoelectric determination of Planck's h", Physical Review 7, 355–388 (1916); H. Hertz, "Über einen Einfluss des ultravioletten Lichtes auf die electrische Entladung", Annalen der Physik 31, 983–1000 (1887); W. Hallwachs, Annalen der Physik 33, 301–312 (1888); NobelPrize.org, "The Nobel Prize in Physics 1921" (citation); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019) (exact $h$ and $e$); NIST CODATA 2022 (electron mass $9.1093837139 \times 10^{-31}$ kg); CRC Handbook of Chemistry and Physics, "Electron work function of the elements"; OpenStax, "University Physics Volume 3", chapter 6 (Photons and Matter Waves) (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter on photons and matter waves.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const H_EV = 4.135667696e-15, HJ = 6.62607015e-34, QE = 1.602176634e-19, ME = 9.1093837139e-31, C = 299792458;   // h in eV s and J s, e, electron mass (CODATA 2022), c
+const METALS = { Cs: ["caesium", 2.14], K: ["potassium", 2.29], Na: ["sodium", 2.36], Ca: ["calcium", 2.87], Zn: ["zinc", 4.3], Cu: ["copper", 4.7], Pt: ["platinum", 5.6] };   // typical work functions, eV (CRC Handbook)
+const A = new L.Plot("#c", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const B = new L.Plot("#c2", { height: 230, xlim: [0, 16], ylim: [0, 4.5], pad: { l: 46, r: 12, t: 10, b: 36 } });
+const IV = new L.Plot("#c3", { height: 190, xlim: [-1, 5], ylim: [0, 1], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const metalOpts = {}; for (const k in METALS) metalOpts[k] = METALS[k][0] + " (φ = " + METALS[k][1].toFixed(2) + " eV)";
+const ui = L.controls("#ctl", {
+  f: { label: "light frequency f", min: 3, max: 15, step: 0.05, value: 7.5, fmt: (v) => (+v).toFixed(2) + " × 10¹⁴ Hz (" + Math.round(C / (v * 1e14) * 1e9) + " nm)" },
+  P: { label: "light power on the plate (brightness)", min: 0, max: 10, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) + " μW" },
+  metal: { type: "select", label: "metal of the plate", options: metalOpts, value: "Na" },
+  V: { label: "retarding voltage V (collector negative)", min: -1, max: 5, step: 0.01, value: 0, fmt: (v) => (+v).toFixed(2) + " V" },
+  btns: { type: "buttons", items: [{ label: "▶ Shine the light", primary: true, id: "play" }] },
+}, () => draw());
+
+function wlRGB(nm) {   // approximate colour of a wavelength (after D. Bruton), as [r, g, b] 0..255
+  let r = 0, g = 0, b = 0;
+  if (nm < 440) { r = (440 - nm) / 60; b = 1; } else if (nm < 490) { g = (nm - 440) / 50; b = 1; } else if (nm < 510) { g = 1; b = (510 - nm) / 20; }
+  else if (nm < 580) { r = (nm - 510) / 70; g = 1; } else if (nm < 645) { r = 1; g = (645 - nm) / 65; } else r = 1;
+  const f = nm < 420 ? 0.3 + 0.7 * (nm - 380) / 40 : nm > 700 ? 0.3 + 0.7 * (750 - nm) / 50 : 1;
+  return [r, g, b].map((c) => Math.round(255 * (c * f) ** 0.8));
+}
+const lightCol = (nm) => (nm < 380 ? L.col("s7") : nm > 750 ? L.col("s8") : L.rgbStr(wlRGB(nm)));   // invisible UV / IR drawn in theme colours
+const bandName = (nm) => (nm < 380 ? "ultraviolet (invisible)" : nm > 750 ? "infrared (invisible)" : "visible light");
+
+function state() {
+  const f = ui.v.f * 1e14, Eph = H_EV * f, phi = METALS[ui.v.metal][1], K = Eph - phi, lam = C / f * 1e9, V = ui.v.V;
+  const Nph = ui.v.P * 1e-6 / (HJ * f), above = K > 0;
+  const fracAt = (v) => (!above ? 0 : v <= 0 ? 1 : Math.max(0, 1 - v / K));   // share of electrons that reach the collector (energies spread evenly in 0..Kmax)
+  return { f, Eph, phi, K, lam, V, Nph, above, fracAt, Ifull: QE * Nph * (above ? 1 : 0), I: QE * Nph * fracAt(V), f0: phi / H_EV, lam0: C / (phi / H_EV) * 1e9, vmax: above ? Math.sqrt(2 * K * QE / ME) : 0 };
+}
+
+// --- the animated tube: photons fly to the plate, electrons cross the gap against the voltage ---
+const R = L.Random(5), SPD = 1.6;   // SPD: picture speed of a 1 eV electron, gaps per second
+let photons = [], electrons = [], acc = 0, flash = [];
+const PX0 = 0.16, PX1 = 0.84;   // plate face and collector face
+function stepSim(dt) {
+  const s = state(), rate = Math.min(220, s.Nph / 1e11);   // one dot stands for 10^11 photons per second
+  acc += rate * dt;
+  while (acc >= 1) { acc -= 1; const y = 0.38 + 0.24 * R.u(); photons.push({ u: 0, y }); }
+  for (const p of photons) p.u += dt * 2.2;
+  for (const p of photons.filter((q) => q.u >= 1)) {
+    if (s.above) { const K0 = R.u() * s.K; electrons.push({ t: 0, v0: SPD * Math.sqrt(K0), y: p.y + (R.u() - 0.5) * 0.06 }); }
+    else flash.push({ y: p.y, t: 0 });
+  }
+  photons = photons.filter((q) => q.u < 1);
+  const a = SPD * SPD * s.V / 4;   // s(t) = v0 t − a t²  (uniform field; s in units of the gap)
+  for (const e of electrons) { e.t += dt; e.s = e.v0 * e.t - a * e.t * e.t; }
+  electrons = electrons.filter((e) => e.s >= 0 && e.s < 1 && e.t < 6);
+  for (const q of flash) q.t += dt;
+  flash = flash.filter((q) => q.t < 0.3);
+}
+function init() { photons = []; electrons = []; flash = []; acc = 0; for (let i = 0; i < 120; i++) stepSim(1 / 60); }   // two seconds of light already shining
+function drawTube(s) {
+  const c = A.ctx, col = lightCol(s.lam);
+  A.clear();
+  // tube outline
+  c.save(); c.strokeStyle = L.col("ink2"); c.lineWidth = 1.2; c.setLineDash([5, 4]);
+  c.beginPath(); c.roundRect ? c.roundRect(A.X(0.05), A.Y(0.9), A.X(0.95) - A.X(0.05), A.Y(0.18) - A.Y(0.9), 30) : c.rect(A.X(0.05), A.Y(0.9), A.X(0.95) - A.X(0.05), A.Y(0.18) - A.Y(0.9)); c.stroke(); c.restore();
+  A.text("vacuum tube", 0.5, 0.86, { size: 10.5, color: L.col("ink2") });
+  // light beam
+  if (ui.v.P > 0) {
+    c.save(); c.globalAlpha = 0.1 + 0.14 * ui.v.P / 10; c.fillStyle = col; c.beginPath();
+    c.moveTo(A.X(0.42), A.Y(1)); c.lineTo(A.X(0.54), A.Y(1)); c.lineTo(A.X(PX0), A.Y(0.62)); c.lineTo(A.X(PX0), A.Y(0.38)); c.closePath(); c.fill(); c.restore();
+  }
+  A.text(Math.round(s.lam) + " nm, " + bandName(s.lam), 0.56, 0.955, { size: 11, align: "left", color: L.col("ink") });
+  // plate, collector, circuit
+  A.rect(0.12, 0.25, PX0, 0.75, { fill: L.col("ink2"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  A.rect(PX1, 0.25, 0.88, 0.75, { fill: L.col("ink2"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  A.text(METALS[ui.v.metal][0] + " plate", 0.14, 0.21, { size: 11, color: L.col("ink") });
+  A.text("collector", 0.86, 0.21, { size: 11, color: L.col("ink") });
+  A.line([0.14, 0.14, 0.29], [0.25, 0.08, 0.08], { color: L.col("ink2"), width: 1.5 });
+  A.line([0.71, 0.86, 0.86], [0.08, 0.08, 0.25], { color: L.col("ink2"), width: 1.5 });
+  A.rect(0.29, 0.03, 0.71, 0.13, { fill: L.col("surface"), alpha: 1, stroke: L.col("ink"), width: 1 });
+  A.text("V = " + s.V.toFixed(2) + " V   I = " + (s.I * 1e6).toFixed(3) + " μA", 0.5, 0.08, { size: 11, weight: 700, color: L.col("ink") });
+  if (s.V > 0) A.text("collector negative: the field pushes electrons back", 0.5, 0.31, { size: 10.5, color: L.col("ink2") });
+  if (s.V < 0) A.text("collector positive: every electron is pulled across", 0.5, 0.31, { size: 10.5, color: L.col("ink2") });
+  // photons and electrons
+  for (const p of photons) { const x0 = 0.42 + 0.12 * (p.y - 0.38) / 0.24; A.dot(x0 + (PX0 - x0) * p.u, 1 + (p.y - 1) * p.u, { r: 2.6, color: col, ring: false }); }
+  for (const q of flash) A.dot(PX0, q.y, { r: 3 + 8 * q.t, color: col, alpha: 0.5 * (1 - q.t / 0.3), ring: false });
+  for (const e of electrons) A.dot(PX0 + (PX1 - PX0) * e.s, e.y, { r: 3, color: L.col("s1"), ring: false });
+  if (!s.above && ui.v.P > 0) A.text("no electrons: each photon brings " + s.Eph.toFixed(2) + " eV, the plate needs " + s.phi.toFixed(2) + " eV", 0.5, 0.69, { size: 11, weight: 700, color: L.col("s8") });
+}
+function draw() {
+  const s = state();
+  drawTube(s);
+  // maximum kinetic energy against frequency
+  B.clear().axes({ xlabel: "light frequency f (× 10¹⁴ Hz)", ylabel: "max kinetic energy (eV)" });
+  for (let fv = 4.0; fv < 7.9; fv += 0.1) { const nm = C / (fv * 1e14) * 1e9; B.rect(fv, 4.28, fv + 0.1, 4.45, { fill: L.rgbStr(wlRGB(nm)), alpha: 0.9 }); }
+  B.text("visible", 5.95, 4.2, { size: 10, color: L.col("ink2"), baseline: "top" });
+  for (const k in METALS) {
+    const phi = METALS[k][1], f0 = phi / H_EV / 1e14, sel = k === ui.v.metal;
+    B.line([f0, 16], [0, H_EV * 16e14 - phi], { color: sel ? L.col("s1") : L.col("ink2"), width: sel ? 2.6 : 1, alpha: sel ? 1 : 0.45 });
+  }
+  B.vline(s.f0 / 1e14, { color: L.col("s1"), dash: [3, 3], width: 1 });
+  B.text("f₀ = " + (s.f0 / 1e14).toFixed(2), s.f0 / 1e14, 0.3, { size: 10.5, dx: -4, align: "right", color: L.col("s1") });
+  B.vline(ui.v.f, { color: L.col("ink2"), dash: [2, 3], width: 1 });
+  if (s.above) B.dot(ui.v.f, s.K, { r: 6, color: L.col("s2") });
+  else B.cross(ui.v.f, 0.05, { size: 7, color: L.col("s8") });
+  B.text("slope h = 4.14 × 10⁻¹⁵ eV per Hz, the same for every metal", 0.3, 3.3, { size: 10.5, align: "left", color: L.col("ink") });
+  // current against retarding voltage
+  const Imax = Math.max(0.05, s.Ifull * 1e6 * 1.15, QE * s.Nph * 1e6 * 0.5);
+  IV.setLimits([-1, 5], [0, Imax]);
+  IV.clear().axes({ xlabel: "retarding voltage V (volts)", ylabel: "current (μA)" });
+  const vs = L.linspace(-1, 5, 241);
+  IV.line(vs, vs.map((v) => 0.5 * QE * s.Nph * s.fracAt(v) * 1e6), { color: L.col("s3"), width: 1.8, dash: [5, 4] });
+  IV.line(vs, vs.map((v) => QE * s.Nph * s.fracAt(v) * 1e6), { color: L.col("s2"), width: 2.4 });
+  if (s.above) { IV.vline(s.K, { color: L.col("s8"), dash: [3, 3], width: 1 }); IV.text("stopping voltage " + s.K.toFixed(2) + " V", s.K, Imax * 0.92, { size: 10.5, dx: 4, align: "left", color: L.col("s8") }); }
+  IV.dot(s.V, s.I * 1e6, { r: 6, color: L.col("s2") });
+  L.readout("#ro", {
+    "photon energy hf": s.Eph.toFixed(2) + " eV", "wavelength": s.lam.toFixed(0) + " nm",
+    "threshold of this metal": (s.f0 / 1e14).toFixed(2) + " × 10¹⁴ Hz (" + s.lam0.toFixed(0) + " nm)",
+    "max kinetic energy": s.above ? s.K.toFixed(2) + " eV" : "none (below threshold)",
+    "stopping voltage": s.above ? s.K.toFixed(2) + " V" : "–",
+    "fastest electron": s.above ? (s.vmax / 1000).toFixed(0) + " km/s" : "–",
+    "photons per second": s.Nph.toExponential(2),
+    "current (one electron per photon)": (s.I * 1e6).toFixed(3) + " μA",
+  });
+}
+A.ondraw = draw; B.ondraw = draw; IV.ondraw = draw;
+L.legend("#leg", [{ label: "photons, in the colour of the light (one dot = many)", color: lightCol(C / (ui.v.f * 1e14) * 1e9), kind: "dot" }, { label: "electrons", color: L.col("s1"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "this metal: K = hf − φ", color: L.col("s1"), kind: "line" }, { label: "the other metals", color: L.col("ink2"), kind: "line" }, { label: "this light", color: L.col("s2"), kind: "dot" }]);
+L.legend("#leg3", [{ label: "this light", color: L.col("s2"), kind: "line" }, { label: "half the power", color: L.col("s3"), kind: "dash" }]);
+const loop = L.loop((dt) => { stepSim(dt); draw(); });
+L.playButton(ui.els.play, loop, ["▶ Shine the light", "⏸ Pause"]);
+
+// mechanism flow: one photon, one electron, on a sodium plate
+(() => {
+  const phi = 2.36, Ev = H_EV * 7.5e14, Er = H_EV * C / 650e-9, Kv = Ev - phi;   // 3.10 eV, 1.91 eV, 0.74 eV
+  const vio = L.rgbStr(wlRGB(400)), red = L.rgbStr(wlRGB(650));
+  const lad = (g) => { const y0 = g.H * 0.8, y1 = g.H * 0.14, em = 3.3; return { x0: g.W * 0.46, x1: g.W * 0.96, Y: (E) => y0 - (E / em) * (y0 - y1) }; };
+  const ladder = (g) => {
+    const l = lad(g);
+    g.box(l.x0, l.Y(0), l.x1 - l.x0, g.H - 6 - l.Y(0), { fill: "neutral", stroke: "axis", r: 4 });
+    g.text(l.x0 + 8, l.Y(0) + 13, "inside the metal: electrons at the top of the sea", { size: 11, align: "left", color: "ink2", max: l.x1 - l.x0 - 12 });
+    g.line([[l.x0, l.Y(phi)], [l.x1, l.Y(phi)]], { color: "s8", lw: 2, dash: [6, 4] });
+    g.text(l.x1 - 4, l.Y(phi) + 11, "escape line: φ = 2.36 eV higher", { size: 11, align: "right", color: "s8" });
+    g.text(l.x1 - 4, l.Y(3.2), "free, moving electron", { size: 11, align: "right", color: "ink2" });
+    return l;
+  };
+  const plate = (g) => { const x = g.W * 0.36; g.box(x, g.H * 0.1, 22, g.H * 0.8, { fill: "ink2", stroke: "ink", r: 3 }); g.text(x + 11, g.H * 0.95, "Na", { size: 11, color: "ink" }); return x; };
+  const wave = (g, x1, x2, y, col, u) => {   // a short wavy photon packet travelling from x1 to x2
+    const x = g.lerp(x1, x2, u), pts = []; for (let k = 0; k <= 24; k++) { const xx = x - 30 + k * 1.25; pts.push([xx, y + 5 * Math.sin(k * 0.8) * Math.sin(Math.PI * k / 24)]); }
+    g.line(pts, { color: col, lw: 2.2 });
+  };
+  const steps = [
+    { how: 0, title: "Light arrives in photons", dur: 4,
+      text: "Each photon carries $E = hf$. Violet light of 400 nm ($7.5 \\times 10^{14}$ Hz) brings 3.10 eV per photon, red light of 650 nm only 1.91 eV.",
+      draw(g, p) { const x = plate(g); for (let k = 0; k < 3; k++) { const u = (p * 1.6 + k / 3) % 1; wave(g, 30, x, g.H * 0.32, vio, u); wave(g, 30, x, g.H * 0.68, red, u); }
+        g.chip(g.W * 0.18, g.H * 0.18, "violet 400 nm: 3.10 eV", { tone: "s7" }); g.chip(g.W * 0.18, g.H * 0.82, "red 650 nm: 1.91 eV", { tone: "s8" });
+        const l = ladder(g); g.dot((l.x0 + l.x1) / 2, l.Y(0) - 6, 6, { tone: "s1" }); g.text((l.x0 + l.x1) / 2 + 10, l.Y(0) - 8, "an electron", { size: 11, align: "left", color: "s1" }); } },
+    { how: 1, title: "One photon, one electron", dur: 3.5,
+      text: "A violet photon is absorbed by a single electron near the surface. The photon disappears and the electron gets all 3.10 eV at once.",
+      draw(g, p) { const x = plate(g), l = ladder(g), u = g.seg(p, 0, 0.5); if (u < 1) wave(g, 30, x + 10, g.H * 0.5, vio, u);
+        g.dot(x + 11, g.H * 0.5, 6, { tone: "s1", alpha: 1 }); g.ring(x + 11, g.H * 0.5, 6 + 14 * g.seg(p, 0.45, 0.8), { tone: "s7", alpha: 1 - g.seg(p, 0.6, 1) });
+        const cx = (l.x0 + l.x1) / 2; g.dot(cx, l.Y(0) - 6, 6, { tone: "s1" }); g.chip(cx, l.Y(1.3), "+ 3.10 eV from the photon", { tone: "s7", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "Pay the exit fee, keep the rest", dur: 4.5,
+      text: "Climbing out of sodium costs $\\varphi = 2.36$ eV. What is left, $3.10 - 2.36 = 0.74$ eV, is the kinetic energy of the fastest electrons, about 510 km/s.",
+      draw(g, p) { plate(g); const l = ladder(g), cx = (l.x0 + l.x1) / 2, u = g.seg(p, 0, 0.6);
+        g.arrow(cx - 40, l.Y(0), cx - 40, l.Y(Ev), { p: u, color: "s7", lw: 2.5 }); g.text(cx - 46, l.Y(Ev / 2), "hf = 3.10 eV", { size: 11.5, align: "right", color: "s7", bold: true });
+        if (p <= 0.6) g.dot(cx, l.Y(Ev * u) - 6, 6, { tone: "s1" });
+        if (p > 0.6) { const v = g.seg(p, 0.6, 1); g.arrow(cx + 30, l.Y(phi), cx + 30, l.Y(Ev), { p: v, color: "s3", lw: 2.5 }); g.chip(cx + 40, l.Y(phi + Kv / 2), "K = 0.74 eV", { tone: "s3", align: "left", alpha: v }); g.dot(cx + 50 * v, l.Y(Ev) - 6, 6, { tone: "s1" }); } } },
+    { how: 3, title: "Red light: never enough", dur: 4.5,
+      text: "A red photon lifts an electron by only 1.91 eV, short of the 2.36 eV escape line, so the electron falls back and the energy ends up as heat. A brighter red lamp only sends more such photons: still no electron escapes.",
+      draw(g, p) { const x = plate(g), l = ladder(g), cx = (l.x0 + l.x1) / 2;
+        for (let k = 0; k < 3; k++) { const q = (p * 2 + k / 3) % 1; wave(g, 30, x, g.H * (0.3 + 0.2 * k), red, q); }
+        const ph = (p * 2) % 1, up = ph < 0.5 ? g.ease(ph * 2) : 1 - g.ease((ph - 0.5) * 2);
+        g.arrow(cx - 40, l.Y(0), cx - 40, l.Y(Er), { color: "s8", lw: 2.5 }); g.text(cx - 46, l.Y(Er / 2), "hf = 1.91 eV", { size: 11.5, align: "right", color: "s8", bold: true });
+        g.dot(cx, l.Y(Er * up) - 6, 6, { tone: "s1" }); g.chip(cx + 70, l.Y(Er) - 4, "0.45 eV short", { tone: "s8" }); } },
+    { how: 3, title: "Brighter violet: more electrons, not faster ones", dur: 4,
+      text: "Doubling the violet light from 2 to 4 μW doubles the photons, from $4.0 \\times 10^{12}$ to $8.0 \\times 10^{12}$ per second, so twice as many electrons leave. Each still has at most 0.74 eV.",
+      draw(g, p) { const x = plate(g), n = p < 0.5 ? 3 : 6, l = ladder(g), cx = (l.x0 + l.x1) / 2;
+        for (let k = 0; k < n; k++) { const q = (p * 2 + k / n) % 1; wave(g, 30, x, g.H * (0.18 + 0.64 * k / Math.max(1, n - 1)), vio, q); }
+        g.chip(g.W * 0.18, g.H * 0.08, p < 0.5 ? "2 μW: 4.0 × 10¹² photons/s" : "4 μW: 8.0 × 10¹² photons/s", { tone: "s7" });
+        for (let k = 0; k < n; k++) g.dot(cx - 60 + 120 * (k + 0.5) / n, l.Y(phi + Kv * (0.2 + 0.8 * ((k * 0.37) % 1))) - 6, 5, { tone: "s1" });
+        g.line([[l.x0, l.Y(Ev)], [l.x1, l.Y(Ev)]], { color: "s3", lw: 1.5, dash: [3, 3] }); g.text(l.x0 + 6, l.Y(Ev) - 10, "max 0.74 eV above the line", { size: 11, align: "left", color: "s3" }); } },
+    { how: 4, title: "A reverse voltage measures the energy", dur: 5,
+      text: "With the collector at −0.74 V, the fastest electrons (0.74 eV) just reach it and stop; slower ones turn back sooner. So the current drops to zero at $V_s = 0.74$ V. Repeated for several colours, $V_s$ rises along a straight line of slope $h/e$.",
+      draw(g, p) { const xA = g.W * 0.12, xB = g.W * 0.88, y = g.H * 0.45;
+        g.box(xA - 14, g.H * 0.15, 14, g.H * 0.6, { fill: "ink2", stroke: "ink", r: 2 }); g.box(xB, g.H * 0.15, 14, g.H * 0.6, { fill: "ink2", stroke: "ink", r: 2 });
+        g.text(xA - 7, g.H * 0.82, "Na plate", { size: 11 }); g.text(xB + 7, g.H * 0.82, "collector, −0.74 V", { size: 11, align: "right" });
+        [[Kv, 0.32, "0.74 eV: just reaches it"], [0.45, 0.55, "0.45 eV: turns back"]].forEach(([K0, yy, lab]) => {
+          const ts = 2 * Math.sqrt(K0) / Kv, t = p * 2 * Math.sqrt(Kv) / Kv, tt = Math.min(t, 2 * ts), s = Math.max(0, Math.sqrt(K0) * tt - Kv / 4 * tt * tt);
+          g.dot(g.lerp(xA, xB, s), g.H * yy, 6, { tone: "s1" }); g.text(g.lerp(xA, xB, K0 / Kv) - 4, g.H * yy - 16, lab, { size: 11, align: K0 < Kv ? "center" : "right", color: "ink2" }); });
+        g.chip(g.W / 2, g.H * 0.92, "eVₛ = hf − φ = 0.74 eV", { tone: "s2", alpha: g.seg(p, 0.5, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch one photon free one electron", steps, height: (w) => Math.max(290, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>
