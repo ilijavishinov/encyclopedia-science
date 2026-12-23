@@ -151,6 +151,10 @@ def check(p, cfg):
     if prose.count("$") % 2: probs.append("odd number of $ signs (a bare dollar sign in prose? write 'USD 5' or '5 dollars')")
     bad = re.findall(r"(?:^|[;{}\s(])(?:const|let|var|function|class)\s+(self|exports|module|define)\b", p["script"])
     if bad: probs.append(f"page-level variable named {', '.join(sorted(set(bad)))} breaks KaTeX: rename it")
+    if p.get("lab") and re.search(r"<aside\b", p["lab"]):
+        probs.append("@@lab holds only the lab's inner content: remove the <aside> wrapper (the tool adds it; two nest the panels)")
+    tex = sorted({m.group(1) for m in re.finditer(r"(?<!\\)\\([A-Za-z]{2,})", p["script"]) if m.group(1) in TEX_WORDS})
+    if tex: probs.append("single backslash before " + ", ".join("\\" + w for w in tex) + " in the script: inside JS strings write two (\\\\" + tex[0] + ")")
     t = site.planned(p["slug"])
     first = re.sub(r"^\s*(<!--.*?-->\s*)*", "", les, flags=re.S)
     if cfg.get("safetyFirst"):
@@ -162,6 +166,10 @@ def check(p, cfg):
         probs.append(f"plan has a safety note ({t['safety'][:60]}): add a <div class=\"callout safety\">")
     notes = ["no year: the page is not on the timeline (fine if no year is meaningful)"] if cfg.get("timeline", True) is not False and year_of(p) is None else []
     return probs, notes
+
+
+# TeX commands that a single backslash inside a JS string silently breaks
+TEX_WORDS = set('frac times cdot sqrt sum int alpha beta gamma delta Delta theta lambda mu sigma omega Omega pi rho tau phi varphi epsilon varepsilon partial nabla mathrm text left right approx le ge leq geq infty propto vec hat bar dot ddot overline mathbf boldsymbol quad qquad to rightarrow pm circ log ln exp sin cos tan operatorname displaystyle tfrac dfrac eta kappa chi psi Psi Phi Sigma Lambda Gamma Theta xi zeta nu ell hbar neq sim equiv'.split())
 
 
 def main():
