@@ -87,5 +87,73 @@
   G("free fall", "Motion under gravity alone. Objects in free fall feel weightless, including astronauts orbiting the Earth.", "universal-gravitation");
   G("weightlessness|weightless", "The feeling of having no weight, felt in free fall: gravity still acts, but nothing pushes back on you.", "universal-gravitation");
 
+  G("simple harmonic motion|SHM|harmonic oscillator", "Back-and-forth motion in which the acceleration is proportional to the displacement from the middle and points back towards it; the position follows a sine curve and the period does not depend on the amplitude.", "simple-harmonic-motion");
+  G("Hooke's law", "A spring's force is proportional to its stretch or compression, F = −kx, as long as it is not stretched too far.", "simple-harmonic-motion");
+  G("spring constant|spring stiffness", "The force needed per metre of stretch of a spring (N/m): a large value means a stiff spring.", "simple-harmonic-motion");
+  G("restoring force", "A force that always pulls a displaced object back towards its resting position.", "simple-harmonic-motion");
+  G("amplitude", "The largest displacement from the middle in an oscillation or a wave.", "simple-harmonic-motion");
+  G("period of oscillation|oscillation period", "The time of one full back-and-forth cycle, in seconds.", "simple-harmonic-motion");
+  G("frequency", "How many full cycles happen per second, measured in hertz; one divided by the period.", "simple-harmonic-motion");
+  G("hertz", "The SI unit of frequency: one cycle per second (Hz).", "simple-harmonic-motion");
+  G("angular frequency", "The rate of an oscillation in radians per second, ω = 2π times the frequency.", "simple-harmonic-motion");
+  G("reference circle", "A point moving steadily round a circle whose shadow on a line moves in simple harmonic motion.", "simple-harmonic-motion");
+  G("isochronism|isochronous", "Keeping the same period whatever the size of the swing, the property that makes springs and small pendulum swings good timekeepers.", "simple-harmonic-motion");
+  G("balance spring|hairspring", "The fine coiled spring that makes the balance wheel of a mechanical watch swing back and forth at a steady rate.", "simple-harmonic-motion");
+
+  G("wave|travelling wave|traveling wave", "A disturbance that moves through a material or a field, carrying energy and a pattern from place to place while each part only moves back and forth around its home.", "traveling-waves");
+  G("wavelength", "The distance from one crest of a wave to the next (or between any two matching points), in metres.", "traveling-waves");
+  G("wave speed", "How fast the pattern of a wave moves along; on a rope it is set by the tension and the mass per metre, not by the hand.", "traveling-waves");
+  G("transverse wave|transverse", "A wave in which the material moves across the direction the wave travels, like a shaken rope or light.", "traveling-waves");
+  G("longitudinal wave|longitudinal", "A wave in which the material moves back and forth along the direction the wave travels, like sound or a pushed spring.", "traveling-waves");
+  G("tension", "The pulling force along a stretched rope, string or cable, in newtons.", "traveling-waves");
+  G("mass per unit length|linear density", "The mass of one metre of a rope or string, in kilograms per metre (symbol μ).", "traveling-waves");
+  G("crest|wave crest", "A highest point of a wave.", "traveling-waves");
+  G("trough", "A lowest point of a wave.", "traveling-waves");
+  G("rarefaction", "In a longitudinal wave, a region where the material is squeezed together (compression) or spread apart (rarefaction).", "traveling-waves");
+  G("wave equation", "The equation, written down by d'Alembert in 1747, whose solutions are shapes that travel unchanged at a fixed speed.", "traveling-waves");
+  G("P wave|primary wave", "The fastest seismic wave: a longitudinal push-pull wave that travels through solids and liquids.", "traveling-waves");
+  G("S wave|secondary wave", "A slower, transverse seismic wave; it cannot travel through liquids such as the Earth's outer core.", "traveling-waves");
+
+  G("kinetic theory|kinetic theory of gases", "The explanation of gas pressure and temperature by the motion of countless molecules that fly freely and bounce off each other and the walls.", "kinetic-theory");
+  G("pressure", "Force per unit area, measured in pascals (1 Pa = 1 N/m²); in a gas it comes from molecules hitting the walls.", "kinetic-theory");
+  G("pascal", "The SI unit of pressure: one newton per square metre (Pa). Air at sea level presses with about 101,325 Pa.", "kinetic-theory");
+  G("ideal gas law|ideal gas equation|equation of state of an ideal gas", "pV = NkT (or pV = nRT in moles): pressure times volume is proportional to the number of molecules and the absolute temperature.", "kinetic-theory");
+  G("ideal gas|perfect gas", "A model gas whose molecules take up no room and do not attract each other; real gases behave like it at low density.", "kinetic-theory");
+  G("Boltzmann constant", "The constant k = 1.380649 × 10⁻²³ J/K (exact in the SI) that converts a temperature into an energy per molecule.", "kinetic-theory");
+  G("Avogadro constant|Avogadro's number", "The number of particles in one mole: exactly 6.02214076 × 10²³ per mole.", "kinetic-theory");
+  G("molar gas constant|gas constant|universal gas constant", "R = 8.314 J/(mol K): the Boltzmann constant times the Avogadro constant, used in pV = nRT.", "kinetic-theory");
+  G("rms speed|root-mean-square speed", "The square root of the average squared speed of the molecules, √(3kT/m) for a gas; for argon at 300 K about 433 m/s.", "kinetic-theory");
+  G("absolute temperature|thermodynamic temperature", "Temperature measured from absolute zero, in kelvins; for a gas it is proportional to the average kinetic energy of its molecules.", "kinetic-theory");
+  G("Boyle's law", "At a fixed temperature, the pressure of a gas is inversely proportional to its volume: halve the volume and the pressure doubles.", "kinetic-theory");
+  G("atomic mass unit|dalton", "The unit for the masses of atoms (u or Da), one twelfth of the mass of a carbon-12 atom: 1.66053906892 × 10⁻²⁷ kg (CODATA 2022).", "kinetic-theory");
+  G("caloric|caloric theory", "The old idea, abandoned in the mid-1800s, that heat is an invisible fluid flowing from hot to cold bodies.", "kinetic-theory");
+  G("real gas", "A gas whose molecules take up room and attract each other, so it deviates from the ideal gas law at high density or low temperature.", "kinetic-theory");
+
+  G("first law of thermodynamics", "Energy is conserved: the heat put into a system equals the rise of its internal energy plus the work it does, Q = ΔU + W.", "first-law-thermodynamics");
+  G("internal energy", "The total energy stored inside a body by the motion and interactions of its molecules (symbol U); for an ideal gas it depends only on the temperature.", "first-law-thermodynamics");
+  G("molar heat capacity|heat capacity", "The heat needed to warm a body (or one mole of a substance) by one kelvin; for a gas it is larger at constant pressure than at constant volume.", "first-law-thermodynamics");
+  G("monatomic|monatomic gas", "Made of single atoms (helium, neon, argon); such a gas stores energy only as motion, 3/2 RT per mole.", "first-law-thermodynamics");
+  G("diatomic|diatomic gas", "Made of two-atom molecules (nitrogen, oxygen); they can also spin, so they store 5/2 RT per mole near room temperature.", "first-law-thermodynamics");
+  G("isobaric|constant-pressure process", "A change in which the pressure stays the same, such as heating a gas under a freely moving loaded piston.", "first-law-thermodynamics");
+  G("isochoric|constant-volume process", "A change in which the volume stays the same, so the gas does no work.", "first-law-thermodynamics");
+  G("isotherm|isothermal", "A line of constant temperature on a pressure–volume diagram, or a change that keeps the temperature fixed.", "first-law-thermodynamics");
+  G("quasi-static|quasistatic", "So slow that the system stays in balance at every moment, with a well-defined pressure and temperature.", "first-law-thermodynamics");
+  G("p–V diagram|pV diagram|pressure–volume diagram", "A graph of pressure against volume; the area under the path of a gas is the work it does.", "first-law-thermodynamics");
+  G("perpetual motion machine", "A machine that would make energy from nothing (first kind) or turn heat completely into work in a cycle (second kind); both are impossible.", "first-law-thermodynamics");
+  G("Mayer's relation", "For an ideal gas the molar heat capacities differ by the gas constant: C_p − C_V = R.", "first-law-thermodynamics");
+  G("standard atmosphere", "A reference pressure of exactly 101,325 Pa, close to the average air pressure at sea level.", "first-law-thermodynamics");
+
+  G("entropy", "A measure of how many microscopic arrangements (microstates) look the same from outside: S = k ln Ω. In heat terms, heat Q put in slowly at temperature T raises it by Q/T.", "entropy-second-law");
+  G("second law of thermodynamics", "The entropy of an isolated system does not decrease; so heat flows by itself only from hot to cold, and no engine turns all its heat into work.", "entropy-second-law");
+  G("microstate|microstates", "One complete microscopic arrangement of a system, such as which side each particle of a gas is on.", "entropy-second-law");
+  G("macrostate", "What can be seen from outside (pressure, temperature, how many particles are on each side), shared by many microstates.", "entropy-second-law");
+  G("Boltzmann entropy|Boltzmann's entropy formula", "S = k ln Ω: entropy is Boltzmann's constant times the natural logarithm of the number of microstates.", "entropy-second-law");
+  G("binomial coefficient", "The number of ways to choose n things out of N, written C(N, n) or N!/(n!(N−n)!).", "entropy-second-law");
+  G("free expansion", "A gas rushing into an empty space without pushing anything; its entropy rises by Nk ln 2 when its volume doubles.", "entropy-second-law");
+  G("reversible process|reversible change", "An idealised change so slow and gentle that it could be run backwards; the total entropy stays the same.", "entropy-second-law");
+  G("irreversible|irreversible process", "A change that does not run backwards by itself, such as a gas spreading or heat flowing from hot to cold; the total entropy rises.", "entropy-second-law");
+  G("arrow of time", "The one-way direction of everyday processes (eggs break, ink spreads), explained by the rise of entropy from an improbable start.", "entropy-second-law");
+  G("Shannon entropy|information entropy", "The same logarithmic count used to measure information, introduced by Claude Shannon in 1948.", "entropy-second-law");
+
   window.GLOSSARY = out;
 })();

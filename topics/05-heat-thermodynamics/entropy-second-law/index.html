@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy and the second law</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="entropy-second-law">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Open a door between a room full of air and an empty one, and the air spreads into both rooms. You will never see it gather back into the first room by itself, even though nothing in the laws of motion forbids it. The reason is counting. There is only one way to have all the molecules on the left, but an astronomical number of ways to have them spread roughly half and half. Each molecule wanders at random, so the gas ends up in the kind of arrangement that has the most ways, and stays there. Entropy is the count of those ways, on a logarithmic scale. The second law says it does not go down.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>All the particles start in the left half. Only one arrangement fits "all on the left", so $\Omega = 1$ and the entropy $S = k\ln\Omega$ is zero.</li>
+    <li>An opening in the wall lets particles wander through. Each particle, bouncing around, is soon equally likely to be on either side.</li>
+    <li>Count the arrangements. There are $\binom{N}{n}$ ways to have $n$ of the $N$ particles on the left, and splits near half and half have by far the most ways.</li>
+    <li>So the gas drifts to the splits with the most ways. $S = k\ln\Omega$ rises to its maximum and then only flickers near it.</li>
+    <li>Going back is not forbidden, only improbable. The chance of finding all $N$ particles on the left is $2^{-N}$: 1 in 16 for 4 particles, and about 1 in $10^{30}$ for 100.</li>
+  </ol>
+</div>
+<h2>From steam engines to counting</h2>
+<p>The second law grew out of steam engines. Sadi Carnot (1824) showed that no engine can turn all of its heat into work. Some heat must always flow on to a colder place. Rudolf Clausius (1850) put it simply: heat does not flow by itself from a colder body to a hotter one. In 1865 he defined a new quantity for it, which he named <i>entropy</i>, from the Greek for "transformation". He summed up the two laws in two sentences: "The energy of the world is constant. The entropy of the world tends to a maximum."</p>
+<p>What entropy <i>is</i> became clear through Ludwig Boltzmann (1877). It measures how many microscopic arrangements, or <i>microstates</i>, look the same from outside. Max Planck wrote his idea as $S = k \log W$, and it is carved on Boltzmann's grave in Vienna. Today the same quantity measures information (Claude Shannon, 1948). It also limits the efficiency of power stations and refrigerators, and it explains why time seems to have a direction: why eggs break but do not unbreak, and why ink spreads in water but never gathers again.</p>
+<h2>Counting the ways</h2>
+$$ \Omega(n) = \binom{N}{n} = \frac{N!}{n!\,(N-n)!} $$
+<span class="fx"><b>In words:</b> the number of ways to choose which $n$ of the $N$ particles are on the left. One way to have none there, $N$ ways to have exactly one, and enormously many ways to have about half. For 4 particles the counts are 1, 4, 6, 4, 1 (16 in all). For 1000 particles the half-and-half split alone has about $2.7 \times 10^{299}$ ways. Here a microstate is simply "which side each particle is on". The coarse description that we can see, "$n$ on the left", is the macrostate.<span class="sym">$N$ — number of particles; $n$ — number on the left; $\Omega$ — number of microstates (ways) for that split; $N!$ — $N$ factorial, $1 \times 2 \times \dots \times N$</span></span>
+$$ S = k \ln \Omega $$
+<span class="fx"><b>In words:</b> Boltzmann's entropy is the natural logarithm of the number of ways, times Boltzmann's constant. The logarithm turns astronomically large numbers into manageable ones. It also makes entropy add up: two systems side by side have $\Omega_1 \Omega_2$ ways together, so their entropies add. All on the left means $\Omega = 1$ and $S = 0$. The lab shows $S/k$, a pure number.<span class="sym">$S$ — entropy (J/K); $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ — <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">Boltzmann constant</a></span></span>
+$$ \Delta S = N k \ln 2 $$
+<span class="fx"><b>In words:</b> when a gas spreads from one half into the whole box, each particle gains a factor of 2 in where it can be. The number of ways grows by $2^N$, and the entropy by $Nk\ln 2$. The largest count, $\binom{N}{N/2}$, is very close to $2^N$ on a logarithmic scale: for 1000 particles, $\ln\binom{1000}{500} = 689.5$ against $1000\ln 2 = 693.1$. Clausius's heat-based entropy gives exactly the same $Nk\ln 2$ for this free expansion of an ideal gas, so the two definitions agree.<span class="sym">$\Delta S$ — entropy change when the gas doubles its volume (J/K)</span></span>
+$$ \Delta S = \frac{Q}{T} $$
+<span class="fx"><b>In words:</b> Clausius's original definition: heat $Q$ flowing slowly into a body at absolute temperature $T$ raises its entropy by $Q/T$. The same heat raises the entropy of a cold body more than that of a hot one. So when heat flows from hot to cold, the cold body gains more entropy than the hot one loses, and the total goes up. That is why heat flows that way and not the other.<span class="sym">$Q$ — heat put in reversibly (J); $T$ — absolute temperature (K)</span></span>
+<p>The second law, then: <b>the entropy of an isolated system does not decrease</b>. It can stay the same only for ideal, perfectly reversible changes. It is a law of overwhelming probability rather than of strict necessity. For the few particles of the lab you can watch it being broken now and then. For the $10^{22}$ molecules in a litre of air, the chance of all of them gathering in one half is $2^{-10^{22}}$. That would not happen once in a time far longer than the age of the universe, so in practice it is never broken. The same counting is behind the <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">first law</a>'s limits: energy is conserved, but it drifts into its most spread-out forms.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Entropy is disorder."</b> That is a loose picture that often misleads, because crystals forming in a cooling solution look "orderly". Entropy is the number of microscopic arrangements that look the same, and the heat released when crystals form raises the entropy of their surroundings by more.</li>
+  <li><b>"The second law says entropy can never decrease anywhere."</b> It can, locally: a refrigerator cools its inside, and a living cell builds ordered molecules. Each does so by exporting more entropy to its surroundings, as heat, so the total still rises.</li>
+  <li><b>"A gas returning to one side breaks the laws of physics."</b> It does not. It is allowed but improbable. With 4 particles it happens about one sixteenth of the time. The laws of motion run equally well backwards, and the direction of time comes from starting in a very improbable state.</li>
+</ul></div>
+<p><b>About the lab.</b> The particles move in straight lines inside a two-dimensional box and bounce off the walls and the partition without losing energy. They do not collide with each other, which is enough to make them wander between the halves. Their speeds are drawn at random (seeded). The opening is a gap in the middle of the partition, as a fraction of the box height, and 100% removes the partition. The entropy counts only "which half each particle is in". It leaves out positions within a half and speeds, which do not change on average. Time is in arbitrary units: the particles' typical speed is one box height per unit. The "share of time all on the left" is measured from the first moment the two halves are equally full.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With 200 particles and a 20% opening, press Release. $S/k$ climbs from 0 and reaches 95% of its maximum, 135.75 ($200\ln 2 = 138.63$), after about 21 time units (the exact time depends on the random start). After that it never drops below about 92% of the maximum, and the particles never all come back to the left.</li>
+  <li>Choose 4 particles, remove the partition (100%) and set the playback to 100×. $S/k$ jumps between 0, 1.39 and 1.79. By 2000 time units all 4 have come back to the left about 200 times, and they have spent 6.2% of the time there, close to $2^{-4} = 6.25\%$.</li>
+  <li>With 1000 particles the climb is smooth. The maximum is $\ln\binom{1000}{500} = 689.47$, and once there $S/k$ stays above 95% of it, while the chance of all being on the left is $2^{-1000} \approx 10^{-301}$.</li>
+  <li>Back at 200 particles, compare a 10% opening with 100%. $S/k$ reaches 95% of its maximum after about 27 time units with the narrow gap, but after only 1.5 with no partition. The wall changes how fast the gas spreads, not where it ends up.</li>
+</ul></div>
+<div class="refs">References: R. Clausius, "Über verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie", Annalen der Physik 201 (7), 353–400 (1865); L. Boltzmann, "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung", Sitzungsberichte der Akademie der Wissenschaften Wien 76, 373–435 (1877); S. Carnot, "Réflexions sur la puissance motrice du feu" (Paris, 1824); M. Planck, "Vorlesungen über die Theorie der Wärmestrahlung" (1906); C. E. Shannon, "A mathematical theory of communication", Bell System Technical Journal 27 (1948); R. P. Feynman, R. B. Leighton and M. Sands, "The Feynman Lectures on Physics", Vol. I, chapters 44 and 46 (1963); D. V. Schroeder, "An Introduction to Thermal Physics" (Addison-Wesley, 2000), chapters 2 and 3; OpenStax, "University Physics Volume 2", chapter 4 (The second law of thermodynamics) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const BW = 2, BH = 1, DT = 0.005, SAMPLE = 0.05, LN2 = Math.log(2), LN10 = Math.log(10);
+const P = new L.Plot("#c", { height: 250, equal: true, xlim: [-0.04, 2.04], ylim: [-0.04, 1.04], pad: { l: 10, r: 10, t: 10, b: 10 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [0, 30], ylim: [0, 150], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const H = new L.Plot("#c3", { height: 160, xlim: [0, 200], ylim: [0, 1], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  N: { type: "select", label: "number of particles N", options: { 4: "4", 10: "10", 40: "40", 200: "200", 1000: "1000" }, value: "200" },
+  gap: { label: "opening in the partition", min: 0.05, max: 1, step: 0.05, value: 0.2, fmt: (v) => Math.round(v * 100) + " %" + (v >= 1 ? " (no partition)" : "") },
+  spd: { type: "select", label: "playback speed", options: { 1: "1× (3 time units per second)", 10: "10×", 100: "100×" }, value: "1" },
+  btns: { type: "buttons", items: [{ label: "▶ Release", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (k) => { if (k === "spd") return; loop.stop(); init(); draw(); });
+let st = null;
+const lnOmega = (N, n) => L.lchoose(N, n);
+function init() {
+  const N = +ui.v.N, R = L.Random(11 + N), z = (n) => new Float64Array(n);
+  st = { N, x: z(N), y: z(N), vx: z(N), vy: z(N), t: 0, nL: N, hist: [[0, N, 0]], out: false, isAll: true, returns: 0, eq: false, tEq: 0, tAll: 0, t95: NaN };
+  for (let i = 0; i < N; i++) { st.x[i] = 0.02 + 0.96 * R.u(); st.y[i] = R.u(); st.vx[i] = R.n(0, Math.SQRT1_2); st.vy[i] = R.n(0, Math.SQRT1_2); }
+}
+function step() {
+  const { N, x, y, vx, vy } = st, g = ui.v.gap, y0 = (1 - g) / 2, y1 = (1 + g) / 2;
+  let nL = 0;
+  for (let i = 0; i < N; i++) {
+    const xo = x[i];
+    x[i] += vx[i] * DT; y[i] += vy[i] * DT;
+    if (y[i] < 0) { y[i] = -y[i]; vy[i] = -vy[i]; } else if (y[i] > BH) { y[i] = 2 * BH - y[i]; vy[i] = -vy[i]; }
+    if (x[i] < 0) { x[i] = -x[i]; vx[i] = -vx[i]; } else if (x[i] > BW) { x[i] = 2 * BW - x[i]; vx[i] = -vx[i]; }
+    if (g < 1 && (xo - 1) * (x[i] - 1) < 0 && (y[i] < y0 || y[i] > y1)) { x[i] = 2 - x[i]; vx[i] = -vx[i]; }   // hit the partition
+    if (x[i] < 1) nL++;
+  }
+  st.t += DT; st.nL = nL;
+  if (nL < N) { st.out = true; st.isAll = false; } else if (st.out && !st.isAll) { st.isAll = true; st.returns++; }
+  if (!st.eq && 2 * nL <= N) st.eq = true;
+  if (st.eq) { st.tEq += DT; if (nL === N) st.tAll += DT; }
+  const S = lnOmega(N, nL);
+  if (isNaN(st.t95) && S >= 0.95 * lnOmega(N, Math.floor(N / 2))) st.t95 = st.t;
+  if (Math.round(st.t / DT) % Math.round(SAMPLE / DT) === 0) st.hist.push([st.t, nL, S]);
+}
+function advance(T) { while (st.t < T - 1e-9) step(); }
+const big = (lnx) => lnx / LN10 < 6 ? Math.round(Math.exp(lnx)).toLocaleString("en-US") : "10^" + (lnx / LN10).toFixed(1);
+function draw() {
+  const { N, x, y, nL } = st, g = ui.v.gap, Smax = lnOmega(N, Math.floor(N / 2)), S = lnOmega(N, nL);
+  P.clear();
+  P.rect(0, 0, BW, BH, { fill: L.col("neutral"), alpha: 0.3, stroke: L.col("ink2"), width: 2 });
+  if (g < 1) { P.line([1, 1], [0, (1 - g) / 2], { color: L.col("ink"), width: 4 }); P.line([1, 1], [(1 + g) / 2, 1], { color: L.col("ink"), width: 4 }); }
+  else P.line([1, 1], [0, 1], { color: L.col("ink2"), width: 1, dash: [4, 4] });
+  const r = N > 300 ? 2.2 : N > 50 ? 3 : 6;
+  for (let i = 0; i < N; i++) P.dot(x[i], y[i], { r, color: L.col(x[i] < 1 ? "s1" : "s2"), ring: N <= 50 });
+  const T = Math.max(30, st.t);
+  Q.setLimits([0, T], [0, Math.max(1, N * LN2) * 1.1]);
+  Q.clear().axes({ xlabel: "time (arbitrary units)", ylabel: "entropy S / k" });
+  Q.hline(Smax, { color: L.col("ink2"), dash: [6, 4], width: 1.2 });
+  Q.hline(N * LN2, { color: L.col("s4"), dash: [2, 3], width: 1.2 });
+  Q.line(st.hist.map((h) => h[0]), st.hist.map((h) => h[2]), { color: L.col("s3"), width: 2 });
+  const pn = (n) => Math.exp(lnOmega(N, n) - N * LN2);   // probability of n on the left when every particle is equally likely on either side
+  const ns = L.range(N + 1), pmax = pn(Math.floor(N / 2));
+  H.setLimits([-0.5, N + 0.5], [0, pmax * 1.15]);
+  H.clear().axes({ xlabel: "number of particles on the left, n", ylabel: "chance of n" });
+  if (N <= 40) H.bars(ns, ns.map(pn), 0.8, { color: L.col("s1") }); else H.area(ns, ns.map(pn), { color: L.col("s1"), alpha: 0.4 });
+  H.vline(nL, { color: L.col("s8"), width: 2 });
+  const share = st.tEq > 0 ? L.pct(st.tAll / st.tEq, 2) : "–";
+  L.readout("#ro", {
+    "left | right": nL + " | " + (N - nL),
+    "ways Ω for this split": big(S),
+    "entropy S/k = ln Ω": S.toFixed(2),
+    "largest possible S/k": Smax.toFixed(2) + "  (N ln 2 = " + (N * LN2).toFixed(1) + ")",
+    "chance all on the left, 2^−N": N <= 20 ? L.pct(Math.pow(2, -N), 2) : "10^" + (-N * Math.log10(2)).toFixed(1),
+    "share of time all on the left": share,
+    "returns to all-left": String(st.returns),
+    "S/k reached 95 % of max at": isNaN(st.t95) ? "–" : st.t95.toFixed(1),
+    "time": st.t.toFixed(1),
+  });
+}
+P.ondraw = draw; Q.ondraw = draw; H.ondraw = draw;
+L.legend("#leg", [{ label: "particle in the left half", color: L.col("s1"), kind: "dot" }, { label: "in the right half", color: L.col("s2"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "S/k = ln Ω(n)", color: L.col("s3"), kind: "line" }, { label: "largest possible, ln Ω(N/2)", color: L.col("ink2"), kind: "dash" }, { label: "N ln 2", color: L.col("s4"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "chance of each split, Ω(n) / 2^N", color: L.col("s1"), kind: "box" }, { label: "split now", color: L.col("s8"), kind: "line" }]);
+const loop = L.loop((dt) => { advance(Math.min(5000, st.t + Math.min(3 * dt * +ui.v.spd, 2e5 / st.N * DT))); draw(); if (st.t >= 5000 - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Release", "⏸ Pause"]);
+
+// mechanism flow: four particles, all sixteen arrangements, and an entropy curve for 100
+(() => {
+  const R = L.Random(3), four = L.range(4).map(() => ({ x: 0.15 + 0.7 * R.u(), y: 0.15 + 0.7 * R.u(), vx: R.n(0, 0.7), vy: R.n(0, 0.7) }));
+  const fold = (u, a, b) => { const w = b - a; u = (((u - a) % (2 * w)) + 2 * w) % (2 * w); return a + (u <= w ? u : 2 * w - u); };
+  const pos = (q, t, free) => [free ? fold(q.x + q.vx * t, 0, 2) : fold(q.x + q.vx * t, 0, 1), fold(q.y + q.vy * t, 0, 1)];
+  const sim = { N: 100 }, Rs = L.Random(7), Sc = [];   // a quick run with 100 particles and no partition
+  const X = L.range(100).map(() => [0.02 + 0.96 * Rs.u(), Rs.u(), Rs.n(0, Math.SQRT1_2), Rs.n(0, Math.SQRT1_2)]);
+  for (let t = 0; t <= 12 + 1e-9; t += 0.05) { let n = 0; X.forEach((p) => { if (fold(p[0] + p[2] * t, 0, 2) < 1) n++; }); Sc.push([t, n, L.lchoose(100, n)]); }
+  const box = (g, x0, y0, w, h, t, free, o = {}) => {
+    g.box(x0, y0, w, h, { fill: "surface", stroke: "ink2", r: 2, lw: 2 });
+    if (!free) { g.line([[x0 + w / 2, y0], [x0 + w / 2, y0 + h * 0.4]], { color: "ink", lw: 4 }); g.line([[x0 + w / 2, y0 + h * 0.6], [x0 + w / 2, y0 + h]], { color: "ink", lw: 4 }); }
+    else g.line([[x0 + w / 2, y0], [x0 + w / 2, y0 + h]], { color: "ink2", lw: 1, dash: [4, 4] });
+    four.forEach((q, i) => { const [px, py] = pos(q, t, free); g.dot(x0 + px / 2 * w, y0 + py * h, 8, { tone: px < 1 ? "s1" : "s2", label: String.fromCharCode(65 + i) }); });
+  };
+  const head = (g, s, y = 24) => g.text(16, y, s, { size: 12.5, bold: true, align: "left" });
+  const arrangements = L.range(16).map((m) => L.range(4).map((i) => (m >> (3 - i)) & 1));   // 1 = on the left
+  const groups = [4, 3, 2, 1, 0].map((n) => arrangements.filter((a) => L.sum(a) === n));
+  const steps = [
+    { how: 0, title: "All on the left: one way", dur: 3.5,
+      text: "Four particles, A to D, start in the left half behind a partition. Only one arrangement fits \"all four on the left\": $\\Omega = 1$, so $S = k\\ln 1 = 0$.",
+      draw(g, p) { const w = Math.min(g.W * 0.55, 2 * (g.H - 80)); box(g, 20, 50, w, w / 2, 2 * p, false); head(g, "Ω = 1,   S/k = ln 1 = 0"); } },
+    { how: 1, title: "The wall opens; they wander", dur: 5,
+      text: "With the partition gone, each particle bounces around the whole box. After a while each one is equally likely to be found in either half, whatever the others do.",
+      draw(g, p) { const w = Math.min(g.W * 0.55, 2 * (g.H - 80)), t = 6 * p; box(g, 20, 50, w, w / 2, 2 + t, true);
+        const n = four.filter((q) => pos(q, 2 + t, true)[0] < 1).length; head(g, "now " + n + " on the left, " + (4 - n) + " on the right"); } },
+    { how: 2, title: "Count the arrangements", dur: 5,
+      text: "All 16 ways four particles can share two halves, grouped by how many are on the left: 1, 4, 6, 4, 1. The even split has the most ways (6), and all-on-the-left has the fewest (1).",
+      draw(g, p) { const cw = Math.min(26, (g.W - 60) / 24), gx = (g.W - 5 * (4 * cw + 18)) / 2 + 9;
+        groups.forEach((grp, k) => { const x0 = gx + k * (4 * cw + 18), a = g.seg(p, k * 0.15, k * 0.15 + 0.3);
+          g.text(x0 + 2 * cw, 30, (4 - k) + " left", { size: 12, bold: true }); g.text(x0 + 2 * cw, 48, "Ω = " + grp.length, { size: 12, color: "s3", bold: true });
+          grp.forEach((arr, r) => arr.forEach((l, i) => g.box(x0 + i * cw, 62 + r * (cw + 6), cw - 3, cw, { fill: l ? "s1" : "s2", stroke: l ? "s1" : "s2", r: 3, lw: 1, alpha: a, text: String.fromCharCode(65 + i), size: 10.5, color: "surface" }))); }); } },
+    { how: 3, title: "The gas drifts to the most ways", dur: 5,
+      text: "With 100 particles the counts are astronomical: the half-and-half split has $\\binom{100}{50} \\approx 10^{29}$ ways. $S/k$ climbs from 0 to about 66.8 and then only flickers near the top.",
+      draw(g, p) { const x0 = 60, x1 = g.W - 20, y0 = g.H - 40, y1 = 40, Smx = L.lchoose(100, 50), X0 = (t) => x0 + (x1 - x0) * t / 12, Y0 = (s) => y0 - (y0 - y1) * s / 75;
+        g.line([[x0, y0], [x1, y0]], { color: "axis", lw: 1.2 }); g.line([[x0, y0], [x0, y1]], { color: "axis", lw: 1.2 });
+        g.line([[x0, Y0(Smx)], [x1, Y0(Smx)]], { color: "ink2", lw: 1.2, dash: [6, 4] }); g.text(x1, Y0(Smx) - 10, "largest: ln Ω(50) = " + Smx.toFixed(1), { size: 11, color: "ink2", align: "right" });
+        [0, 25, 50, 75].forEach((s) => g.text(x0 - 6, Y0(s), String(s), { size: 10.5, color: "ink2", align: "right" })); g.text(x0 - 6, y1 - 14, "S/k", { size: 10.5, color: "ink2", align: "right" });
+        g.text((x0 + x1) / 2, y0 + 18, "time (arbitrary units)", { size: 10.5, color: "ink2" });
+        const k = Math.max(2, Math.round(p * (Sc.length - 1)) + 1), pts = Sc.slice(0, k).map((h) => [X0(h[0]), Y0(h[2])]); g.line(pts, { color: "s3", lw: 2.2 });
+        const last = Sc[k - 1]; head(g, "100 particles, no partition: " + last[1] + " on the left, S/k = " + last[2].toFixed(1)); } },
+    { how: 4, title: "Back is possible, but improbable", dur: 5,
+      text: "The chance of finding all $N$ on the left is $2^{-N}$. For 4 particles that is 1 in 16; for 100 particles about 1 in $10^{30}$; for the $10^{22}$ molecules in a litre of air it would not happen in many lifetimes of the universe.",
+      draw(g, p) { const rows = [["4 particles", 4], ["10", 10], ["40", 40], ["100", 100], ["1000", 1000]], x0 = 120, x1 = g.W - 30, top = 40, rh = (g.H - 80) / rows.length;
+        g.text(x0, top - 14, "chance all on the left (log scale): 10^0 at the left edge, 10^−301 at the right edge", { size: 11, color: "ink2", align: "left" });
+        rows.forEach(([lb, N], i) => { const y = top + i * rh, e = N * Math.log10(2), a = g.seg(p, i * 0.15, i * 0.15 + 0.3), w = (x1 - x0) * Math.min(1, e / 301.03) * a;
+          g.text(x0 - 10, y + rh * 0.35, lb, { size: 12, align: "right", bold: true }); g.box(x0, y + 4, Math.max(2, w), rh * 0.5, { fill: "s8", stroke: "s8", r: 3, lw: 1, alpha: 0.85 });
+          const lbl = N <= 10 ? "1 in " + Math.pow(2, N) : "1 in 10^" + e.toFixed(0), inside = w > (x1 - x0) * 0.6;
+          if (a > 0.7) g.text(inside ? x0 + w - 8 : x0 + Math.max(2, w) + 8, y + rh * 0.35, lbl, { size: 12, align: inside ? "right" : "left", color: inside ? "surface" : "s8", bold: true }); }); } },
+  ];
+  L.flow({ title: "Watch the gas spread", steps, height: (w) => Math.max(300, Math.min(360, w * 0.56)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(st.t + 0.5); return st.t < 60 - 1e-9; }, init, { draw });
+</script>
+</body></html>

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Travelling waves</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="traveling-waves">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a stadium wave. Each spectator only stands up and sits down again, yet a bump sweeps round the whole stadium, far faster than anyone could walk. Nobody travels; the <i>pattern</i> does. A wave on a rope works the same way. Each bit of rope is tied to its neighbours, so when one bit moves up it drags the next one up a moment later. The shake is handed on from bit to bit. What arrives at the far end is energy and a shape, not rope.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A hand moves the end of a tight rope up and down. The rope's tension makes the first bit pull its neighbour along.</li>
+    <li>Each bit copies the motion of the bit before it, a little later. So the shape runs along the rope at a fixed speed $v = \sqrt{T/\mu}$, set by the tension and the rope's mass per metre.</li>
+    <li>Every bit only bobs up and down around its home. A marked bead lets the crests pass under it and never moves along.</li>
+    <li>In one period the hand makes one full shake, and the pattern moves on by one wavelength $\lambda$. So speed = frequency × wavelength: $v = f\lambda$.</li>
+    <li>The hand does work on the rope, and that energy flows along with the wave: the rope carries energy, not matter.</li>
+    <li>Push the end back and forth along the rope (or along a spring) instead, and the same thing happens as a longitudinal wave: coils bunch up and spread apart, while each coil only shuffles back and forth.</li>
+  </ol>
+</div>
+<h2>From vibrating strings to the wave equation</h2>
+<p>Musicians knew long before physicists that a tighter, thinner or shorter string sounds higher. Marin Mersenne put this into rules in his <i>Harmonie universelle</i> (1636). Brook Taylor (1713) worked out from Newton's laws how fast a stretched string vibrates. Then in 1747 Jean le Rond d'Alembert wrote down the <i>wave equation</i> for a string and found its general solution. Any shape at all can run along the rope, to the left or to the right, without changing, always at the same speed $\sqrt{T/\mu}$. A wave is a travelling shape.</p>
+<p>The same idea runs through physics. Sound is a longitudinal wave of pressure in air (a page of its own). Earthquakes send out both kinds: the push-pull P waves are faster and arrive first, and the side-to-side S waves arrive later. Seismologists find how far away a quake was from the delay between the two. Light is a transverse wave of electric and magnetic fields that needs no rope at all. Ocean waves carry the energy of a distant storm across thousands of kilometres, while the water mostly goes round in small circles.</p>
+<h2>Speed, frequency and wavelength</h2>
+$$ v = f\,\lambda $$
+<span class="fx"><b>In words:</b> during one period $1/f$ the hand makes one full shake, and the pattern moves on by one wavelength, the distance from one crest to the next. Distance divided by time gives the speed. This holds for every wave. Shake twice as often on the same rope, and the crests come twice as close together, while the speed stays the same.<span class="sym">$v$ — wave speed (m/s); $f$ — frequency, full shakes per second (Hz); $\lambda$ — wavelength (m)</span></span>
+$$ v = \sqrt{\frac{T}{\mu}} $$
+<span class="fx"><b>In words:</b> the speed is set by the rope, not by the hand. A tighter rope pulls each bit back into line faster, so the shape runs faster. A heavier rope has more <a href="../../02-motion-forces/newtons-second-law/index.html">inertia</a> to get moving, so the shape runs slower. The square root means you need four times the tension to double the speed. Check the units: newtons divided by kilograms per metre is $\mathrm{(kg\,m/s^2)/(kg/m)} = \mathrm{m^2/s^2}$, and its square root is a speed.<span class="sym">$T$ — tension in the rope (N); $\mu$ — mass per unit length (kg/m)</span></span>
+$$ y(x, t) = A \sin\!\big(2\pi f\,(t - x/v)\big) $$
+<span class="fx"><b>In words:</b> the bit of rope at distance $x$ from the hand does exactly what the hand did a time $x/v$ earlier. That delay is the time the wave needs to get there. Each bit moves in <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a> with the hand's amplitude and frequency. Only the timing changes along the rope, and that delay is what makes the pattern travel.<span class="sym">$y$ — sideways displacement of the rope (m); $x$ — distance along the rope from the hand (m); $t$ — time (s); $A$ — amplitude (m)</span></span>
+$$ P = \tfrac12 \sqrt{T\mu}\;\omega^2 A^2, \qquad \omega = 2\pi f $$
+<span class="fx"><b>In words:</b> the average power the hand puts in, which the wave carries away along the rope. It grows with the square of the amplitude and the square of the frequency. A shake twice as large or twice as fast carries four times the power. It is the energy of the bobbing rope per metre, $\tfrac12\mu\omega^2A^2$, carried along at the speed $v$.<span class="sym">$P$ — average power carried by the wave (W); $\omega$ — angular frequency (rad/s)</span></span>
+<h2>Transverse and longitudinal waves</h2>
+<p>On a rope the bits move across the direction the wave travels: a <i>transverse</i> wave. On a long spring you can also push and pull the end along its length. Then the coils bunch up (a compression) and spread out (a rarefaction), and these regions travel along while each coil only shuffles back and forth: a <i>longitudinal</i> wave. Sound in air is longitudinal. Fluids cannot carry transverse waves through their bulk, because they do not spring back when sheared. That is why S waves cannot cross the Earth's liquid outer core, which is how seismologists discovered that it is liquid.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The wave carries the rope (or the water) along."</b> Each bit only moves back and forth around its home. Watch the red bead. What travels is the pattern and the energy.</li>
+  <li><b>"Shake faster and the wave goes faster."</b> The speed is fixed by the rope (tension and mass per metre). A faster shake only packs the crests closer: the wavelength gets shorter, and $v = f\lambda$ stays the same.</li>
+  <li><b>"A bigger wave travels faster."</b> On an ideal rope the amplitude changes the energy carried, not the speed.</li>
+</ul></div>
+<p><b>About the lab.</b> The rope is 12 m of an ideal, perfectly flexible rope with a mass of $\mu = 0.1\,\mathrm{kg/m}$ (a heavy rope) and no losses. It is cut into 5 cm pieces, and the wave equation is stepped forward every 1 ms (a standard leapfrog scheme, which is the velocity Verlet method for this kind of problem). The far end lets every wave pass out, as if the rope went on for ever, so nothing reflects. The animation runs at a quarter of real speed, and the clock shows the real time. The wave speed is <i>measured</i>, from the delay between the wave's arrival at 3 m and at 9 m. The power is measured from the force and speed of the hand. For the longitudinal (spring) view the same equation is used, with the spring's stiffness (force per unit stretch, in newtons) taking the place of the tension. Across the rope the vertical axis is stretched to make the displacements visible. In the spring view the displacements along the spring are drawn up to 4 times larger (the axis label says by how much), while the readouts and the time plot give the true values.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Shake with the defaults (2 Hz, 10 cm, 10 N). The measured speed is 10.00 m/s, equal to $\sqrt{10/0.1}$, and the crests are 5.00 m apart. The red bead at 6 m bobs exactly ±10 cm and stays at 6 m. The hand puts in 0.79 W.</li>
+  <li>Double the frequency to 4 Hz. The speed stays at 10 m/s (9.99 m/s measured: the 5 cm pieces make short waves a tiny bit slower), but the wavelength halves to 2.50 m. The power is four times as large: 3.18 W measured, 3.16 W from the formula.</li>
+  <li>Back at 2 Hz, quadruple the tension to 40 N. The speed doubles to 20.00 m/s and the wavelength to 10.00 m, so less than one and a half waves now fit on the 12 m rope.</li>
+  <li>Switch to the longitudinal (spring) view. The bunched and spread coils travel at the same 10 m/s, while the red coil only shuffles ±10 cm around 6 m.</li>
+</ul></div>
+<div class="refs">References: J. le Rond d'Alembert, "Recherches sur la courbe que forme une corde tendue mise en vibration", Histoire de l'Académie royale des sciences et belles lettres de Berlin 3 (1747, printed 1749); B. Taylor, "De motu nervi tensi", Philosophical Transactions of the Royal Society 28 (1713); M. Mersenne, "Harmonie universelle" (Paris, 1636); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 16 (Waves I); OpenStax, "University Physics Volume 1", chapter 16 (Waves) (2016); A. P. French, "Vibrations and Waves" (MIT Introductory Physics Series, 1971).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const MU = 0.1, LR = 12, DX = 0.05, DT = 0.001, NX = Math.round(LR / DX) + 1, IM = Math.round(6 / DX), I1 = Math.round(3 / DX), I2 = Math.round(9 / DX);
+const SLOW = 0.25, TWIN = 4, TMAX = 60;
+const P = new L.Plot("#c", { height: 250, xlim: [-0.4, 12.2], ylim: [-0.3, 0.3], pad: { l: 52, r: 12, t: 26, b: 34 } });
+const Q = new L.Plot("#c2", { height: 160, xlim: [0, TWIN], ylim: [-0.17, 0.17], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  f: { label: "frequency f of the hand", min: 0.5, max: 4, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) + " Hz" },
+  A: { label: "amplitude A of the hand", min: 0.02, max: 0.15, step: 0.01, value: 0.1, fmt: (v) => Math.round(v * 100) + " cm" },
+  T: { label: "tension T (stiffness for the spring)", min: 2.5, max: 40, step: 0.5, value: 10, fmt: (v) => (+v).toFixed(1) + " N" },
+  kind: { type: "select", label: "wave type", options: { trans: "transverse (rope, up and down)", long: "longitudinal (spring, back and forth)" }, value: "trans" },
+  btns: { type: "buttons", items: [{ label: "▶ Shake", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+const xs = Float64Array.from({ length: NX }, (_, i) => i * DX);
+let st = null;
+const speed = () => Math.sqrt(ui.v.T / MU);
+function init() {
+  st = { a: new Float64Array(NX), b: new Float64Array(NX), c: new Float64Array(NX), t: 0, seen: [false, false], tc: [NaN, NaN], work: 0, tw: 0, mk: 0, hist: [[0, 0, 0]] };
+}
+function step() {   // leapfrog step of the wave equation; a = previous, b = current, c = next
+  const v = speed(), C2 = (v * DT / DX) ** 2, r = (v * DT - DX) / (v * DT + DX), w = 2 * Math.PI * ui.v.f, A = ui.v.A;
+  const u0 = st.a, u1 = st.b, u2 = st.c;
+  for (let i = 1; i < NX - 1; i++) u2[i] = 2 * u1[i] - u0[i] + C2 * (u1[i + 1] - 2 * u1[i] + u1[i - 1]);
+  st.t += DT;
+  u2[0] = A * Math.sin(w * st.t);                                  // the hand
+  u2[NX - 1] = u1[NX - 2] + r * (u2[NX - 2] - u1[NX - 1]);         // far end: lets waves pass out (Mur boundary)
+  [I1, I2].forEach((i, j) => {                                     // arrival timing: first upward zero crossing after a trough
+    if (u2[i] < -0.2 * A) st.seen[j] = true;
+    if (st.seen[j] && isNaN(st.tc[j]) && u1[i] < 0 && u2[i] >= 0) st.tc[j] = st.t - DT + DT * (-u1[i]) / (u2[i] - u1[i]);
+  });
+  if (st.t > 1 / ui.v.f) {                                         // power from the hand: force -T dy/dx times velocity
+    const ux = (-3 * u2[0] + 4 * u2[1] - u2[2]) / (2 * DX), ut = A * w * Math.cos(w * st.t);
+    st.work += -ui.v.T * ux * ut * DT; st.tw += DT;
+  }
+  st.mk = Math.max(st.mk, Math.abs(u2[IM]));
+  st.a = u1; st.b = u2; st.c = u0;
+  if (Math.round(st.t / DT) % 10 === 0) st.hist.push([st.t, u2[0], u2[IM]]);
+}
+function advance(T) { while (st.t < T - 1e-9 && st.t < TMAX) step(); }
+function crossings() {   // positions where the rope passes zero going down (in +x), behind the front
+  const u = st.b, front = Math.min(LR - 0.3, speed() * st.t), out = [];
+  for (let i = 1; i < NX - 1; i++) { if (xs[i + 1] > front) break; if (xs[i] > 0.3 && u[i] > 0 && u[i + 1] <= 0) out.push(xs[i] + DX * u[i] / (u[i] - u[i + 1])); }
+  return out;
+}
+function draw() {
+  const u = st.b, v = speed(), lam = v / ui.v.f, A = ui.v.A, trans = ui.v.kind === "trans", front = v * st.t;
+  const EX = Math.max(1, Math.min(4, Math.floor(0.45 * lam / (2 * Math.PI * A))));   // longitudinal drawing: displacements enlarged, coils never cross
+  P.clear().axes(trans ? { xlabel: "position along the rope x (m)", ylabel: "displacement y (m)" } : { xlabel: "position along the spring x (m)" + (EX > 1 ? ", displacements drawn " + EX + "× larger" : ""), ylabel: "(side view)", yticks: [] });
+  if (front < LR) P.vline(front, { color: L.col("ink2"), dash: [3, 4], width: 1 });
+  if (front < LR) P.text("front", front, 0.27, { size: 11, color: L.col("ink2"), align: "center" });
+  P.vline(6, { color: L.col("s8"), dash: [2, 4], width: 1, alpha: 0.6 });
+  if (trans) {
+    P.line(Array.from(xs), Array.from(u), { color: L.col("s1"), width: 2.5 });
+    P.rect(-0.38, u[0] - 0.05, -0.08, u[0] + 0.05, { fill: L.col("ink2"), alpha: 0.8 });
+    P.dot(6, u[IM], { r: 7, color: L.col("s8") });
+  } else {
+    for (let i = 0; i < NX; i += 4) P.line([xs[i] + EX * u[i], xs[i] + EX * u[i]], [-0.16, 0.16], { color: L.col(i === IM ? "s8" : "s1"), width: i === IM ? 3.5 : 1.6 });
+    P.line([0, LR], [-0.16, -0.16], { color: L.col("ink2"), width: 0.8 }); P.line([0, LR], [0.16, 0.16], { color: L.col("ink2"), width: 0.8 });
+    P.rect(EX * u[0] - 0.38, -0.2, EX * u[0] - 0.08, 0.2, { fill: L.col("ink2"), alpha: 0.8 });
+  }
+  const cr = crossings();
+  if (cr.length >= 2) { const y = trans ? -0.25 : 0.23; P.arrow(cr[0], y, cr[1], y, { color: L.col("ink"), width: 1.3, head: 7 }); P.arrow(cr[1], y, cr[0], y, { color: L.col("ink"), width: 1.3, head: 7 }); P.text("λ", (cr[0] + cr[1]) / 2, y, { size: 13, weight: "bold", color: L.col("ink"), dy: -9, align: "center" }); }
+  const t0 = Math.max(0, st.t - TWIN), H = st.hist.filter((h) => h[0] >= t0 - 1e-9);
+  Q.setLimits([t0, t0 + TWIN], [-0.17, 0.17]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: trans ? "displacement y (m)" : "displacement (m)" });
+  Q.hline(0, { color: L.col("ink2"), width: 0.8 });
+  Q.line(H.map((h) => h[0]), H.map((h) => h[1]), { color: L.col("ink2"), width: 1.5, dash: [5, 4] });
+  Q.line(H.map((h) => h[0]), H.map((h) => h[2]), { color: L.col("s8"), width: 2 });
+  const dl = st.tc[1] - st.tc[0], w = 2 * Math.PI * ui.v.f;
+  L.readout("#ro", {
+    "wave speed √(T/μ)": v.toFixed(2) + " m/s",
+    "measured speed (3 m → 9 m)": isNaN(dl) ? "– (wait for the wave)" : (6 / dl).toFixed(2) + " m/s",
+    "wavelength v/f": lam.toFixed(2) + " m",
+    "measured wavelength": cr.length >= 2 ? (L.mean(cr.slice(1).map((c, i) => c - cr[i]))).toFixed(2) + " m" : (lam > 5.5 ? "longer than the rope can show" : "–"),
+    "period 1/f": (1 / ui.v.f).toFixed(3) + " s",
+    "power ½√(Tμ)ω²A²": (0.5 * Math.sqrt(ui.v.T * MU) * w * w * A * A).toFixed(3) + " W",
+    "power from the hand, measured": st.tw > 0.2 ? (st.work / st.tw).toFixed(3) + " W" : "–",
+    "red bead: farthest from home": (st.mk * 100).toFixed(1) + " cm",
+    "time (real)": st.t.toFixed(2) + " s",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "rope / spring", color: L.col("s1"), kind: "line" }, { label: "marked bead at 6 m", color: L.col("s8"), kind: "dot" }, { label: "wave front", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "hand", color: L.col("ink2"), kind: "dash" }, { label: "marked bead at 6 m", color: L.col("s8"), kind: "line" }]);
+const loop = L.loop((dt) => { advance(st.t + dt * SLOW); draw(); if (st.t >= TMAX - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Shake", "⏸ Pause"]);
+
+// mechanism flow: the exact travelling wave of the default rope (10 N, 0.1 kg/m, 2 Hz, 10 cm)
+(() => {
+  const v = 10, f = 2, A = 0.1, lam = v / f, w = 2 * Math.PI * f, Pw = 0.5 * Math.sqrt(10 * MU) * w * w * A * A;
+  const y = (x, t) => (x <= v * t ? A * Math.sin(w * (t - x / v)) : 0);
+  const lay = (g) => { const x0 = 40, x1 = g.W - 24, ym = g.H * 0.55, sy = Math.min(55, g.H * 0.17) / A; return { X: (x) => x0 + (x1 - x0) * x / LR, Y: (u) => ym - u * sy, ym, sy }; };
+  const rope = (g, Lo, t, o = {}) => {
+    const pts = []; for (let i = 0; i <= 240; i++) { const x = LR * i / 240; pts.push([Lo.X(x), Lo.Y(y(x, t))]); }
+    g.line([[Lo.X(0), Lo.ym], [Lo.X(LR), Lo.ym]], { color: "grid", lw: 1 });
+    g.line(pts, { color: "s1", lw: 2.5, alpha: o.alpha ?? 1 });
+    g.box(Lo.X(0) - 26, Lo.Y(y(0, t)) - 12, 20, 24, { fill: "ink2", stroke: "ink2", r: 4 });
+    for (let x = 0; x <= LR; x += 2) g.text(Lo.X(x), g.H - 14, x + " m", { size: 10.5, color: "ink2" });
+    const fr = v * t; if (fr < LR) { g.line([[Lo.X(fr), Lo.ym - 62], [Lo.X(fr), Lo.ym + 62]], { color: "ink2", lw: 1, dash: [3, 4] }); g.text(Lo.X(fr), Lo.ym - 72, "front", { size: 10.5, color: "ink2" }); }
+  };
+  const bead = (g, Lo, t, big) => { g.line([[Lo.X(6), Lo.Y(A) - 6], [Lo.X(6), Lo.Y(-A) + 6]], { color: "s8", lw: 1, dash: [2, 3] }); g.dot(Lo.X(6), Lo.Y(y(6, t)), big ? 7 : 5, { tone: "s8" }); };
+  const head = (g, s) => g.text(16, 22, s, { size: 12.5, align: "left", bold: true });
+  const steps = [
+    { how: 0, title: "The hand shakes the end", dur: 3.5,
+      text: "The hand lifts the end 10 cm and brings it back in a quarter of a second. Tension pulls the next bits of rope up after it: a hump forms.",
+      draw(g, p) { const Lo = lay(g), t = 0.25 * p; rope(g, Lo, t); head(g, "t = " + t.toFixed(3) + " s"); bead(g, Lo, t, false); } },
+    { how: 1, title: "The shape runs along", dur: 4,
+      text: "Each bit copies the bit before it, a little later. The front moves at $v = \\sqrt{T/\\mu} = \\sqrt{10/0.1} = 10$ m/s: after 0.9 s it is 9 m down the rope.",
+      draw(g, p) { const Lo = lay(g), t = g.lerp(0.25, 0.9, p); rope(g, Lo, t); bead(g, Lo, t, false); head(g, "t = " + t.toFixed(2) + " s,   front at x = v t = " + (v * t).toFixed(1) + " m"); } },
+    { how: 2, title: "The bead stays home", dur: 4.5,
+      text: "The red bead at 6 m only goes up and down, 10 cm each way, as crest after crest passes under it. It never moves along the rope.",
+      draw(g, p) { const Lo = lay(g), t = g.lerp(0.6, 1.6, p); rope(g, Lo, t, { alpha: 0.45 }); bead(g, Lo, t, true); g.chip(Lo.X(6), Lo.Y(A) - 22, "y = " + (Math.round(y(6, t) * 1000) / 10 || 0).toFixed(1) + " cm", { tone: "s8" }); head(g, "t = " + t.toFixed(2) + " s"); } },
+    { how: 3, title: "One shake, one wavelength", dur: 4,
+      text: "In one period, $1/f = 0.5$ s, the hand makes one shake and a crest moves on by exactly one wavelength, 5 m: $v = f\\lambda = 2 \\times 5 = 10$ m/s.",
+      draw(g, p) { const Lo = lay(g), t = g.lerp(1.7, 2.2, p), x0 = (1.7 - 0.125) * v - 2 * lam; rope(g, Lo, t);   // a crest sits at x0 = 5.75 m at t = 1.7 s
+        const xc = x0 + v * (t - 1.7); g.dot(Lo.X(xc), Lo.Y(A), 6, { tone: "s2" }); g.line([[Lo.X(x0), Lo.Y(A) - 18], [Lo.X(x0), Lo.Y(A) + 4]], { color: "s2", lw: 1.2 });
+        g.arrow(Lo.X(x0), Lo.Y(A) - 14, Lo.X(xc), Lo.Y(A) - 14, { color: "s2", lw: 1.8 }); g.chip((Lo.X(x0) + Lo.X(xc)) / 2, Lo.Y(A) - 32, "crest moved " + (xc - x0).toFixed(2) + " m", { tone: "s2" });
+        head(g, "time since the crest was at " + x0.toFixed(2) + " m: " + (t - 1.7).toFixed(3) + " s"); } },
+    { how: 4, title: "Energy flows along", dur: 4.5,
+      text: "The hand does work on the rope at an average 0.79 W, and the wave carries that energy away at 10 m/s: about 0.079 J sits on every metre of moving rope.",
+      draw(g, p) { const Lo = lay(g), t = g.lerp(0.4, 1.2, p); rope(g, Lo, t); const fr = Math.min(LR, v * t);
+        for (let k = 0; k < 14; k++) { const x = ((k / 14 + p * 0.6) % 1) * fr; g.dot(Lo.X(x), Lo.ym + A * Lo.sy + 16, 3.5, { tone: "s4" }); }
+        g.arrow(Lo.X(0.2), Lo.ym + A * Lo.sy + 30, Lo.X(Math.max(0.6, fr - 0.2)), Lo.ym + A * Lo.sy + 30, { color: "s4", lw: 2 });
+        head(g, "t = " + t.toFixed(2) + " s,   work done by the hand ≈ " + (Pw * t).toFixed(2) + " J"); } },
+    { how: 5, title: "Push-pull: a longitudinal wave", dur: 4.5,
+      text: "Pushed back and forth along its length, a spring carries the same wave as bunched and spread coils. With the same stiffness and mass it travels at the same 10 m/s, and the red coil only shuffles ±10 cm around 6 m.",
+      draw(g, p) { const Lo = lay(g), t = g.lerp(0.6, 1.6, p), sx = (Lo.X(LR) - Lo.X(0)) / LR;
+        for (let x = 0; x <= LR + 1e-9; x += 0.2) { const red = Math.abs(x - 6) < 1e-6, px = Lo.X(x) + 3 * sx * y(x, t); g.line([[px, Lo.ym - 34], [px, Lo.ym + 34]], { color: red ? "s8" : "s1", lw: red ? 3.5 : 1.5 }); }
+        g.box(Lo.X(0) + 3 * sx * y(0, t) - 26, Lo.ym - 40, 18, 80, { fill: "ink2", stroke: "ink2", r: 4 });
+        for (let x = 0; x <= LR; x += 2) g.text(Lo.X(x), g.H - 14, x + " m", { size: 10.5, color: "ink2" });
+        head(g, "t = " + t.toFixed(2) + " s,   red coil at " + (6 + y(6, t)).toFixed(2) + " m   (displacements drawn 3× larger)"); } },
+  ];
+  L.flow({ title: "Watch the wave travel", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(3); draw(); }, init);
+</script>
+</body></html>

@@ -50,13 +50,13 @@ Density, pressure and hydraulics | density is mass per volume; pressure is force
 Buoyancy and Archimedes' principle | the upward push equals the weight of displaced fluid, which decides whether things float or sink
 Fluid flow and Bernoulli's equation | faster-flowing fluid has lower pressure, and narrowing a pipe speeds the flow
 Viscosity, laminar flow and turbulence | sticky fluids flow in smooth layers until the Reynolds number gets large and flow becomes chaotic
-Simple harmonic motion | a restoring force proportional to displacement gives a sine-shaped oscillation whose period does not depend on amplitude
+Simple harmonic motion | a restoring force proportional to displacement gives a sine-shaped oscillation whose period does not depend on amplitude | simple-harmonic-motion
 The pendulum | small swings are nearly simple harmonic with period set by length and gravity; big swings run slow
 Damped oscillations | friction drains energy so the amplitude shrinks; heavy damping stops oscillation altogether
 Driven oscillations and resonance | pushing at the natural frequency builds huge amplitudes, limited only by damping
 Coupled oscillators and normal modes | linked oscillators trade energy, and every motion is a mix of special patterns called normal modes
 Chaos: the double pendulum | simple deterministic systems can be so sensitive to their starting point that prediction fails
-Travelling waves | a wave carries energy and a pattern, not matter; speed equals frequency times wavelength
+Travelling waves | a wave carries energy and a pattern, not matter; speed equals frequency times wavelength | traveling-waves
 Superposition and interference | overlapping waves add point by point, building up or cancelling
 Reflection and standing waves | waves reflecting from ends create fixed nodes and antinodes at special frequencies
 Fourier: building waves from sines | any periodic shape is a sum of sine waves, and the recipe of amplitudes is its spectrum
@@ -68,13 +68,13 @@ Temperature and thermal equilibrium | temperature measures the average jiggling 
 Heat, specific heat and calorimetry | heat is energy flowing because of a temperature difference, and different materials need different amounts to warm up
 Phase changes and latent heat | melting and boiling absorb energy without changing temperature, creating flat steps on a heating curve
 Heat transfer: conduction, convection and radiation | heat moves through contact, through moving fluid, and as light
-Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting walls, and temperature sets their average kinetic energy
+Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting walls, and temperature sets their average kinetic energy | kinetic-theory
 The Maxwell–Boltzmann speed distribution | in a gas at a given temperature, molecular speeds spread out in a predictable curve
 Diffusion, random walks and Brownian motion | molecules wander randomly so their spread grows as the square root of time, and visible grains jiggle from molecular kicks, the evidence that atoms are real
-Internal energy, heat and work: the first law | energy is conserved: heat in equals change in internal energy plus work done by the system
+Internal energy, heat and work: the first law | energy is conserved: heat in equals change in internal energy plus work done by the system | first-law-thermodynamics
 PV diagrams and thermodynamic processes | isothermal, isobaric, isochoric and adiabatic changes drawn as paths, with work as the area underneath
 Heat engines, refrigerators and the Carnot limit | engines turn heat flowing from hot to cold into work, never all of it, and running them backwards pumps heat uphill
-Entropy and the second law | isolated systems drift to more probable arrangements; entropy counts how many microstates look the same
+Entropy and the second law | isolated systems drift to more probable arrangements; entropy counts how many microstates look the same | entropy-second-law
 The Boltzmann factor and statistical mechanics | the chance of a state falls exponentially with its energy divided by kT, which explains atmospheres, reaction rates and populations
 Free energy and phase diagrams | systems minimise free energy, balancing low energy against high entropy, which decides solid, liquid or gas
 Phase transitions and the Ising model | many interacting parts can suddenly order, as when a magnet loses its magnetism above a critical temperature

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Internal energy, heat and work: the first law</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="first-law-thermodynamics">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a gas as having a bank account of energy, its <i>internal energy</i>: the energy of motion of all its molecules. Heat is a deposit, energy that flows in because something hotter touches it. Work is a withdrawal, energy the gas spends pushing something, such as a piston with a weight on it. The first law of thermodynamics is honest bookkeeping: whatever goes in as heat must show up either as a bigger balance or as work done. Nothing is created and nothing disappears.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A flame under the cylinder passes heat $Q$ into the gas through the hot bottom.</li>
+    <li>Part of it raises the gas's internal energy $U$. The molecules move faster, and the temperature rises.</li>
+    <li>The faster molecules push harder on the piston, and it rises, keeping the pressure constant. Rising, it does work $W = p\,\Delta V$: it lifts the load and pushes back the outside air.</li>
+    <li>The books always balance: $Q = \Delta U + W$. Lock the piston and $W = 0$, so all the heat goes into $U$, and the same heat makes the gas hotter.</li>
+    <li>On a pressure–volume diagram the work is the area under the path. $U$ depends only on where the gas ends up, while $Q$ and $W$ depend on the way it got there.</li>
+  </ol>
+</div>
+<h2>From caloric to the conservation of energy</h2>
+<p>Around 1800 most scientists thought heat was an invisible fluid, "caloric", that could be neither created nor destroyed. Sadi Carnot's study of steam engines (1824) still used it. Then Julius Robert Mayer (1842) argued that heat and work are two forms of one quantity. He even estimated how many joules of work equal one unit of heat, from the fact that air needs more heat to warm up when it is allowed to expand. James Prescott Joule measured the same number with paddle wheels, electric currents and compressed air (1843–1850). Hermann von Helmholtz (1847) set out the general <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a>.</p>
+<p>In 1850 Rudolf Clausius gave the first law its modern form. A body has an internal energy $U$ that depends only on its state, and heat and work are two ways to change it. William Thomson (Lord Kelvin) said the same in 1851. The law underlies every engine, refrigerator, battery and living cell, and no machine has ever been found that makes energy from nothing. Such a "perpetual motion machine of the first kind" is impossible.</p>
+<h2>The bookkeeping</h2>
+$$ Q = \Delta U + W $$
+<span class="fx"><b>In words:</b> the heat that flows into the gas equals the rise in its internal energy plus the work the gas does on its surroundings. If heat flows out, $Q$ is negative. If the surroundings squeeze the gas, $W$ is negative. Heat and work are not things a gas <i>has</i>. They are energy on the move, like deposits and withdrawals, while $U$ is the balance.<span class="sym">$Q$ — heat flowing into the gas (J); $\Delta U$ — change of internal energy (J); $W$ — work done <i>by</i> the gas (J)</span></span>
+<div class="callout"><b>Pitfall: two sign conventions</b>Physics and engineering books write $\Delta U = Q - W$, with $W$ the work done <i>by</i> the gas (as here). Chemistry books and IUPAC write $\Delta U = q + w$, with $w$ the work done <i>on</i> the system. The physics is the same, and only the sign of the work is defined the other way round. Always check which one a formula uses.</div>
+$$ W = p\,\Delta V $$
+<span class="fx"><b>In words:</b> a piston of area $A$ that rises a height $\Delta h$ against a steady pressure $p$ feels the force $pA$ over the distance $\Delta h$. The work is $pA\,\Delta h = p\,\Delta V$. On a pressure–volume diagram that is the area of the rectangle under the path. Here the pressure comes from the outside air plus the load's weight on the piston, so part of the work lifts the load, $mg\,\Delta h$, and the rest pushes the atmosphere back.<span class="sym">$p$ — pressure of the gas (Pa); $\Delta V$ — change of volume (m³); $A$ — piston area (m²)</span></span>
+$$ \Delta U = n\,C_V\,\Delta T, \qquad C_V = \tfrac32 R \ \text{(monatomic)}, \quad C_V = \tfrac52 R \ \text{(diatomic)} $$
+<span class="fx"><b>In words:</b> for an ideal gas the internal energy depends only on the temperature. A single-atom gas such as helium or argon stores $\tfrac32 RT$ per mole, all as motion (see <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>). Two-atom molecules such as nitrogen and oxygen can also spin, which adds $RT$ per mole, so they need more heat for each kelvin. Their vibrations hardly take part at room temperature.<span class="sym">$n$ — amount of gas (mol); $C_V$ — molar heat capacity at constant volume (J/(mol·K)); $\Delta T$ — temperature change (K); $R = 8.314\,\mathrm{J/(mol\,K)}$ — molar gas constant</span></span>
+$$ Q = n\,C_p\,\Delta T, \qquad C_p = C_V + R $$
+<span class="fx"><b>In words:</b> heating at constant pressure costs more than heating at constant volume, because the gas also has to push the piston. For an ideal gas $W = p\,\Delta V = nR\,\Delta T$, so exactly $R$ per mole per kelvin goes into work (Mayer's relation). For a monatomic gas this means that 3/5 of the heat warms the gas and 2/5 does work. For a diatomic gas it is 5/7 and 2/7. Notice that the load does not appear: a heavier load makes the piston rise less, but against a higher pressure, and the work is the same.<span class="sym">$C_p$ — molar heat capacity at constant pressure (J/(mol·K))</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A hot body contains a lot of heat."</b> It contains internal energy. Heat is only the name for energy while it flows because of a temperature difference.</li>
+  <li><b>"Heat and temperature are the same thing."</b> The same 100 J raises the temperature of this gas by 80 K with the piston locked, but only by 48 K when the piston is free.</li>
+  <li><b>"Adding heat always makes things hotter."</b> Not when the energy leaves as work, or goes into melting or boiling. A gas that expands slowly while touching a flame can stay at the same temperature, turning all the heat into work.</li>
+</ul></div>
+<p><b>About the lab.</b> The cylinder holds 0.1 mol of an ideal gas, starting at 300 K under a frictionless, weightless piston of area 100 cm². On top sit the load and the standard atmosphere (101,325 Pa), and $g = 9.81\,\mathrm{m/s^2}$. The heat goes in slowly ("quasi-statically"), so the gas is always in balance and its pressure stays exactly the load's pressure. The numbers then follow from the formulas above, with $R = 8.314462618\,\mathrm{J/(mol\,K)}$ (CODATA). None of the heat is lost to the cylinder walls. The moving dots inside are only a picture: their speed grows with $\sqrt{T}$, as for real molecules.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Heat with the defaults (100 J into a monatomic gas, 20 kg load). The bars end at $\Delta U = 60.0$ J and $W = 40.0$ J. The temperature goes from 300 to 348.1 K, and the piston rises 3.31 cm. Of the work, 6.49 J lifts the load and 33.51 J pushes back the air.</li>
+  <li>Lock the piston and heat again: $W = 0$ and $\Delta U = 100$ J. The temperature climbs to 380.2 K and the pressure from 120.9 to 153.3 kPa.</li>
+  <li>Switch to a diatomic gas (piston free): $\Delta U = 71.4$ J and $W = 28.6$ J, and the temperature only reaches 334.4 K, because some energy goes into spinning molecules.</li>
+  <li>Set the heat to −100 J (cooling). The piston sinks 3.31 cm, and $W = -40.0$ J: the load and the air do work on the gas. Then try a 0 kg and a 50 kg load with +100 J: the piston rises 3.95 cm or 2.66 cm, but $W$ stays 40.0 J.</li>
+</ul></div>
+<div class="refs">References: R. Clausius, "Über die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen", Annalen der Physik 79, 368–397 and 500–524 (1850); J. R. Mayer, "Bemerkungen über die Kräfte der unbelebten Natur", Annalen der Chemie und Pharmacie 42 (1842); J. P. Joule, "On the mechanical equivalent of heat", Philosophical Transactions of the Royal Society 140, 61–82 (1850); W. Thomson, "On the dynamical theory of heat", Transactions of the Royal Society of Edinburgh 20 (1851); IUPAC, "Quantities, Units and Symbols in Physical Chemistry" (Green Book), 3rd edition (2007); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022"; D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 18 and 19; OpenStax, "University Physics Volume 2", chapter 3 (The first law of thermodynamics) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RG = 8.314462618, NMOL = 0.1, AREA = 0.01, GRAV = 9.81, PATM = 101325, T0 = 300, DUR = 4;   // J/(mol K), mol, m², m/s², Pa, K, s
+const P = new L.Plot("#c", { height: 330, xlim: [-3, 60], ylim: [-9, 53], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 4], ylim: [0, 200], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  Q: { label: "heat Q put in (negative = taken out)", min: -150, max: 300, step: 10, value: 100, fmt: (v) => v + " J" },
+  m: { label: "load on the piston", min: 0, max: 50, step: 1, value: 20, fmt: (v) => v + " kg" },
+  gas: { type: "select", label: "gas", options: { mono: "monatomic (helium, argon): C_V = 3/2 R", di: "diatomic (nitrogen, air): C_V = 5/2 R" }, value: "mono" },
+  lock: { type: "check", label: "lock the piston (constant volume)", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Heat", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+let st = null;
+const R0 = L.Random(5), dots = L.range(36).map(() => ({ x: R0.u(), y: R0.u(), vx: R0.n(), vy: R0.n() }));
+const cv = () => (ui.v.gas === "mono" ? 1.5 : 2.5) * RG;
+const p0 = () => PATM + ui.v.m * GRAV / AREA;
+function state(q) {   // the gas after heat q has gone in slowly
+  const p = p0(), V0 = NMOL * RG * T0 / p, lock = ui.v.lock;
+  const dT = lock ? q / (NMOL * cv()) : q / (NMOL * (cv() + RG)), T = T0 + dT;
+  const V = lock ? V0 : NMOL * RG * T / p, pr = lock ? p * T / T0 : p, W = lock ? 0 : p * (V - V0);
+  return { T, V, V0, p: pr, p0: p, W, dU: NMOL * cv() * dT, q, h: V / AREA, h0: V0 / AREA, lift: lock ? 0 : ui.v.m * GRAV * (V - V0) / AREA, air: lock ? 0 : PATM * (V - V0) };
+}
+function init() { st = { f: 0, t: 0 }; }
+function advance(dt) {
+  st.f = Math.min(1, st.f + dt / DUR);
+  dots.forEach((d) => { const s = 0.35 * Math.sqrt(state(ui.v.Q * st.f).T / T0); d.x += d.vx * s * dt; d.y += d.vy * s * dt;
+    if (d.x < 0) { d.x = -d.x; d.vx = -d.vx; } if (d.x > 1) { d.x = 2 - d.x; d.vx = -d.vx; } if (d.y < 0) { d.y = -d.y; d.vy = -d.vy; } if (d.y > 1) { d.y = 2 - d.y; d.vy = -d.vy; } });
+}
+const CX0 = 6, CX1 = 17.3;   // cylinder inner walls (cm): 11.3 cm wide, the diameter of a 100 cm² piston
+function draw() {
+  const s = state(ui.v.Q * st.f), hc = s.h * 100;
+  P.clear();
+  P.rect(CX0 - 1, -1, CX0, 46, { fill: L.col("ink2"), alpha: 0.7 }); P.rect(CX1, -1, CX1 + 1, 46, { fill: L.col("ink2"), alpha: 0.7 }); P.rect(CX0 - 1, -2, CX1 + 1, -1, { fill: L.col("ink2"), alpha: 0.9 });
+  P.rect(CX0, 0, CX1, hc, { fill: L.rgbStr(L.div(L.clamp((s.T - T0) / 150, -1, 1))), alpha: 0.55 });
+  dots.forEach((d) => P.dot(CX0 + 0.5 + d.x * (CX1 - CX0 - 1), 0.5 + d.y * (hc - 1), { r: 2.5, color: L.col("ink") }));
+  P.rect(CX0, hc, CX1, hc + 1.4, { fill: L.col(ui.v.lock ? "s8" : "ink"), alpha: 0.9 });
+  if (ui.v.lock) { P.rect(CX0 - 2.5, hc + 0.2, CX0, hc + 1.2, { fill: L.col("s8") }); P.rect(CX1, hc + 0.2, CX1 + 2.5, hc + 1.2, { fill: L.col("s8") }); }
+  const lh = 0.12 * ui.v.m;   // load block height grows with the mass
+  if (ui.v.m > 0) { P.rect(CX0 + 2, hc + 1.4, CX1 - 2, hc + 1.4 + lh, { fill: L.col("s4"), alpha: 0.9, stroke: L.col("ink2"), width: 1 }); P.text(ui.v.m + " kg", (CX0 + CX1) / 2, hc + 1.4 + lh / 2, { size: 11, color: L.col("ink"), align: "center", baseline: "middle", halo: false }); }
+  P.line([CX0 - 3, CX1 + 3], [s.h0 * 100, s.h0 * 100], { color: L.col("ink2"), dash: [3, 3], width: 1 });
+  if (st.f > 0 && st.f < 1) for (let k = 0; k < 5; k++) { const x = CX0 + 1 + k * 2.3; P.polyline([[x - 0.9, -5], [x, -2.3 - (k % 2) * 0.8], [x + 0.9, -5]], { color: L.col(ui.v.Q > 0 ? "s2" : "s1"), width: 2.5 }); }
+  P.text(ui.v.Q >= 0 ? "flame" : "cooling", (CX0 + CX1) / 2, -7.5, { size: 11, color: L.col("ink2"), align: "center" });
+  // energy bars: Q, ΔU, W on a common scale
+  const yb = 20, sc = 0.075, bars = [["Q", s.q, "s2"], ["ΔU", s.dU, "s1"], ["W", s.W, "s3"]];
+  P.line([25, 58], [yb, yb], { color: L.col("axis"), width: 1.5 });
+  bars.forEach(([lb, v, c], i) => { const x = 27 + i * 10.5, y1 = yb + v * sc;
+    P.rect(x, Math.min(yb, y1), x + 7, Math.max(yb, y1), { fill: L.col(c), alpha: 0.9 });
+    P.text(lb, x + 3.5, v >= 0 ? yb - 2.5 : yb + 2.5, { size: 12.5, weight: "bold", color: L.col("ink"), align: "center" });
+    P.text(v.toFixed(1) + " J", x + 3.5, y1 + (v >= 0 ? 2.5 : -2.5), { size: 11.5, color: L.col(c), align: "center" }); });
+  P.text("Q = ΔU + W:   " + s.q.toFixed(1) + " = " + s.dU.toFixed(1) + " + " + s.W.toFixed(1) + " J", 41.5, 50, { size: 12.5, weight: "bold", color: L.col("ink"), align: "center" });
+  // p–V diagram
+  const V0 = s.V0 * 1000, V1 = s.V * 1000, pk0 = s.p0 / 1000, pk1 = s.p / 1000, ve = state(ui.v.Q);   // ve: end of the whole process
+  const va = Math.max(0, Math.min(V0, ve.V * 1000) - 0.5), vb = Math.max(V0, ve.V * 1000) + 0.5;
+  Q.setLimits([va, vb], [0, 1.4 * Math.max(pk0, ve.p / 1000)]);
+  Q.clear().axes({ xlabel: "volume V (litres)", ylabel: "pressure p (kPa)" });
+  const iso = (T) => Q.fn((V) => NMOL * RG * T / (V / 1000) / 1000, { from: Math.max(va, 0.3), to: vb, color: L.col("ink2"), width: 1, dash: [3, 4] });
+  iso(T0); iso(s.T);
+  if (!ui.v.lock && Math.abs(V1 - V0) > 1e-6) Q.rect(Math.min(V0, V1), 0, Math.max(V0, V1), pk0, { fill: L.col("s3"), alpha: 0.3 });
+  Q.line([V0, V1], [pk0, pk1], { color: L.col("ink"), width: 2.5 });
+  Q.dot(V0, pk0, { r: 5, color: L.col("ink2") }); Q.dot(V1, pk1, { r: 6, color: L.col("s2") });
+  Q.text("300 K isotherm", vb, NMOL * RG * T0 / (vb / 1000) / 1000, { size: 10.5, color: L.col("ink2"), dy: 12, align: "right" });
+  if (Math.abs(s.T - T0) > 0.5) Q.text(s.T.toFixed(1) + " K", V1, pk1, { size: 11, color: L.col("s2"), dy: -14, align: "center" });
+  L.readout("#ro", {
+    "temperature": s.T.toFixed(1) + " K",
+    "pressure": (s.p / 1000).toFixed(1) + " kPa",
+    "volume": (s.V * 1000).toFixed(3) + " L",
+    "piston moved": ((s.h - s.h0) * 100).toFixed(2) + " cm",
+    "heat in Q": s.q.toFixed(2) + " J",
+    "ΔU": s.dU.toFixed(2) + " J",
+    "work by the gas W": s.W.toFixed(2) + " J",
+    "… lifting the load mgΔh": s.lift.toFixed(2) + " J",
+    "… pushing back the air": s.air.toFixed(2) + " J",
+    "Q − ΔU − W": L.fmt(Math.abs(s.q - s.dU - s.W) < 1e-9 ? 0 : s.q - s.dU - s.W, 6) + " J",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "heat Q in", color: L.col("s2"), kind: "box" }, { label: "internal energy change ΔU", color: L.col("s1"), kind: "box" }, { label: "work W by the gas", color: L.col("s3"), kind: "box" }, { label: "start height", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "path of the gas", color: L.col("ink"), kind: "line" }, { label: "work W = area", color: L.col("s3"), kind: "box" }, { label: "isotherms (constant T)", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { advance(dt); draw(); if (st.f >= 1) { for (let i = 0; i < 30; i++) advance(0.03); draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Heat", "⏸ Pause"]);
+
+// mechanism flow: 100 J into 0.1 mol of a monatomic gas under a 20 kg load
+(() => {
+  const q = 100, pr = PATM + 20 * GRAV / AREA, cvm = 1.5 * RG, dTf = q / (NMOL * (cvm + RG)), dTl = q / (NMOL * cvm), V0 = NMOL * RG * T0 / pr;
+  const W = NMOL * RG * dTf, dU = q - W, dh = NMOL * RG * dTf / pr / AREA;   // W = p ΔV = n R ΔT
+  const cyl = (g, x0, w, f, o = {}) => {   // cylinder of width w at x0, fraction f of the heat delivered
+    const yb = g.H - 50, sc = (g.H - 150) / 0.25, hpx = sc * (V0 / AREA + (o.lock ? 0 : dh * f));
+    g.line([[x0, yb - sc * 0.3], [x0, yb], [x0 + w, yb], [x0 + w, yb - sc * 0.3]], { color: "ink2", lw: 3 });
+    g.box(x0 + 2, yb - hpx, w - 4, hpx, { fill: L.rgbStr(L.div(Math.min(1, f * (o.lock ? dTl : dTf) / 150))), stroke: "ink2", r: 0, lw: 0.5, alpha: 0.7 });
+    g.box(x0 + 2, yb - hpx - 8, w - 4, 8, { fill: o.lock ? "s8" : "ink", stroke: o.lock ? "s8" : "ink", r: 1 });
+    g.box(x0 + 14, yb - hpx - 34, w - 28, 26, { fill: "s4", stroke: "ink2", r: 2, text: "20 kg", size: 11 });
+    g.line([[x0 - 8, yb - sc * V0 / AREA], [x0 + w + 8, yb - sc * V0 / AREA]], { color: "ink2", lw: 1, dash: [3, 3] });
+    if (o.flame) for (let k = 0; k < 4; k++) { const x = x0 + 12 + k * (w - 24) / 3; g.line([[x - 6, yb + 22], [x, yb + 6 + 4 * Math.sin(8 * f + k)], [x + 6, yb + 22]], { color: "s2", lw: 2.5 }); }
+    return { yb, top: yb - hpx };
+  };
+  const bars = (g, x0, vals) => {   // Q, ΔU, W bars
+    const yb = g.H - 50, sc = (g.H - 140) / 110, bw = 38;
+    g.line([[x0 - 10, yb], [x0 + 3 * (bw + 16), yb]], { color: "axis", lw: 1.5 });
+    [["Q", vals[0], "s2"], ["ΔU", vals[1], "s1"], ["W", vals[2], "s3"]].forEach(([lb, v, c], i) => { const x = x0 + i * (bw + 16), h = sc * v;
+      g.box(x, yb - h, bw, Math.max(0.5, h), { fill: c, stroke: c, r: 2, lw: 1 }); g.text(x + bw / 2, yb + 14, lb, { size: 12, bold: true }); g.text(x + bw / 2, yb - h - 10, v.toFixed(1) + " J", { size: 11.5, color: c, bold: true }); });
+  };
+  const info = (g, rows) => rows.forEach((r, i) => g.text(g.W * 0.5, 26 + 20 * i, r, { size: 12.5, align: "left", bold: i === 0, color: i ? "ink2" : "ink" }));
+  const steps = [
+    { how: 0, title: "Heat flows in", dur: 3.5,
+      text: "A flame passes 100 J of heat through the hot bottom into 0.1 mol of helium, held at 120.9 kPa by the air and a 20 kg load on a 100 cm² piston.",
+      draw(g, p) { cyl(g, 40, 120, 0, { flame: true }); for (let k = 0; k < 6; k++) { const y = g.H - 40 - 60 * ((p * 1.5 + k / 6) % 1); g.dot(70 + 12 * k, y, 3, { tone: "s2" }); } info(g, ["heat in: " + (100 * p).toFixed(0) + " J", "0.1 mol, 300 K, 2.062 L", "p = 101.3 + 19.6 = 120.9 kPa"]); } },
+    { how: 1, title: "The molecules speed up", dur: 4,
+      text: "Three fifths of the heat, 60 J, goes into the molecules' motion: the internal energy rises by $\\Delta U = n \\cdot \\tfrac32 R \\cdot \\Delta T = 60$ J and the temperature by 48.1 K.",
+      draw(g, p) { const c = cyl(g, 40, 120, p, { flame: true }); bars(g, g.W * 0.5, [100 * p, dU * p, 0]); info(g, ["T = " + (T0 + dTf * p).toFixed(1) + " K"]); } },
+    { how: 2, title: "The piston rises and does work", dur: 4,
+      text: "The gas expands at constant pressure: the piston rises 3.31 cm, and the gas does $W = p\\,\\Delta V = 120{,}945 \\times 0.000331 = 40$ J of work: 6.5 J lifting the load and 33.5 J pushing back the air.",
+      draw(g, p) { const c = cyl(g, 40, 120, 1); g.arrow(100, c.top - 40, 100, c.top - 70, { color: "s3", lw: 2.5, p }); bars(g, g.W * 0.5, [100, dU, W * p]); info(g, ["piston up " + (dh * 100 * p).toFixed(2) + " cm", "W = " + (W * p).toFixed(1) + " J"]); } },
+    { how: 3, title: "Lock it: no work, hotter gas", dur: 4.5,
+      text: "With the piston locked the gas cannot do work, so all 100 J go into $U$: the temperature rises 80.2 K instead of 48.1 K, and the pressure climbs to 153.3 kPa.",
+      draw(g, p) { cyl(g, 40, 120, p, { lock: true, flame: true }); bars(g, g.W * 0.5, [100 * p, 100 * p, 0]); info(g, ["locked: T = " + (T0 + dTl * p).toFixed(1) + " K", "p = " + (p0lock(p)).toFixed(1) + " kPa"]); } },
+    { how: 4, title: "Work is the area on a p–V diagram", dur: 4.5,
+      text: "Free piston: a horizontal path from 2.062 L to 2.393 L at 120.9 kPa, and the area under it is 40 J. Locked piston: a vertical path with no area, so no work. Both end with a hotter gas, but by different routes.",
+      draw(g, p) { const x0 = 60, x1 = g.W - 30, y0 = g.H - 46, y1 = 30, X = (V) => x0 + (x1 - x0) * (V - 1.8) / 0.8, Y = (pk) => y0 - (y0 - y1) * pk / 170;
+        g.line([[x0, y0], [x1, y0]], { color: "axis", lw: 1.2 }); g.line([[x0, y0], [x0, y1]], { color: "axis", lw: 1.2 });
+        g.text((x0 + x1) / 2, y0 + 26, "volume (litres)", { size: 11, color: "ink2" }); [1.8, 2.0, 2.2, 2.4, 2.6].forEach((V) => g.text(X(V), y0 + 10, V.toFixed(1), { size: 10.5, color: "ink2" }));
+        [0, 40, 80, 120, 160].forEach((pk) => g.text(x0 - 6, Y(pk), String(pk), { size: 10.5, color: "ink2", align: "right" })); g.text(x0 - 6, y1 - 14, "kPa", { size: 10.5, color: "ink2", align: "right" });
+        const V1 = V0 * 1000, V2 = (V0 + dh * AREA) * 1000, pk = pr / 1000, a = g.seg(p, 0, 0.5), b = g.seg(p, 0.5, 1);
+        const Vn = g.lerp(V1, V2, a);
+        g.box(X(V1), Y(pk), X(Vn) - X(V1), y0 - Y(pk), { fill: "s3", stroke: "s3", alpha: 0.35, r: 0, lw: 0 });
+        g.line([[X(V1), Y(pk)], [X(Vn), Y(pk)]], { color: "ink", lw: 2.5 }); g.dot(X(V1), Y(pk), 5, { tone: "ink2" });
+        if (a > 0.9) g.chip((X(V1) + X(V2)) / 2, (Y(pk) + y0) / 2, "W = " + (W * a).toFixed(1) + " J", { tone: "s3" });
+        if (b > 0) { g.line([[X(V1), Y(pk)], [X(V1), Y(g.lerp(pk, 153.3, b))]], { color: "s8", lw: 2.5 }); g.chip(X(V1) - 6, Y(153.3) - 16, "locked: W = 0", { tone: "s8", align: "left" }); } } },
+  ];
+  const p0lock = (f) => (pr * (T0 + dTl * f) / T0) / 1000;
+  L.flow({ title: "Watch the heat split", steps, height: (w) => Math.max(300, Math.min(360, w * 0.56)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { st.f = 1; advance(0); draw(); }, init);
+</script>
+</body></html>

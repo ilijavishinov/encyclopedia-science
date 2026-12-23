@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic theory of gases</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="kinetic-theory">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A gas is mostly empty space with tiny molecules flying through it at the speed of a jet airliner, crashing into each other and into the walls. Each crash on a wall is a minute kick. Billions upon billions of them each second blur into a steady push, like hail drumming on a roof so fast that you feel a constant pressure instead of single stones. Put in more molecules and there are more kicks. Make them faster, and each kick is harder <i>and</i> they come more often. Temperature turns out to be nothing but a measure of how much energy of motion the molecules carry on average.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The molecules fly in straight lines at hundreds of metres per second, bouncing off each other and off the walls.</li>
+    <li>When a molecule bounces off a wall, its velocity across the wall reverses. Its momentum changes by $2mv_x$, and the wall receives an equal and opposite kick.</li>
+    <li>Many kicks per second add up to a steady average force. Divided by the wall's area, that force is the pressure.</li>
+    <li>Faster molecules hit harder and more often, so the pressure grows with $mv^2$. Temperature measures the average kinetic energy: $\tfrac12 m\langle v^2\rangle = \tfrac32 kT$.</li>
+    <li>Together: $pV = NkT$. More molecules, a hotter gas or a smaller box all mean a higher pressure.</li>
+  </ol>
+</div>
+<h2>From Bernoulli's pistons to Clausius and Maxwell</h2>
+<p>In his <i>Hydrodynamica</i> (1738) Daniel Bernoulli pictured air as tiny particles in rapid motion that push a piston up by hitting it. From that picture he derived Boyle's law, that the pressure doubles when the volume halves. The idea was then forgotten for a century, while most scientists thought of heat as a fluid, "caloric". John James Waterston worked out a full kinetic theory in 1845, but the Royal Society refused to publish it. It was found in the archives and printed only in 1892.</p>
+<p>The breakthrough came after Joule had shown that heat is a form of <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">energy</a>. In 1857 Rudolf Clausius published "On the kind of motion we call heat", which derived the pressure from molecular impacts and linked temperature to molecular energy. He also estimated the speeds: several hundred metres per second for air at room temperature. James Clerk Maxwell (1860) worked out how the speeds are spread out, and Ludwig Boltzmann generalised it. Molecules were still hypothetical then. Einstein's theory of Brownian motion (1905) and Jean Perrin's measurements (1908) finally convinced the doubters that atoms are real.</p>
+<h2>Pressure from kicks</h2>
+$$ \Delta p_x = 2\,m\,v_x $$
+<span class="fx"><b>In words:</b> a molecule that hits a wall head-on with speed $v_x$ comes back with $-v_x$. Its <a href="../../03-energy-momentum-rotation/momentum-collisions/index.html">momentum</a> along $x$ changes by $2mv_x$, and by Newton's third law the wall gets the same kick the other way. The speed along the wall does not change.<span class="sym">$\Delta p_x$ — change of momentum in one hit (kg·m/s); $m$ — mass of one molecule (kg); $v_x$ — velocity component across the wall (m/s)</span></span>
+$$ p = \frac{1}{3}\,\frac{N}{V}\,m\,\langle v^2 \rangle $$
+<span class="fx"><b>In words:</b> the pressure is the number of molecules per cubic metre, times their mass, times their average squared speed, divided by three. One factor $v$ comes from the size of each kick. The other comes from how often a molecule returns to the wall: a molecule twice as fast crosses the box twice as often. The $\tfrac13$ appears because, on average, only a third of $v^2$ belongs to the direction across a given wall ($\langle v_x^2\rangle = \langle v_y^2\rangle = \langle v_z^2\rangle$).<span class="sym">$p$ — pressure (Pa = N/m²); $N$ — number of molecules; $V$ — volume (m³); $\langle v^2 \rangle$ — mean of the squared speed (m²/s²)</span></span>
+$$ \tfrac12\,m\,\langle v^2 \rangle = \tfrac32\,k\,T $$
+<span class="fx"><b>In words:</b> this is what temperature <i>is</i> for a gas. The average energy of motion of one molecule is proportional to the absolute temperature, and it is the same for every gas at the same temperature. So at the same temperature a light helium atom moves faster than a heavy argon atom. Boltzmann's constant $k$ converts kelvins into joules. Its value is fixed exactly in the SI: $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$.<span class="sym">$T$ — absolute temperature (K); $k$ — Boltzmann constant (J/K)</span></span>
+$$ p\,V = N\,k\,T $$
+<span class="fx"><b>In words:</b> putting the two lines above together, $mv^2$ cancels and only the temperature remains. This is the ideal gas law, counted in molecules. Double the number of molecules, or the absolute temperature, and the pressure doubles. Halve the volume and the pressure doubles too (Boyle's law). Chemists count in moles instead, $pV = nRT$ with $R = N_A k = 8.314\,\mathrm{J/(mol\,K)}$.<span class="sym">$n$ — amount of gas (mol); $N_A = 6.02214076 \times 10^{23}\,\mathrm{mol^{-1}}$ — Avogadro constant; $R$ — molar gas constant</span></span>
+<p>The typical speed follows from the temperature: $v_{\text{rms}} = \sqrt{\langle v^2\rangle} = \sqrt{3kT/m}$. For argon (one atom weighs $39.95\,\mathrm{u} = 6.63 \times 10^{-26}\,\mathrm{kg}$) at 300 K, that is 433 m/s, faster than sound in air. The molecules of the air around you are mostly nitrogen and oxygen, which are lighter, so they move even a little faster.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heat is a substance that flows into things."</b> Heat flowing into a gas makes its molecules move faster. There is no extra fluid, only more energy of motion.</li>
+  <li><b>"Gas molecules push on each other to fill the box."</b> In an ideal gas they hardly interact. A gas fills its container because the molecules fly in all directions until they hit something, not because they repel each other.</li>
+  <li><b>"Hot gas pushes harder because its molecules are bigger."</b> They are the same molecules, only faster. Each hit is harder <i>and</i> the hits come more often.</li>
+  <li><b>"Temperature is the speed of the molecules."</b> It measures their average <i>kinetic energy</i>. At the same temperature heavy molecules move more slowly than light ones.</li>
+</ul></div>
+<p><b>About the lab.</b> The box holds argon-like atoms of mass 39.95 u, modelled as hard spheres 0.34 nm across (about the size of an argon atom) that bounce off each other and off the walls without losing energy. The box is 10 nm high and 10 nm deep, with an adjustable width. The picture shows it from the front, with each atom coloured by its speed. Motion is computed in steps of 0.02 ps (a picosecond is $10^{-12}$ s). The starting velocities are drawn at random, then scaled so that the average kinetic energy is exactly $\tfrac32 kT$, and collisions keep the total fixed. The pressure is <i>measured</i>: the kicks on all six walls are added up and divided by the time and the total wall area. The "±" is a statistical uncertainty from the scatter between 50 ps blocks. At these sizes the gas is about 8 times denser than air at room conditions. Because the atoms have a size, the pressure comes out a little higher than $NkT/V$. That is the first sign of a <i>real</i> gas. The excess agrees with the textbook estimate for hard spheres, $p \approx (NkT/V)(1 + \tfrac{2\pi}{3} n d^3)$, where $n = N/V$ and $d$ is the diameter: 1.6% at the defaults and 6.6% for 400 atoms in a 5 nm box. Real argon also attracts weakly, which this model leaves out. Constants: $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ (exact), $1\,\mathrm{u} = 1.66053906892 \times 10^{-27}\,\mathrm{kg}$ (CODATA 2022).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Run with the defaults (200 atoms, 300 K, 10 nm). $NkT/V$ is 8.28 bar. After 1000 ps the measured wall pressure reads 8.41 bar (101.5% of the ideal value), and the rms speed of the atoms is 433 m/s.</li>
+  <li>Double the number of atoms to 400: $NkT/V$ doubles to 16.57 bar, and after 1000 ps the measured pressure reads 17.06 bar.</li>
+  <li>Back at 200 atoms, raise the temperature to 600 K. The rms speed grows by $\sqrt2$ to 612 m/s, and after 1000 ps the pressure reads 16.81 bar, double the 300 K value within 0.1%: each kick is $\sqrt2$ harder and kicks come $\sqrt2$ times as often.</li>
+  <li>Squeeze 400 atoms into a 5 nm box. After 1000 ps the point lies clearly above the line, at 106.5% of $NkT/V$ (35.27 instead of 33.14 bar): the atoms themselves now fill a noticeable part of the box.</li>
+</ul></div>
+<div class="refs">References: D. Bernoulli, "Hydrodynamica" (Strasbourg, 1738), section 10; R. Clausius, "Über die Art der Bewegung, welche wir Wärme nennen", Annalen der Physik 100, 353–380 (1857); J. C. Maxwell, "Illustrations of the dynamical theory of gases", Philosophical Magazine 19, 19–32 (1860); J. J. Waterston, "On the physics of media that are composed of free and perfectly elastic molecules in a state of motion", Philosophical Transactions of the Royal Society A 183, 1–79 (1892, written 1845); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022"; BIPM, "The International System of Units (SI)", 9th edition (2019); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 19 (The kinetic theory of gases); OpenStax, "University Physics Volume 2", chapter 2 (The kinetic theory of gases) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// units inside the simulation: nm, ps, u (atomic mass units); energies in u nm²/ps²
+const KB = 0.00831446262;            // Boltzmann constant in u nm²/(ps² K) = 1.380649e-23 J/K / 1 u
+const MASS = 39.95, DIAM = 0.34, HY = 10, HZ = 10, DT = 0.02, BLOCK = 50, CS = 0.5;
+const PA = 1.66053906892e6;          // 1 u/(nm ps²) in pascals
+const P = new L.Plot("#c", { height: 270, equal: true, xlim: [-0.4, 20.4], ylim: [-0.4, 10.4], pad: { l: 40, r: 10, t: 10, b: 30 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 20], ylim: [0, 20], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  N: { label: "number of atoms N", min: 50, max: 400, step: 10, value: 200 },
+  T: { label: "temperature T", min: 100, max: 600, step: 10, value: 300, fmt: (v) => v + " K" },
+  W: { label: "box width (height and depth 10 nm)", min: 5, max: 20, step: 0.5, value: 10, fmt: (v) => (+v).toFixed(1) + " nm" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Clear the points", onClick: () => { pts.length = 0; draw(); } }] },
+}, () => { loop.stop(); keep(); init(); draw(); });
+let st = null;
+const pts = [];   // earlier measurements: {x: NkT/V, y: measured, e: uncertainty} in bar
+const ideal = () => ui.v.N * KB * ui.v.T / (ui.v.W * HY * HZ) * PA / 1e5;   // N k T / V in bar
+function init() {
+  const N = ui.v.N, W = ui.v.W, R = L.Random(1000 + N), x = new Float64Array(3 * N), v = new Float64Array(3 * N), dims = [W, HY, HZ];
+  for (let i = 0; i < N; i++) {   // random positions without overlaps
+    for (let tries = 0; tries < 2000; tries++) {
+      for (let a = 0; a < 3; a++) x[3 * i + a] = R.u() * dims[a];
+      let ok = true;
+      for (let j = 0; j < i && ok; j++) { let d2 = 0; for (let a = 0; a < 3; a++) d2 += (x[3 * i + a] - x[3 * j + a]) ** 2; ok = d2 > DIAM * DIAM; }
+      if (ok) break;
+    }
+  }
+  const s = Math.sqrt(KB * ui.v.T / MASS); let ke = 0;
+  for (let k = 0; k < 3 * N; k++) { v[k] = R.n(0, s); ke += 0.5 * MASS * v[k] * v[k]; }
+  const f = Math.sqrt(1.5 * N * KB * ui.v.T / ke); for (let k = 0; k < 3 * N; k++) v[k] *= f;   // exactly (3/2) N k T
+  const nc = dims.map((d) => Math.max(1, Math.floor(d / CS)));
+  st = { x, v, N, dims, nc, head: new Int32Array(nc[0] * nc[1] * nc[2]), next: new Int32Array(N), t: 0, imp: 0, hits: 0, colls: 0, bImp: 0, bT: 0, blocks: [], pIdeal: ideal() };
+}
+function keep() { if (st && st.t >= 100) { const m = measured(); pts.push({ x: st.pIdeal, y: m.p, e: m.e }); } }
+function step() {
+  const { x, v, N, dims, nc, head, next } = st;
+  let imp = 0;
+  for (let i = 0; i < N; i++) for (let a = 0; a < 3; a++) {   // fly, bounce off the walls (the kick on the wall is 2 m |v|)
+    const k = 3 * i + a; x[k] += v[k] * DT;
+    if (x[k] < 0) { x[k] = -x[k]; v[k] = -v[k]; imp += 2 * MASS * Math.abs(v[k]); st.hits++; }
+    else if (x[k] > dims[a]) { x[k] = 2 * dims[a] - x[k]; v[k] = -v[k]; imp += 2 * MASS * Math.abs(v[k]); st.hits++; }
+  }
+  head.fill(-1);   // cell list: only atoms in neighbouring cells can touch
+  const cell = (i, a) => Math.min(nc[a] - 1, Math.floor(x[3 * i + a] / dims[a] * nc[a]));
+  for (let i = 0; i < N; i++) { const c = (cell(i, 0) * nc[1] + cell(i, 1)) * nc[2] + cell(i, 2); next[i] = head[c]; head[c] = i; }
+  for (let i = 0; i < N; i++) {
+    const cx = cell(i, 0), cy = cell(i, 1), cz = cell(i, 2);
+    for (let ax = Math.max(0, cx - 1); ax <= Math.min(nc[0] - 1, cx + 1); ax++) for (let ay = Math.max(0, cy - 1); ay <= Math.min(nc[1] - 1, cy + 1); ay++) for (let az = Math.max(0, cz - 1); az <= Math.min(nc[2] - 1, cz + 1); az++) {
+      for (let j = head[(ax * nc[1] + ay) * nc[2] + az]; j >= 0; j = next[j]) {
+        if (j <= i) continue;
+        const dx = x[3 * j] - x[3 * i], dy = x[3 * j + 1] - x[3 * i + 1], dz = x[3 * j + 2] - x[3 * i + 2], d2 = dx * dx + dy * dy + dz * dz;
+        if (d2 >= DIAM * DIAM) continue;
+        const dvx = v[3 * j] - v[3 * i], dvy = v[3 * j + 1] - v[3 * i + 1], dvz = v[3 * j + 2] - v[3 * i + 2], dot = dx * dvx + dy * dvy + dz * dvz;
+        if (dot >= 0) continue;   // already moving apart
+        const q = dot / d2;       // equal masses, elastic: swap the velocity components along the line of centres
+        v[3 * i] += q * dx; v[3 * i + 1] += q * dy; v[3 * i + 2] += q * dz; v[3 * j] -= q * dx; v[3 * j + 1] -= q * dy; v[3 * j + 2] -= q * dz;
+        st.colls++;
+      }
+    }
+  }
+  st.t += DT; st.imp += imp; st.bImp += imp; st.bT += DT;
+  if (st.bT >= BLOCK - 1e-9) { st.blocks.push(st.bImp / st.bT); st.bImp = 0; st.bT = 0; }
+}
+const area = () => 2 * (st.dims[0] * HY + st.dims[0] * HZ + HY * HZ);
+function measured() {   // pressure in bar, with the standard error from 50 ps blocks
+  const p = st.t > 0 ? st.imp / st.t / area() * PA / 1e5 : NaN, b = st.blocks.map((y) => y / area() * PA / 1e5);
+  return { p, e: b.length >= 3 ? L.std(b, 1) / Math.sqrt(b.length) : NaN };
+}
+function advance(T) { while (st.t < T - 1e-9) step(); }
+function draw() {
+  const { x, v, N, dims } = st, W = dims[0];
+  P.clear().axes({ xlabel: "x (nm)", ylabel: "y (nm)" });
+  P.rect(0, 0, W, HY, { fill: L.col("neutral"), alpha: 0.35, stroke: L.col("ink2"), width: 2 });
+  const vr = Math.sqrt(3 * KB * ui.v.T / MASS), r = Math.max(2, P.sx(DIAM / 2));
+  for (let i = 0; i < N; i++) { const s = Math.hypot(v[3 * i], v[3 * i + 1], v[3 * i + 2]); P.dot(x[3 * i], x[3 * i + 1], { r, color: L.rgbStr(L.seq(Math.min(1, s / (2 * vr)))) }); }
+  const m = measured(), pi = st.pIdeal, top = Math.max(10, 1.15 * Math.max(pi, isNaN(m.p) ? 0 : m.p, ...pts.map((q) => Math.max(q.x, q.y))));
+  Q.setLimits([0, top], [0, top]);
+  Q.clear().axes({ xlabel: "N k T / V (bar)", ylabel: "measured pressure (bar)" });
+  Q.line([0, top], [0, top], { color: L.col("ink2"), width: 1.5, dash: [6, 4] });
+  pts.forEach((q) => { if (!isNaN(q.e)) Q.line([q.x, q.x], [q.y - 2 * q.e, q.y + 2 * q.e], { color: L.col("s1"), width: 1.5 }); Q.dot(q.x, q.y, { r: 5, color: L.col("s1") }); });
+  if (!isNaN(m.p)) { if (!isNaN(m.e)) Q.line([pi, pi], [m.p - 2 * m.e, m.p + 2 * m.e], { color: L.col("s2"), width: 2 }); Q.dot(pi, m.p, { r: 7, color: L.col("s2") }); }
+  let v2 = 0; for (let k = 0; k < 3 * N; k++) v2 += v[k] * v[k];
+  L.readout("#ro", {
+    "N k T / V": pi.toFixed(2) + " bar",
+    "measured wall pressure": isNaN(m.p) ? "–" : m.p.toFixed(2) + (isNaN(m.e) ? "" : " ± " + m.e.toFixed(2)) + " bar",
+    "measured ÷ ideal": isNaN(m.p) ? "–" : L.pct(m.p / pi, 1),
+    "rms speed √(3kT/m)": (Math.sqrt(3 * KB * ui.v.T / MASS) * 1000).toFixed(0) + " m/s",
+    "rms speed of the atoms": (Math.sqrt(v2 / N) * 1000).toFixed(0) + " m/s",
+    "mean kinetic energy": (0.5 * MASS * v2 / N * 1.66053906892e-21 * 1e21).toFixed(3) + " × 10⁻²¹ J",
+    "wall hits": st.hits.toLocaleString("en-US"),
+    "atom–atom collisions": st.colls.toLocaleString("en-US"),
+    "time simulated": st.t.toFixed(0) + " ps",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "slow atom", color: L.rgbStr(L.seq(0.1)), kind: "dot" }, { label: "average", color: L.rgbStr(L.seq(0.5)), kind: "dot" }, { label: "fast atom", color: L.rgbStr(L.seq(0.95)), kind: "dot" }]);
+L.legend("#leg2", [{ label: "measured now (±2 uncertainties)", color: L.col("s2"), kind: "dot" }, { label: "earlier settings", color: L.col("s1"), kind: "dot" }, { label: "ideal gas: p = NkT/V", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop(() => { advance(st.t + 4); draw(); if (st.t >= 20000 - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: kicks on the right wall of the default box (200 atoms, 300 K, 10 nm), ideal-gas picture
+(() => {
+  const N = 200, W = 10, T = 300, R = L.Random(42), sx = Math.sqrt(KB * T / MASS), A = HY * HZ;
+  const atoms = L.range(N).map(() => ({ x: R.u() * W, y: R.u() * HY, vx: R.n(0, sx), vy: R.n(0, sx) }));
+  const fold = (u, L0) => { u = ((u % (2 * L0)) + 2 * L0) % (2 * L0); return u <= L0 ? u : 2 * L0 - u; };
+  const TH = 60, hits = [];   // every hit on the right wall in the first 60 ps: time and kick
+  atoms.forEach((a) => { const s = Math.abs(a.vx), u0 = a.vx > 0 ? a.x : 2 * W - a.x; for (let k = 0; ; k++) { const t = (W + 2 * W * k - u0) / s; if (t > TH) break; if (t > 0) hits.push([t, 2 * MASS * s]); } });
+  hits.sort((p, q) => p[0] - q[0]);
+  const pid = N * KB * T / (W * HY * HZ) * PA / 1e5;
+  const avg = (t) => { let s = 0; for (const h of hits) { if (h[0] > t) break; s += h[1]; } return s / t / A * PA / 1e5; };
+  const box = (g, t, n, speedMul = 1, x0 = 30, w0 = null) => {   // front view of the box with n atoms at time t (ps)
+    const bw = w0 || Math.min(g.W * 0.5, g.H - 70), s = bw / W, y0 = 40;
+    g.box(x0, y0, bw, bw, { fill: "surface", stroke: "ink2", r: 2, lw: 2 });
+    for (let i = 0; i < n; i++) { const a = atoms[i]; g.dot(x0 + s * fold(a.x + a.vx * speedMul * t, W), y0 + s * fold(a.y + a.vy * speedMul * t, HY), 3.5, { tone: "s1" }); }
+    return { x0, y0, bw, s };
+  };
+  const steps = [
+    { how: 0, title: "Molecules fly and bounce", dur: 4,
+      text: "Argon atoms at 300 K fly at a few hundred metres per second, 0.43 nm per picosecond on average. Here 40 of the 200 atoms of a 10 nm box, followed for 20 ps.",
+      draw(g, p) { box(g, 20 * p, 40); g.text(g.W * 0.62, 60, "t = " + (20 * p).toFixed(1) + " ps", { size: 13, bold: true, align: "left" }); g.text(g.W * 0.62, 84, "v_rms = √(3kT/m) = 433 m/s", { size: 12, align: "left", color: "ink2" }); } },
+    { how: 1, title: "One hit, one kick", dur: 4,
+      text: "An atom with $v_x = 400$ m/s hits the right wall and comes back with $-400$ m/s. Its momentum changes by $2mv_x = 2 \\times 6.63 \\times 10^{-26} \\times 400 = 5.3 \\times 10^{-23}$ kg·m/s; the wall gets that kick outwards.",
+      draw(g, p) { const b = box(g, 0, 0), wx = b.x0 + b.bw, yy = b.y0 + b.bw / 2, u = g.seg(p, 0, 0.5), w2 = g.seg(p, 0.5, 1), xA = p < 0.5 ? g.lerp(b.x0 + 30, wx - 6, u) : g.lerp(wx - 6, b.x0 + 30, w2);
+        g.dot(xA, yy, 7, { tone: "s1" }); g.arrow(xA, yy - 18, xA + (p < 0.5 ? 40 : -40), yy - 18, { color: "s3", lw: 2.5 });
+        if (p >= 0.5) { g.arrow(wx, yy, wx + 34 * (1 - w2 * 0.3), yy, { color: "s8", lw: 3 }); g.chip(wx + 30, yy + 26, "kick on the wall", { tone: "s8" }); }
+        g.text(g.W * 0.62, 60, p < 0.5 ? "before: v_x = +400 m/s" : "after: v_x = −400 m/s", { size: 13, bold: true, align: "left" }); g.text(g.W * 0.62, 84, "Δp = 2 m v_x = 5.3 × 10⁻²³ kg·m/s", { size: 12, align: "left", color: "ink2" }); } },
+    { how: 2, title: "Kicks add up to a steady push", dur: 5,
+      text: "The 200 atoms hit the right wall about 2.5 times per picosecond. Single kicks are spiky, but their running average settles near $NkT/V = 8.28$ bar.",
+      draw(g, p) { const t = Math.max(0.5, TH * p), x0 = 50, x1 = g.W - 20, yb = g.H - 40, yt = 40, X = (s) => x0 + (x1 - x0) * s / TH, top = 2 * pid, Y = (q) => yb - (yb - yt) * Math.min(q, top) / top;
+        g.line([[x0, yb], [x1, yb]], { color: "axis", lw: 1.2 }); g.line([[x0, yb], [x0, yt]], { color: "axis", lw: 1.2 });
+        g.line([[x0, Y(pid)], [x1, Y(pid)]], { color: "ink2", lw: 1.2, dash: [6, 4] }); g.text(x1, Y(pid) + 14, "NkT/V = " + pid.toFixed(2) + " bar", { size: 11, color: "ink2", align: "right" });
+        hits.forEach((h) => { if (h[0] <= t) g.line([[X(h[0]), yb], [X(h[0]), yb - 14 * h[1] / (2 * MASS * 0.4)]], { color: "s8", lw: 1, alpha: 0.6 }); });
+        const run = []; for (let s = 1; s <= t; s += 0.5) run.push([X(s), Y(avg(s))]); if (run.length > 1) g.line(run, { color: "s2", lw: 2.2 });
+        g.text(x0, yb + 16, "0", { size: 10.5, color: "ink2" }); g.text(x1, yb + 16, TH + " ps", { size: 10.5, color: "ink2", align: "right" });
+        g.text(x0 + 8, yt - 12, "running average of the kicks on the right wall: " + avg(t).toFixed(2) + " bar after " + t.toFixed(0) + " ps", { size: 12, align: "left", bold: true }); } },
+    { how: 3, title: "Hotter means harder and more often", dur: 4.5,
+      text: "At 600 K the atoms move $\\sqrt2$ times faster (612 m/s). Each kick is $\\sqrt2$ times harder, and each atom returns to the wall $\\sqrt2$ times as often, so the pressure doubles.",
+      draw(g, p) { const bw = Math.min(g.W * 0.36, g.H - 90), t = 12 * p;
+        box(g, t, 40, 1, 24, bw); box(g, t, 40, Math.SQRT2, g.W - 24 - bw, bw);
+        g.text(24 + bw / 2, 40 + bw + 18, "300 K: 433 m/s, 8.28 bar", { size: 12, bold: true }); g.text(g.W - 24 - bw / 2, 40 + bw + 18, "600 K: 612 m/s, 16.6 bar", { size: 12, bold: true, color: "s8" }); } },
+    { how: 4, title: "Put together: pV = NkT", dur: 4.5,
+      text: "$p = NkT/V = 200 \\times 1.380649 \\times 10^{-23} \\times 300 / (10^{-24}\\,\\mathrm{m^3}) = 8.28 \\times 10^5$ Pa, or 8.28 bar. Double $N$ or $T$, or halve $V$, and the pressure doubles.",
+      draw(g, p) { const rows = [["200 atoms, 300 K, 10 nm box", 1], ["400 atoms", 2], ["600 K", 2], ["5 nm wide box", 2]], x0 = 40, bwm = g.W - 230, bh = 30;
+        rows.forEach(([lb, f], i) => { const y = 50 + i * (bh + 22), a = g.seg(p, i * 0.2, i * 0.2 + 0.3), w = bwm * f / 2 * a;
+          g.text(x0, y - 8, lb, { size: 12, align: "left", color: "ink2" }); g.box(x0, y, Math.max(1, w), bh, { fill: i ? "s2" : "s1", stroke: i ? "s2" : "s1", r: 3, lw: 1 }); if (a > 0.6) g.text(x0 + w + 8, y + bh / 2, (pid * f).toFixed(2) + " bar", { size: 12.5, bold: true, align: "left" }); }); } },
+  ];
+  L.flow({ title: "Watch the kicks become pressure", steps, height: (w) => Math.max(300, Math.min(360, w * 0.56)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(st.t + 10); return st.t < 1000 - 1e-9; }, init, { draw });
+</script>
+</body></html>

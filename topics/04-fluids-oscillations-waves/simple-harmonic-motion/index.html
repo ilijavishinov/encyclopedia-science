@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Simple harmonic motion</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="simple-harmonic-motion">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Hang a weight on a spring, pull it down and let go: it bobs up and down at a steady beat. The spring pulls back harder the further you stretch it. Stretch it twice as far and it pulls twice as hard. That simple proportion has a surprising result: a big bounce takes exactly as long as a small one. The big bounce has further to go, but the stronger pull makes it move faster, and the two effects cancel exactly. This is why springs and pendulums can keep time, and why so many things in nature, from swaying buildings to vibrating atoms, rock back and forth with the same sine-shaped rhythm.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pull the mass a distance $A$ (the amplitude) away from where it rests and let go: the spring pulls it back with a force $F = -kx$, proportional to the stretch $x$.</li>
+    <li>The pull speeds the mass up towards the middle. As $x$ shrinks the force shrinks, and at the middle, where the force is zero, the mass moves fastest.</li>
+    <li>It overshoots. Now the spring pushes the other way and slows it, until it stops at $-A$, the mirror image of where it started.</li>
+    <li>The trip back repeats the trip out. One full cycle takes $T = 2\pi\sqrt{m/k}$, whatever the amplitude: twice the distance is covered at twice the speed.</li>
+    <li>All the while, energy swaps between the spring ($\tfrac12 kx^2$) and the motion ($\tfrac12 mv^2$), with a fixed total of $\tfrac12 kA^2$. The position traces a cosine, which is the shadow of a point going steadily round a circle.</li>
+  </ol>
+</div>
+<h2>Pendulums, springs and the clockmakers' dream</h2>
+<p>Galileo noticed that a pendulum takes about the same time for a wide swing as for a narrow one, and wrote it up in his <i>Two New Sciences</i> (1638). Christiaan Huygens built the first pendulum clock in 1656. In his <i>Horologium Oscillatorium</i> (1673) he showed that an ordinary pendulum is only approximately regular: wide swings take a little longer. He also worked out the curve on which a swinging bob would keep exactly equal time.</p>
+<p>Robert Hooke studied springs. In 1676 he published the law as an anagram, "ceiiinosssttuv", so that he could claim it without giving it away. In 1678 he revealed the answer in his <i>Lectures de Potentia Restitutiva, or of Spring</i>: <i>ut tensio, sic vis</i>, "as the extension, so the force". Hooke and Huygens both put a coiled balance spring into watches in the 1670s, and pocket watches became accurate to minutes a day instead of hours. Today the same motion keeps time in a quartz watch, whose crystal vibrates 32,768 times a second. It also describes how a skyscraper sways, how the atoms in a molecule vibrate, and how a guitar string moves near any point. Wherever a small push away from rest meets a proportional push back, the motion is simple harmonic.</p>
+<h2>A restoring force proportional to the stretch</h2>
+$$ F = -k\,x $$
+<span class="fx"><b>In words:</b> the spring's force is proportional to how far the mass is from its resting place, and it always points back towards it (that is the minus sign). A stiff spring has a large $k$: it takes many newtons to stretch it one metre. This is Hooke's law. A real spring obeys it as long as you do not stretch it too far.<span class="sym">$F$ — force of the spring on the mass (N); $k$ — spring constant (N/m); $x$ — displacement from the resting position (m), positive to the right</span></span>
+$$ a = \frac{F}{m} = -\frac{k}{m}\,x $$
+<span class="fx"><b>In words:</b> by <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> the acceleration is the force divided by the mass. So the acceleration is also proportional to the displacement and points back towards the middle. This is the definition of simple harmonic motion: <i>acceleration proportional to displacement, and opposite to it</i>. The ratio $k/m$ is the only property of the system that matters. A stiffer spring speeds everything up, and a heavier mass slows everything down.<span class="sym">$a$ — acceleration (m/s²); $m$ — mass (kg)</span></span>
+<p>Which motion has an acceleration that is always $-k/m$ times its position? Picture a point going round a circle of radius $A$ at a steady angular speed $\omega$ (in radians per second). Its acceleration points to the centre and has size $\omega^2 A$. Now look at its shadow on a horizontal line. The shadow's position is $x = A\cos(\omega t)$, and its acceleration is the horizontal part of the point's acceleration, $-\omega^2 x$. With $\omega^2 = k/m$ that is exactly the spring's rule. So the mass on the spring moves like the shadow of a point on a circle, called the <i>reference circle</i>, which the lab draws above the spring.</p>
+$$ x(t) = A\cos(\omega t), \qquad \omega = \sqrt{\frac{k}{m}}, \qquad T = \frac{2\pi}{\omega} = 2\pi\sqrt{\frac{m}{k}} $$
+<span class="fx"><b>In words:</b> released from $x = A$, the mass follows a cosine. The reference point turns at the angular frequency $\omega$, and one full turn ($2\pi$ radians) is one full cycle, so the period is $2\pi/\omega$. The amplitude $A$ appears only in front of the cosine, not inside it. So the timing does not depend on how far you pulled, and that is why it keeps time. Four times the mass doubles the period. Four times the stiffness halves it.<span class="sym">$A$ — amplitude (m); $\omega$ — angular frequency (rad/s); $t$ — time since release (s); $T$ — period, the time of one full cycle (s); the frequency $f = 1/T$ is in hertz (Hz, cycles per second)</span></span>
+<p>Why the amplitude cancels can be seen without any formula. Pull twice as far, and at every matching point of the swing the stretch is twice as big. So the force is twice as big, the acceleration is twice as big, and the speed is twice as big. Twice the distance at twice the speed takes the same time. Only a force exactly proportional to the stretch has this property.</p>
+$$ E = \tfrac12 m v^2 + \tfrac12 k x^2 = \tfrac12 k A^2, \qquad v_{\max} = \omega A $$
+<span class="fx"><b>In words:</b> the energy stored in the stretched spring is $\tfrac12 kx^2$, and the energy of motion is $\tfrac12 mv^2$ (see <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a>). Without friction their sum stays at the value it had at release, when everything was in the spring. At the middle everything is kinetic, which gives the top speed $v_{\max} = A\sqrt{k/m} = \omega A$. Twice the amplitude means twice the top speed and four times the energy, but the same period.<span class="sym">$E$ — total energy (J); $v$ — speed (m/s); $v_{\max}$ — speed at the middle (m/s)</span></span>
+<p>A pendulum is a simple harmonic oscillator only for small swings. Gravity's pull back along the arc is proportional to $\sin\theta$, not to the angle $\theta$ itself, and the two agree only for small angles. Then $T = 2\pi\sqrt{\ell/g}$ for a pendulum of length $\ell$. A swing of 20° from the vertical takes about 0.8% longer than a tiny swing, and a swing of 90° about 18% longer. Huygens's clocks therefore kept their swings small. The lab's "stiffening" spring shows the same kind of failure from the other side: its force grows faster than the stretch, and wide swings come back early.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A bigger swing takes longer."</b> For a spring that obeys Hooke's law it takes exactly the same time. The bigger swing is faster. For a pendulum this holds only for small swings.</li>
+  <li><b>"At the ends, where the mass stops, the force is zero."</b> The opposite is true: the stretch, and so the force and the acceleration, are largest at the turning points. Zero speed does not mean zero acceleration. The force is zero at the middle, where the speed is largest.</li>
+  <li><b>"A heavier mass bounces faster, because gravity pulls it harder."</b> A heavier mass bounces more slowly ($T$ grows as $\sqrt m$). Hanging the spring vertically does not change the period either. Gravity only moves the resting point down by $mg/k$, and the mass oscillates about that new centre with the same $T = 2\pi\sqrt{m/k}$.</li>
+</ul></div>
+<p><b>About the lab.</b> A block slides without friction on a horizontal track, pulled by an ideal spring that has no mass of its own. A real spring's own mass adds roughly a third of that mass to $m$. The motion is computed with the velocity Verlet method in steps of 1 ms, and the "energy drift" readout shows how well the computed total energy is conserved. The period is <i>measured</i>, from the times at which the block passes the middle moving right. The "stiffening" spring is a made-up example that does not obey Hooke's law: $F = -kx\,(1 + x^2/b^2)$ with $b = 10\,\mathrm{cm}$. The orange reference point always turns at $\omega = \sqrt{k/m}$, so with this spring you can watch the block drift away from its shadow.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Release with the defaults (0.5 kg, 20 N/m, 10 cm). The measured period is 0.993 s, the same as $2\pi\sqrt{0.5/20}$. The top speed is 0.632 m/s and the total energy 0.100 J, which drifts by less than 0.01%.</li>
+  <li>Change the amplitude to 2 cm and then to 15 cm. The period still reads 0.993 s, while the energy goes from 0.004 J to 0.225 J and the top speed from 0.126 to 0.949 m/s.</li>
+  <li>Quadruple the mass to 2 kg: the period doubles to 1.987 s. Back at 0.5 kg, quadruple the stiffness to 80 N/m: the period halves to 0.497 s.</li>
+  <li>Switch to the stiffening spring at 15 cm. The period drops to 0.611 s and the block runs ahead of the reference point. At 2 cm it is almost back to normal (0.979 s).</li>
+</ul></div>
+<div class="refs">References: R. Hooke, "Lectures de Potentia Restitutiva, or of Spring, Explaining the Power of Springing Bodies" (London, 1678); C. Huygens, "Horologium Oscillatorium" (Paris, 1673); G. Galilei, "Discorsi e dimostrazioni matematiche intorno a due nuove scienze" (Leiden, 1638); R. P. Feynman, R. B. Leighton and M. Sands, "The Feynman Lectures on Physics", Vol. I, chapter 21 (The harmonic oscillator) (1963); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 15 (Oscillations); OpenStax, "University Physics Volume 1", chapter 15 (Oscillations) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const S = new L.Plot("#c", { height: 320, equal: true, xlim: [-0.6, 0.22], ylim: [-0.03, 0.43], pad: { l: 44, r: 10, t: 10, b: 30 } });
+const Q = new L.Plot("#c2", { height: 160, xlim: [0, 5], ylim: [-1.25, 1.25], pad: { l: 48, r: 10, t: 10, b: 34 } });
+const W = new L.Plot("#c3", { height: 160, xlim: [0, 5], ylim: [0, 0.12], pad: { l: 56, r: 10, t: 10, b: 34 } });
+const DT = 0.001, B = 0.1, TWIN = 5, TMAX = 120, YC = 0.27, WALL = -0.55, BW = 0.06, BH = 0.05;
+let st = null, hist = [];
+const ui = L.controls("#ctl", {
+  m: { label: "mass m", min: 0.1, max: 2, step: 0.05, value: 0.5, fmt: (v) => (+v).toFixed(2) + " kg" },
+  k: { label: "spring constant k", min: 5, max: 80, step: 1, value: 20, fmt: (v) => v + " N/m" },
+  A: { label: "amplitude A (how far you pull)", min: 0.02, max: 0.15, step: 0.01, value: 0.1, fmt: (v) => Math.round(v * 100) + " cm" },
+  law: { type: "select", label: "spring", options: { lin: "ideal (Hooke's law)", stiff: "stiffening (not Hooke's law)" }, value: "lin" },
+  btns: { type: "buttons", items: [{ label: "▶ Release", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const stiff = () => ui.v.law === "stiff";
+const force = (x) => -ui.v.k * x * (stiff() ? 1 + x * x / (B * B) : 1);
+const springE = (x) => 0.5 * ui.v.k * x * x + (stiff() ? ui.v.k * x ** 4 / (4 * B * B) : 0);
+function init() {
+  const A = ui.v.A;
+  st = { x: A, v: 0, t: 0, a: force(A) / ui.v.m, ups: [], vmax: 0, E0: springE(A) };
+  hist = [[0, A, 0, st.E0, 0]];
+}
+function step() {   // one velocity Verlet step of 1 ms
+  const m = ui.v.m, x0 = st.x;
+  st.x += st.v * DT + 0.5 * st.a * DT * DT;
+  const a1 = force(st.x) / m;
+  st.v += 0.5 * (st.a + a1) * DT; st.a = a1; st.t += DT;
+  if (x0 < 0 && st.x >= 0) st.ups.push(st.t - DT + DT * (-x0) / (st.x - x0));   // passing the middle moving right
+  st.vmax = Math.max(st.vmax, Math.abs(st.v));
+  if (Math.round(st.t / DT) % 10 === 0) hist.push([st.t, st.x, st.v, springE(st.x), 0.5 * m * st.v * st.v]);
+}
+function advance(T) { while (st.t < T - 1e-9 && st.t < TMAX) step(); }
+const measuredT = () => st.ups.length >= 2 ? st.ups[st.ups.length - 1] - st.ups[st.ups.length - 2] : NaN;
+function zigzag(x0, x1, y, n = 16, amp = 0.016) {
+  const lead = 0.02, pts = [[x0, y], [x0 + lead, y]];
+  for (let i = 1; i < n; i++) pts.push([x0 + lead + (x1 - x0 - 2 * lead) * i / n, y + (i % 2 ? amp : -amp)]);
+  pts.push([x1 - lead, y], [x1, y]);
+  return pts;
+}
+function draw() {
+  const m = ui.v.m, k = ui.v.k, A = ui.v.A, w0 = Math.sqrt(k / m), x = st.x, vtop = Math.sqrt(2 * st.E0 / m);
+  S.clear().axes({ xlabel: "position x (m)", ylabel: "height (m)" });
+  S.rect(WALL - 0.03, -0.03, WALL, 0.09, { fill: L.col("ink2"), alpha: 0.6 });
+  S.hline(0, { color: L.col("ink2"), width: 1.5 });
+  [-A, A].forEach((xa) => S.vline(xa, { color: L.col("ink2"), dash: [2, 4], width: 1 }));
+  S.vline(0, { color: L.col("ink2"), dash: [6, 4], width: 1 });
+  S.polyline(zigzag(WALL, x - BW / 2, BH / 2), { color: L.col("ink"), width: 1.8 });
+  S.rect(x - BW / 2, 0.002, x + BW / 2, BH, { fill: L.col("s1"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  // reference circle: a point turning steadily at w0; its shadow is A cos(w0 t)
+  const th = L.linspace(0, 2 * Math.PI, 97);
+  S.line(th.map((a) => A * Math.cos(a)), th.map((a) => YC + A * Math.sin(a)), { color: L.col("ink2"), width: 1.2 });
+  const rx = A * Math.cos(w0 * st.t), ry = YC + A * Math.sin(w0 * st.t);
+  S.line([0, rx], [YC, ry], { color: L.col("s2"), width: 1.2 });
+  S.line([rx, rx], [ry, BH + 0.005], { color: L.col("s2"), width: 1.2, dash: [4, 4] });
+  S.dot(rx, ry, { r: 6, color: L.col("s2") });
+  const F = force(x), Fmax = Math.abs(force(A)), ya = BH + 0.035, yv = BH + 0.075;
+  if (Math.abs(F) / Fmax > 0.03) S.arrow(x, ya, x + 0.12 * F / Fmax, ya, { color: L.col("s8"), width: 2.5, head: 8 });
+  if (Math.abs(st.v) / vtop > 0.03) S.arrow(x, yv, x + 0.12 * st.v / vtop, yv, { color: L.col("s3"), width: 2.5, head: 8 });
+  const t0 = Math.max(0, st.t - TWIN), H = hist.filter((h) => h[0] >= t0 - 1e-9), ts = H.map((h) => h[0]);
+  Q.setLimits([t0, t0 + TWIN], [-1.25, 1.25]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "x / A,  v / v_max" });
+  Q.hline(0, { color: L.col("ink2"), width: 0.8 });
+  Q.line(ts, H.map((h) => h[1] / A), { color: L.col("s1"), width: 2 });
+  Q.line(ts, H.map((h) => h[2] / vtop), { color: L.col("s3"), width: 2 });
+  st.ups.filter((u) => u >= t0).forEach((u) => Q.vline(u, { color: L.col("ink2"), dash: [3, 3], width: 1 }));
+  W.setLimits([t0, t0 + TWIN], [0, st.E0 * 1.2]);
+  W.clear().axes({ xlabel: "time t (s)", ylabel: "energy (J)" });
+  W.line(ts, H.map((h) => h[3]), { color: L.col("s1"), width: 2 });
+  W.line(ts, H.map((h) => h[4]), { color: L.col("s3"), width: 2 });
+  W.line(ts, H.map((h) => h[3] + h[4]), { color: L.col("ink"), width: 1.5, dash: [6, 4] });
+  const Ek = 0.5 * m * st.v * st.v, Es = springE(x), Tm = measuredT();
+  L.readout("#ro", {
+    "period, measured": isNaN(Tm) ? "– (wait 1¾ cycles)" : Tm.toFixed(3) + " s",
+    "Hooke's-law period 2π√(m/k)": (2 * Math.PI / w0).toFixed(3) + " s",
+    "frequency": isNaN(Tm) ? "–" : (1 / Tm).toFixed(3) + " Hz",
+    "position x": (x * 100).toFixed(1) + " cm",
+    "speed": Math.abs(st.v).toFixed(3) + " m/s",
+    "top speed so far": st.vmax.toFixed(3) + " m/s",
+    "spring force": F.toFixed(2) + " N",
+    "spring energy": Es.toFixed(4) + " J",
+    "kinetic energy": Ek.toFixed(4) + " J",
+    "total energy": (Es + Ek).toFixed(4) + " J",
+    "energy drift": L.fmt(Math.abs(Es + Ek - st.E0) / st.E0 * 100, 5) + " %",
+    "time": st.t.toFixed(2) + " s",
+  });
+}
+S.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+L.legend("#leg", [{ label: "block", color: L.col("s1"), kind: "box" }, { label: "spring force", color: L.col("s8"), kind: "line" }, { label: "velocity", color: L.col("s3"), kind: "line" }, { label: "reference point and its shadow", color: L.col("s2"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "position x / A", color: L.col("s1"), kind: "line" }, { label: "velocity v / v_max", color: L.col("s3"), kind: "line" }, { label: "passes the middle moving right", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "spring energy", color: L.col("s1"), kind: "line" }, { label: "kinetic energy ½mv²", color: L.col("s3"), kind: "line" }, { label: "total", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => { advance(st.t + dt); draw(); if (st.t >= TMAX - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Release", "⏸ Pause"]);
+
+// mechanism flow: 0.5 kg on a 20 N/m spring, pulled 10 cm
+(() => {
+  const m = 0.5, k = 20, A = 0.1, w = Math.sqrt(k / m), T = 2 * Math.PI / w, vm = A * w, E = 0.5 * k * A * A;
+  const lay = (g) => { const s = (g.W * 0.6 - 30) / 0.46; return { s, X: (x) => 24 + (x + 0.31) * s }; };
+  const zig = (g, x0, x1, y) => { const n = 14, amp = 8, lead = 8, pts = [[x0, y], [x0 + lead, y]]; for (let i = 1; i < n; i++) pts.push([x0 + lead + (x1 - x0 - 2 * lead) * i / n, y + (i % 2 ? -amp : amp)]); pts.push([x1 - lead, y], [x1, y]); g.line(pts, { color: "ink", lw: 1.6 }); };
+  const track = (g, Lo, y, x, amp = A, label = "") => {
+    const bw = 0.06 * Lo.s, bh = Math.min(38, bw), xb = Lo.X(x);
+    g.line([[18, y], [Lo.X(0.17), y]], { color: "axis", lw: 1.5 });
+    g.box(12, y - bh - 12, 10, bh + 12, { fill: "ink2", stroke: "ink2", r: 2 });
+    zig(g, 22, xb - bw / 2, y - bh / 2);
+    g.box(xb - bw / 2, y - bh, bw, bh, { tone: "s1", text: label, size: 11 });
+    g.line([[Lo.X(0), y + 4], [Lo.X(0), y - bh - 34]], { color: "ink2", lw: 1, dash: [4, 4] });
+    [-amp, amp].forEach((a) => g.line([[Lo.X(a), y + 4], [Lo.X(a), y - 8]], { color: "ink2", lw: 1 }));
+    g.text(Lo.X(0), y + 15, "x = 0", { size: 10.5, color: "ink2" });
+    return { xb, top: y - bh };
+  };
+  const arrows = (g, Lo, tr, x, v) => {
+    const F = -k * x;
+    if (Math.abs(F) > 0.05) { g.arrow(tr.xb, tr.top - 12, tr.xb + 0.12 * Lo.s * F / (k * A), tr.top - 12, { color: "s8", lw: 2.5 }); g.text(tr.xb + 0.12 * Lo.s * F / (k * A) + (F > 0 ? 8 : -8), tr.top - 12, "F", { size: 11.5, color: "s8", bold: true, align: F > 0 ? "left" : "right" }); }
+    if (Math.abs(v) > 0.01) { g.arrow(tr.xb, tr.top - 30, tr.xb + 0.12 * Lo.s * v / vm, tr.top - 30, { color: "s3", lw: 2.5 }); g.text(tr.xb + 0.12 * Lo.s * v / vm + (v > 0 ? 8 : -8), tr.top - 30, "v", { size: 11.5, color: "s3", bold: true, align: v > 0 ? "left" : "right" }); }
+  };
+  const trace = (g, Lo, yb, t) => {   // chart recorder: x(t) drawn above the track, time running upwards
+    const ytop = 26, n = 80, pts = [];
+    g.line([[Lo.X(0), yb], [Lo.X(0), ytop]], { color: "grid", lw: 1 });
+    g.text(Lo.X(-0.3), yb, "t = 0", { size: 10.5, color: "ink2", align: "left" });
+    g.text(Lo.X(-0.3), ytop, "t = T = " + T.toFixed(3) + " s", { size: 10.5, color: "ink2", align: "left" });
+    g.text(Lo.X(-0.3), (yb + ytop) / 2, "time ↑", { size: 10.5, color: "ink2", align: "left" });
+    for (let i = 0; i <= n; i++) { const tt = t * i / n; pts.push([Lo.X(A * Math.cos(w * tt)), yb - (yb - ytop) * tt / T]); }
+    if (t > 0) { g.line(pts, { color: "s1", lw: 2 }); g.dot(pts[n][0], pts[n][1], 4, { tone: "s1" }); }
+  };
+  const f = (v, d) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d);
+  const panel = (g, rows) => rows.forEach(([s, tone], i) => g.text(g.W * 0.66, 34 + 22 * i, s, { size: 12.5, color: tone || "ink", align: "left", bold: i === 0 }));
+  const state = (th) => ({ x: A * Math.cos(th), v: -vm * Math.sin(th), t: th / w });
+  const rows = (s) => [["t = " + s.t.toFixed(3) + " s"], ["x = " + f(s.x * 100, 1) + " cm", "s1"], ["F = −kx = " + f(-k * s.x, 2) + " N", "s8"], ["v = " + f(s.v, 3) + " m/s", "s3"]];
+  const swing = (th0, th1) => (g, p) => { const Lo = lay(g), s = state(g.lerp(th0, th1, p)), tr = track(g, Lo, g.H - 40, s.x); arrows(g, Lo, tr, s.x, s.v); trace(g, Lo, tr.top - 46, s.t); panel(g, rows(s)); };
+  const steps = [
+    { how: 0, title: "Pull and let go", dur: 3.5,
+      text: "A 0.5 kg block on a 20 N/m spring is pulled 10 cm to the right and held still. The spring pulls back with $F = -kx = -20 \\times 0.10 = -2.0$ N.",
+      draw(g, p) { const Lo = lay(g), x = A * g.seg(p, 0, 0.5), tr = track(g, Lo, g.H - 40, x); if (p > 0.5) arrows(g, Lo, tr, x, 0); trace(g, Lo, tr.top - 46, 0); panel(g, [["released at t = 0"], ["x = " + (x * 100).toFixed(1) + " cm", "s1"], ["F = " + f(-k * x, 2) + " N", "s8"], ["a = F/m = " + f(-k * x / m, 1) + " m/s²", "s8"]]); } },
+    { how: 1, title: "Speeding up towards the middle", dur: 4,
+      text: "The pull speeds the block up, but it weakens as the stretch shrinks. At the middle the force is zero and the speed is largest: $v_{\\max} = A\\sqrt{k/m} = 0.632$ m/s, reached after a quarter period, 0.248 s.",
+      draw: swing(0, Math.PI / 2) },
+    { how: 2, title: "Overshooting and slowing down", dur: 4,
+      text: "Past the middle the spring is squeezed and pushes back. The block slows down and stops 10 cm to the left of the middle at t = 0.497 s, the mirror image of the start, where the push is largest (+2.0 N).",
+      draw: swing(Math.PI / 2, Math.PI) },
+    { how: 3, title: "Big and small swings take the same time", dur: 5,
+      text: "Released together from 10 cm and from 5 cm, both blocks pass the middle together and are back at the start at the same moment, after $T = 2\\pi\\sqrt{m/k} = 0.993$ s. The smaller swing has half the distance to go and half the speed.",
+      draw(g, p) { const Lo = lay(g), th = 2 * Math.PI * p, y1 = g.H * 0.45, y2 = g.H - 36;
+        [[A, y1, "10 cm"], [A / 2, y2, "5 cm"]].forEach(([a, y, lb]) => { const x = a * Math.cos(th), v = -a * w * Math.sin(th), tr = track(g, Lo, y, x, a); arrows(g, Lo, tr, x, v); g.text(16, y - 62, "pulled " + lb, { size: 11.5, color: "ink2", align: "left" }); });
+        panel(g, [["t = " + (th / w).toFixed(3) + " s"], ["10 cm: v = " + f(-vm * Math.sin(th), 3) + " m/s", "s3"], ["5 cm: v = " + f(-vm / 2 * Math.sin(th), 3) + " m/s", "s3"], [p >= 1 ? "both back after 0.993 s" : "", "ink2"]]); } },
+    { how: 4, title: "Energy swaps; the shadow of a circle", dur: 5,
+      text: "The spring energy $\\tfrac12 kx^2$ and the kinetic energy $\\tfrac12 mv^2$ trade places twice per cycle, while the total stays at $\\tfrac12 kA^2 = 0.100$ J. The block moves exactly like the shadow of a point going steadily round a circle of radius 10 cm.",
+      draw(g, p) { const Lo = lay(g), th = 2 * Math.PI * p, s = state(th), y = g.H - 40, tr = track(g, Lo, y, s.x);
+        const cy = Math.max(70, y - 60 - A * Lo.s), r = A * Lo.s, cx = Lo.X(0);
+        g.ring(cx, cy, r, { tone: "ink2", lw: 1.2 });
+        const px = cx + r * Math.cos(th), py = cy - r * Math.sin(th);
+        g.line([[cx, cy], [px, py]], { color: "s2", lw: 1.2 }); g.line([[px, py], [px, tr.top]], { color: "s2", lw: 1.2, dash: [4, 4] }); g.dot(px, py, 6, { tone: "s2" });
+        const Es = 0.5 * k * s.x * s.x, Ek = E - Es, bx = g.W * 0.68, bw = g.W * 0.08, top = 64, bh = g.H - 130, y1 = top + bh;
+        [[Es, "s1", "spring"], [Ek, "s3", "kinetic"]].forEach(([v, tone, lb], i) => { const x0 = bx + i * (bw + 16), hh = bh * v / E;
+          g.box(x0, y1 - hh, bw, Math.max(0.5, hh), { fill: tone, stroke: tone, r: 3, lw: 1 }); g.text(x0 + bw / 2, y1 + 14, lb, { size: 11, color: "ink2" }); g.text(x0 + bw / 2, y1 - hh - 10, (v * 1000).toFixed(0) + " mJ", { size: 11.5, color: tone, bold: true }); });
+        g.line([[bx - 6, y1], [bx + 2 * bw + 22, y1]], { color: "axis", lw: 1.5 });
+        g.text(bx + bw + 8, 22, "total 100 mJ", { size: 12.5, bold: true }); } },
+  ];
+  L.flow({ title: "Watch the spring keep time", steps, height: (w) => Math.max(300, Math.min(370, w * 0.58)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(4); draw(); }, init);
+</script>
+</body></html>

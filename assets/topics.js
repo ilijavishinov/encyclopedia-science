@@ -66,6 +66,21 @@ window.TOPICS = [
   { slug: "universal-gravitation", cat: "mech", year: 1687, title: "Newton's law of universal gravitation",
     who: "Isaac Newton (1687); Henry Cavendish (1798)", paper: "Philosophiae Naturalis Principia Mathematica, Book III (1687)",
     blurb: "Every mass pulls on every other with a force proportional to both masses and falling off with the square of the distance; the same law makes apples fall and keeps the Moon in orbit." },
+  { slug: "simple-harmonic-motion", cat: "waves", year: 1678, title: "Simple harmonic motion",
+    who: "Robert Hooke (1678), Christiaan Huygens (1673)", paper: "R. Hooke, Lectures de Potentia Restitutiva, or of Spring (1678)",
+    blurb: "A pull back that grows in step with the stretch makes a mass swing in a perfect sine wave, and big swings take exactly as long as small ones." },
+  { slug: "traveling-waves", cat: "waves", year: 1747, title: "Travelling waves",
+    who: "Jean le Rond d'Alembert (1747)", paper: "Recherches sur la courbe que forme une corde tendue mise en vibration (1747)",
+    blurb: "A shake at one end of a rope runs along it as a wave: the pattern and the energy travel, while each bit of rope only bobs in place." },
+  { slug: "kinetic-theory", cat: "thermo", year: 1857, title: "Kinetic theory of gases",
+    who: "Daniel Bernoulli (1738), Rudolf Clausius (1857), James Clerk Maxwell (1860)", paper: "R. Clausius, Über die Art der Bewegung, welche wir Wärme nennen (1857)",
+    blurb: "A gas presses on its container because countless molecules drum against the walls, and its temperature measures how hard they hit." },
+  { slug: "first-law-thermodynamics", cat: "thermo", year: 1850, title: "Internal energy, heat and work: the first law",
+    who: "Rudolf Clausius (1850), after J. R. Mayer, J. P. Joule and H. von Helmholtz", paper: "R. Clausius, Über die bewegende Kraft der Wärme (1850)",
+    blurb: "Heat put into a gas is never lost: it either warms the gas or makes it push something, and the two parts always add up." },
+  { slug: "entropy-second-law", cat: "thermo", year: 1865, title: "Entropy and the second law",
+    who: "Rudolf Clausius (1865), Ludwig Boltzmann (1877)", paper: "R. Clausius, Über verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie (1865)",
+    blurb: "A gas spreads into an empty space and never gathers back by itself, simply because spread-out arrangements outnumber gathered ones beyond imagination." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.
