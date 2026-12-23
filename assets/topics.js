@@ -39,6 +39,21 @@ window.CATS = /*CATS*/{
 // Area `dir` = its folder: topics/<dir>/<slug>/ holds the page (index.html) and, on sites with Python, its script.
 // `year` (or null) places the page on the timeline; `who` and `paper` are the historical anchors (may be empty).
 window.TOPICS = [
+  { slug: "si-units", cat: "found", year: 1960, title: "SI units and prefixes",
+    who: "11th General Conference on Weights and Measures (1960); SI revision (2019)", paper: "The International System of Units (SI Brochure, BIPM, 9th edition 2019)",
+    blurb: "Seven base units, fixed by constants of nature, build every other unit; prefixes from pico to tera scale them in steps of a thousand." },
+  { slug: "vectors", cat: "found", year: null, title: "Scalars and vectors",
+    who: "Simon Stevin (1586); J. Willard Gibbs and Oliver Heaviside (1880s)", paper: "S. Stevin, De Beghinselen der Weeghconst (1586); J. W. Gibbs, Elements of Vector Analysis (1881–1884)",
+    blurb: "Some quantities need a direction as well as a size: draw them as arrows, add them tip to tail and split them into x and y components." },
+  { slug: "motion-graphs", cat: "motion", year: null, title: "Motion graphs: x–t, v–t and a–t",
+    who: "Nicole Oresme (c. 1350); Galileo Galilei (1638)", paper: "N. Oresme, Tractatus de configurationibus qualitatum et motuum (c. 1350s)",
+    blurb: "Three graphs of one motion, linked by slopes and areas: the slope of position is velocity, and the area under velocity is displacement." },
+  { slug: "constant-acceleration", cat: "motion", year: null, title: "Acceleration and the constant-acceleration equations",
+    who: "Merton College scholars (1330s); Galileo Galilei (1638)", paper: "Galileo Galilei, Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), Third Day",
+    blurb: "What acceleration is, and the four equations that tie distance, time, starting speed, final speed and acceleration together when the acceleration stays constant." },
+  { slug: "projectile-motion", cat: "motion", year: 1638, title: "Projectile motion",
+    who: "Galileo Galilei (1638)", paper: "Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), Fourth Day",
+    blurb: "A thrown ball moves sideways at a constant velocity while it falls freely up and down; together the two motions make a parabola." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

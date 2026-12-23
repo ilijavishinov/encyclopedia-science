@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Motion graphs: x–t, v–t and a–t</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="motion-graphs">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A cart rolls along a straight track. You can describe its motion with three graphs against time: where it is (position, $x$–$t$), how fast and which way it moves (velocity, $v$–$t$), and how quickly its velocity changes (acceleration, $a$–$t$). They are not three separate facts but one motion seen three ways. Each graph is the <i>steepness</i> of the one above it, and each graph is the <i>area</i> under the one below it. Once you see this, you can read any motion graph: a car's speed log, a sprinter's timing data, a lift going up.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Choose the acceleration for each phase of the trip. The $a$–$t$ graph is then a row of flat steps.</li>
+    <li>Every second, the velocity changes by the acceleration. The $v$–$t$ graph climbs with a slope equal to $a$, and the change in velocity equals the area under the $a$–$t$ graph.</li>
+    <li>Every second, the position changes by the velocity. The $x$–$t$ graph climbs with a slope equal to $v$, and the change in position (the displacement) equals the area under the $v$–$t$ graph.</li>
+    <li>Read the graphs back: a steep $x$–$t$ graph means fast, a flat one means at rest; a straight $v$–$t$ line means constant acceleration; area below the time axis means moving backwards.</li>
+  </ol>
+</div>
+<h2>Oresme's picture of speed (c. 1350) and the graphs of today</h2>
+<p>Around 1350, the Paris scholar Nicole Oresme drew something new: he represented the speed of a moving body by the height of a line above a base line that stood for time. For a body that speeds up uniformly the picture is a triangle, and Oresme argued that the distance covered is given by the area of the figure, so a uniformly accelerated body goes as far as one that moves all the time at its middle speed (the "mean speed theorem", first stated by the Merton College scholars in Oxford in the 1330s). Galileo used the same triangle argument in his <i>Two New Sciences</i> (1638). Graphs with real coordinates came with Descartes (1637), and the exact link between slopes and areas is the heart of calculus, which Newton and Leibniz developed later in the 17th century.</p>
+<p>Today motion graphs come out of every sensor: a school lab's ultrasonic motion detector, the GPS in a phone, a car's data recorder. The skill of reading them is the same in each case. This page needs only the idea of a vector along a line (see <a href="../../01-foundations/vectors/index.html">Scalars and vectors</a>): on a straight track, the sign of $x$, $v$ or $a$ tells the direction, positive to the right and negative to the left.</p>
+<h2>Slopes: how fast the graph above changes</h2>
+$$ v = \frac{\Delta x}{\Delta t} \quad\text{(over a short time } \Delta t\text{)} $$
+<span class="fx"><b>In words:</b> velocity is the change in position divided by the time it took, measured over a time short enough that the velocity barely changes. On the $x$–$t$ graph this is the slope, "rise over run", of the line that just touches the curve at that moment (the tangent line in the lab). A steeper graph means a faster cart; a graph sloping down means the cart moves backwards.<span class="sym">$v$ — velocity (m/s); $\Delta x$ — change in position (m); $\Delta t$ — the time it took (s)</span></span>
+$$ a = \frac{\Delta v}{\Delta t} $$
+<span class="fx"><b>In words:</b> acceleration is the change in velocity per second, the slope of the $v$–$t$ graph. An acceleration of $1\,\mathrm{m/s^2}$ means the velocity grows by $1\,\mathrm{m/s}$ every second. In a phase with constant acceleration the $v$–$t$ graph is a straight line.<span class="sym">$a$ — acceleration (m/s², "metres per second, per second"); $\Delta v$ — change in velocity (m/s)</span></span>
+<h2>Areas: how much the graph below has added up</h2>
+$$ \Delta x = v_1\,\Delta t + v_2\,\Delta t + v_3\,\Delta t + \dots = \text{area under the } v\text{–}t \text{ graph} $$
+<span class="fx"><b>In words:</b> cut the time into thin strips. In each strip the cart moves (velocity × duration), which is the area of a thin rectangle under the $v$–$t$ graph. Adding all the strips gives the displacement. Strips below the time axis have negative velocity and count as negative area: the cart is moving back.<span class="sym">$\Delta x$ — displacement (m); $v_1, v_2, \dots$ — the velocity in each strip (m/s); $\Delta t$ — width of a strip (s)</span></span>
+$$ \Delta v = a_1\,\Delta t + a_2\,\Delta t + \dots = \text{area under the } a\text{–}t \text{ graph} $$
+<span class="fx"><b>In words:</b> in the same way, the change in velocity is the area under the acceleration graph. A phase of $4\,\mathrm{s}$ at $1\,\mathrm{m/s^2}$ is a rectangle of area $4\,\mathrm{m/s}$: the cart ends that phase $4\,\mathrm{m/s}$ faster than it started.<span class="sym">$\Delta v$ — change in velocity (m/s); $a_1, a_2, \dots$ — acceleration in each strip (m/s²)</span></span>
+<p>Displacement and distance are different things. Displacement is where you end up relative to the start, with a sign (the net area under $v$–$t$). Distance travelled is how much track passed under the wheels, always positive (the area with all parts counted as positive). Drive 28 m forward and 4 m back: the displacement is 24 m, the distance is 32 m.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The graph is a picture of the path."</b> An $x$–$t$ graph that rises and falls is not a hill: the cart stays on a flat, straight track; the graph shows its position at each time.</li>
+  <li><b>"High on the graph means fast."</b> On an $x$–$t$ graph, speed is the steepness, not the height. A cart far from the start can be standing still.</li>
+  <li><b>"Zero velocity means zero acceleration."</b> At the moment a cart turns round its velocity is zero, but its velocity is still changing, so its acceleration is not zero.</li>
+  <li><b>"Negative acceleration means slowing down."</b> A cart slows down when $a$ and $v$ have opposite signs. With $v$ and $a$ both negative it speeds up, moving backwards.</li>
+</ul></div>
+<p><b>About the lab.</b> A cart on a straight, level track. The acceleration is constant within each 4-second phase and switches instantly between phases (a real cart needs a moment to change); whatever causes it (a push, friction, a motor) is left out. Positions and velocities are computed exactly for constant acceleration. The "area under v–t" readout is summed independently in strips of 0.01 s, so you can check that it matches the change in position.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (accelerations 1, 0 and −1 m/s², starting from rest), the cart reaches 4 m/s, stops exactly at 12 s and ends 32 m from the start: the area under $v$–$t$ is a trapezoid of 32 m.</li>
+  <li>Set the third phase to −2 m/s²: the velocity crosses zero at 10 s and the cart comes back. The displacement is now 24 m but the distance travelled is still 32 m (28 m forward, 4 m back); the area below the axis counts as negative.</li>
+  <li>Back to the defaults, then set the start velocity to −2 m/s: the cart first rolls backwards and turns round at 2 s, 2 m behind the start, while its acceleration is $+1\,\mathrm{m/s^2}$ the whole time.</li>
+  <li>Watch the green tangent line on the $x$–$t$ graph during the middle phase with $a = 0$: the graph is a straight line whose slope stays at 4 m/s, the same number the $v$–$t$ graph shows.</li>
+</ul></div>
+<div class="refs">References: D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 2 (Motion along a straight line); OpenStax, "University Physics Volume 1", chapter 3 (Motion along a straight line) (2016); M. Clagett, "Nicole Oresme and the Medieval Geometry of Qualities and Motions" (University of Wisconsin Press, 1968); Galileo Galilei, "Dialogues Concerning Two New Sciences" (1638), Third Day; L. C. McDermott, M. L. Rosenquist and E. H. van Zee, "Student difficulties in connecting graphs and physics: examples from kinematics", American Journal of Physics 55, 503 (1987).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="cart"></canvas><canvas id="ca"></canvas><canvas id="cv"></canvas><canvas id="cx"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const TP = 4, TEND = 12;   // three phases of 4 s
+const PC = new L.Plot("#cart", { height: 86, pad: { l: 54, r: 14, t: 8, b: 30 } });
+const PA = new L.Plot("#ca", { height: 118, xlim: [0, TEND], ylim: [-2.4, 2.4], pad: { l: 54, r: 14, t: 10, b: 22 } });
+const PV = new L.Plot("#cv", { height: 150, xlim: [0, TEND], pad: { l: 54, r: 14, t: 10, b: 22 } });
+const PX = new L.Plot("#cx", { height: 160, xlim: [0, TEND], pad: { l: 54, r: 14, t: 10, b: 34 } });
+let t = TEND, sched = null;
+const ui = L.controls("#ctl", {
+  v0: { label: "start velocity (m/s)", min: -4, max: 4, step: 0.5, value: 0, fmt: (v) => v + " m/s" },
+  a1: { label: "acceleration, phase 1: 0–4 s", min: -2, max: 2, step: 0.25, value: 1, fmt: (v) => v + " m/s²" },
+  a2: { label: "acceleration, phase 2: 4–8 s", min: -2, max: 2, step: 0.25, value: 0, fmt: (v) => v + " m/s²" },
+  a3: { label: "acceleration, phase 3: 8–12 s", min: -2, max: 2, step: 0.25, value: -1, fmt: (v) => v + " m/s²" },
+  shade: { type: "check", label: "shade the area under v–t", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }] },
+}, () => { build(); draw(); });
+
+function build() {   // exact state at the start of each phase
+  const a = [ui.v.a1, ui.v.a2, ui.v.a3], v = [ui.v.v0], x = [0];
+  for (let k = 0; k < 3; k++) { v.push(v[k] + a[k] * TP); x.push(x[k] + v[k] * TP + 0.5 * a[k] * TP * TP); }
+  const ts = L.linspace(0, TEND, 601), xs = ts.map((s) => stateAt(s, { a, v, x }).x), vs = ts.map((s) => stateAt(s, { a, v, x }).v);
+  const span = (arr, m) => { const lo = Math.min(...arr), hi = Math.max(...arr), pad = Math.max(m, 0.12 * (hi - lo)); return [lo - pad, hi + pad]; };
+  sched = { a, v, x, ts, xs, vs, xl: span(xs, 1), vl: span(vs, 0.5) };
+  PV.setLimits(null, sched.vl); PX.setLimits(null, sched.xl); PC.setLimits(sched.xl, [0, 1]);
+}
+function stateAt(s, S = sched) {
+  const k = Math.min(2, Math.floor(s / TP)), d = s - k * TP;
+  return { a: S.a[k], v: S.v[k] + S.a[k] * d, x: S.x[k] + S.v[k] * d + 0.5 * S.a[k] * d * d };
+}
+function distanceTo(s) {   // exact: split each phase where the velocity changes sign
+  let dist = 0;
+  for (let k = 0; k < 3 && k * TP < s; k++) {
+    const t0 = k * TP, t1 = Math.min(s, t0 + TP), pts = [t0, t1], a = sched.a[k], v = sched.v[k];
+    if (a !== 0) { const tz = t0 - v / a; if (tz > t0 && tz < t1) pts.splice(1, 0, tz); }
+    for (let i = 1; i < pts.length; i++) dist += Math.abs(stateAt(pts[i]).x - stateAt(pts[i - 1]).x);
+  }
+  return dist;
+}
+function areaTo(s) {   // independent check: trapezoid strips of 0.01 s under v–t
+  const n = Math.round(s / 0.01); let A = 0;
+  for (let i = 0; i < n; i++) A += 0.5 * (stateAt(i * 0.01).v + stateAt((i + 1) * 0.01).v) * 0.01;
+  return A;
+}
+const f2 = (x) => (Math.abs(x) < 5e-3 ? 0 : x).toFixed(2);
+
+function draw() {
+  const now = stateAt(t), cA = L.col("s7"), cV = L.col("s1"), cX = L.col("s2"), done = (arr) => sched.ts.filter((s) => s <= t + 1e-9).map((s, i) => arr[i]);
+  const tsNow = sched.ts.filter((s) => s <= t + 1e-9);
+  // the cart on its track
+  PC.clear().axes({ xlabel: "position x (m)", y: false, grid: false });
+  PC.line(sched.xl, [0.25, 0.25], { color: L.col("ink2"), width: 2 });
+  PC.vline(0, { color: L.col("ink2"), dash: [3, 3] });
+  const cw = PC.sx(1) > 0 ? Math.min(34, Math.max(18, PC.W * 0.04)) : 24, cx = PC.X(now.x), c = PC.ctx;
+  c.fillStyle = cX; c.fillRect(cx - cw / 2, PC.Y(0.25) - 22, cw, 16);
+  c.fillStyle = L.col("ink"); [-0.3, 0.3].forEach((f) => { c.beginPath(); c.arc(cx + f * cw, PC.Y(0.25) - 4, 4, 0, 7); c.fill(); });
+  const sc = (sched.xl[1] - sched.xl[0]) / 24;
+  if (Math.abs(now.v) > 1e-6) PC.arrow(now.x, 0.85, now.x + now.v * sc, 0.85, { color: cV, width: 2.5, head: 9 });
+  if (Math.abs(now.a) > 1e-6) PC.arrow(now.x, 0.62, now.x + now.a * sc * 2, 0.62, { color: cA, width: 2.5, head: 9 });
+  // a–t
+  PA.clear().axes({ ylabel: "a (m/s²)", yticks: [-2, -1, 0, 1, 2], xAxisAt0: true });
+  PA.line(sched.ts, sched.ts.map((s) => stateAt(s).a), { color: L.rgba(cA, 0.3), width: 2 });
+  PA.line(tsNow, tsNow.map((s) => stateAt(s).a), { color: cA, width: 2.5 });
+  // v–t with the shaded area
+  PV.clear().axes({ ylabel: "v (m/s)", xAxisAt0: true, yticks: L.niceTicks(sched.vl[0], sched.vl[1], 5) });
+  if (ui.v.shade && tsNow.length > 1) {
+    const vv = done(sched.vs);
+    PV.band(tsNow, vv.map((v) => Math.max(0, v)), vv.map(() => 0), { color: L.col("s3"), alpha: 0.3 });
+    PV.band(tsNow, vv.map(() => 0), vv.map((v) => Math.min(0, v)), { color: L.col("s5"), alpha: 0.35 });
+  }
+  PV.line(sched.ts, sched.vs, { color: L.rgba(cV, 0.3), width: 2 });
+  PV.line(tsNow, done(sched.vs), { color: cV, width: 2.5 });
+  // x–t with the tangent line (slope = v)
+  PX.clear().axes({ xlabel: "time t (s)", ylabel: "x (m)", xAxisAt0: true, yticks: L.niceTicks(sched.xl[0], sched.xl[1], 5) });
+  PX.line(sched.ts, sched.xs, { color: L.rgba(cX, 0.3), width: 2 });
+  PX.line(tsNow, done(sched.xs), { color: cX, width: 2.5 });
+  PX.clip(true).line([t - 1.5, t + 1.5], [now.x - 1.5 * now.v, now.x + 1.5 * now.v], { color: L.col("s3"), width: 2 }).clip(false);
+  [PA, PV, PX].forEach((P) => P.vline(t, { color: L.col("ink2"), dash: [3, 3] }));
+  PA.dot(t, now.a, { r: 5, color: cA }); PV.dot(t, now.v, { r: 5, color: cV }); PX.dot(t, now.x, { r: 5, color: cX });
+  L.readout("#ro", { "time t": t.toFixed(2) + " s", "acceleration a": now.a + " m/s²", "velocity v": f2(now.v) + " m/s", "position x": f2(now.x) + " m",
+    "area under v–t so far": f2(areaTo(t)) + " m", "distance travelled": f2(distanceTo(t)) + " m" });
+}
+[PC, PA, PV, PX].forEach((P) => (P.ondraw = draw));
+L.legend("#leg", [{ label: "acceleration", color: L.col("s7"), kind: "line" }, { label: "velocity", color: L.col("s1"), kind: "line" },
+  { label: "position", color: L.col("s2"), kind: "line" }, { label: "tangent (slope = v)", color: L.col("s3"), kind: "line" },
+  { label: "area forward", color: L.col("s3"), kind: "box" }, { label: "area backward", color: L.col("s5"), kind: "box" }]);
+const loop = L.loop((dt) => {
+  if (t >= TEND) t = 0;
+  t = Math.min(TEND, t + 2 * dt); draw();
+  if (t >= TEND) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+function init() { t = TEND; build(); }
+
+// mechanism flow: the default schedule (1, 0, −1 m/s² from rest) building its three graphs
+(() => {
+  const a = [1, 0, -1], v = [0, 4, 4, 0], x = [0, 8, 24, 32];
+  const st = (s) => { const k = Math.min(2, Math.floor(s / 4)), d = s - 4 * k; return { a: a[k], v: v[k] + a[k] * d, x: x[k] + v[k] * d + 0.5 * a[k] * d * d }; };
+  const TS = L.linspace(0, 12, 121);
+  const panels = (g) => {
+    const l = 92, r = g.W - 20, top = 12, gap = 10, h = (g.H - top - 26 - 2 * gap) / 3;
+    const mk = (i, lo, hi, name, col, ticks) => {
+      const y0 = top + i * (h + gap), X = (s) => l + (s / 12) * (r - l), Y = (q) => y0 + h - ((q - lo) / (hi - lo)) * h;
+      g.line([[l, y0], [l, y0 + h]], { color: "axis", lw: 1 }); g.line([[l, Y(0)], [r, Y(0)]], { color: "axis", lw: 1 });
+      g.text(l - 22, y0 + h / 2, name, { size: 11.5, align: "right", color: col, bold: true });
+      ticks.forEach((q) => { g.line([[l - 4, Y(q)], [l, Y(q)]], { color: "axis", lw: 1 }); g.text(l - 6, Y(q), String(q), { size: 10.5, align: "right", color: "ink2" }); });
+      return { X, Y, y0, h, col };
+    };
+    const A = mk(0, -1.5, 1.5, "a (m/s²)", "s7", [-1, 0, 1]), V = mk(1, -0.5, 5, "v (m/s)", "s1", [0, 4]), Xp = mk(2, -2, 36, "x (m)", "s2", [0, 32]);
+    g.text((l + r) / 2, g.H - 8, "time t, 0 to 12 s", { size: 11, align: "center", color: "ink2" });
+    return { A, V, X: Xp };
+  };
+  const curve = (g, P, f, upTo, o = {}) => g.line(TS.filter((s) => s <= upTo + 1e-9).map((s) => [P.X(s), P.Y(f(s))]), { color: P.col, lw: 2.5, ...o });
+  const area = (g, P, f, upTo, tone) => {
+    const pts = TS.filter((s) => s <= upTo + 1e-9).map((s) => [P.X(s), P.Y(f(s))]);
+    if (pts.length < 2) return;
+    g.line([[P.X(0), P.Y(0)], ...pts, [pts[pts.length - 1][0], P.Y(0)]], { color: tone, fill: g.a(tone, 0.28), close: true, lw: 0.5 });
+  };
+  const steps = [
+    { how: 0, title: "Set the acceleration schedule", dur: 3.5,
+      text: "Phase 1 (0–4 s): +1 m/s². Phase 2 (4–8 s): 0. Phase 3 (8–12 s): −1 m/s². The a–t graph is three flat steps.",
+      draw(g, p) { const P = panels(g); curve(g, P.A, (s) => st(s).a, 12 * g.seg(p, 0, 0.8)); } },
+    { how: 1, title: "Velocity grows by a each second", dur: 4,
+      text: "In phase 1 the velocity rises by 1 m/s every second: 0 → 4 m/s. The change, 4 m/s, is the area under a–t (1 m/s² × 4 s).",
+      draw(g, p) { const P = panels(g), u = 4 * g.seg(p, 0, 0.8); curve(g, P.A, (s) => st(s).a, 12, { alpha: 0.4 }); area(g, P.A, (s) => st(s).a, u, "s7"); curve(g, P.V, (s) => st(s).v, u);
+        g.chip(P.A.X(2), P.A.Y(0.5), "area = 4 m/s", { tone: "s7", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 1, title: "Flat, then down", dur: 4,
+      text: "With a = 0 the velocity stays at 4 m/s. With a = −1 m/s² it falls by 1 m/s each second and reaches 0 at 12 s.",
+      draw(g, p) { const P = panels(g), u = 4 + 8 * g.seg(p, 0, 0.85); curve(g, P.A, (s) => st(s).a, 12, { alpha: 0.4 }); curve(g, P.V, (s) => st(s).v, u); } },
+    { how: 2, title: "Position adds up the velocity", dur: 5,
+      text: "Each second the cart moves v × 1 s. The areas under v–t are 8 m, 16 m and 8 m, so x goes 0 → 8 → 24 → 32 m.",
+      draw(g, p) { const P = panels(g), u = 12 * g.seg(p, 0, 0.85); curve(g, P.A, (s) => st(s).a, 12, { alpha: 0.4 }); curve(g, P.V, (s) => st(s).v, 12); area(g, P.V, (s) => st(s).v, u, "s3"); curve(g, P.X, (s) => st(s).x, u);
+        [[2, "8 m"], [6, "16 m"], [10, "8 m"]].forEach(([s, lab], i) => g.chip(P.V.X(s), P.V.Y(1.6), lab, { tone: "s3", alpha: g.seg(p, 0.25 + i * 0.25, 0.35 + i * 0.25) })); } },
+    { how: 3, title: "Read it back: slope and area", dur: 5,
+      text: "At t = 6 s the x–t graph is a straight line rising 4 m per second: its slope is v = 4 m/s. The whole area under v–t, 32 m, is where the cart stops.",
+      draw(g, p) { const P = panels(g); curve(g, P.A, (s) => st(s).a, 12, { alpha: 0.4 }); curve(g, P.V, (s) => st(s).v, 12); area(g, P.V, (s) => st(s).v, 12, "s3"); curve(g, P.X, (s) => st(s).x, 12);
+        const q = g.seg(p, 0, 0.5);
+        g.line([[P.X.X(6 - 2 * q), P.X.Y(16 - 8 * q)], [P.X.X(6 + 2 * q), P.X.Y(16 + 8 * q)]], { color: "s3", lw: 3 });
+        g.dot(P.X.X(6), P.X.Y(16), 5, { tone: "s2" }); g.dot(P.V.X(6), P.V.Y(4), 5, { tone: "s1" });
+        g.chip(P.X.X(6) + 70, P.X.Y(10), "slope = 4 m/s", { tone: "s3", alpha: g.seg(p, 0.3, 0.5) });
+        g.chip(P.X.X(12) - 50, P.X.Y(32) + 2, "x = 32 m", { tone: "s2", alpha: g.seg(p, 0.6, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch one motion build its three graphs", steps, height: (w) => Math.max(330, Math.min(420, w * 0.62)) });
+})();
+init(); draw();
+</script>
+</body></html>

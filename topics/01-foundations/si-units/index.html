@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SI units and prefixes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>.lesson table.u{border-collapse:collapse;font-size:14px;margin:10px 0}.lesson table.u td,.lesson table.u th{border-bottom:1px solid var(--border);padding:4px 8px;text-align:left;vertical-align:top}</style>
+</head>
+<body data-topic="si-units" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A measurement is a number times a unit: "3" means nothing, "3 metres" means something everybody can check. A unit is an agreed yardstick, and science only works if a metre in Tokyo is the same as a metre in Lima. The International System of Units (SI) is that agreement: seven base units for seven basic kinds of quantity, every other unit built from them by multiplying and dividing, and a set of prefixes that say "times a thousand" or "divided by a thousand" so that a virus and a galaxy can both be written with small, readable numbers.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pick one base unit for each basic kind of quantity: the second (time), metre (length), kilogram (mass), ampere (electric current), kelvin (temperature), mole (amount of substance) and candela (brightness as the eye sees it).</li>
+    <li>Fix each base unit to a constant of nature with an exact agreed value: the second to a frequency of the caesium atom, the metre to the speed of light, the kilogram to the Planck constant, and so on.</li>
+    <li>Build every other unit by multiplying and dividing base units: speed in $\mathrm{m/s}$, force in newtons ($1\,\mathrm{N} = 1\,\mathrm{kg\,m/s^2}$), energy in joules ($1\,\mathrm{J} = 1\,\mathrm{N\,m}$).</li>
+    <li>Put a prefix in front of a unit to scale it by a power of ten: kilo (k) means $10^3$, milli (m) means $10^{-3}$, micro (µ) means $10^{-6}$.</li>
+    <li>To convert, swap the prefixes and shift the power of ten: $72\,\mathrm{km} = 72 \times 10^3\,\mathrm{m} = 72\,000\,\mathrm{m}$.</li>
+  </ol>
+</div>
+<h2>From the metre of 1799 to the constants of 2019</h2>
+<p>Before the metric system, every town could have its own foot and its own pound. Revolutionary France set out to make units "for all people, for all time": in 1791 the metre was defined as one ten-millionth of the distance from the North Pole to the equator along the meridian through Paris, and in 1799 a platinum metre bar and a platinum kilogram were deposited in the national archives. In 1875, seventeen nations signed the Metre Convention and founded the International Bureau of Weights and Measures (BIPM) near Paris, which still keeps the system today.</p>
+<p>In 1960 the 11th General Conference on Weights and Measures gave the system its name, Système international d'unités (SI), with six base units; the mole joined them in 1971 as the seventh. The last big change came on 20 May 2019: since then no unit depends on a physical object. The kilogram used to be the mass of one metal cylinder in a vault near Paris (made in 1889); now it, like all the others, follows from seven constants of nature whose values are fixed exactly, by definition. Anyone with a good enough laboratory can realise the units anywhere.</p>
+<table class="u">
+<tr><th>quantity</th><th>base unit</th><th>symbol</th><th>fixed by (exact value since 2019)</th></tr>
+<tr><td>time</td><td>second</td><td>s</td><td>caesium-133 hyperfine frequency $\Delta\nu_{\mathrm{Cs}} = 9\,192\,631\,770\,\mathrm{Hz}$</td></tr>
+<tr><td>length</td><td>metre</td><td>m</td><td>speed of light $c = 299\,792\,458\,\mathrm{m/s}$</td></tr>
+<tr><td>mass</td><td>kilogram</td><td>kg</td><td>Planck constant $h = 6.626\,070\,15 \times 10^{-34}\,\mathrm{J\,s}$</td></tr>
+<tr><td>electric current</td><td>ampere</td><td>A</td><td>elementary charge $e = 1.602\,176\,634 \times 10^{-19}\,\mathrm{C}$</td></tr>
+<tr><td>temperature</td><td>kelvin</td><td>K</td><td>Boltzmann constant $k = 1.380\,649 \times 10^{-23}\,\mathrm{J/K}$</td></tr>
+<tr><td>amount of substance</td><td>mole</td><td>mol</td><td>Avogadro constant $N_A = 6.022\,140\,76 \times 10^{23}\,\mathrm{mol^{-1}}$</td></tr>
+<tr><td>luminous intensity</td><td>candela</td><td>cd</td><td>luminous efficacy $K_{\mathrm{cd}} = 683\,\mathrm{lm/W}$ (for green light of 540 THz)</td></tr>
+</table>
+<p>The metre, for example, is now simply the distance light travels in vacuum in $1/299\,792\,458$ of a second. Because the speed of light is fixed by definition, it has no measurement uncertainty any more; what we measure instead is how long a metre bar or a laser path really is.</p>
+<h2>Derived units: everything else is built from the seven</h2>
+<p>Every other quantity is a product or ratio of base quantities, and so is its unit. Speed is a length divided by a time, so its unit is the metre per second. Some derived units are used so often that they got their own names, in honour of scientists: the newton, the joule, the watt, the pascal, the volt.</p>
+$$ 1\,\mathrm{N} = 1\,\mathrm{kg\,m\,s^{-2}}, \qquad 1\,\mathrm{J} = 1\,\mathrm{N\,m} = 1\,\mathrm{kg\,m^2\,s^{-2}}, \qquad 1\,\mathrm{W} = 1\,\mathrm{J/s} $$
+<span class="fx"><b>In words:</b> a newton is the force that speeds up one kilogram by one metre per second, every second. A joule is the energy spent pushing with one newton over one metre. A watt is one joule per second. Each named unit is only a short name for a combination of base units, so you can always check an equation by writing every quantity in base units: both sides must come out the same.<span class="sym">$\mathrm{N}$ — newton (force); $\mathrm{J}$ — joule (energy); $\mathrm{W}$ — watt (power); $\mathrm{s^{-2}}$ — "per second squared", the same as $1/\mathrm{s^2}$</span></span>
+<h2>Prefixes: powers of ten in steps of a thousand</h2>
+<p>The things physics deals with range from a proton (about $1.7 \times 10^{-15}\,\mathrm{m}$ across) to the observable universe (about $8.8 \times 10^{26}\,\mathrm{m}$): more than 41 powers of ten. Writing all those zeros is impractical, so the SI puts a prefix in front of the unit. The common ones go in steps of a thousand:</p>
+<table class="u">
+<tr><th>prefix</th><th>symbol</th><th>factor</th><th>prefix</th><th>symbol</th><th>factor</th></tr>
+<tr><td>tera</td><td>T</td><td>$10^{12}$</td><td>milli</td><td>m</td><td>$10^{-3}$</td></tr>
+<tr><td>giga</td><td>G</td><td>$10^{9}$</td><td>micro</td><td>µ</td><td>$10^{-6}$</td></tr>
+<tr><td>mega</td><td>M</td><td>$10^{6}$</td><td>nano</td><td>n</td><td>$10^{-9}$</td></tr>
+<tr><td>kilo</td><td>k</td><td>$10^{3}$</td><td>pico</td><td>p</td><td>$10^{-12}$</td></tr>
+</table>
+<p>Between them sit hecto (h, $10^2$), deca (da, $10^1$), deci (d, $10^{-1}$) and centi (c, $10^{-2}$), used mostly in everyday units such as the centimetre and the hectare. Further out are peta, exa, zetta and yotta ($10^{15}$ to $10^{24}$) and femto, atto, zepto and yocto ($10^{-15}$ to $10^{-24}$); in 2022 the 27th General Conference added ronna and quetta ($10^{27}$, $10^{30}$) and ronto and quecto ($10^{-27}$, $10^{-30}$), mainly because data storage was heading towards the yottabyte.</p>
+$$ n_1 \cdot 10^{p_1}\,\mathrm{u} \;=\; n_2 \cdot 10^{p_2}\,\mathrm{u} \quad\Longrightarrow\quad n_2 = n_1 \cdot 10^{\,p_1 - p_2} $$
+<span class="fx"><b>In words:</b> the same quantity written with a smaller prefix needs a bigger number, and the number grows by exactly the ratio of the two prefixes. Going from kilometres ($p_1 = 3$) to millimetres ($p_2 = -3$) multiplies the number by $10^{3-(-3)} = 10^6$: $2.5\,\mathrm{km} = 2\,500\,000\,\mathrm{mm}$.<span class="sym">$n_1, n_2$ — the numbers in front (no unit); $p_1, p_2$ — the powers of ten of the two prefixes (kilo is 3, milli is −3, none is 0); $\mathrm{u}$ — the unit itself (m, g, s, J, …)</span></span>
+$$ 1\,\mathrm{km^2} = (10^3\,\mathrm{m})^2 = 10^6\,\mathrm{m^2}, \qquad 1\,\mathrm{cm^3} = (10^{-2}\,\mathrm{m})^3 = 10^{-6}\,\mathrm{m^3} = 1\,\mathrm{mL} $$
+<span class="fx"><b>In words:</b> a prefix belongs to the unit before any power is applied, so "km²" means (km)², a square one kilometre on each side. That square holds a million squares of one metre, not a thousand. A cube one centimetre on each side is a millionth of a cubic metre, which is one millilitre.<span class="sym">$\mathrm{km^2}$ — square kilometre; $\mathrm{cm^3}$ — cubic centimetre; $\mathrm{mL}$ — millilitre ($1\,\mathrm{L} = 10^{-3}\,\mathrm{m^3}$)</span></span>
+<h2>Pitfalls and misconceptions</h2>
+<p><b>Capital letters matter.</b> m is milli, M is mega: a 5 mW laser pointer and a 5 MW wind turbine differ by a factor of a billion. Kilo is a lowercase k; the kelvin is K, written without a degree sign (300 K, not 300 °K).</p>
+<p><b>The kilogram is the odd one out.</b> It is the only base unit that already carries a prefix, so the prefixes for mass attach to the gram: a milligram is $10^{-6}\,\mathrm{kg}$, not a "microkilogram".</p>
+<p><b>Units are not decoration.</b> In 1999 NASA lost the Mars Climate Orbiter because one piece of ground software reported thruster impulses in pound-force seconds while the navigation software expected newton seconds, a factor of about 4.45. The spacecraft came in far too low and was lost. Writing every number with its unit, and checking that units match, is the cheapest error check in science.</p>
+<p>Some non-SI units are officially "accepted for use with the SI" because everybody uses them: the minute, hour and day, the litre, the tonne ($10^3\,\mathrm{kg}$) and the degree of angle. They still convert by fixed factors: $1\,\mathrm{h} = 3600\,\mathrm{s}$.</p>
+<p><b>About the lab.</b> The sizes are typical rounded values (a red blood cell is about 7.5 µm across, but real cells vary). Every bar in the lower panel is drawn to the same scale as the scale bar; things much smaller than the view are listed as dots. The converter is exact: it only shifts the power of ten.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Set the zoom to $10^{-6}$ m (a view one micrometre wide): you see the width of DNA, a flu virus and the wavelength of green light, but a red blood cell (7.5 µm) is far too big to fit.</li>
+  <li>Zoom to about 126 pm ($10^{-9.9}$ m): a hydrogen atom (about 0.1 nm) nearly fills the view. Its nucleus, a single proton, only appears when you zoom down to around $10^{-12}$ m. Atoms are mostly empty: the hydrogen atom is about 60 000 times wider than a proton.</li>
+  <li>Press <b>▶ Zoom out</b> and watch the label of the scale bar change prefix every three powers of ten, from attometres (am) to yottametres (Ym).</li>
+  <li>In the converter set 2.5 km to mm: you get 2 500 000 mm, a factor of $10^6$. Switch the quantity to grams, from k to m: 2.5 kg is 2 500 000 mg. Now try G to n: the factor is $10^{18}$, and 2.5 Gm is $2.5 \times 10^{18}$ nm.</li>
+</ul></div>
+<div class="refs">References: BIPM, "The International System of Units (SI Brochure)", 9th edition (2019, updated 2022), and the BIPM pages on the SI defining constants and the SI prefixes; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022" (proton charge radius 0.841 fm, Bohr radius 52.9 pm); NASA, "Mars Climate Orbiter Mishap Investigation Board Phase I Report" (1999); NASA Planetary Fact Sheet (Earth's diameter, Earth–Sun distance); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 1 (Measurement).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 340, pad: { l: 0, r: 0, t: 0, b: 0 } });
+// typical sizes in metres (rounded; see the references)
+const OBJ = [
+  ["proton", 1.7e-15], ["uranium nucleus", 1.5e-14], ["hydrogen atom", 1.06e-10], ["water molecule", 2.8e-10],
+  ["DNA helix (width)", 2e-9], ["flu virus", 1e-7], ["green light (wavelength)", 5.5e-7], ["E. coli bacterium", 2e-6],
+  ["red blood cell", 7.5e-6], ["human hair (width)", 7e-5], ["sand grain", 5e-4], ["1-euro coin", 2.3e-2],
+  ["person", 1.7], ["Eiffel Tower", 330], ["Mount Everest (height)", 8849], ["Earth (diameter)", 1.2756e7],
+  ["Earth–Moon distance", 3.844e8], ["Sun (diameter)", 1.3927e9], ["Earth–Sun distance (1 au)", 1.496e11],
+  ["1 light-year", 9.461e15], ["to Proxima Centauri", 4.01e16], ["Milky Way (diameter)", 9.5e20],
+  ["to the Andromeda galaxy", 2.4e22], ["observable universe (diameter)", 8.8e26]];
+const PRE = { "-30": "q", "-27": "r", "-24": "y", "-21": "z", "-18": "a", "-15": "f", "-12": "p", "-9": "n", "-6": "µ", "-3": "m",
+  "0": "", "3": "k", "6": "M", "9": "G", "12": "T", "15": "P", "18": "E", "21": "Z", "24": "Y", "27": "R", "30": "Q" };
+const PX = { T: 12, G: 9, M: 6, k: 3, h: 2, da: 1, one: 0, d: -1, c: -2, m: -3, u: -6, n: -9, p: -12 };
+const PSYM = { T: "T", G: "G", M: "M", k: "k", h: "h", da: "da", one: "", d: "d", c: "c", m: "m", u: "µ", n: "n", p: "p" };
+const popt = { T: "T (tera, 10¹²)", G: "G (giga, 10⁹)", M: "M (mega, 10⁶)", k: "k (kilo, 10³)", h: "h (hecto, 10²)", da: "da (deca, 10¹)",
+  one: "no prefix (1)", d: "d (deci, 10⁻¹)", c: "c (centi, 10⁻²)", m: "m (milli, 10⁻³)", u: "µ (micro, 10⁻⁶)", n: "n (nano, 10⁻⁹)", p: "p (pico, 10⁻¹²)" };
+const ZMIN = -15, ZMAX = 27, WINDOW = 3;   // the view shows things between 10^(z-3) m and 10^z m
+const ui = L.controls("#ctl", {
+  z: { label: "zoom: width of the view", min: ZMIN, max: ZMAX, step: 0.1, value: -5, fmt: (v) => prefixed(Math.pow(10, v), "m") },
+  btns: { type: "buttons", items: [{ label: "▶ Zoom out", primary: true, id: "play" }] },
+  num: { label: "converter: number", min: 0.5, max: 1000, step: 0.5, value: 2.5 },
+  unit: { type: "select", label: "converter: unit", options: { m: "metre (m)", g: "gram (g)", s: "second (s)", J: "joule (J)", W: "watt (W)", Hz: "hertz (Hz)" }, value: "m" },
+  from: { type: "select", label: "from prefix", options: popt, value: "k" },
+  to: { type: "select", label: "to prefix", options: popt, value: "m" },
+}, () => draw());
+
+function prefixed(v, unit) {   // 7.5e-6, "m" -> "7.5 µm"
+  if (!(v > 0)) return "0 " + unit;
+  let p = 3 * Math.floor(Number(Math.log10(v).toFixed(9)) / 3);
+  p = L.clamp(p, -30, 30);
+  let m = Number((v / Math.pow(10, p)).toPrecision(3));
+  if (m >= 1000 && p < 30) { p += 3; m = Number((v / Math.pow(10, p)).toPrecision(3)); }
+  return m + " " + PRE[String(p)] + unit;
+}
+const SUP = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹" };
+function sup(n) { return String(n).split("").map((ch) => SUP[ch] || ch).join(""); }
+function group(s) { const [i, f] = s.split("."); return i.replace(/\B(?=(\d{3})+(?!\d))/g, " ") + (f ? "." + f : ""); }
+function plain(x) {   // a readable number: digits with thin groups, or a × 10^b
+  const s = String(Number(x.toPrecision(12)));
+  if (!s.includes("e") && Math.abs(x) < 1e12) return group(s);
+  const [a, b] = Number(x.toPrecision(6)).toExponential().split("e");
+  return Number(a) + " × 10" + sup(Number(b));
+}
+function convert() {
+  const n1 = ui.v.num, p1 = PX[ui.v.from], p2 = PX[ui.v.to], n2 = n1 * Math.pow(10, p1 - p2);
+  return { n1, n2, k: p1 - p2, text: plain(n1) + " " + PSYM[ui.v.from] + ui.v.unit + " = " + plain(n2) + " " + PSYM[ui.v.to] + ui.v.unit };
+}
+function niceBar(w) {   // largest 1, 2 or 5 x 10^n not longer than 40 % of the view
+  const t = 0.4 * w, e = Math.floor(Math.log10(t));
+  for (const m of [5, 2, 1]) if (m * Math.pow(10, e) <= t * (1 + 1e-9)) return m * Math.pow(10, e);
+  return Math.pow(10, e);
+}
+function inView(z) { return OBJ.filter(([, s]) => Math.log10(s) <= z + 1e-9 && Math.log10(s) > z - WINDOW).sort((a, b) => b[1] - a[1]); }
+
+function draw() {
+  const z = ui.v.z, Wv = Math.pow(10, z), c = P.ctx, W = P.W, H = P.H;
+  P.clear();
+  // --- top: the logarithmic ruler of all sizes ---
+  const rx0 = 22, rx1 = W - 22, ry = 40, ex = (e) => rx0 + (e - ZMIN) / (ZMAX - ZMIN) * (rx1 - rx0);
+  P.text("all sizes, 10⁻¹⁵ m to 10²⁷ m (each tick = ×10)", rx0, 12, { px: true, size: 11.5, color: L.col("ink2") });
+  c.fillStyle = L.rgba(L.col("s2"), 0.22); c.fillRect(ex(z - WINDOW), ry - 12, ex(z) - ex(z - WINDOW), 24);
+  c.strokeStyle = L.col("axis"); c.lineWidth = 1.2; c.beginPath(); c.moveTo(rx0, ry); c.lineTo(rx1, ry); c.stroke();
+  for (let e = ZMIN; e <= ZMAX; e++) {
+    const x = ex(e), big = e % 3 === 0;
+    c.beginPath(); c.moveTo(x, ry - (big ? 7 : 3)); c.lineTo(x, ry + (big ? 7 : 3)); c.stroke();
+    if (big) P.text(PRE[String(e)] + "m", x, ry + 17, { px: true, size: 10.5, align: "center", color: L.col("ink2") });
+  }
+  OBJ.forEach(([, s]) => P.dot(P.ix(ex(Math.log10(s))), P.iy(ry), { r: 3, color: L.col("s1") }));
+  // --- bottom: the view, everything to the same scale ---
+  const vx0 = 22, vx1 = W - 22, vw = vx1 - vx0, vy0 = 84, rowH = 34;
+  c.strokeStyle = L.col("grid"); c.lineWidth = 1; c.strokeRect(vx0, vy0 - 6, vw, H - vy0 - 56);
+  P.text("the view: " + prefixed(Wv, "m") + " wide, everything drawn to scale", vx0 + 6, vy0 + 6, { px: true, size: 11.5, color: L.col("ink2") });
+  const vis = inView(z), maxRows = Math.floor((H - vy0 - 80) / rowH);
+  vis.slice(0, maxRows).forEach(([name, s], i) => {
+    const y = vy0 + 26 + i * rowH, len = s / Wv * vw, col = L.series(i % 8);
+    P.text(name + " — " + prefixed(s, "m"), vx0 + 6, y, { px: true, size: 12, color: L.col("ink") });
+    if (len >= 1.5) { c.fillStyle = col; c.fillRect(vx0 + 6, y + 9, Math.min(len, vw - 12), 9); }
+    else { P.dot(P.ix(vx0 + 8), P.iy(y + 13), { r: 2.5, color: col }); P.text("(narrower than a pixel here)", vx0 + 16, y + 13, { px: true, size: 10.5, color: L.col("ink2") }); }
+  });
+  if (!vis.length) P.text("nothing in the list between " + prefixed(Wv / 1000, "m") + " and " + prefixed(Wv, "m"), vx0 + 6, vy0 + 30, { px: true, size: 12, color: L.col("ink2") });
+  // scale bar
+  const bar = niceBar(Wv), bl = bar / Wv * vw, by = H - 26;
+  c.fillStyle = L.col("ink"); c.fillRect(vx0 + 6, by, bl, 5);
+  P.text(prefixed(bar, "m"), vx0 + 12 + bl, by + 3, { px: true, size: 12.5, weight: 600 });
+  const cv = convert();
+  L.readout("#ro", { "view width": prefixed(Wv, "m"), "power of ten": "10^" + z.toFixed(1) + " m", "things in view": vis.length, "conversion": cv.text, "factor": "× 10" + sup(cv.k) });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "objects on the size ruler", color: L.col("s1"), kind: "dot" }, { label: "range shown in the view", color: L.col("s2"), kind: "box" }]);
+const loop = L.loop((dt) => {
+  if (ui.v.z >= ZMAX) ui.set("z", ZMIN, false);   // a new run starts from the smallest size
+  const z = Math.min(ZMAX, ui.v.z + 4 * dt);
+  ui.set("z", Math.round(z * 10) / 10, false); draw();
+  if (z >= ZMAX) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Zoom out", "⏸ Pause"]);
+function init() {}
+
+// mechanism flow: from base units to a conversion, 72 km/h in m/s
+(() => {
+  const BASE = [["s", "second", "time"], ["m", "metre", "length"], ["kg", "kilogram", "mass"], ["A", "ampere", "current"],
+    ["K", "kelvin", "temperature"], ["mol", "mole", "amount"], ["cd", "candela", "luminous int."]];
+  const baseRow = (g, hl, alpha) => {
+    const n = BASE.length, w = Math.min(86, (g.W - 40) / n - 6), x0 = (g.W - n * (w + 6) + 6) / 2;
+    BASE.forEach(([sym, name, q], i) => g.box(x0 + i * (w + 6), 18, w, 52, { tone: hl.includes(sym) ? "s1" : null, text: sym, sub: name, alpha: alpha(i), glow: hl.includes(sym) ? 1 : 0 }));
+    return (sym) => { const i = BASE.findIndex((b) => b[0] === sym); return [x0 + i * (w + 6) + w / 2, 70]; };
+  };
+  const steps = [
+    { how: 0, title: "Seven base units", dur: 3.5,
+      text: "Seven base units, one for each basic kind of quantity. Every other unit will be built from these.",
+      draw(g, p) { baseRow(g, [], (i) => g.seg(p, i / 9, i / 9 + 0.25)); BASE.forEach(([, , q], i) => { const n = BASE.length, w = Math.min(86, (g.W - 40) / n - 6), x0 = (g.W - n * (w + 6) + 6) / 2; g.text(x0 + i * (w + 6) + w / 2, 84, q, { size: 10.5, align: "center", color: "ink2", alpha: g.seg(p, i / 9, i / 9 + 0.25) }); });
+        g.wrap(30, 120, "Time, length, mass, electric current, temperature, amount of substance and luminous intensity: seven independent kinds of quantity.", g.W - 60, { size: 13 }); } },
+    { how: 1, title: "Fixed by constants of nature", dur: 4.5,
+      text: "The second is 9 192 631 770 oscillations of caesium-133 radiation; the metre is how far light goes in 1/299 792 458 of a second.",
+      draw(g, p) {
+        baseRow(g, ["s", "m"], () => 1);
+        const x0 = 60, x1 = g.W - 60, y = g.H * 0.62;
+        g.line([[x0, y], [x1, y]], { color: "axis", lw: 3 });
+        g.text(x0, y + 18, "1 m", { size: 12 }); g.text((x0 + x1) / 2, y - 22, "light travels 1 m (c = 299 792 458 m/s, exact)", { align: "center", size: 12.5 });
+        g.chip(g.W / 2, g.H * 0.36, "caesium clock: 9 192 631 770 oscillations = 1 s", { tone: "s1", alpha: g.seg(p, 0, 0.15) });
+        const u = g.seg(p, 0.15, 0.85); g.dot(g.lerp(x0, x1, u), y, 7, { tone: "s4" });
+        g.chip((x0 + x1) / 2, y + 26, "time taken: 1/299 792 458 s ≈ 3.34 ns", { tone: "s4", alpha: g.seg(p, 0.85, 1) });
+      } },
+    { how: 2, title: "Derived units", dur: 4.5,
+      text: "Divide metre by second to get the unit of speed, m/s. Kilogram times metre per second squared is the newton, the unit of force.",
+      draw(g, p) {
+        const at = baseRow(g, ["s", "m", "kg"], () => 1);
+        const cx1 = g.W * 0.3, cx2 = g.W * 0.7, y = g.H * 0.72;
+        g.arrow(...at("m"), cx1, y - 22, { p: g.seg(p, 0, 0.3), color: "s1" }); g.arrow(...at("s"), cx1, y - 22, { p: g.seg(p, 0, 0.3), color: "s1" });
+        g.box(cx1 - 70, y - 22, 140, 44, { tone: "s3", text: "m / s", sub: "speed", alpha: g.seg(p, 0.25, 0.45) });
+        ["kg", "m", "s"].forEach((s) => g.arrow(...at(s), cx2, y - 22, { p: g.seg(p, 0.45, 0.75), color: "s2" }));
+        g.box(cx2 - 80, y - 22, 160, 44, { tone: "s2", text: "N = kg·m/s²", sub: "force (newton)", alpha: g.seg(p, 0.7, 0.9) });
+      } },
+    { how: 3, title: "A prefix scales the unit", dur: 4,
+      text: "The prefix k means a thousand: 72 km = 72 × 10³ m = 72 000 m. The number gets bigger by the same factor the unit got smaller.",
+      draw(g, p) {
+        const y1 = g.H * 0.3, y2 = g.H * 0.62, x0 = 40, x1 = g.W - 40;
+        g.box(x0, y1 - 24, x1 - x0, 48, { tone: "s1", text: "72 km", sub: "number 72, unit kilometre (10³ m)" });
+        g.arrow(g.W / 2, y1 + 26, g.W / 2, y2 - 26, { p: g.seg(p, 0.2, 0.5), color: "ink2" });
+        g.chip(g.W / 2 + 70, (y1 + y2) / 2, "× 10³", { tone: "s4", alpha: g.seg(p, 0.3, 0.5) });
+        g.box(x0, y2 - 24, x1 - x0, 48, { tone: "s3", text: "72 000 m", sub: "number × 1000, unit metre", alpha: g.seg(p, 0.5, 0.75) });
+      } },
+    { how: 4, title: "Convert 72 km/h to m/s", dur: 5,
+      text: "Write each prefix and non-SI unit as a power of ten or a fixed factor, then do the arithmetic: 72 000 m in 3600 s is 20 m/s.",
+      draw(g, p) {
+        const parts = [["72 km/h", "the speed"], ["72 000 m / 1 h", "k = 10³"], ["72 000 m / 3600 s", "1 h = 3600 s"], ["20 m/s", "divide"]];
+        const n = parts.length, w = (g.W - 60) / n - 14, y = g.H * 0.45;
+        parts.forEach(([t, s], i) => {
+          const x = 30 + i * (w + 14), a = g.seg(p, i * 0.22, i * 0.22 + 0.15);
+          g.box(x, y - 30, w, 60, { tone: i === n - 1 ? "s3" : "s1", text: t, sub: s, alpha: a, size: 12 });
+          if (i) g.arrow(x - 13, y, x - 2, y, { p: a, color: "ink2" });
+        });
+        g.wrap(30, y + 56, "Check: 20 m/s × 3600 s = 72 000 m = 72 km, so 20 m/s is 72 km/h.", g.W - 60, { size: 12.5 });
+      } },
+  ];
+  L.flow({ title: "Watch units being built and converted", steps, height: (w) => Math.max(240, Math.min(290, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

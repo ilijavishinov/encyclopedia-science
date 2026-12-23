@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scalars and vectors</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="vectors">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Walk 4 metres east, then 3 metres north. You walked 7 metres, but you end up only 5 metres from where you started. For the question "where am I now?", the direction of each walk matters as much as its length. Quantities like this, which need a size and a direction, are vectors. Quantities that are fully described by one number with a unit, like a mass of 5 kg or a temperature of 20 °C, are scalars. Vectors have their own rule of addition, and once you know it you can add forces, velocities and displacements as easily as numbers.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A scalar is one number with a unit (mass 5 kg, time 3 s, energy 10 J). A vector also has a direction (3 m north, a force of 10 N straight down).</li>
+    <li>Draw a vector as an arrow: its length shows the size, called the magnitude, and it points in the vector's direction.</li>
+    <li>To add two vectors, put the tail of the second arrow at the tip of the first. The sum is the arrow from the first tail to the last tip.</li>
+    <li>Split any arrow into an $x$ part and a $y$ part, its components. Adding vectors is the same as adding the $x$ parts and adding the $y$ parts.</li>
+    <li>Get the size back with Pythagoras, $|\vec R| = \sqrt{R_x^2 + R_y^2}$, and the direction from the angle the arrow makes with the $x$ axis.</li>
+  </ol>
+</div>
+<h2>From the parallelogram of forces to vector algebra</h2>
+<p>The rule for adding vectors is older than the word. In 1586 the Flemish engineer Simon Stevin showed that two forces pulling on a point act together like the diagonal of the parallelogram built on them (his proof used a chain of balls draped over a triangular prism). Newton put the same rule at the start of his <i>Principia</i> (1687), for forces and the motions they produce. The word "vector" came from William Rowan Hamilton in the 1840s, as part of his quaternions. The compact notation used today, with components, dot products and arrows over letters, was worked out independently by J. Willard Gibbs at Yale (privately printed notes, 1881–1884) and Oliver Heaviside in England in the 1880s, to write Maxwell's equations of electromagnetism in a handier form.</p>
+<p>Today vectors are the everyday language of physics: displacement, velocity, acceleration, force, momentum and the electric field are all vectors, while mass, time, temperature, energy and charge are scalars. A pilot adds the plane's velocity through the air to the wind's velocity to find the velocity over the ground; a game engine adds force vectors thousands of times per second.</p>
+<h2>Components: a vector as two numbers</h2>
+<p>Put the tail of the arrow at the origin of an $x$–$y$ grid. Its shadow on the $x$ axis is the $x$ component and its shadow on the $y$ axis is the $y$ component. Measure the angle $\theta$ from the positive $x$ axis, counter-clockwise.</p>
+$$ A_x = |\vec A| \cos\theta, \qquad A_y = |\vec A| \sin\theta $$
+<span class="fx"><b>In words:</b> the arrow is the long side of a right triangle, and the two components are the other two sides. The cosine gives the part that points along $x$, the sine the part along $y$. A component can be negative: it then points the "wrong" way along its axis.<span class="sym">$\vec A$ — the vector; $|\vec A|$ — its magnitude (same unit as the vector, for example m or N); $\theta$ — angle from the positive $x$ axis (degrees or radians); $A_x, A_y$ — components (same unit as $\vec A$)</span></span>
+$$ |\vec A| = \sqrt{A_x^2 + A_y^2}, \qquad \theta = \operatorname{atan2}(A_y,\, A_x) $$
+<span class="fx"><b>In words:</b> going back from components to arrow is Pythagoras for the length and the inverse tangent for the direction. "atan2" is the inverse tangent that looks at the signs of both components, so it puts the arrow in the right quarter of the plane; a plain $\tan^{-1}(A_y/A_x)$ cannot tell (3, 4) from (−3, −4).<span class="sym">$\operatorname{atan2}(y, x)$ — the angle of the point $(x, y)$ seen from the origin</span></span>
+$$ \vec A + \vec B = (A_x + B_x,\; A_y + B_y), \qquad \vec A - \vec B = \vec A + (-\vec B) = (A_x - B_x,\; A_y - B_y) $$
+<span class="fx"><b>In words:</b> to add vectors, add their components separately: the $x$ parts never mix with the $y$ parts. Subtracting $\vec B$ means adding the arrow that points the opposite way. $\vec A - \vec B$ is also the arrow that goes from the tip of $\vec B$ to the tip of $\vec A$ when both start at the origin.<span class="sym">$-\vec B$ — same length as $\vec B$, opposite direction</span></span>
+$$ \big|\, |\vec A| - |\vec B| \,\big| \;\le\; |\vec A + \vec B| \;\le\; |\vec A| + |\vec B| $$
+<span class="fx"><b>In words:</b> the length of a sum lies between the difference and the sum of the two lengths. It is largest when the arrows point the same way and smallest when they point in opposite directions; at right angles it is given by Pythagoras. This is the triangle inequality: one side of a triangle is never longer than the other two together.<span class="sym">$|\vec A + \vec B|$ — magnitude of the sum</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Magnitudes add."</b> 3 N and 4 N acting on the same object can add up to anything from 1 N to 7 N; at right angles they make 5 N.</li>
+  <li><b>"Speed and velocity are the same thing."</b> Speed is a scalar (how fast); velocity is a vector (how fast and which way). A car going round a bend at a steady 50 km/h has a constant speed but a changing velocity.</li>
+  <li><b>"A negative vector is smaller."</b> $-\vec B$ has the same length as $\vec B$; the minus sign only flips its direction.</li>
+  <li><b>"An arrow belongs where it is drawn."</b> A displacement or velocity vector is defined by its length and direction only; you may slide it anywhere without turning it, which is exactly what tip-to-tail addition does.</li>
+</ul></div>
+<p>Multiplying a vector by a plain number (a scalar) stretches it: $2\vec A$ is twice as long, and both components double. This is how a vector quantity gets its unit: a velocity of $(3, 4)\,\mathrm{m/s}$ is a magnitude of $5\,\mathrm{m/s}$ times a direction with no unit. The units of the pages on <a href="../../01-foundations/si-units/index.html">SI units</a> carry over unchanged.</p>
+<p><b>About the lab.</b> The grid has no unit: read each square as 1 m, 1 N or 1 m/s, whichever quantity you like. Tips snap to whole grid points (switch it off for in-between values). Angles are measured counter-clockwise from the positive $x$ axis, from 0° to 360°.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Drag $\vec A$ to (3, 0) and $\vec B$ to (0, 4). The sum is (3, 4) with magnitude 5.00 and angle 53.1°: not 7.</li>
+  <li>Drag $\vec A$ to (3, 4) and $\vec B$ to (−3, −4): the sum is the zero vector. Two equal and opposite forces cancel.</li>
+  <li>Reset, then press <b>▶ Rotate B</b>: $\vec B$ turns once around while keeping its length. The readout of the smallest and largest $|\vec A + \vec B|$ settles at about 0.96 and 7.29, which are $|\vec A| - |\vec B| = 4.12 - 3.16$ and $|\vec A| + |\vec B|$.</li>
+  <li>Reset and switch to <b>A − B</b>: the result is (3, −2), length 3.61, the same arrow as the dotted one from the tip of $\vec B$ to the tip of $\vec A$.</li>
+</ul></div>
+<div class="refs">References: D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 3 (Vectors); OpenStax, "University Physics Volume 1", chapter 2 (Vectors) (2016); M. J. Crowe, "A History of Vector Analysis" (University of Notre Dame Press, 1967; Dover 1994); S. Stevin, "De Beghinselen der Weeghconst" (Leiden, 1586); I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687), Corollary I to the laws of motion.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 380, xlim: [-7, 7], ylim: [-6, 6], equal: true, pad: { l: 34, b: 28, r: 10, t: 10 } });
+let A = [4, 1], B = [1, 3], drag = null, turned = 0, rmin = Infinity, rmax = 0;
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "operation", options: { sum: "A + B (tip to tail)", diff: "A − B" }, value: "sum" },
+  comps: { type: "check", label: "show x and y components", value: true },
+  snap: { type: "check", label: "snap tips to the grid", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Rotate B", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => draw());
+const mag = (v) => Math.hypot(v[0], v[1]);
+const ang = (v) => { if (mag(v) < 1e-12) return NaN; const a = Math.atan2(v[1], v[0]) * 180 / Math.PI; return a < 0 ? a + 360 : a; };
+const result = () => ui.v.mode === "sum" ? [A[0] + B[0], A[1] + B[1]] : [A[0] - B[0], A[1] - B[1]];
+const f2 = (x) => (Math.abs(x) < 5e-3 ? 0 : x).toFixed(2).replace(/\.00$/, "");
+const vtxt = (v) => "(" + f2(v[0]) + ", " + f2(v[1]) + ")";
+const atxt = (v) => isNaN(ang(v)) ? "–" : ang(v).toFixed(1) + "°";
+
+function comps(v, o, col) {   // dashed x then y parts, starting at the point o
+  P.line([o[0], o[0] + v[0]], [o[1], o[1]], { color: col, width: 1.5, dash: [5, 4] });
+  P.line([o[0] + v[0], o[0] + v[0]], [o[1], o[1] + v[1]], { color: col, width: 1.5, dash: [5, 4] });
+}
+function draw() {
+  const R = result(), sum = ui.v.mode === "sum";
+  P.clear();
+  for (let x = Math.ceil(P.xlim[0]); x <= P.xlim[1]; x++) P.vline(x, { color: L.col("grid"), width: 0.7 });
+  for (let y = Math.ceil(P.ylim[0]); y <= P.ylim[1]; y++) P.hline(y, { color: L.col("grid"), width: 0.7 });
+  const ev = (lim) => L.range(Math.ceil(lim[0] / 2), Math.floor(lim[1] / 2) + 1).map((k) => 2 * k);
+  P.axes({ xlabel: "x", ylabel: "y", xAxisAt0: true, yAxisAt0: true, xticks: ev(P.xlim), yticks: ev(P.ylim) });
+  const cA = L.col("s1"), cB = L.col("s2"), cR = L.col("s3");
+  if (ui.v.comps) { comps(A, [0, 0], L.rgba(cA, 0.7)); comps(B, [0, 0], L.rgba(cB, 0.7)); comps(R, [0, 0], L.rgba(cR, 0.7)); }
+  // the moved copy of B (or −B) starts at the tip of A
+  const Bc = sum ? B : [-B[0], -B[1]];
+  P.arrow(A[0], A[1], A[0] + Bc[0], A[1] + Bc[1], { color: cB, width: 2, dash: [6, 4], head: 11 });
+  if (!sum) P.arrow(B[0], B[1], A[0], A[1], { color: L.col("ink2"), width: 1.2, dash: [2, 4], head: 8 });
+  P.arrow(0, 0, R[0], R[1], { color: cR, width: 3.5, head: 14 });
+  P.arrow(0, 0, A[0], A[1], { color: cA, width: 3, head: 13 });
+  P.arrow(0, 0, B[0], B[1], { color: cB, width: 3, head: 13 });
+  const lab = (v, s, col) => P.text(s, v[0], v[1], { color: col, size: 14, weight: 700, dx: v[0] >= 0 ? 8 : -8, dy: v[1] >= 0 ? -10 : 12, align: v[0] >= 0 ? "left" : "right" });
+  lab(A, "A", cA); lab(B, "B", cB); if (mag(R) > 0.3) lab(R, sum ? "A + B" : "A − B", cR);
+  [A, B].forEach((v, i) => P.dot(v[0], v[1], { r: 6, color: i ? cB : cA }));
+  const ro = {
+    "A": vtxt(A) + ", |A| = " + mag(A).toFixed(2) + ", " + atxt(A),
+    "B": vtxt(B) + ", |B| = " + mag(B).toFixed(2) + ", " + atxt(B),
+  };
+  ro[sum ? "A + B" : "A − B"] = vtxt(R) + ", length " + mag(R).toFixed(2) + ", " + atxt(R);
+  ro["|A| + |B| (for comparison)"] = (mag(A) + mag(B)).toFixed(2);
+  if (turned > 0) ro["smallest / largest |result| while rotating"] = rmin.toFixed(2) + " / " + rmax.toFixed(2);
+  L.readout("#ro", ro);
+}
+P.ondraw = draw;
+P.interact({
+  down(x, y) {
+    const near = (v) => Math.hypot(P.X(v[0]) - P.X(x), P.Y(v[1]) - P.Y(y));
+    const dA = near(A), dB = near(B);
+    drag = Math.min(dA, dB) > 18 ? null : (dA <= dB ? A : B);
+    return !!drag;
+  },
+  drag(x, y) {
+    if (ui.v.snap) { x = Math.round(x); y = Math.round(y); }
+    drag[0] = L.clamp(x, Math.ceil(P.xlim[0]), Math.floor(P.xlim[1])); drag[1] = L.clamp(y, -6, 6); turned = 0; draw();
+  },
+  up() { drag = null; },
+});
+L.legend("#leg", [{ label: "A (drag the tip)", color: L.col("s1"), kind: "line" }, { label: "B (drag the tip)", color: L.col("s2"), kind: "line" },
+  { label: "B moved to the tip of A", color: L.col("s2"), kind: "dash" }, { label: "result", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => {
+  if (turned >= 360) { turned = 0; rmin = Infinity; rmax = 0; }
+  const d = Math.min(360 - turned, 90 * dt), c = Math.cos(d * Math.PI / 180), s = Math.sin(d * Math.PI / 180);
+  B = [B[0] * c - B[1] * s, B[0] * s + B[1] * c]; turned += d;
+  const m = mag(result()); rmin = Math.min(rmin, m); rmax = Math.max(rmax, m);
+  draw();
+  if (turned >= 360) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Rotate B", "⏸ Pause"]);
+function init() { A = [4, 1]; B = [1, 3]; turned = 0; rmin = Infinity; rmax = 0; }
+
+// mechanism flow: walk 4 m east, then 3 m north
+(() => {
+  const ex = [4, 0], ny = [0, 3];
+  const grid = (g) => {   // 0..6 by 0..4 metres, 1 m per square
+    const s = Math.min((g.W - 80) / 6, (g.H - 70) / 4.4), x0 = 40, y0 = g.H - 36;
+    const P2 = (x, y) => [x0 + x * s, y0 - y * s];
+    for (let i = 0; i <= 6; i++) g.line([P2(i, 0), P2(i, 4)], { color: "grid", lw: 1 });
+    for (let j = 0; j <= 4; j++) g.line([P2(0, j), P2(6, j)], { color: "grid", lw: 1 });
+    g.text(P2(6, 0)[0] + 6, P2(6, 0)[1] - 8, "east →", { size: 11, color: "ink2" });
+    g.text(P2(0, 4)[0] + 6, P2(0, 4)[1] + 4, "↑ north", { size: 11, color: "ink2" });
+    g.text(P2(0, 0)[0], P2(0, 0)[1] + 16, "start", { size: 11, color: "ink2", align: "center" });
+    return P2;
+  };
+  const arr = (g, P2, a, b, o) => g.arrow(...P2(...a), ...P2(...b), o);
+  const steps = [
+    { how: 0, title: "Scalar or vector?", dur: 3.5,
+      text: "A mass of 5 kg is a scalar: one number and a unit say it all. A walk of 3 m north is a vector: it also needs the word 'north'.",
+      draw(g, p) {
+        g.box(g.W * 0.08, g.H * 0.3, g.W * 0.36, g.H * 0.36, { tone: "s4", text: "5 kg", sub: "scalar: size only" });
+        const x = g.W * 0.72, y1 = g.H * 0.72, y0 = g.H * 0.2;
+        g.arrow(x, y1, x, g.lerp(y1, y0, g.seg(p, 0.2, 0.8)), { color: "s2", lw: 4, head: 14 });
+        g.text(x + 16, (y0 + y1) / 2, "3 m north", { size: 13, bold: true, color: "s2", align: "left" });
+        g.text(x, y1 + 18, "vector: size and direction", { size: 11.5, color: "ink2", align: "center" });
+      } },
+    { how: 1, title: "Draw the first walk as an arrow", dur: 3,
+      text: "The walk 4 m east becomes an arrow 4 squares long pointing right. Its length is the magnitude, 4 m.",
+      draw(g, p) { const P2 = grid(g); arr(g, P2, [0, 0], [4 * g.seg(p, 0, 0.7), 0], { color: "s1", lw: 4, head: 13 }); g.chip(...P2(2, 0.5), "A = 4 m east", { tone: "s1", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "Tip to tail", dur: 4.5,
+      text: "Slide the second arrow (3 m north) so that its tail sits on the tip of the first. The sum runs from the start to the final tip.",
+      draw(g, p) {
+        const P2 = grid(g), u = g.seg(p, 0, 0.45);
+        arr(g, P2, [0, 0], ex, { color: "s1", lw: 4, head: 13 });
+        arr(g, P2, [4 * u, 0], [4 * u, 3], { color: "s2", lw: 4, head: 13 });
+        if (p > 0.5) arr(g, P2, [0, 0], [4, 3], { p: g.seg(p, 0.5, 0.9), color: "s3", lw: 5, head: 15 });
+        g.chip(...P2(1.6, 2.2), "A + B", { tone: "s3", alpha: g.seg(p, 0.8, 1) });
+      } },
+    { how: 3, title: "Add the components", dur: 4,
+      text: "In components: A = (4, 0) and B = (0, 3). Add the x parts and the y parts separately: A + B = (4 + 0, 0 + 3) = (4, 3).",
+      draw(g, p) {
+        const P2 = grid(g);
+        arr(g, P2, [0, 0], [4, 3], { color: "s3", lw: 4, head: 14 });
+        g.line([P2(0, 0), P2(4, 0)], { color: "s1", lw: 3, dash: [6, 4] }); g.line([P2(4, 0), P2(4, 3)], { color: "s2", lw: 3, dash: [6, 4] });
+        g.chip(...P2(2, -0.45), "x: 4 + 0 = 4 m", { tone: "s1", alpha: g.seg(p, 0.1, 0.4) });
+        g.chip(P2(4, 1.5)[0] + 62, P2(4, 1.5)[1], "y: 0 + 3 = 3 m", { tone: "s2", alpha: g.seg(p, 0.45, 0.75) });
+      } },
+    { how: 4, title: "Size and direction of the sum", dur: 4.5,
+      text: "Pythagoras gives the size: $\\sqrt{4^2 + 3^2} = 5$ m. The angle is atan2(3, 4) = 36.9° north of east. You walked 7 m but ended 5 m from the start.",
+      draw(g, p) {
+        const P2 = grid(g), [ox, oy] = P2(0, 0), r = 44, a = Math.atan2(3, 4) * g.seg(p, 0.3, 0.7);
+        arr(g, P2, [0, 0], [4, 3], { color: "s3", lw: 4, head: 14 });
+        g.ctx.save(); g.ctx.strokeStyle = g.c("s4"); g.ctx.lineWidth = 2; g.ctx.beginPath(); g.ctx.arc(ox, oy, r, -a, 0); g.ctx.stroke(); g.ctx.restore();
+        g.text(ox + r + 8, oy - 12, "36.9°", { size: 12, color: "s4", bold: true, align: "left", alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(...P2(1.7, 2.1), "|A + B| = 5 m", { tone: "s3", alpha: g.seg(p, 0, 0.3) });
+      } },
+  ];
+  L.flow({ title: "Watch two walks add up", steps, height: (w) => Math.max(280, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

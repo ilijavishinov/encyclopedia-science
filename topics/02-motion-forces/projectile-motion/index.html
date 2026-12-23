@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projectile motion</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="projectile-motion">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Throw a ball and it curves back to the ground. The curve looks like one complicated motion, but it is two simple ones happening at the same time. Sideways, nothing pushes or pulls the ball (if you ignore the air), so it keeps its horizontal velocity. Up and down, gravity works on it exactly as it would on a ball thrown straight up. The two motions do not interfere with each other: a bullet fired horizontally and a bullet dropped from the same height at the same moment hit flat ground together.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Split the launch velocity into a horizontal part, $v_0\cos\theta$, and a vertical part, $v_0\sin\theta$.</li>
+    <li>Sideways, no force acts (ignoring air): the horizontal velocity stays the same, so the ball covers equal distances in equal times.</li>
+    <li>Up and down, gravity changes the vertical velocity by $g$ every second: the ball rises, stops rising at the top and falls back, just like a ball thrown straight up.</li>
+    <li>Put the two motions together, moment by moment: the path is a parabola, and the flight ends when the height is back to zero.</li>
+    <li>The range is the horizontal velocity times the flight time; on flat ground it is largest for a launch angle of 45°.</li>
+  </ol>
+</div>
+<h2>From Tartaglia's guess to Galileo's parabola</h2>
+<p>Gunners of the 16th century believed a cannonball flew in a straight line until its "impetus" ran out and then dropped. Niccolò Tartaglia, in his <i>Nova Scientia</i> (1537), argued that the path is curved everywhere and that a gun reaches farthest when it is raised to 45°, without a convincing proof. Galileo Galilei settled it in his <i>Two New Sciences</i> (1638): he combined a uniform horizontal motion with the uniformly accelerated fall he had measured on inclined planes and proved that the path is a parabola. He also showed that launch angles the same amount above and below 45° (for example 30° and 60°) give the same range.</p>
+<p>The same idea, splitting a motion into independent horizontal and vertical parts, is used for anything that flies without an engine: a long jumper, a basketball shot, a water jet from a hose, a package dropped from a plane. It builds directly on <a href="../../01-foundations/vectors/index.html">vector components</a> and on the <a href="../../02-motion-forces/constant-acceleration/index.html">constant-acceleration equations</a>, applied once sideways (with $a = 0$) and once vertically (with $a = -g$).</p>
+<h2>The two motions, written down</h2>
+$$ x = v_0\cos\theta\; t, \qquad y = h + v_0\sin\theta\; t - \tfrac12 g t^2 $$
+<span class="fx"><b>In words:</b> the horizontal position grows steadily with time (constant velocity), while the height follows the free-fall rule: launch height, plus what the upward velocity would give, minus the part that gravity takes away, which grows with the square of time. Eliminating $t$ gives $y$ as a quadratic function of $x$: a parabola.<span class="sym">$v_0$ — launch speed (m/s); $\theta$ — launch angle above the horizontal; $h$ — launch height above the ground (m); $g$ — gravitational acceleration ($9.81\,\mathrm{m/s^2}$ on Earth); $t$ — time since launch (s); $x, y$ — horizontal distance and height (m)</span></span>
+$$ T = \frac{v_0\sin\theta + \sqrt{v_0^2\sin^2\theta + 2gh}}{g} $$
+<span class="fx"><b>In words:</b> the flight time is the moment when $y$ returns to zero, the positive solution of the quadratic equation above. Only the vertical motion decides how long the ball flies; the horizontal velocity has no say. From flat ground ($h = 0$) it reduces to $T = 2v_0\sin\theta/g$: up and down take equally long. The highest point, $h + v_0^2\sin^2\theta/(2g)$, is reached when the vertical velocity is zero.<span class="sym">$T$ — time of flight (s)</span></span>
+$$ R = v_0\cos\theta \cdot T \;\overset{h=0}{=}\; \frac{v_0^2 \sin 2\theta}{g} $$
+<span class="fx"><b>In words:</b> the range is horizontal velocity times flight time. A flat shot has a large horizontal velocity but a short flight; a steep shot flies long but moves slowly sideways. On flat ground the product is largest when $\sin 2\theta = 1$, at $\theta = 45°$, and $\sin 2\theta$ is the same for $\theta$ and $90° - \theta$, which is why 30° and 60° land at the same spot. Doubling the speed makes the range four times longer.<span class="sym">$R$ — range, the horizontal distance to the landing point (m)</span></span>
+$$ \tan\theta^{*} = \frac{v_0}{\sqrt{v_0^2 + 2gh}} $$
+<span class="fx"><b>In words:</b> launched from a height, the best angle is below 45°: the ball already has extra time to fall, so it pays to spend more of the speed on going sideways. With $h = 0$ the fraction is 1 and $\theta^{*} = 45°$; the higher the launch point compared with $v_0^2/(2g)$, the flatter the best shot. The best range is then $R^{*} = (v_0/g)\sqrt{v_0^2 + 2gh}$.<span class="sym">$\theta^{*}$ — the launch angle that gives the longest range (no air resistance)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A ball thrown sideways stays up longer than a dropped one."</b> Both fall the same height in the same time; the sideways speed only carries the thrown ball farther. Tick "drop a second ball" with a 0° launch to see it.</li>
+  <li><b>"At the top the ball stops, and gravity stops acting."</b> Only the vertical velocity is zero at the top; the horizontal velocity is unchanged. The acceleration is $g$, straight down, during the whole flight.</li>
+  <li><b>"Something has to keep pushing the ball forward."</b> No horizontal force is needed to keep moving sideways; this is the idea of inertia (Newton's first law), which Galileo's analysis anticipated.</li>
+  <li><b>"45° is always the best angle."</b> Only on flat ground and without air resistance. From a height the best angle is lower, and air drag lowers it further: shot-putters release at about 30–40°.</li>
+</ul></div>
+<p><b>About the lab.</b> No air resistance, flat ground, and a constant gravitational acceleration: $9.81\,\mathrm{m/s^2}$ for Earth (the standard value is $9.80665\,\mathrm{m/s^2}$; the real value varies from about 9.78 at the equator to 9.83 at the poles), $3.71\,\mathrm{m/s^2}$ for Mars and $1.62\,\mathrm{m/s^2}$ for the Moon. The positions are computed from the exact formulas above, not stepped. Dots mark equal time intervals (one twelfth of the flight). Real balls in air fall short of these ranges, the more the faster they fly.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (20 m/s at 45° from the ground, Earth): range 40.77 m, flight time 2.88 s, highest point 10.19 m. The horizontal (blue) velocity arrow keeps its length the whole time.</li>
+  <li>Set the angle to 30°, then 60°: both land at 35.31 m, but the 60° ball flies 3.53 s instead of 2.04 s and goes three times as high.</li>
+  <li>Raise the launch height to 20 m: the best angle drops to 35.4° and gives 57.39 m, while 45° gives only 55.47 m.</li>
+  <li>Height 20 m, angle 0°, tick "drop a second ball": both balls are always at the same height and land together after 2.02 s; the launched one lands 40.39 m away.</li>
+  <li>Back to the defaults on the Moon: the range is 246.91 m, $9.81/1.62 \approx 6.06$ times farther than on Earth.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Dialogues Concerning Two New Sciences" (1638; translated by H. Crew and A. de Salvio, 1914), Fourth Day; N. Tartaglia, "Nova Scientia" (Venice, 1537); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 4 (Motion in two and three dimensions); OpenStax, "University Physics Volume 1", section 4.3 (Projectile motion) (2016); NIST, CODATA value of the standard acceleration of gravity, 9.80665 m/s² (exact); NASA Goddard, Moon and Mars Fact Sheets (surface gravity 1.62 and 3.71 m/s²); N. P. Linthorne, "Optimum release angle in the shot put", Journal of Sports Sciences 19, 359–372 (2001).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 320, equal: true, pad: { l: 44, r: 12, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 170, xlim: [0, 90], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const G = { earth: 9.81, mars: 3.71, moon: 1.62 };
+let tNow = 0, fl = null;
+const ui = L.controls("#ctl", {
+  v0: { label: "launch speed v₀ (m/s)", min: 1, max: 40, step: 1, value: 20, fmt: (v) => v + " m/s" },
+  th: { label: "launch angle θ", min: 0, max: 90, step: 1, value: 45, fmt: (v) => v + "°" },
+  h: { label: "launch height h (m)", min: 0, max: 50, step: 1, value: 0, fmt: (v) => v + " m" },
+  g: { type: "select", label: "gravity", options: { earth: "Earth, 9.81 m/s²", mars: "Mars, 3.71 m/s²", moon: "Moon, 1.62 m/s²" }, value: "earth" },
+  drop: { type: "check", label: "drop a second ball at the launch moment", value: false },
+  best: { type: "check", label: "show the best-angle path", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Launch", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+
+function flight(v0, deg, h, g) {   // exact solution without air resistance
+  const th = deg * Math.PI / 180, vx = v0 * Math.cos(th), vy = v0 * Math.sin(th);
+  const T = (vy + Math.sqrt(vy * vy + 2 * g * h)) / g;
+  return { vx, vy, T, R: vx * T, H: h + (vy > 0 ? vy * vy / (2 * g) : 0), h, g,
+    pos: (t) => [vx * t, h + vy * t - 0.5 * g * t * t], vel: (t) => [vx, vy - g * t] };
+}
+const bestAngle = (v0, h, g) => Math.atan(v0 / Math.sqrt(v0 * v0 + 2 * g * h)) * 180 / Math.PI;
+function init() {
+  const v0 = ui.v.v0, h = ui.v.h, g = G[ui.v.g];
+  fl = flight(v0, ui.v.th, h, g); tNow = fl.T;
+  const Rmax = (v0 / g) * Math.sqrt(v0 * v0 + 2 * g * h), Hmax = h + v0 * v0 / (2 * g);
+  P.setLimits([-0.1 * Rmax - 1, Rmax * 1.04 + 1], [0, Hmax * 1.08 + 0.5]);
+  Q.setLimits([0, 90], [0, Rmax * 1.12]);
+}
+const f2 = (x) => x.toFixed(2);
+
+function draw() {
+  const g = G[ui.v.g], h = ui.v.h, v0 = ui.v.v0, F = fl, cb = L.col("s2");
+  P.clear().axes({ xlabel: "horizontal distance x (m)", ylabel: "height y (m)" });
+  if (h > 0) P.rect(P.xlim[0], 0, 0, h, { fill: L.col("ink2"), alpha: 0.18 });
+  P.hline(0, { color: L.col("ink2"), width: 1.5 });
+  const path = (Fx, n = 120) => L.linspace(0, Fx.T, n).map(Fx.pos);
+  if (ui.v.best) { const tb = bestAngle(v0, h, g); P.polyline(path(flight(v0, tb, h, g)), { color: L.col("s7"), width: 1.5, dash: [6, 5] }); }
+  P.polyline(path(F), { color: L.rgba(cb, 0.35), width: 2 });
+  P.polyline(L.linspace(0, tNow, 100).map(F.pos), { color: cb, width: 2.5 });
+  // equal-time dots: equal horizontal spacing
+  for (let k = 0; k <= 12; k++) { const t = F.T * k / 12; if (t > tNow + 1e-9) break; const [x, y] = F.pos(t); P.dot(x, y, { r: 3, color: cb });
+    if (ui.v.drop) { const yd = h - 0.5 * g * t * t; if (yd >= -1e-9) { P.dot(0, yd, { r: 3, color: L.col("s5") }); P.line([0, x], [yd, y], { color: L.col("ink2"), width: 0.8, dash: [2, 3] }); } } }
+  // the ball now, with its velocity and the two components
+  const [x, y] = F.pos(tNow), [vx, vy] = F.vel(tNow), sc = (P.xlim[1] - P.xlim[0]) / 6 / Math.max(1, v0);
+  P.arrow(x, y, x + vx * sc, y, { color: L.col("s1"), width: 2.5, head: 9 });
+  P.arrow(x, y, x, y + vy * sc, { color: L.col("s8"), width: 2.5, head: 9 });
+  P.arrow(x, y, x + vx * sc, y + vy * sc, { color: L.col("s3"), width: 2, head: 9, dash: [4, 3] });
+  P.dot(x, y, { r: 6, color: cb });
+  if (ui.v.drop) { const yd = Math.max(0, h - 0.5 * g * tNow * tNow); P.dot(0, yd, { r: 6, color: L.col("s5") }); }
+  // range against launch angle
+  Q.clear().axes({ xlabel: "launch angle θ (degrees)", ylabel: "range (m)", xticks: [0, 15, 30, 45, 60, 75, 90] });
+  Q.fn((d) => flight(v0, d, h, g).R, { from: 0, to: 90, n: 181, color: cb, width: 2 });
+  const tb = bestAngle(v0, h, g), Rb = flight(v0, tb, h, g).R;
+  Q.vline(tb, { color: L.col("s7"), dash: [5, 4] });
+  Q.text("best " + tb.toFixed(1) + "°", tb, Rb * 0.25, { size: 11.5, color: L.col("s7"), align: tb > 60 ? "right" : "left", dx: tb > 60 ? -6 : 6 });
+  Q.dot(ui.v.th, F.R, { r: 6, color: cb });
+  L.readout("#ro", { "flight time T": f2(F.T) + " s", "range R": f2(F.R) + " m", "highest point": f2(F.H) + " m",
+    "best angle here": tb.toFixed(1) + "° → " + f2(Rb) + " m", "time now": f2(tNow) + " s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "path (dots every 1/12 of the flight)", color: L.col("s2"), kind: "line" }, { label: "best-angle path", color: L.col("s7"), kind: "dash" },
+  { label: "horizontal velocity", color: L.col("s1"), kind: "line" }, { label: "vertical velocity", color: L.col("s8"), kind: "line" },
+  { label: "velocity", color: L.col("s3"), kind: "dash" }, { label: "dropped ball", color: L.col("s5"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "range for every launch angle (same speed, height, gravity)", color: L.col("s2"), kind: "line" }, { label: "this launch", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => {
+  if (tNow >= fl.T - 1e-9) tNow = 0;
+  tNow = Math.min(fl.T, tNow + dt * Math.max(1, fl.T / 4)); draw();   // long flights play faster
+  if (tNow >= fl.T - 1e-9) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Launch", "⏸ Pause"]);
+
+// mechanism flow: 20 m/s at 45° on Earth, from the ground
+(() => {
+  const g = 9.81, F = flight(20, 45, 0, g), F30 = flight(20, 30, 0, g), F60 = flight(20, 60, 0, g), ts = [0, 0.5, 1, 1.5, 2, 2.5];
+  const frame = (g2) => {   // metres to pixels: 0..44 m wide, 0..11 m high, same scale both ways
+    const s = Math.min((g2.W - 70) / 44, (g2.H - 60) / 11.5), x0 = 44, y0 = g2.H - 30, M = (x, y) => [x0 + x * s, y0 - y * s];
+    g2.line([M(0, 0), M(44, 0)], { color: "axis", lw: 2 });
+    [0, 10, 20, 30, 40].forEach((m) => g2.text(M(m, 0)[0], y0 + 13, m + " m", { size: 10.5, color: "ink2" }));
+    return M;
+  };
+  const steps = [
+    { how: 0, title: "Split the launch velocity", dur: 4,
+      text: "20 m/s at 45° is 20 × cos 45° = 14.14 m/s sideways and 20 × sin 45° = 14.14 m/s upwards.",
+      draw(g2, p) { const ox = g2.W * 0.3, oy = g2.H * 0.85, L0 = Math.min(g2.H * 0.95, 260), c = L0 * 0.707;
+        g2.line([[30, oy], [g2.W - 30, oy]], { color: "axis", lw: 2 });
+        g2.arrow(ox, oy, ox + c, oy - c, { color: "s3", lw: 3.5, head: 12, p: g2.seg(p, 0, 0.3) });
+        g2.arrow(ox, oy, ox + c, oy, { color: "s1", lw: 3.5, head: 12, p: g2.seg(p, 0.35, 0.6) });
+        g2.arrow(ox, oy, ox, oy - c, { color: "s8", lw: 3.5, head: 12, p: g2.seg(p, 0.35, 0.6) });
+        g2.line([[ox + c, oy], [ox + c, oy - c], [ox, oy - c]], { color: "grid", lw: 1, dash: [4, 4], alpha: g2.seg(p, 0.6, 0.8) });
+        g2.text(ox + c * 0.66, oy - c * 0.8, "20 m/s at 45°", { size: 13, color: "s3", bold: true, align: "right" });
+        g2.text(ox + c / 2, oy + 14, "sideways: 14.14 m/s", { size: 12.5, color: "s1", alpha: g2.seg(p, 0.6, 0.8) });
+        g2.text(ox - 8, oy - c / 2, "upwards: 14.14 m/s", { size: 12.5, color: "s8", align: "right", alpha: g2.seg(p, 0.6, 0.8) }); } },
+    { how: 1, title: "Sideways: steady", dur: 4,
+      text: "No horizontal force, so every half second the ball moves the same 7.07 m sideways.",
+      draw(g2, p) { const M = frame(g2);
+        ts.forEach((t, k) => { const al = g2.seg(p, k * 0.14, k * 0.14 + 0.1); const [x] = F.pos(t); g2.dot(...M(x, 0.4), 5, { tone: "s1", alpha: al });
+          if (k) g2.chip((M(x, 0)[0] + M(F.pos(ts[k - 1])[0], 0)[0]) / 2, M(0, 1.6)[1], "7.07 m", { tone: "s1", alpha: al }); }); } },
+    { how: 2, title: "Up and down: free fall", dur: 4.5,
+      text: "The vertical velocity drops by 9.81 m/s each second: 14.14 → 9.24 → 4.33 → −0.57 m/s every half second. It is zero at the top, 10.19 m up, after 1.44 s.",
+      draw(g2, p) { const M = frame(g2);
+        g2.text(M(6, 11.2)[0], M(6, 11.2)[1], "going up", { size: 11.5, color: "ink2" }); g2.text(M(24, 11.2)[0], M(24, 11.2)[1], "coming down", { size: 11.5, color: "ink2" });
+        ts.forEach((t, k) => { const al = g2.seg(p, k * 0.14, k * 0.14 + 0.1), y = F.pos(t)[1], vy = F.vel(t)[1], up = vy > 0; if (y < 0) return;
+          const [px, py] = M(up ? 6 : 24, y); g2.dot(px, py, 5, { tone: "s8", alpha: al }); g2.arrow(px, py, px, py - vy * 4, { color: "s8", lw: 2, head: 7, alpha: al });
+          g2.text(px + (up ? -12 : 12), py, "t = " + t + " s: " + (vy >= 0 ? "" : "−") + Math.abs(vy).toFixed(2) + " m/s", { size: 10.5, color: "s8", align: up ? "right" : "left", alpha: al }); });
+        g2.chip(...M(15, 10.19), "top: 10.19 m at 1.44 s", { tone: "s8", alpha: g2.seg(p, 0.85, 1) }); } },
+    { how: 3, title: "Together: a parabola", dur: 4.5,
+      text: "At each half second take the sideways position and the height: the dots trace a parabola. The height is back to zero after 2.88 s.",
+      draw(g2, p) { const M = frame(g2), u = g2.seg(p, 0, 0.8);
+        g2.line(L.linspace(0, F.T * u, 60).map((t) => M(...F.pos(t))), { color: "s2", lw: 2.5 });
+        ts.forEach((t) => { if (t <= F.T * u) { const [x, y] = F.pos(t); g2.dot(...M(x, y), 4.5, { tone: "s2" }); g2.line([M(x, 0), M(x, y)], { color: "grid", lw: 1, dash: [3, 3] }); } });
+        g2.chip(...M(F.R, 1.2), "lands at 2.88 s", { tone: "s2", alpha: g2.seg(p, 0.8, 1) }); } },
+    { how: 4, title: "Range: 45° goes farthest", dur: 5,
+      text: "Range = 14.14 m/s × 2.88 s = 40.77 m. 30° and 60° both land at 35.31 m: one is fast and short, the other slow and long.",
+      draw(g2, p) { const M = frame(g2);
+        [[F30, "s1", 0], [F60, "s8", 0.25], [F, "s2", 0.5]].forEach(([Fx, tone, a0]) => g2.line(L.linspace(0, Fx.T * g2.seg(p, a0, a0 + 0.3), 60).map((t) => M(...Fx.pos(t))), { color: tone, lw: 2.5 }));
+        g2.chip(...M(35.31, 2.2), "30° and 60°: 35.31 m", { tone: "s7", alpha: g2.seg(p, 0.5, 0.65) });
+        g2.chip(...M(39, 5.2), "45°: 40.77 m", { tone: "s2", alpha: g2.seg(p, 0.85, 1) }); } },
+  ];
+  L.flow({ title: "Watch a throw split into two motions", steps, height: (w) => Math.max(280, Math.min(360, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

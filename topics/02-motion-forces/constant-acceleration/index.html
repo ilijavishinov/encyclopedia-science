@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceleration and the constant-acceleration equations</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>#eqs{display:grid;gap:4px;margin:8px 0 4px;font-size:13px}#eqs .eq{padding:5px 8px;border-left:4px solid var(--border);border-radius:4px;line-height:1.35}#eqs .eq.on{border-left-color:var(--accent);background:var(--soft)}#eqs .eq b{font-family:var(--mono)}#eqs .ok{color:var(--good);font-weight:600}</style>
+</head>
+<body data-topic="constant-acceleration">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A car pulls away from traffic lights. Each second its speed goes up by about the same amount: that steady change of velocity is its acceleration. Take a photo every second and the gaps between the car's positions grow, because in each second it moves faster than in the one before. When the acceleration stays constant, four short equations connect everything you might want to know: how far, how long, how fast at the start, how fast at the end. Know any three of the five quantities and the equations give you the other two.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Start with the initial velocity $u$ and a fixed acceleration $a$.</li>
+    <li>Every second the velocity changes by $a$: after a time $t$ it is $v = u + at$.</li>
+    <li>The distance covered in each second is the average velocity during that second, so the gaps between equally timed snapshots grow by the same amount each second.</li>
+    <li>Add up the gaps: $s = ut + \tfrac12 at^2$, a part $ut$ from the starting velocity and a part $\tfrac12 at^2$ from the extra speed gained.</li>
+    <li>Eliminate the time to link speeds and distance directly: $v^2 = u^2 + 2as$.</li>
+  </ol>
+</div>
+<h2>From Oxford and Paris to Galileo's inclined plane</h2>
+<p>In the 1330s a group of scholars at Merton College, Oxford (William Heytesbury, Richard Swineshead, John Dumbleton) defined "uniformly difform" motion, our constant acceleration, and stated the mean speed theorem: a body that speeds up uniformly covers the same distance as one moving the whole time at its middle speed. Nicole Oresme in Paris gave it a geometric proof with the triangle under a speed–time line (see <a href="../../02-motion-forces/motion-graphs/index.html">Motion graphs</a>). Nobody yet claimed that real falling bodies behave this way.</p>
+<p>Galileo did. In his <i>Two New Sciences</i> (1638) he argued that a falling body gains equal amounts of speed in equal times, and he tested it by rolling bronze balls down a long, gently sloping groove, timing them by weighing the water that flowed out of a vessel during each run. He found that the distances covered from rest grow as the square of the time, so the distances covered in successive equal intervals are as the odd numbers 1 : 3 : 5 : 7. These equations are now used every day: in road safety (braking distances), in lift and train design, and as the first step of every motion calculation in physics.</p>
+<h2>The four equations</h2>
+<p>Take one straight line as the direction of motion, with positive values pointing forwards (see <a href="../../01-foundations/vectors/index.html">Scalars and vectors</a>: along a line the sign carries the direction). Let the clock start at $t = 0$ when the velocity is $u$, and measure the displacement $s$ from where the object was then.</p>
+$$ a = \frac{v - u}{t} \quad\Longleftrightarrow\quad v = u + at $$
+<span class="fx"><b>In words:</b> acceleration is the change in velocity divided by the time it took. Read backwards: the final velocity is the starting velocity plus "acceleration times time". On a velocity–time graph this is a straight line that starts at $u$ and has slope $a$.<span class="sym">$u$ — initial velocity (m/s); $v$ — velocity after time $t$ (m/s); $a$ — constant acceleration (m/s²); $t$ — time (s)</span></span>
+$$ s = \frac{u + v}{2}\, t $$
+<span class="fx"><b>In words:</b> because the velocity grows at a steady rate, its average is simply halfway between start and end, and distance is average velocity times time. This is the mean speed theorem, and also the area of the trapezoid under the velocity–time line.<span class="sym">$s$ — displacement (m)</span></span>
+$$ s = ut + \tfrac12 a t^2 $$
+<span class="fx"><b>In words:</b> put $v = u + at$ into the previous equation. The displacement has two parts: $ut$, how far you would go at the starting velocity, plus $\tfrac12 at^2$, the extra from speeding up. The second part grows with the square of time: drive twice as long and it is four times as big.<span class="sym">$\tfrac12 at^2$ — the extra displacement caused by the acceleration (m)</span></span>
+$$ v^2 = u^2 + 2as $$
+<span class="fx"><b>In words:</b> eliminate $t$ between the first and third equations and you get a direct link between speeds and distance. It answers questions like "how far does a car need to stop?": with $v = 0$, the braking distance is $s = u^2 / (2|a|)$, so doubling the speed makes the braking distance four times longer.<span class="sym">$|a|$ — size of the (negative) braking acceleration (m/s²)</span></span>
+<p>The UK Highway Code gives a typical braking distance of 75 m from 70 mph (31.3 m/s); the formula turns this into a braking acceleration of about $-6.5\,\mathrm{m/s^2}$. On top of that comes the thinking distance, travelled at full speed before the driver even reaches the brake.</p>
+<div class="callout safety"><b>Safety first</b>Real braking distances depend on tyres, road surface, rain, ice and the load, and they come after the reaction time. The numbers here are illustrations of the physics, not a guide to safe following distances: keep the gaps your local road code requires.</div>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Acceleration is speed."</b> Acceleration is how quickly velocity <i>changes</i>. A car cruising at a steady 120 km/h has zero acceleration; a car at rest at the moment it pulls away has zero velocity and a large acceleration.</li>
+  <li><b>"Negative acceleration always means slowing down."</b> The sign only gives a direction. An object slows down when its acceleration points opposite to its velocity; if both are negative it speeds up backwards.</li>
+  <li><b>"These equations always work."</b> Only while the acceleration is constant. A braking car stops and stays stopped; the equations, used past that moment, would have it reverse like a ball thrown upwards. For a changing acceleration, use the graph methods of <a href="../../02-motion-forces/motion-graphs/index.html">Motion graphs</a>.</li>
+</ul></div>
+<p><b>About the lab.</b> The car moves along a straight road with exactly constant acceleration. Its motion is stepped forward in time in small steps of 1/240 s (velocity Verlet, which is exact for a constant acceleration, apart from rounding), and the equations are checked against those "measured" values. If the acceleration opposes the starting velocity and you run past the stopping moment, the car reverses, as a ball thrown upwards does; a real braking car would just stop.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Start from rest ($u = 0$) with $a = 2\,\mathrm{m/s^2}$ for 5 s, snapshots every second: the gaps are 1, 3, 5, 7 and 9 m (Galileo's odd numbers), the car ends at $s = 25$ m with $v = 10$ m/s.</li>
+  <li>Set $u = 20\,\mathrm{m/s}$ (72 km/h), $a = -6.5\,\mathrm{m/s^2}$ and $t = 3$ s: the car has almost stopped ($v = 0.5$ m/s) after 30.75 m. Then try $u = 40\,\mathrm{m/s}$ with $t = 6$ s: about four times the distance (123 m).</li>
+  <li>Pick any focus in the equation list and press <b>▶ Drive</b>: each line compares the value measured on the picture with what its equation predicts, and they agree to the last digit shown.</li>
+  <li>Try $u = 10\,\mathrm{m/s}$, $a = -4\,\mathrm{m/s^2}$, $t = 5$ s: the car stops at 2.5 s, then reverses; it ends back at $s = 0$ m with $v = -10$ m/s, as a ball thrown up and caught again would.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Dialogues Concerning Two New Sciences" (1638; translated by H. Crew and A. de Salvio, 1914), Third Day; M. Clagett, "The Science of Mechanics in the Middle Ages" (University of Wisconsin Press, 1959); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 2; OpenStax, "University Physics Volume 1", section 3.4 (Motion with constant acceleration) (2016); UK Department for Transport, "The Highway Code", rule 126 (typical stopping distances).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div id="eqs"></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 290, pad: { l: 20, r: 20, t: 10, b: 34 } });
+const DT = 1 / 240;
+let sim = null, shown = 0;   // sim: the measured run; shown: how much of it is drawn (s)
+const ui = L.controls("#ctl", {
+  u: { label: "initial velocity u (m/s)", min: -10, max: 40, step: 1, value: 0, fmt: (v) => v + " m/s" },
+  a: { label: "acceleration a (m/s²)", min: -8, max: 8, step: 0.5, value: 2, fmt: (v) => v + " m/s²" },
+  T: { label: "time t (s)", min: 1, max: 10, step: 0.5, value: 5, fmt: (v) => v + " s" },
+  dt: { type: "select", label: "snapshot every", options: { "0.5": "0.5 s", "1": "1 s", "2": "2 s" }, value: "1" },
+  focus: { type: "select", label: "focus on equation", options: { all: "all four", e1: "1: v = u + at", e2: "2: s = (u + v)/2 · t", e3: "3: s = ut + ½at²", e4: "4: v² = u² + 2as" }, value: "all" },
+  btns: { type: "buttons", items: [{ label: "▶ Drive", primary: true, id: "play" }] },
+}, (k) => { if (k !== "focus") { run(); shown = ui.v.T; } draw(); });
+
+function run() {   // velocity Verlet with constant a: the "measured" motion, sampled every step
+  const u = ui.v.u, a = ui.v.a, n = Math.round(ui.v.T / DT), t = [0], x = [0], v = [u];
+  for (let i = 0; i < n; i++) { const xi = x[i], vi = v[i]; x.push(xi + vi * DT + 0.5 * a * DT * DT); v.push(vi + a * DT); t.push((i + 1) * DT); }
+  const ends = [...x, u * ui.v.T];   // the ut bar can reach beyond the path itself
+  sim = { u, a, T: ui.v.T, t, x, v, lo: Math.min(...ends), hi: Math.max(...ends) };
+}
+function at(time) { const i = L.clamp(Math.round(time / DT), 0, sim.t.length - 1); return { t: sim.t[i], x: sim.x[i], v: sim.v[i] }; }
+const f2 = (x) => (Math.abs(x) < 5e-3 ? 0 : x).toFixed(2);
+const sg = (x) => (x < -5e-3 ? "(" + f2(x) + ")" : f2(x));   // a negative term in a sum, in brackets
+function snaps(upTo) { const d = Number(ui.v.dt), out = []; for (let k = 0; k * d <= upTo + 1e-9; k++) out.push(at(k * d)); return out; }
+
+function car(x, y, alpha, col) {
+  const c = P.ctx, X = P.X(x), w = 30, h = 13; c.save(); c.globalAlpha = alpha;
+  c.fillStyle = col; c.fillRect(X - w / 2, y - h - 6, w, h); c.fillRect(X - w / 4, y - h - 13, w / 2, 8);
+  c.fillStyle = L.col("ink"); [-0.3, 0.3].forEach((f) => { c.beginPath(); c.arc(X + f * w, y - 5, 4, 0, 7); c.fill(); });
+  c.restore();
+}
+function draw() {
+  const now = at(shown), u = sim.u, a = sim.a, span = Math.max(4, sim.hi - sim.lo), pad = 0.08 * span + 1;
+  P.setLimits([sim.lo - pad, sim.hi + pad], [0, 1]);
+  P.clear().axes({ xlabel: "position along the road (m)", y: false, grid: false });
+  const c = P.ctx, roadY = P.Y(0.45), f = ui.v.focus, dim = (keys) => (f === "all" || keys.includes(f) ? 1 : 0.25);
+  c.fillStyle = L.rgba(L.col("ink2"), 0.18); c.fillRect(P.pl, roadY, P.pr - P.pl, 6);
+  P.vline(0, { color: L.col("ink2"), dash: [3, 3] });
+  // strobe snapshots and the gaps between them
+  const sn = snaps(shown);
+  sn.forEach((s, k) => car(s.x, roadY, k === sn.length - 1 && Math.abs(s.t - shown) < 1e-6 ? 1 : 0.28 + 0.5 * k / sn.length, L.col("s2")));
+  if (Math.abs(sn[sn.length - 1].t - now.t) > 1e-6) car(now.x, roadY, 1, L.col("s2"));
+  for (let k = 1; k < sn.length; k++) {
+    const g = sn[k].x - sn[k - 1].x, mid = (sn[k].x + sn[k - 1].x) / 2;
+    if (Math.abs(P.sx(g)) > 26) P.text(f2(g).replace(/\.00$/, "").replace(/(\.\d)0$/, "$1"), mid, 0.93, { size: 11, align: "center", color: L.col("ink2") });
+  }
+  // velocity arrows: u at the start, v now
+  const vs = span / 40;
+  P.clip(true);
+  P.arrow(0, 0.78, u * vs, 0.78, { color: L.col("s1"), width: 2.5, head: 9, alpha: dim(["e1", "e2", "e4"]) });
+  P.text("u = " + u + " m/s", 0, 0.85, { size: 11.5, color: L.col("s1"), align: "center", alpha: dim(["e1", "e2", "e4"]) });
+  P.arrow(now.x, 0.62, now.x + now.v * vs, 0.62, { color: L.col("s3"), width: 2.5, head: 9 });
+  P.text("v = " + f2(now.v) + " m/s", now.x, 0.69, { size: 11.5, color: L.col("s3"), align: "center" });
+  // displacement split into ut and ½at²
+  const ut = u * now.t, extra = 0.5 * a * now.t * now.t, by = 0.28;
+  P.line([0, ut], [by, by], { color: L.col("s1"), width: 7, alpha: dim(["e3"]) });
+  P.line([ut, ut + extra], [by - 0.07, by - 0.07], { color: L.col("s4"), width: 7, alpha: dim(["e3"]) });
+  P.line([0, now.x], [by - 0.16, by - 0.16], { color: L.col("s2"), width: 3 });
+  P.clip(false);
+  P.text("s = " + f2(now.x) + " m", now.x, by - 0.16, { size: 11.5, color: L.col("s2"), dx: now.x >= 0 ? 8 : -8, align: now.x >= 0 ? "left" : "right" });
+  // the four equations, measured against predicted
+  const E = [
+    ["e1", "v = u + at", "v measured " + f2(now.v) + " m/s", f2(u) + " + " + sg(a) + " × " + f2(now.t) + " = " + f2(u + a * now.t) + " m/s", now.v, u + a * now.t],
+    ["e2", "s = (u + v)/2 · t", "s measured " + f2(now.x) + " m", "(" + f2(u) + " + " + sg(now.v) + ")/2 × " + f2(now.t) + " = " + f2((u + now.v) / 2 * now.t) + " m", now.x, (u + now.v) / 2 * now.t],
+    ["e3", "s = ut + ½at²", "s measured " + f2(now.x) + " m", f2(ut) + " + " + sg(extra) + " = " + f2(ut + extra) + " m", now.x, ut + extra],
+    ["e4", "v² = u² + 2as", "v² measured " + f2(now.v * now.v) + " m²/s²", f2(u * u) + " + 2 × " + sg(a) + " × " + sg(now.x) + " = " + f2(u * u + 2 * a * now.x) + " m²/s²", now.v * now.v, u * u + 2 * a * now.x],
+  ];
+  document.querySelector("#eqs").innerHTML = E.map(([k, eq, m, p, A, B]) =>
+    `<div class="eq${f === k || f === "all" ? " on" : ""}"><b>${eq}</b> &nbsp; ${m}; formula: ${p} ${Math.abs(A - B) < 5e-3 * Math.max(1, Math.abs(B)) ? '<span class="ok">✓</span>' : "✗"}</div>`).join("");
+  const gaps = sn.slice(1).map((s, k) => f2(s.x - sn[k].x)).join(", ");
+  L.readout("#ro", { "time": f2(now.t) + " s", "velocity v": f2(now.v) + " m/s", "displacement s": f2(now.x) + " m",
+    "average velocity s/t": now.t > 0 ? f2(now.x / now.t) + " m/s" : "–", "gaps (m)": gaps || "–" });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "car (faded = earlier snapshots; numbers above = gaps in m)", color: L.col("s2"), kind: "box" }, { label: "u, start velocity", color: L.col("s1"), kind: "line" },
+  { label: "v, velocity now", color: L.col("s3"), kind: "line" }, { label: "ut part of s", color: L.col("s1"), kind: "line" }, { label: "½at² part of s", color: L.col("s4"), kind: "line" }]);
+const loop = L.loop((dt) => {
+  if (shown >= sim.T - 1e-9) shown = 0;
+  shown = Math.min(sim.T, shown + dt); draw();
+  if (shown >= sim.T - 1e-9) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Drive", "⏸ Pause"]);
+function init() { run(); shown = ui.v.T; }
+
+// mechanism flow: u = 2 m/s, a = 2 m/s², a snapshot every second for 4 s
+(() => {
+  const u = 2, a = 2, T = [0, 1, 2, 3, 4], V = T.map((t) => u + a * t), X = T.map((t) => u * t + 0.5 * a * t * t);
+  const road = (g) => {
+    const x0 = 40, x1 = g.W - 40, y = g.H * 0.42, M = (m) => x0 + (m / 26) * (x1 - x0);
+    g.line([[x0, y + 4], [x1, y + 4]], { color: "axis", lw: 5, alpha: 0.5 });
+    [0, 5, 10, 15, 20, 25].forEach((m) => g.text(M(m), y + 20, m + " m", { size: 10.5, color: "ink2" }));
+    return { M, y };
+  };
+  const carAt = (g, X0, y, alpha) => { g.box(X0 - 14, y - 18, 28, 14, { tone: "s2", alpha, r: 3 }); g.dot(X0 - 8, y - 2, 3.5, { tone: "ink", alpha }); g.dot(X0 + 8, y - 2, 3.5, { tone: "ink", alpha }); };
+  const steps = [
+    { how: 0, title: "Start: u and a", dur: 3, text: "The car passes the start line at u = 2 m/s and keeps a constant acceleration a = 2 m/s².",
+      draw(g, p) { const R = road(g); carAt(g, R.M(0), R.y, 1); g.arrow(R.M(0), R.y - 34, R.M(0) + 40, R.y - 34, { p: g.seg(p, 0, 0.5), color: "s1", lw: 2.5 }); g.text(R.M(0) + 46, R.y - 34, "u = 2 m/s", { size: 12, color: "s1", align: "left" });
+        g.arrow(R.M(0), R.y - 54, R.M(0) + 30, R.y - 54, { p: g.seg(p, 0.4, 0.8), color: "s7", lw: 2.5 }); g.text(R.M(0) + 36, R.y - 54, "a = 2 m/s²", { size: 12, color: "s7", align: "left", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 1, title: "Velocity grows by a each second", dur: 4, text: "Each second adds 2 m/s: 2, 4, 6, 8, 10 m/s. After 4 s, v = u + at = 2 + 2 × 4 = 10 m/s.",
+      draw(g, p) { const bw = (g.W - 120) / 5, base = g.H * 0.82, sc = (g.H * 0.6) / 10;
+        T.forEach((t, k) => { const al = g.seg(p, k * 0.17, k * 0.17 + 0.15); g.box(60 + k * bw + 6, base - V[k] * sc * al, bw - 12, V[k] * sc * al + 0.01, { tone: "s3", alpha: al > 0 ? 1 : 0, r: 3 });
+          g.text(60 + k * bw + bw / 2, base + 14, "t = " + t + " s", { size: 11, color: "ink2" }); g.text(60 + k * bw + bw / 2, base - V[k] * sc - 10, V[k] + " m/s", { size: 11.5, alpha: al, bold: true }); }); } },
+    { how: 2, title: "Snapshots every second", dur: 5, text: "The gaps are the average velocity in each second: (2 + 4)/2 = 3 m, then 5, 7 and 9 m. Each gap is 2 m longer than the last.",
+      draw(g, p) { const R = road(g);
+        T.forEach((t, k) => { const al = g.seg(p, k * 0.18, k * 0.18 + 0.12); if (al > 0) carAt(g, R.M(X[k]), R.y, k === 4 ? al : 0.45 * al);
+          if (k > 0) g.chip((R.M(X[k]) + R.M(X[k - 1])) / 2, R.y - 40, (X[k] - X[k - 1]) + " m", { tone: "s4", alpha: g.seg(p, k * 0.18 + 0.05, k * 0.18 + 0.15) }); }); } },
+    { how: 3, title: "Add the gaps: s = ut + ½at²", dur: 5, text: "3 + 5 + 7 + 9 = 24 m. The formula splits it: ut = 2 × 4 = 8 m from the starting speed, ½at² = ½ × 2 × 16 = 16 m from speeding up.",
+      draw(g, p) { const R = road(g); carAt(g, R.M(24), R.y, 1); const y = R.y + 44;
+        g.line([[R.M(0), y], [R.M(8 * g.seg(p, 0, 0.4)), y]], { color: "s1", lw: 8 }); g.line([[R.M(8), y + 12], [R.M(8 + 16 * g.seg(p, 0.4, 0.8)), y + 12]], { color: "s4", lw: 8 });
+        g.text(R.M(4), y + 30, "ut = 8 m", { size: 12, color: "s1", alpha: g.seg(p, 0.2, 0.4) }); g.text(R.M(16), y + 30, "½at² = 16 m", { size: 12, color: "s4", alpha: g.seg(p, 0.6, 0.8) });
+        g.chip(R.M(24), R.y - 40, "s = 24 m", { tone: "s2", alpha: g.seg(p, 0.8, 1) }); } },
+    { how: 4, title: "No clock needed: v² = u² + 2as", dur: 4.5, text: "Check without the time: v² = 10² = 100, and u² + 2as = 2² + 2 × 2 × 24 = 4 + 96 = 100.",
+      draw(g, p) { const rows = [["v²", "10² = 100"], ["u² + 2as", "4 + 2 × 2 × 24 = 100"]];
+        rows.forEach(([l, r], k) => g.box(g.W * 0.15, g.H * (0.2 + 0.26 * k), g.W * 0.7, g.H * 0.2, { tone: k ? "s7" : "s3", text: l + "  =  " + r, alpha: g.seg(p, k * 0.35, k * 0.35 + 0.25) }));
+        g.chip(g.W / 2, g.H * 0.82, "equal ✓", { tone: "s3", alpha: g.seg(p, 0.8, 1) }); } },
+  ];
+  L.flow({ title: "Watch a car speed up, second by second", steps, height: (w) => Math.max(280, Math.min(340, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>
