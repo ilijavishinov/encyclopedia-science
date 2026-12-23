@@ -149,8 +149,8 @@ def check(p, cfg):
     # KaTeX pitfalls: a bare dollar sign in prose opens a formula; page-level self/exports/module/define break KaTeX
     prose = re.sub(r"\$\$.*?\$\$", "", re.sub(r"<script\b.*?</script>|<!--.*?-->", "", les, flags=re.S), flags=re.S)
     if prose.count("$") % 2: probs.append("odd number of $ signs (a bare dollar sign in prose? write 'USD 5' or '5 dollars')")
-    bad = re.findall(r"(?:^|[;{}\s(])(?:const|let|var|function|class)\s+(self|exports|module|define)\b", p["script"])
-    if bad: probs.append(f"page-level variable named {', '.join(sorted(set(bad)))} breaks KaTeX: rename it")
+    bad = re.findall(r"(?:^|[;{}\s(])(?:const|let|var|function|class)\s+(self|exports|module|define|CATS|TOPICS|GLOSSARY|PYTHON|SITE|L)\b", p["script"])
+    if bad: probs.append(f"page-level variable named {', '.join(sorted(set(bad)))} breaks KaTeX or the shared site scripts (CATS, TOPICS, GLOSSARY, PYTHON, SITE, L are taken): rename it")
     if p.get("lab") and re.search(r"<aside\b", p["lab"]):
         probs.append("@@lab holds only the lab's inner content: remove the <aside> wrapper (the tool adds it; two nest the panels)")
     tex = sorted({m.group(1) for m in re.finditer(r"(?<!\\)\\([A-Za-z]{2,})", p["script"]) if m.group(1) in TEX_WORDS})
