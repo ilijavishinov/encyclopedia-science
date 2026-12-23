@@ -1,2 +1,253 @@
 # Topic wishlist: "## Area" headings, then "Name | description | slug" lines (slug = the page, once built).
 # Written by tools/import_curriculum.py from research/curriculum.md; tools/newpage.py fills in the slugs.
+
+## Foundations: units, measurement and the language of physics
+What science is: models, predictions and tests | how physicists and chemists build a simplified model, predict with it and keep it only while it survives measurement
+SI units and prefixes | the seven base units, how every other unit is built from them, and prefixes from nano to giga
+Scientific notation and orders of magnitude | writing very large and very small numbers as a times ten to the n, and comparing quantities by their powers of ten
+Unit conversion and dimensional analysis | carrying units through a calculation like algebra, and using dimensions to check or even guess a formula
+Estimation and Fermi problems | getting within a factor of ten with rough numbers, and why errors in many factors partly cancel
+Measurement uncertainty, accuracy and precision | random versus systematic error, significant figures and why the mean of repeated readings is more trustworthy
+Graphs, slopes and areas | reading a graph as a story: slope is a rate, area under the curve is an accumulation
+Scalars and vectors | quantities that need a direction, drawing arrows, adding them tip to tail and splitting them into components
+Ratios, proportionality and scaling laws | what "doubles when", inverse-square and square-cube laws, and why giants and ants differ
+
+## Motion and forces
+Position, displacement and velocity | where something is, how far it moved net, and how fast its position changes, including the difference between speed and velocity
+Motion graphs: x–t, v–t and a–t | how the three graphs of one motion are linked by slopes and areas
+Acceleration and the constant-acceleration equations | what acceleration is and the four equations that tie distance, time, speeds and acceleration together
+Free fall | every object near Earth falls with the same acceleration when air is negligible
+Relative velocity and reference frames | motion looks different from different moving viewpoints, and velocities add as vectors
+Projectile motion | horizontal and vertical motions are independent: constant velocity sideways, free fall up and down
+Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull
+Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change
+Newton's second law: F = ma | net force causes acceleration in proportion to force and inversely to mass
+Newton's third law and interaction pairs | forces come in equal and opposite pairs acting on different objects
+Weight, normal force and tension | the everyday forces of gravity, surfaces pushing back and ropes pulling, drawn on free-body diagrams
+Friction | static friction holds up to a limit, kinetic friction is roughly constant, both proportional to normal force
+Drag and terminal velocity | air resistance grows with speed until it balances weight, giving a top falling speed, and it bends real trajectories short of the ideal parabola
+
+## Energy, momentum, rotation and gravity
+Work | a force does work when it moves something along its direction, W = F d cos theta
+Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv²
+Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant
+Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring
+Potential energy diagrams | reading motion from an energy landscape: turning points, stable and unstable equilibria
+Power and efficiency | power is the rate of doing work; efficiency is the useful fraction of energy delivered
+Momentum and impulse | momentum p = mv changes by the impulse, force times time, so softer impacts mean smaller peak forces
+Conservation of momentum and collisions | in a closed system total momentum is conserved; elastic collisions also keep kinetic energy
+Centre of mass | the average position of mass, which moves as if all external forces acted on it
+Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius
+Torque and static equilibrium | torque is force times lever arm; balanced objects need zero net force and zero net torque
+Moment of inertia and rotational dynamics | rotational inertia depends on how mass is spread from the axis, and torque = I alpha
+Angular momentum and its conservation | spinning things keep L = I omega unless torqued, so pulling mass inward speeds the spin
+Newton's law of universal gravitation | every mass attracts every other with a force proportional to the masses and inverse to the distance squared
+Orbits, Kepler's laws and escape velocity | planets move on ellipses, sweep equal areas in equal times, T² grows as a³, and enough launch speed escapes forever
+Tides | the Moon's pull differs across the Earth, stretching it into two bulges
+
+## Fluids, oscillations, waves and sound
+Density, pressure and hydraulics | density is mass per volume; pressure is force per area, grows with depth in a fluid, and spreads undiminished through a confined fluid (Pascal)
+Buoyancy and Archimedes' principle | the upward push equals the weight of displaced fluid, which decides whether things float or sink
+Fluid flow and Bernoulli's equation | faster-flowing fluid has lower pressure, and narrowing a pipe speeds the flow
+Viscosity, laminar flow and turbulence | sticky fluids flow in smooth layers until the Reynolds number gets large and flow becomes chaotic
+Simple harmonic motion | a restoring force proportional to displacement gives a sine-shaped oscillation whose period does not depend on amplitude
+The pendulum | small swings are nearly simple harmonic with period set by length and gravity; big swings run slow
+Damped oscillations | friction drains energy so the amplitude shrinks; heavy damping stops oscillation altogether
+Driven oscillations and resonance | pushing at the natural frequency builds huge amplitudes, limited only by damping
+Coupled oscillators and normal modes | linked oscillators trade energy, and every motion is a mix of special patterns called normal modes
+Chaos: the double pendulum | simple deterministic systems can be so sensitive to their starting point that prediction fails
+Travelling waves | a wave carries energy and a pattern, not matter; speed equals frequency times wavelength
+Superposition and interference | overlapping waves add point by point, building up or cancelling
+Reflection and standing waves | waves reflecting from ends create fixed nodes and antinodes at special frequencies
+Fourier: building waves from sines | any periodic shape is a sum of sine waves, and the recipe of amplitudes is its spectrum
+Sound waves and the speed of sound | sound is a pressure wave whose speed depends on the medium and temperature
+Doppler effect and shock waves | a moving source bunches waves ahead and stretches them behind; faster than the wave speed makes a shock cone
+
+## Heat, thermodynamics and statistical physics
+Temperature and thermal equilibrium | temperature measures the average jiggling energy of particles, and objects in contact drift to the same temperature
+Heat, specific heat and calorimetry | heat is energy flowing because of a temperature difference, and different materials need different amounts to warm up
+Phase changes and latent heat | melting and boiling absorb energy without changing temperature, creating flat steps on a heating curve
+Heat transfer: conduction, convection and radiation | heat moves through contact, through moving fluid, and as light
+Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting walls, and temperature sets their average kinetic energy
+The Maxwell–Boltzmann speed distribution | in a gas at a given temperature, molecular speeds spread out in a predictable curve
+Diffusion, random walks and Brownian motion | molecules wander randomly so their spread grows as the square root of time, and visible grains jiggle from molecular kicks, the evidence that atoms are real
+Internal energy, heat and work: the first law | energy is conserved: heat in equals change in internal energy plus work done by the system
+PV diagrams and thermodynamic processes | isothermal, isobaric, isochoric and adiabatic changes drawn as paths, with work as the area underneath
+Heat engines, refrigerators and the Carnot limit | engines turn heat flowing from hot to cold into work, never all of it, and running them backwards pumps heat uphill
+Entropy and the second law | isolated systems drift to more probable arrangements; entropy counts how many microstates look the same
+The Boltzmann factor and statistical mechanics | the chance of a state falls exponentially with its energy divided by kT, which explains atmospheres, reaction rates and populations
+Free energy and phase diagrams | systems minimise free energy, balancing low energy against high entropy, which decides solid, liquid or gas
+Phase transitions and the Ising model | many interacting parts can suddenly order, as when a magnet loses its magnetism above a critical temperature
+Blackbody radiation and the greenhouse effect | hot objects glow with a spectrum set by temperature, and greenhouse gases return part of Earth's infrared glow
+
+## Electricity, magnetism and circuits
+Electric charge and static electricity | charge comes in plus and minus, is conserved, and moves by rubbing, conduction and induction
+Coulomb's law | the force between two charges grows with the charges and falls with distance squared
+Electric field and field lines | a charge fills the space around it with a field that tells any test charge which way to go and how hard
+Electric flux and Gauss's law | the field lines leaving any closed surface count the charge inside
+Electric potential and voltage | voltage is potential energy per charge, like height in a gravity landscape, and fields point downhill
+Capacitors and dielectrics | two plates store separated charge; capacitance grows with area, shrinks with gap and grows with an insulator inside
+Current, resistance and Ohm's law | current is charge flow per second (slow electron drift, fast signal), and in many materials it is proportional to voltage, I = V/R, with resistance set by material, length and width
+Electric power and energy | power is voltage times current; energy bills count kilowatt-hours
+Series and parallel circuits | resistors in series share the voltage, in parallel they share the current
+Kirchhoff's rules | charge is conserved at every junction and voltage sums to zero around every loop
+RC circuits | capacitors charge and discharge exponentially, with time constant RC
+Magnets and magnetic fields | magnets have north and south poles and fill space with field lines that compasses follow
+Magnetic force on moving charges | a magnetic field pushes a moving charge sideways, making it circle
+Currents make magnetic fields: Ampère and Biot–Savart | a current-carrying wire is wrapped in circular field lines, and coils make strong uniform fields
+Force on wires and electric motors | a current in a magnetic field feels a force, and a commutator turns that into steady rotation
+Electromagnetic induction: Faraday's and Lenz's laws | a changing magnetic flux induces a voltage, which drives currents that oppose the change
+Generators and transformers | spinning coils make alternating current, and transformers trade voltage for current using turns ratios
+AC circuits, reactance and RLC resonance | capacitors and inductors respond to frequency, and an RLC circuit has a resonant frequency used for tuning
+Maxwell's equations | four laws tie charges, currents and changing fields into one theory, predicting light
+
+## Light and optics
+Electromagnetic waves and the spectrum | light is a travelling electric and magnetic wave, and radio, microwaves, visible light and X-rays differ only in wavelength
+Reflection, plane and curved mirrors | light bounces with equal angles, plane mirrors make virtual images behind them, and concave mirrors focus light
+Refraction and Snell's law | light bends when it changes speed between materials, by an amount set by their refractive indices
+Total internal reflection and optical fibres | past a critical angle, light inside a dense material cannot escape and is trapped, guiding it along fibres
+Dispersion, prisms and rainbows | the refractive index depends on colour, so white light fans into a spectrum
+Thin lenses and image formation | converging and diverging lenses bend rays to form images described by the thin-lens equation
+Optical instruments: magnifier, microscope and telescope | combining lenses multiplies magnification, letting us see the tiny and the far away
+Huygens' principle and diffraction | every point on a wavefront acts like a new source, so waves spread around obstacles and through gaps
+Young's double slit and interference | light through two slits makes bright and dark fringes, proof that light is a wave
+Diffraction gratings and single-slit patterns | many slits make sharp bright lines used to measure wavelengths; one wide slit makes a central bright band
+Thin-film interference | soap bubbles and oil slicks shine in colours because reflections from the top and bottom of a film interfere
+Polarisation | light's electric field points in a direction, and filters, reflections and scattering select it
+Lasers | stimulated emission in a pumped medium between mirrors builds an intense, single-colour, in-step beam
+
+## Relativity and quantum mechanics
+The postulates of special relativity | the laws of physics, and the speed of light, are the same for every steadily moving observer
+Time dilation and length contraction | moving clocks run slow and moving rulers shrink by the Lorentz factor
+Simultaneity and spacetime diagrams | events simultaneous for one observer are not for another; the Lorentz transformation tilts spacetime axes
+Relativistic energy and E = mc² | mass is a form of energy, and pushing toward light speed needs ever more energy
+General relativity: gravity as curved spacetime | mass curves spacetime, bending light, slowing clocks low in gravity and making black holes
+Blackbody radiation and Planck's quanta | the glow of hot objects can only be explained if light energy comes in lumps E = hf
+The photoelectric effect | light knocks out electrons only above a threshold frequency, however bright, proving light comes in photons
+Matter waves and electron diffraction | electrons and atoms also behave as waves with wavelength h/p
+Wave–particle duality: single particles through two slits | particles arrive one dot at a time, yet the dots build an interference pattern; which-path information destroys it
+The wavefunction and probability | a quantum state is a wave whose squared size gives the probability of finding the particle there
+The uncertainty principle | the narrower a wave packet in position, the wider its spread of momentum
+The Schrödinger equation and particle in a box | confined waves can only fit certain wavelengths, so energy comes in discrete levels
+Quantum tunnelling | a particle can cross a barrier it classically cannot climb, with a probability that falls exponentially with barrier width
+Spin and the Stern–Gerlach experiment | electrons carry a built-in magnetic arrow, spin, that measures only "up" or "down" along any chosen axis
+Entanglement and Bell's inequality | measurements on entangled pairs are correlated more strongly than any local hidden-variable story allows
+
+## Atoms, nuclei, particles and the cosmos
+Discovering the electron and the nucleus | Thomson's cathode rays and Rutherford's gold foil showed atoms are mostly empty space around a tiny dense nucleus
+Atomic spectra and the Bohr model | electrons in atoms occupy energy levels, and jumps between them emit or absorb light of exact colours
+The quantum hydrogen atom: orbitals and quantum numbers | the electron is a standing wave cloud labelled by n, l and m, giving s, p, d and f orbitals
+The nucleus: protons, neutrons and the strong force | nuclei are held together by a short-range strong force that beats proton repulsion only for the right neutron mix
+Binding energy and mass defect | a nucleus weighs less than its parts; the missing mass is the binding energy, peaking near iron
+Radioactive decay: alpha, beta and gamma | unstable nuclei emit particles or gamma rays, changing into other elements in balanced nuclear equations
+Half-life and exponential decay | each nucleus decays at random, but a large sample halves at a fixed rate
+Radiation dose and its biological effects | ionising radiation is measured by energy absorbed and damage done, and protection relies on time, distance and shielding
+Nuclear fission and reactors | a neutron splits a heavy nucleus, releasing energy and more neutrons that can sustain a chain reaction
+Nuclear fusion | light nuclei fuse when hot and dense enough to beat their repulsion, powering the Sun
+The Standard Model: quarks, leptons and forces | all matter is made of a few quarks and leptons, held together by force-carrying bosons
+Stars: light, distance and the Hertzsprung–Russell diagram | a star's colour gives its temperature, parallax gives its distance, and plotting brightness against temperature sorts stars into families
+Stellar evolution and stellar remnants | a star's mass decides its life: red giants, white dwarfs, supernovae, neutron stars or black holes
+Black holes | when gravity wins completely, an event horizon forms from which nothing returns
+Galaxies, dark matter and rotation curves | stars at the edges of galaxies orbit too fast for the visible mass, pointing to unseen dark matter
+The expanding universe and the Big Bang | galaxies recede with speed proportional to distance, tracing back to a hot dense beginning whose glow we still see
+
+## Matter, atoms and the periodic table
+States and kinds of matter | solids, liquids and gases as particle arrangements, and how elements, compounds and mixtures differ
+Physical and chemical changes, and separating mixtures | a physical change keeps the substances; a chemical change makes new ones, and mixtures can be separated by boiling point, size or solubility
+Dalton's atoms and the laws of combination | fixed mass ratios in compounds led to the idea that matter is made of indivisible atoms that combine in whole numbers
+Protons, neutrons, electrons and isotopes | an atom's proton count fixes the element, neutrons give isotopes, and the atomic mass is an abundance-weighted average
+The periodic table | elements arranged by atomic number fall into periods and groups whose members behave alike
+Electron configuration and the Pauli principle | electrons fill orbitals from low to high energy, at most two per orbital with opposite spins, which explains the table's blocks
+Periodic trends: size, ionisation energy and electronegativity | across a period the nucleus pulls harder, so atoms shrink and hold electrons tighter; down a group they grow
+Ions and ionic charges | atoms gain or lose electrons to reach a stable shell, giving predictable charges by group
+Formulas and naming compounds | how chemical formulas encode atom ratios and how names follow from them
+Group chemistry: alkali metals, halogens and noble gases | elements in a group share outer electrons, so reactivity changes steadily down the group
+
+## Bonding and molecular shape
+Chemical bonds: ionic, covalent and metallic | the electronegativity difference between atoms decides whether electrons are transferred, shared or pooled
+The bond as an energy well | atoms attract until their clouds overlap and repel, so a bond has a best length and a depth equal to its energy
+Ionic lattices and lattice energy | ions pack into crystals held by Coulomb attraction, and smaller, more highly charged ions bind tighter
+Lewis structures and the octet rule | drawing shared pairs and lone pairs so each atom reaches a full outer shell
+Resonance and formal charge | when one drawing is not enough, the real molecule is a blend of several, spreading charge and bond order
+VSEPR and molecular shape | electron groups around a central atom push apart, giving linear, trigonal, tetrahedral and other shapes
+Bond polarity and molecular polarity | uneven sharing makes bond dipoles, and a molecule is polar only if they do not cancel by symmetry
+Hybrid orbitals, sigma and pi bonds | mixing s and p orbitals explains tetrahedral carbon, and side-on overlap makes the pi bonds of double bonds
+Molecular orbital theory | atomic orbitals combine into bonding and antibonding molecular orbitals; bond order and magnetism follow
+Intermolecular forces | dispersion, dipole–dipole and hydrogen bonds hold molecules to each other, setting boiling points
+Vapour pressure, boiling and phase changes of liquids | the fastest molecules escape a liquid's surface; boiling starts when their vapour pressure equals the air pressure
+Transition-metal complexes and colour | metal ions bound to ligands split their d orbitals, absorbing one colour and showing its complement
+
+## Reactions, the mole, gases and solutions
+Chemical equations and balancing | atoms are neither created nor destroyed, so equations must have equal counts on both sides
+The mole and molar mass | the mole is a counting unit of 6.022×10²³ particles that links atom masses to grams on a scale
+Empirical and molecular formulas | percent composition by mass gives the simplest ratio of atoms, and molar mass fixes the true formula
+Stoichiometry and limiting reactants | balanced equations act as recipes, the reactant that runs out first limits the product, and real yields fall short
+Types of reactions in solution | precipitation, acid–base neutralisation and redox reactions can be predicted from the ions present
+Gas laws and molar volume | pressure, volume, temperature and amount of gas are linked by PV = nRT, and every gas has the same molar volume
+Real gases | at high pressure and low temperature molecules' size and attraction make gases depart from the ideal law
+Dissolving and solubility | solvents pull solute particles apart when their attractions match ("like dissolves like"), up to a saturation limit that depends on temperature
+Concentration, molarity and dilution | concentration measures how much solute sits in a given volume, and dilution keeps moles constant while volume grows
+Colligative properties and osmosis | dissolved particles lower freezing points, raise boiling points and drive water through membranes, regardless of their type
+
+## Energy, rates and equilibrium in reactions
+Exothermic and endothermic reactions | reactions release or absorb heat depending on whether the bonds formed are stronger than the bonds broken
+Enthalpy, calorimetry and Hess's law | heat of reaction is measured with calorimeters, and because enthalpy is a state function, reaction steps add up
+Bond enthalpies and enthalpies of formation | tables of average bond energies and formation enthalpies predict reaction heats
+Entropy and Gibbs free energy | spontaneity depends on ΔG = ΔH − TΔS, so temperature can flip which way a reaction runs
+Reaction rates and collision theory | reactions happen when particles collide hard enough and in the right orientation, so concentration, temperature and surface area speed them up
+Rate laws and reaction order | the rate depends on concentrations raised to powers found by experiment, and the integrated law tells how concentration decays
+Activation energy and the Arrhenius equation | the rate constant grows exponentially with temperature because more collisions clear the energy barrier
+Reaction mechanisms and the rate-determining step | most reactions run as a chain of elementary steps, and the slowest step controls the overall rate
+Catalysis | catalysts open a lower-energy pathway, speeding both directions without being used up
+Dynamic equilibrium and the equilibrium constant | forward and reverse reactions continue at equal rates, fixing a ratio of products to reactants, K
+Le Châtelier's principle | a system at equilibrium shifts to partly undo any change in concentration, pressure or temperature
+Equilibrium calculations with ICE tables | initial amounts, changes and equilibrium amounts solve for composition from K
+Free energy and the equilibrium constant | ΔG° = −RT ln K links thermodynamics to how far a reaction goes
+
+## Acids, bases, redox and electrochemistry
+Acids and bases: proton transfer | a Brønsted–Lowry acid donates a proton and a base accepts it, forming conjugate pairs
+The pH scale and water's self-ionisation | pH is a logarithmic count of hydronium ions, and water itself splits slightly, fixing [H⁺][OH⁻] = Kw
+Strong and weak acids, Ka and pKa | strong acids ionise completely while weak acids reach an equilibrium measured by Ka
+Buffers | a weak acid with its conjugate base soaks up added acid or base, holding pH steady
+Titration curves and indicators | adding base to acid drop by drop traces an S-shaped pH curve whose jump marks the equivalence point
+Solubility equilibria and precipitation | sparingly soluble salts dissolve until the ion product reaches Ksp, and a common ion pushes it lower
+Oxidation states and redox reactions | in redox reactions electrons move from the substance oxidised to the substance reduced, tracked by oxidation numbers
+Galvanic cells and electrode potentials | separating the two halves of a redox reaction forces electrons through a wire, with a voltage set by the electrode pair
+The Nernst equation | cell voltage changes with concentrations and falls to zero as the reaction reaches equilibrium
+Batteries and fuel cells | practical cells package redox reactions for portable power, and rechargeable ones run them backwards
+Electrolysis | an outside voltage drives non-spontaneous redox reactions, and the charge passed fixes the amount of product (Faraday)
+Corrosion | rusting is an electrochemical cell on the metal surface, which paint, galvanising and sacrificial anodes interrupt
+
+## Organic chemistry, polymers and biochemistry
+Carbon chains, rings and hydrocarbons | carbon's four bonds build endless chains and rings; alkanes, alkenes and alkynes differ by their carbon–carbon bonds
+Functional groups | small groups of atoms such as –OH, C=O, –COOH and –NH₂ give organic molecules their chemistry
+Isomers | the same atoms can join in different orders (structural isomers) or rotate into different shapes (conformers)
+Chirality and stereochemistry | molecules with four different groups on a carbon have non-superimposable mirror images that rotate polarised light oppositely
+Curly arrows: nucleophiles and electrophiles | organic reactions move electron pairs from electron-rich sites to electron-poor sites, drawn as curved arrows
+Substitution reactions: SN1 and SN2 | a nucleophile replaces a leaving group either in one concerted backside attack or via a carbocation
+Addition to alkenes and elimination | alkenes add across their double bond, and eliminations make double bonds from saturated molecules
+Aromatic compounds | benzene's ring of shared pi electrons makes it unusually stable, so it substitutes rather than adds
+Carbonyl chemistry, esters and condensation | aldehydes, ketones and carboxylic acids react at their C=O, and acids plus alcohols condense into esters
+Polymers: addition and condensation | monomers link into long chains either by opening double bonds or by joining and expelling small molecules
+Polymer properties: chain length, cross-links and the glass transition | longer chains entangle more, cross-links make rubbers and thermosets, and below the glass transition chains freeze
+Amino acids and protein folding | proteins are chains of 20 kinds of amino acids that fold into shapes because water-avoiding parts bury inside
+Enzymes and Michaelis–Menten kinetics | enzymes bind substrates at an active site, so rate rises with substrate then saturates, and inhibitors change the curve
+Carbohydrates and lipids | sugars store quick energy and build structures, and fats and phospholipids store energy and self-assemble into membranes
+DNA, RNA and base pairing | nucleic acids store information in sequences of four bases that pair A–T and G–C through hydrogen bonds
+ATP and energy coupling in metabolism | cells drive uphill reactions by coupling them to ATP hydrolysis, so total ΔG is negative
+
+## Spectroscopy, nuclear chemistry and materials
+Absorption spectroscopy and the Beer–Lambert law | molecules absorb particular wavelengths, and absorbance grows in proportion to concentration and path length
+Infrared spectroscopy and molecular vibrations | bonds vibrate like springs at frequencies set by atom masses and bond stiffness, giving each functional group an IR fingerprint
+NMR spectroscopy | nuclei in a magnetic field absorb radio waves at frequencies shifted by their chemical surroundings and split by their neighbours
+Mass spectrometry | molecules are ionised and sorted by mass-to-charge ratio, revealing molecular mass, isotopes and fragments
+Chromatography | components of a mixture travel at different speeds between a moving and a fixed phase, so they separate
+Radiometric dating | known half-lives of radioactive isotopes let us read ages of artefacts, rocks and the Earth
+Radioisotopes in medicine and tracers | short-lived radioactive tracers follow chemicals through the body and industry; PET detects the paired gammas from positron annihilation
+Crystal structures and unit cells | atoms in solids stack in repeating patterns, simple cubic, body-centred, face-centred and hexagonal, with characteristic packing fractions
+X-ray diffraction and Bragg's law | X-rays scatter from planes of atoms and reinforce only at angles set by the plane spacing, revealing crystal structure
+Stress, strain and the strength of materials | materials stretch elastically, then yield, harden and break, and the curve differs for metals, ceramics and polymers
+Metals, defects and alloys | metals bend because planes of atoms slip via dislocations, and foreign atoms in an alloy pin them, making it harder
+Band theory: conductors, insulators and semiconductors | electrons in solids occupy energy bands, and the size of the gap between filled and empty bands decides conduction
+Doping, p–n junctions and solar cells | adding impurity atoms makes n- and p-type silicon, whose junction makes diodes, LEDs and solar cells
+Superconductivity | below a critical temperature some materials carry current with zero resistance and push out magnetic fields

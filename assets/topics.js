@@ -17,6 +17,22 @@ window.SITE = /*SITE*/{
 // Areas in learning order: written by tools/import_curriculum.py from research/curriculum.md (JSON between the CATS markers).
 //   key: { name, short (timeline lanes and buttons), dir (folder under topics/), color (theme series slot "s1".."s8") }
 window.CATS = /*CATS*/{
+  "found": {"name": "Foundations: units, measurement and the language of physics", "short": "Foundations: units", "dir": "01-foundations", "color": "s1"},
+  "motion": {"name": "Motion and forces", "short": "Motion and forces", "dir": "02-motion-forces", "color": "s2"},
+  "mech": {"name": "Energy, momentum, rotation and gravity", "short": "Energy", "dir": "03-energy-momentum-rotation", "color": "s3"},
+  "waves": {"name": "Fluids, oscillations, waves and sound", "short": "Fluids", "dir": "04-fluids-oscillations-waves", "color": "s4"},
+  "thermo": {"name": "Heat, thermodynamics and statistical physics", "short": "Heat", "dir": "05-heat-thermodynamics", "color": "s5"},
+  "em": {"name": "Electricity, magnetism and circuits", "short": "Electricity", "dir": "06-electricity-magnetism", "color": "s6"},
+  "optics": {"name": "Light and optics", "short": "Light and optics", "dir": "07-light-optics", "color": "s7"},
+  "quantum": {"name": "Relativity and quantum mechanics", "short": "Relativity", "dir": "08-relativity-quantum", "color": "s8"},
+  "nuclear": {"name": "Atoms, nuclei, particles and the cosmos", "short": "Atoms", "dir": "09-atoms-nuclei-cosmos", "color": "s1"},
+  "atoms": {"name": "Matter, atoms and the periodic table", "short": "Matter", "dir": "10-matter-periodic-table", "color": "s2"},
+  "bond": {"name": "Bonding and molecular shape", "short": "Bonding", "dir": "11-bonding-shape", "color": "s3"},
+  "stoich": {"name": "Reactions, the mole, gases and solutions", "short": "Reactions", "dir": "12-reactions-mole-solutions", "color": "s4"},
+  "kinetics": {"name": "Energy, rates and equilibrium in reactions", "short": "Energy", "dir": "13-thermochem-kinetics-equilibrium", "color": "s5"},
+  "acidredox": {"name": "Acids, bases, redox and electrochemistry", "short": "Acids", "dir": "14-acids-redox", "color": "s6"},
+  "organic": {"name": "Organic chemistry, polymers and biochemistry", "short": "Organic chemistry", "dir": "15-organic-biochem", "color": "s7"},
+  "materials": {"name": "Spectroscopy, nuclear chemistry and materials", "short": "Spectroscopy", "dir": "16-spectroscopy-materials", "color": "s8"}
 }/*CATS*/;
 
 // Registry of every topic page, appended by tools/newpage.py. Array order = the learning path (prev/next links).
