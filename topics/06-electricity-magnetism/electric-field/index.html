@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electric field and field lines</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="electric-field">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A weather map covers a country with little arrows: here the wind blows north at 20 km/h, there west at 5. The arrows are there whether or not anybody is flying a kite. An electric field is such a map for charges. A charge changes the space around it, and at every point that change can be drawn as an arrow. Put any small charge at that point and the arrow tells you what happens: a plus is pushed along the arrow, a minus against it, and a longer arrow means a stronger push. The charge that feels the push never has to "know" where the other charges are. The field right where it sits is all that matters.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A charge fills the space around it with a field: arrows pointing away from a plus and towards a minus, weaker further out.</li>
+    <li>To read the field at a point, place a small test charge $q$ there and measure the force: $E = F/q$.</li>
+    <li>A test charge twice as large feels twice the force, so the ratio $F/q$ stays the same: the field belongs to the place, not to the test charge.</li>
+    <li>With several charges, each makes its own field. At every point the arrows simply add, tip to tail.</li>
+    <li>Follow the arrows from point to point and you draw a field line, from plus to minus. Where lines crowd together the field is strong.</li>
+  </ol>
+</div>
+<h2>Faraday's lines, Maxwell's equations</h2>
+<p><a href="../../06-electricity-magnetism/coulombs-law/index.html">Coulomb's law</a> gives the force between two charges, but it leaves a puzzle that already bothered Newton about gravity: how does one body act on another across empty space? Michael Faraday, a bookbinder's apprentice who became the greatest experimenter of his century and knew little mathematics, thought in pictures. Iron filings around a magnet arrange themselves in curves, and he came to see such <b>lines of force</b> as something real that fills the space between charges and between magnets. The first volume of his <i>Experimental Researches in Electricity</i> appeared in 1839. Most mathematicians were not convinced. In a paper read in 1855 and 1856, "On Faraday's Lines of Force", James Clerk Maxwell turned the pictures into mathematics, and ten years later his field equations predicted waves of electric and magnetic field travelling at the speed of light.</p>
+<p>The field is more than a way of drawing. If a charge moves, the field far away changes only after a delay, at the speed of light, about 300&nbsp;000 km/s. Light, radio and mobile phone signals are exactly such changes on their way, long after they left the charges that made them.</p>
+<h2>The field, defined and calculated</h2>
+$$ \vec{E} = \frac{\vec{F}}{q} $$
+<span class="fx"><b>In words:</b> the electric field at a point is the force on a small charge placed there, divided by that charge: newtons for each coulomb. It is a <a href="../../01-foundations/vectors/index.html">vector</a>, pointing the way a <i>positive</i> charge is pushed. Turned round, $\vec F = q \vec E$: once you know the field you know the force on any charge, and a negative $q$ flips the direction. The test charge must be small, or it would push the other charges aside and change the field it is supposed to measure.<span class="sym">$\vec E$ — electric field, in newtons per coulomb (N/C), the same as volts per metre (V/m); $\vec F$ — force on the test charge (N); $q$ — test charge (C)</span></span>
+$$ E = k\, \frac{|Q|}{r^2} \qquad \text{(one point charge)} $$
+<span class="fx"><b>In words:</b> this is Coulomb's law with the test charge divided out. The field of a single charge grows with the charge and falls with the square of the distance: twice as far, a quarter; ten times as far, a hundredth. It points straight away from a plus and straight towards a minus.<span class="sym">$Q$ — the charge that makes the field (C); $r$ — distance from it (m); $k = 8.988 \times 10^{9}\,\mathrm{N\,m^2/C^2}$ — Coulomb constant</span></span>
+$$ \vec{E} = \vec{E}_1 + \vec{E}_2 + \vec{E}_3 + \cdots $$
+<span class="fx"><b>In words:</b> fields add like arrows, tip to tail. Each charge makes the same field it would make alone, as if the others were not there; this is called <b>superposition</b>. Halfway between two equal plus charges the two arrows cancel and the field is zero, although both charges are close. Halfway between a plus and a minus they point the same way and the field is doubled.<span class="sym">$\vec E_1, \vec E_2, \ldots$ — the fields of the single charges at that point (N/C)</span></span>
+<h2>Reading field lines</h2>
+<ul>
+  <li>The field points along the line at every point. A line starts on a plus charge (or comes in from far away) and ends on a minus charge (or runs off to far away).</li>
+  <li>The number of lines at a charge is proportional to the charge.</li>
+  <li>Lines never cross, because the field has only one direction at each point.</li>
+  <li>Close lines mean a strong field. In a flat drawing this is only a rough guide, because real field lines spread out in three dimensions.</li>
+</ul>
+<p>Some sizes to remember: in fine weather there is a field of about 100 V/m near the ground, pointing down; below a thunderstorm it can exceed 10&nbsp;000 V/m. Dry air breaks down and sparks at about $3 \times 10^6$ V/m. Inside a hydrogen atom, where the <a href="../../09-atoms-nuclei-cosmos/bohr-hydrogen/index.html">electron</a> is, the proton's field is $5.1 \times 10^{11}$ V/m, more than a hundred thousand times stronger still.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"There is only a field where there is a test charge."</b> The test charge just reveals it. The field is there anyway.</li>
+  <li><b>"Field lines are the paths that charges follow."</b> A line shows the direction of the <i>force</i>, so of the acceleration, not of the motion. Because of its <a href="../../02-motion-forces/inertia/index.html">inertia</a>, a released charge usually cuts across curved lines.</li>
+  <li><b>"Between the lines there is no field."</b> The field fills all of space. We draw a few lines because drawing them all would make the page black.</li>
+  <li><b>"A stronger test charge measures a stronger field."</b> It feels a stronger force; force divided by charge stays the same.</li>
+</ul></div>
+<p><b>About the model.</b> The charges sit on balls 1 cm across, held in place, and count as point charges at their centres. The picture is a flat slice through three-dimensional space, containing all the charges. Field lines are traced from the field itself in steps of 1.5 mm (fourth-order Runge–Kutta), three lines per nanocoulomb. The short arrows show only the direction, and more solid means stronger. The force arrow's length grows with the square root of the field, so that weak and strong fields both fit; the thin arrows of the single charges use the same scale factor, so they still add up tip to tail. The test charge has a mass of 10 mg. When you let it go, its motion is computed with the velocity Verlet method, without gravity and air drag, and shown four times slower than real; its own effect on the other charges is ignored.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose "one charge" (+4 nC): with the test charge 5 cm away the field is 14.38 kN/C. Drag it to 10 cm: 3.60 kN/C, a quarter.</li>
+  <li>In "plus and minus" put the test charge exactly in the middle: 28.76 kN/C, the two fields adding up. In "two equal plus" the same point has a field of 0.</li>
+  <li>Double the test charge from 0.5 to 1 nC: the force doubles, the field reading does not change. Make it negative: the force arrow flips, the field reading stays.</li>
+  <li>Back in "plus and minus", press ▶: the test charge starts off along the dashed field line, but its <a href="../../02-motion-forces/inertia/index.html">inertia</a> carries it wide. It misses the −4 nC charge by 1.4 cm at 47 cm/s, swings round to the mirror point 4 cm below the middle, stops there for an instant and comes back, every 0.9 s. The energy drift, the error of the velocity Verlet steps, never exceeds $1.2 \times 10^{-7}$ and is largest at the closest pass.</li>
+  <li>Choose "unequal": two fifths of the lines that leave the +5 nC charge end on the −2 nC charge; the rest escape. Drag the test charge down onto the line through both charges: the lower plot now plunges to zero field 8.9 cm right of the middle, on the far side of the smaller charge, where its pull and the bigger charge's push cancel.</li>
+</ul></div>
+<div class="refs">References: M. Faraday, "Experimental Researches in Electricity", volume 1 (London, 1839); J. C. Maxwell, "On Faraday's Lines of Force", Transactions of the Cambridge Philosophical Society 10 (read 1855–1856); OpenStax, "University Physics Volume 2", chapter 5, sections 5.4 (Electric Field) and 5.6 (Electric Field Lines) (2016); National Research Council, "The Earth's Electrical Environment" (National Academies Press, 1986) (fair-weather and thunderstorm fields); NIST, CODATA 2022 values of the vacuum permittivity, elementary charge and Bohr radius; D. J. Griffiths, "Introduction to Electrodynamics", chapter 2.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const KC = 8.9875517862e9, MT = 1e-5, RB = 0.5, SLOW = 4;   // Coulomb constant (CODATA 2022); test mass (kg); ball radius (cm); slow motion
+const PRE = {
+  one: [[4, 0, 0], [0, 6, 5], [0, 8, 5], [0, 10, 5]], dipole: [[4, -5, 0], [-4, 5, 0], [0, 8, 5.5], [0, 10, 5.5]], like: [[4, -5, 0], [4, 5, 0], [0, 8, 5.5], [0, 10, 5.5]],
+  unequal: [[5, -2, 0], [-2, 2, 0], [0, 8, 5.5], [0, 10, 5.5]], four: [[4, -4, 3], [-4, 4, 3], [4, 4, -3], [-4, -4, -3]] };   // [nC, cm, cm]
+const TEST0 = { one: [5, 0], dipole: [0, 4], like: [0, 0], unequal: [0, 4], four: [0, 5] };
+const P = new L.Plot("#c", { height: 350, xlim: [-12, 12], ylim: [-7, 7], equal: true, pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 180, xlim: [-12, 12], ylim: [2, 7], pad: { l: 56, r: 14, t: 12, b: 34 } });
+const qf = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(+v).toFixed(1) + " nC";
+const ui = L.controls("#ctl", {
+  pre: { type: "select", label: "arrangement", options: { one: "one charge", dipole: "plus and minus (a dipole)", like: "two equal plus", unequal: "unequal: +5 and −2 nC", four: "four in a rectangle" }, value: "dipole" },
+  qt: { label: "test charge", min: -1, max: 1, step: 0.1, value: 0.5, fmt: qf },
+  q1: { label: "charge 1", min: -5, max: 5, step: 0.5, value: 4, fmt: qf }, q2: { label: "charge 2", min: -5, max: 5, step: 0.5, value: -4, fmt: qf },
+  q3: { label: "charge 3", min: -5, max: 5, step: 0.5, value: 0, fmt: qf }, q4: { label: "charge 4", min: -5, max: 5, step: 0.5, value: 0, fmt: qf },
+  lines: { type: "check", label: "field lines", value: true }, arrows: { type: "check", label: "small arrows", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Let the test charge go", primary: true, id: "play" }, { label: "Put it back", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key, v) => { loop.stop(); if (key === "pre") setPreset(v.pre); LINES = null; init(); draw(); });
+let C = [], T0 = [0, 4], S = null, LINES = null, START = null;
+function setPreset(k) { C = PRE[k].map(([q, x, y], i) => { ui.set("q" + (i + 1), q, false); return { x, y }; }); T0 = TEST0[k].slice(); }
+const qs = () => [ui.v.q1, ui.v.q2, ui.v.q3, ui.v.q4];
+let QQ = [4, -4, 0, 0];
+function field(x, y) {   // N/C at (x, y) in cm
+  let ex = 0, ey = 0;
+  for (let i = 0; i < 4; i++) if (QQ[i] !== 0) { const dx = (x - C[i].x) / 100, dy = (y - C[i].y) / 100, r2 = dx * dx + dy * dy + 1e-12, f = KC * QQ[i] * 1e-9 / (r2 * Math.sqrt(r2)); ex += f * dx; ey += f * dy; }
+  return [ex, ey];
+}
+const pot = (x, y) => { let v = 0; for (let i = 0; i < 4; i++) if (QQ[i] !== 0) v += KC * QQ[i] * 1e-9 / (Math.hypot(x - C[i].x, y - C[i].y) / 100 + 1e-9); return v; };
+function trace(x, y, dir, h = 0.15, nmax = 900) {   // follow the field (dir = +1) or go against it (−1)
+  const pts = [[x, y]], u = (a, b) => { const [ex, ey] = field(a, b), n = Math.hypot(ex, ey) || 1; return [dir * ex / n, dir * ey / n]; };
+  for (let k = 0; k < nmax; k++) {
+    const a = u(x, y), b = u(x + a[0] * h / 2, y + a[1] * h / 2), c = u(x + b[0] * h / 2, y + b[1] * h / 2), d = u(x + c[0] * h, y + c[1] * h);
+    x += h * (a[0] + 2 * b[0] + 2 * c[0] + d[0]) / 6; y += h * (a[1] + 2 * b[1] + 2 * c[1] + d[1]) / 6; pts.push([x, y]);
+    if (Math.abs(x) > 26 || Math.abs(y) > 20) return { pts, end: -1 };
+    for (let i = 0; i < 4; i++) if (QQ[i] * dir < 0 && Math.hypot(x - C[i].x, y - C[i].y) < RB * 0.9) return { pts, end: i };
+  }
+  return { pts, end: -2 };
+}
+function makeLines() {   // start from the kind of charge that dominates: its lines cover the others' too
+  const pos = L.sum(QQ.filter((v) => v > 0)), neg = -L.sum(QQ.filter((v) => v < 0)), dir = pos >= neg ? 1 : -1; LINES = [];
+  for (let i = 0; i < 4; i++) if (QQ[i] * dir > 0) { const n = Math.round(3 * Math.abs(QQ[i])); for (let k = 0; k < n; k++) { const a = 2 * Math.PI * (k + 0.5) / n; const t = trace(C[i].x + RB * Math.cos(a), C[i].y + RB * Math.sin(a), dir); LINES.push({ from: i, end: t.end, pts: dir > 0 ? t.pts : t.pts.reverse() }); } }
+}
+function init() { QQ = qs(); S = { x: T0[0], y: T0[1], vx: 0, vy: 0, t: 0, K: 0, trail: [T0.slice()], done: false, why: "" }; const [ex, ey] = field(S.x, S.y); START = Math.hypot(ex, ey) > 1 ? [trace(S.x, S.y, 1).pts, trace(S.x, S.y, -1).pts] : null; S.E0 = ui.v.qt * 1e-9 * pot(S.x, S.y); }
+const acc = (x, y) => { const [ex, ey] = field(x, y), f = ui.v.qt * 1e-9 / MT; return [f * ex, f * ey]; };   // m/s²
+const energy = () => 0.5 * MT * (S.vx ** 2 + S.vy ** 2) + ui.v.qt * 1e-9 * pot(S.x, S.y);
+function step(h = 5e-5) {   // velocity Verlet; positions in cm, speeds in m/s
+  if (S.done) return;
+  const a = acc(S.x, S.y); S.x += 100 * (S.vx * h + 0.5 * a[0] * h * h); S.y += 100 * (S.vy * h + 0.5 * a[1] * h * h);
+  const b = acc(S.x, S.y); S.vx += 0.5 * (a[0] + b[0]) * h; S.vy += 0.5 * (a[1] + b[1]) * h; S.t += h; S.K = Math.max(S.K, 0.5 * MT * (S.vx ** 2 + S.vy ** 2));
+  const l = S.trail[S.trail.length - 1]; if (Math.hypot(S.x - l[0], S.y - l[1]) > 0.1) S.trail.push([S.x, S.y]);
+  for (let i = 0; i < 4; i++) if (QQ[i] !== 0 && Math.hypot(S.x - C[i].x, S.y - C[i].y) < RB + 0.25) { S.done = true; S.why = "hits charge " + (i + 1); }
+  if (Math.abs(S.x) > 13 || Math.abs(S.y) > 8) { S.done = true; S.why = "leaves the picture"; }
+  if (S.t > 3) { S.done = true; S.why = "stopped after 3 s"; }
+}
+const mark = (c, X, Y, r, q) => { c.beginPath(); c.arc(X, Y, r, 0, 2 * Math.PI); c.fillStyle = q > 0 ? L.col("s8") : q < 0 ? L.col("s1") : L.col("surface"); c.fill(); c.strokeStyle = L.col("ink"); c.lineWidth = 1; c.stroke(); if (q === 0) return; c.strokeStyle = L.col("surface"); c.lineWidth = 2; c.beginPath(); c.moveTo(X - r * 0.5, Y); c.lineTo(X + r * 0.5, Y); if (q > 0) { c.moveTo(X, Y - r * 0.5); c.lineTo(X, Y + r * 0.5); } c.stroke(); };
+const kN = (v) => (v >= 1e6 ? (v / 1e6).toFixed(2) + " MN/C" : (v / 1e3).toFixed(2) + " kN/C");
+function draw() {
+  if (!LINES) makeLines();
+  const c = P.ctx, [ex, ey] = field(S.x, S.y), E = Math.hypot(ex, ey), qt = ui.v.qt;
+  P.clear(); P.clip(true);
+  if (ui.v.arrows) for (let i = -7; i <= 7; i++) for (let j = -4; j <= 4; j++) {
+    const x = i * 1.6, y = j * 1.6; if (C.some((b, k) => QQ[k] !== 0 && Math.hypot(b.x - x, b.y - y) < 0.9)) continue;
+    const [a, b] = field(x, y), n = Math.hypot(a, b); if (n < 1) continue;
+    const al = L.clamp(0.12 + 0.3 * Math.log10(n / 1500), 0.1, 0.85); P.arrow(x - 0.42 * a / n, y - 0.42 * b / n, x + 0.42 * a / n, y + 0.42 * b / n, { color: L.col("ink"), alpha: al, width: 1.4, head: 5 });
+  }
+  if (ui.v.lines) for (const l of LINES) {
+    P.polyline(l.pts, { color: L.col("s7"), width: 1.4, alpha: 0.75 });
+    const inside = l.pts.filter(([x, y]) => Math.abs(x) < 11.5 && Math.abs(y) < 6.6), m = Math.floor(inside.length * 0.45), p = inside[m], q = inside[m + 1];
+    if (p && q) { const d = Math.hypot(q[0] - p[0], q[1] - p[1]); P.arrow(p[0], p[1], p[0] + (q[0] - p[0]) / d * 0.3, p[1] + (q[1] - p[1]) / d * 0.3, { color: L.col("s7"), width: 1.4, head: 7 }); }
+  }
+  P.line([-12, 12], [S.y, S.y], { color: L.col("ink2"), dash: [2, 5], width: 1 });
+  if (S.trail.length > 1) { if (START) START.forEach((p) => P.polyline(p, { color: L.col("s4"), width: 2.2, dash: [6, 4] })); P.polyline([...S.trail, [S.x, S.y]], { color: L.col("s3"), width: 3 }); }
+  C.forEach((b, i) => { const r = QQ[i] === 0 ? 5 : P.sx(RB); if (QQ[i] === 0) c.globalAlpha = 0.45; mark(c, P.X(b.x), P.Y(b.y), r, QQ[i]); c.globalAlpha = 1; P.text(QQ[i] === 0 ? String(i + 1) : qf(QQ[i]), b.x, b.y, { size: 11, align: "center", dy: r + 10, color: L.col(QQ[i] === 0 ? "ink2" : "ink") }); });
+  // force arrow and the parts of the single charges, same scale factor
+  const parts = C.map((b, i) => { if (QQ[i] === 0) return null; const dx = (S.x - b.x) / 100, dy = (S.y - b.y) / 100, r2 = dx * dx + dy * dy + 1e-12, f = KC * QQ[i] * 1e-9 / r2 / Math.sqrt(r2); return [f * dx, f * dy]; }).filter(Boolean);
+  const big = Math.max(E, ...parts.map((p) => Math.hypot(...p))), len = Math.min(120, 80 * Math.sqrt(big / 2e4)), sc = big > 0 ? len / big / P.sx(1) * Math.sign(qt) : 0;
+  if (qt !== 0 && big > 0) {
+    if (parts.length > 1) parts.forEach((p) => P.arrow(S.x, S.y, S.x + p[0] * sc, S.y + p[1] * sc, { color: L.col("s2"), width: 1.6, head: 6 }));
+    if (E * Math.abs(sc) * P.sx(1) > 2) P.arrow(S.x, S.y, S.x + ex * sc, S.y + ey * sc, { color: L.col("s3"), width: 3.4, head: 10 });
+  }
+  mark(c, P.X(S.x), P.Y(S.y), 7, qt); P.clip(false);
+  // field strength along the dashed line
+  Q.clear().axes({ xlabel: "position along the dashed line (cm)", ylabel: "field (N/C)", yticks: [2, 3, 4, 5, 6, 7], yfmt: (v) => "10" + "⁰¹²³⁴⁵⁶⁷"[v] });
+  Q.hline(Math.log10(3e6), { color: L.col("s8"), dash: [3, 4], width: 1.5 });
+  Q.clip(true); const xs = L.linspace(-12, 12, 601); Q.line(xs, xs.map((x) => { const [a, b] = field(x, S.y); return Math.log10(Math.max(1, Math.hypot(a, b))); }), { color: L.col("s7"), width: 2.2 }); Q.clip(false);
+  Q.dot(L.clamp(S.x, -12, 12), L.clamp(Math.log10(Math.max(E, 100)), 2, 7), { r: 6, color: L.col("s3") });
+  const F = Math.abs(qt) * 1e-9 * E, ang = E > 1 ? Math.atan2(ey, ex) * 180 / Math.PI : null, dE = S.t > 0 && S.K > 0 ? Math.abs(energy() - S.E0) / Math.max(Math.abs(S.E0), S.K) : null;
+  L.readout("#ro", { "field at the test charge": E < 1 ? "0" : kN(E), "direction of the field": ang === null ? "–" : (Math.abs(ang) < 0.05 ? 0 : ang).toFixed(1).replace("-", "−") + "° from →", "force on the test charge": E < 1 || qt === 0 ? "0 µN" : (F * 1e6).toFixed(2) + " µN",
+    "force ÷ charge": qt === 0 ? "–" : E < 1 ? "0" : kN(F / (Math.abs(qt) * 1e-9)), "after letting go": S.t > 0 ? S.t.toFixed(3) + " s" + (S.done ? ", " + S.why : "") : "–", "speed": S.t > 0 ? (100 * Math.hypot(S.vx, S.vy)).toFixed(1) + " cm/s" : "–", ...(dE === null ? {} : { "energy drift": dE < 1e-9 ? "< 10⁻⁹" : dE.toExponential(1).replace("e-", " × 10⁻").replace(/⁻(\d+)$/, (m, d) => "⁻" + [...d].map((z) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[z]).join("")) } ) });
+}
+P.ondraw = draw; Q.ondraw = draw;
+let grab = null;
+P.interact({ down: (x, y) => { const d = [[S.x, S.y, "t"], ...C.map((b, i) => [b.x, b.y, i])].map(([a, b, k]) => [Math.hypot(a - x, b - y), k]).sort((a, b) => a[0] - b[0])[0]; if (d[0] > 1.2) return false; grab = d[1]; loop.stop(); return true; },
+  drag: (x, y) => { x = L.clamp(Math.round(x * 4) / 4, -11, 11); y = L.clamp(Math.round(y * 4) / 4, -6, 6); if (grab === "t") T0 = [x, y]; else { C[grab] = { x, y }; LINES = null; } init(); draw(); }, up: () => { grab = null; } });
+L.legend("#leg", [{ label: "plus", color: L.col("s8"), kind: "dot" }, { label: "minus", color: L.col("s1"), kind: "dot" }, { label: "field lines", color: L.col("s7"), kind: "line" }, { label: "force on the test charge", color: L.col("s3"), kind: "line" }, { label: "parts from the single charges", color: L.col("s2"), kind: "line" }, { label: "field line through the start", color: L.col("s4"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "field strength (each step up: ten times stronger)", color: L.col("s7"), kind: "line" }, { label: "air breaks down, 3 × 10⁶ N/C", color: L.col("s8"), kind: "dash" }, { label: "test charge", color: L.col("s3"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (S.done || ui.v.qt === 0) init(); const n = Math.min(400, Math.round(Math.min(dt, 0.05) / SLOW / 5e-5)); for (let i = 0; i < n && !S.done; i++) step(); draw(); if (S.done || ui.v.qt === 0) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let the test charge go", "⏸ Pause"]);
+setPreset("dipole");
+
+// mechanism flow: one charge, a test charge, two charges, a line
+(() => {
+  const K = 8.9875517862e9, e1 = (Q, r) => K * Math.abs(Q) * 1e-9 / (r / 100) ** 2;   // N/C, Q in nC, r in cm
+  const ball = (g, x, y, q, r = 15) => mark(g.ctx, x, y, r, q);
+  const fld = (ch, x, y, s) => { let a = 0, b = 0; for (const [q, cx, cy] of ch) { const dx = (x - cx) / s, dy = (y - cy) / s, r = Math.hypot(dx, dy); a += q * dx / r ** 3; b += q * dy / r ** 3; } return [a, b]; };   // s px per cm, screen axes
+  const arrows = (g, ch, s, o = {}) => { for (let x = 28; x < g.W; x += 44) for (let y = 24; y < g.H; y += 40) { if (ch.some((c) => Math.hypot(x - c[1], y - c[2]) < 34) || (o.free && x > o.free[0] && x < o.free[2] && y > o.free[1] && y < o.free[3])) continue; const d = Math.min(...ch.map((c) => Math.hypot(x - c[1], y - c[2]))); const al = o.reach === undefined ? 1 : L.clamp((o.reach - d) / 40, 0, 1); if (al <= 0) continue;
+    const [a, b] = fld(ch, x, y, s), n = Math.hypot(a, b), l = L.clamp(5 + 30 * Math.sqrt(n), 6, 30); g.ctx.save(); g.ctx.globalAlpha = al * (o.dim || 0.75); g.arrow(x - a / n * l / 2, y - b / n * l / 2, x + a / n * l / 2, y + b / n * l / 2, { color: "s7", lw: 1.6, head: 5 }); g.ctx.restore(); } };
+  const line = (ch, x, y, W, H) => { const pts = [[x, y]]; for (let k = 0; k < 900; k++) { const [a, b] = fld(ch, x, y, 30), n = Math.hypot(a, b); x += a / n * 3; y += b / n * 3; pts.push([x, y]); if (ch.some((c) => c[0] < 0 && Math.hypot(x - c[1], y - c[2]) < 15) || x < -200 || x > W + 200 || y < -300 || y > H + 300) break; } return pts; };
+  const steps = [
+    { how: 0, title: "A charge fills space with a field", dur: 4, text: "A charge of +4 nC alone in space. Arrows point away from it in all directions: " + (e1(4, 5) / 1e3).toFixed(1) + " kN/C at 5 cm, " + (e1(4, 10) / 1e3).toFixed(1) + " kN/C at 10 cm, a quarter. Nobody has to be there to feel it.",
+      draw(g, p) { const ch = [[4, g.W / 2, g.H / 2]]; arrows(g, ch, 30, { reach: g.lerp(0, g.W, g.seg(p, 0, 0.85)) }); ball(g, g.W / 2, g.H / 2, 1); g.text(g.W / 2, g.H / 2 + 28, "+4 nC", { size: 12, bold: true }); } },
+    { how: 1, title: "A test charge reads it", dur: 4, text: "Put a tiny charge of 0.5 nC 5 cm away. It is pushed outwards with " + (e1(4, 5) * 0.5e-9 * 1e6).toFixed(2) + " µN. Divide by its charge and you have the field: " + (e1(4, 5) / 1e3).toFixed(1) + " kN/C.",
+      draw(g, p) { const s = g.W / 14, x = g.W * 0.3, y = g.H * 0.5, u = g.seg(p, 0.05, 0.35), v = g.seg(p, 0.4, 0.7); arrows(g, [[4, x, y]], s, { dim: 0.3, free: [x + 5 * s - 40, y - 34, x + 5 * s + 118, y + 36] }); ball(g, x, y, 1); g.text(x, y + 28, "+4 nC", { size: 12, bold: true }); const tx = x + 5 * s, ty = g.lerp(g.H * 0.05, y, u); if (v > 0.02) { g.arrow(tx, ty, tx + 90 * v, ty, { color: "s3", lw: 4, head: 11 }); g.text(tx + 48, ty - 18, (e1(4, 5) * 0.5e-3).toFixed(2) + " µN", { size: 13, bold: true, color: "s3", alpha: v }); } ball(g, tx, ty, 1, 9); g.text(tx, ty + 22, "0.5 nC", { size: 12 }); g.chip(g.W * 0.62, g.H * 0.86, "7.19 µN ÷ 0.5 nC = 14.4 kN/C", { tone: "s7", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 2, title: "Twice the charge, twice the force, same field", dur: 4, text: "Swap in 1 nC: the force doubles to " + (e1(4, 5) * 1e-3).toFixed(2) + " µN, but the ratio is still 14.4 kN/C. A charge of −0.5 nC is pulled the other way, by the same field.",
+      draw(g, p) { const x0 = g.W * 0.1, rows = [["0.5 nC", 1, 9, 7.19, 60], ["1 nC", 1, 12, 14.38, 120], ["−0.5 nC", -1, 9, 7.19, -60]]; rows.forEach(([lab, q, r, f, l], k) => { const y = g.H * (0.2 + 0.28 * k), a = g.seg(p, 0.05 + 0.25 * k, 0.3 + 0.25 * k), x = g.W * 0.36; ball(g, x0, y, 1, 13); if (a > 0.02) { g.arrow(x, y, x + l * a, y, { color: "s3", lw: 4, head: 10 }); ball(g, x, y, q, r); g.text(x, y + 23, lab, { size: 12, alpha: a }); g.text(g.W * 0.62, y, f.toFixed(2) + " µN", { size: 13, color: "s3", bold: true, align: "left", alpha: a }); g.chip(g.W * 0.88, y, "14.4 kN/C", { tone: "s7", alpha: a }); } }); } },
+    { how: 3, title: "Two charges: arrows add", dur: 4.5, text: "Now +4 nC on the left and −4 nC on the right. At the point above the middle the plus pushes away (up and right), the minus pulls towards itself (down and right). Tip to tail they give one arrow, straight to the right.",
+      draw(g, p) { const y = g.H * 0.8, x1 = g.W * 0.24, x2 = g.W * 0.76, px = g.W / 2, py = g.H * 0.42; const d = Math.hypot(px - x1, y - py), l = 110, ux = (px - x1) / d * l, uy = (py - y) / d * l, a = g.seg(p, 0.05, 0.3), b = g.seg(p, 0.35, 0.6), c = g.seg(p, 0.7, 0.95);
+        g.line([[x1, y], [px, py], [x2, y]], { color: "axis", lw: 1, dash: [4, 4] }); ball(g, x1, y, 1); ball(g, x2, y, -1); g.text(x1, y + 28, "+4 nC", { size: 12 }); g.text(x2, y + 28, "−4 nC", { size: 12 });
+        if (a > 0.02) { g.arrow(px, py, px + ux * a, py + uy * a, { color: "s8", lw: 3, head: 9 }); } if (b > 0.02) { g.arrow(px + ux, py + uy, px + ux + ux * b, py + uy - uy * b, { color: "s1", lw: 3, head: 9 }); }
+        if (c > 0.02) { g.arrow(px, py, px + 2 * ux * c, py, { color: "s3", lw: 4, head: 11 }); g.text(px + ux, py + 18, "sum", { size: 13, bold: true, color: "s3", alpha: c }); } g.dot(px, py, 5, { tone: "ink" }); if (a > 0.5) g.text(px + ux * 0.35, py + uy * 0.75, "from plus", { size: 12, color: "s8", align: "right" }); if (b > 0.5) g.text(px + ux * 1.6, py + uy * 0.75, "from minus", { size: 12, color: "s1", align: "left" }); } },
+    { how: 4, title: "Following the arrows draws a line", dur: 5, text: "Start at the plus, take a small step along the arrow, look again, step again: the path is a field line, and it ends on the minus. Twelve lines leave the plus. They are crowded near the charges, where the field is strong, and spread out far away, where it is weak.",
+      draw(g, p) { const y = g.H * 0.5, x1 = g.W * 0.3, x2 = g.W * 0.7, ch = [[4, x1, y], [-4, x2, y]], n = 12, u = g.seg(p, 0, 0.55), v = g.seg(p, 0.6, 0.95); arrows(g, ch, 30, { dim: 0.35 });
+        for (let k = 0; k < n; k++) { const a = 2 * Math.PI * (k + 0.5) / n; if (k !== 10 && v <= 0) continue; const pts = line(ch, x1 + 15 * Math.cos(a), y + 15 * Math.sin(a), g.W, g.H), m = k === 10 ? u : v, cut = pts.slice(0, Math.max(2, Math.ceil(pts.length * m))); g.line(cut, { color: k === 10 ? "s3" : "s7", lw: k === 10 ? 3 : 1.6 }); if (k === 10 && u < 1) g.dot(cut[cut.length - 1][0], cut[cut.length - 1][1], 5, { tone: "s3" }); }
+        ball(g, x1, y, 1); ball(g, x2, y, -1); } },
+  ];
+  L.flow({ title: "Watch a field being read and drawn", steps, height: (w) => Math.max(280, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

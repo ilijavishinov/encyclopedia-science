@@ -117,14 +117,14 @@
   G("kinetic theory|kinetic theory of gases", "The explanation of gas pressure and temperature by the motion of countless molecules that fly freely and bounce off each other and the walls.", "kinetic-theory");
   G("pressure", "Force per unit area, measured in pascals (1 Pa = 1 N/m²); in a liquid it grows with depth, in a gas it comes from molecules hitting the walls.", "pressure-depth");
   G("pascal", "The SI unit of pressure: one newton per square metre (Pa). Air at sea level presses with about 101,325 Pa.", "pressure-depth");
-  G("ideal gas law|ideal gas equation|equation of state of an ideal gas", "pV = NkT (or pV = nRT in moles): pressure times volume is proportional to the number of molecules and the absolute temperature.", "kinetic-theory");
+  G("ideal gas law|ideal gas equation|equation of state of an ideal gas", "pV = NkT (or pV = nRT in moles): pressure times volume is proportional to the number of molecules and the absolute temperature.", "gas-laws");
   G("ideal gas|perfect gas", "A model gas whose molecules take up no room and do not attract each other; real gases behave like it at low density.", "kinetic-theory");
   G("Boltzmann constant", "The constant k = 1.380649 × 10⁻²³ J/K (exact in the SI) that converts a temperature into an energy per molecule.", "kinetic-theory");
   G("Avogadro constant|Avogadro's number", "The number of particles in one mole: exactly 6.02214076 × 10²³ per mole.", "mole");
   G("molar gas constant|gas constant|universal gas constant", "R = 8.314 J/(mol K): the Boltzmann constant times the Avogadro constant, used in pV = nRT.", "kinetic-theory");
   G("rms speed|root-mean-square speed", "The square root of the average squared speed of the molecules, √(3kT/m) for a gas; for argon at 300 K about 433 m/s.", "kinetic-theory");
   G("absolute temperature|thermodynamic temperature", "Temperature measured from absolute zero, in kelvins; for a gas it is proportional to the average kinetic energy of its molecules.", "kinetic-theory");
-  G("Boyle's law", "At a fixed temperature, the pressure of a gas is inversely proportional to its volume: halve the volume and the pressure doubles.", "kinetic-theory");
+  G("Boyle's law", "At a fixed temperature, the pressure of a gas is inversely proportional to its volume: halve the volume and the pressure doubles.", "gas-laws");
   G("atomic mass unit|dalton", "The unit for the masses of atoms (u or Da), one twelfth of the mass of a carbon-12 atom: 1.66053906892 × 10⁻²⁷ kg (CODATA 2022).", "kinetic-theory");
   G("caloric|caloric theory", "The old idea, abandoned in the mid-1800s, that heat is an invisible fluid flowing from hot to cold bodies.", "kinetic-theory");
   G("real gas", "A gas whose molecules take up room and attract each other, so it deviates from the ideal gas law at high density or low temperature.", "kinetic-theory");
@@ -155,7 +155,7 @@
   G("arrow of time", "The one-way direction of everyday processes (eggs break, ink spreads), explained by the rise of entropy from an improbable start.", "entropy-second-law");
   G("Shannon entropy|information entropy", "The same logarithmic count used to measure information, introduced by Claude Shannon in 1948.", "entropy-second-law");
 
-  G("electric charge", "A property of particles that makes them push or pull each other electrically; it comes in two kinds, positive and negative, and is measured in coulombs (C).", "coulombs-law");
+  G("electric charge", "A property of particles that makes them push or pull each other electrically; it comes in two kinds, positive and negative, and is measured in coulombs (C).", "electric-charge");
   G("Coulomb's law", "The rule for the electric force between two charges: proportional to each charge and to one over the distance squared, repulsive for like charges and attractive for unlike ones.", "coulombs-law");
   G("Coulomb constant|Coulomb's constant", "The constant k = 1/(4πε₀) ≈ 8.988 × 10⁹ N·m²/C² in Coulomb's law.", "coulombs-law");
   G("vacuum permittivity|electric constant|permittivity of free space", "The constant ε₀ ≈ 8.854 × 10⁻¹² F/m that sets the strength of electric forces in empty space.", "coulombs-law");
@@ -164,7 +164,7 @@
   G("proton|protons", "A particle in the atomic nucleus with positive elementary charge and a mass 1836 times that of an electron.", "coulombs-law");
 
   G("electric current", "The amount of electric charge passing a point each second, measured in amperes (one ampere is one coulomb per second).", "ohms-law");
-  G("voltage|potential difference", "The energy a source gives each coulomb of charge, or the energy each coulomb releases between two points; one volt is one joule per coulomb.", "ohms-law");
+  G("voltage|potential difference", "The energy a source gives each coulomb of charge, or the energy each coulomb releases between two points; one volt is one joule per coulomb.", "electric-potential");
   G("resistance|electrical resistance", "How strongly a part of a circuit holds back current: voltage divided by current, measured in ohms (Ω).", "ohms-law");
   G("Ohm's law", "For many materials at a steady temperature, the current is proportional to the voltage: I = V/R.", "ohms-law");
   G("ohm", "The SI unit of resistance: one volt per ampere (Ω).", "ohms-law");
@@ -566,6 +566,41 @@
   G("crumple zone|crumple zones", "The front or rear part of a car built to fold up in a crash: it lengthens the stop in time and distance, so the forces on the people inside are smaller.", "momentum-impulse");
   G("newton second|newton seconds", "The unit of impulse, one newton acting for one second; the same as one kg m/s.", "momentum-impulse");
   G("peak force", "The largest value a changing force reaches, for example during an impact; it can be many times the average.", "momentum-impulse");
+
+  G("conservation of charge|charge conservation|conservation of electric charge", "The rule that the total electric charge of an isolated system never changes: charge can move from one body to another, but is never created or destroyed.", "electric-charge");
+  G("static electricity|electrostatic charge", "Electric charge that sits still on a body, usually after two materials have touched or been rubbed together, such as a balloon rubbed on wool.", "electric-charge");
+  G("electrical conductor|electrical conductors|conductor of electricity", "A material in which charge can move freely, such as metals, salt water and the human body; extra charge spreads over it and flows away through it.", "electric-charge");
+  G("electrical insulator|electrical insulators", "A material in which charge cannot move freely, such as rubber, glass, plastic and dry air; extra charge stays where it was put.", "electric-charge");
+  G("triboelectric series|triboelectric effect|contact electrification|triboelectric charging", "A list of materials ordered by which one ends up positive and which negative when two of them touch or are rubbed together.", "electric-charge");
+  G("electrostatic induction|charging by induction", "The shift of charge inside a conductor when a charged body comes near; earthing the far side for a moment leaves the conductor charged without being touched.", "electric-charge");
+  G("electric polarisation|electric polarization|dielectric polarisation", "The slight shift of plus and minus charge inside the molecules of an insulator in an electric field, which leaves the opposite kind nearer the charge that caused it.", "electric-charge");
+  G("relative permittivity|dielectric constant", "A number without unit (εr) for how strongly a material polarises and weakens an electric field inside it: 1 for vacuum, about 80 for water.", "electric-charge");
+  G("method of images|image charge|mirror charge", "A trick for charges near a conductor or flat surface: the surface acts as if a mirror-image charge of opposite sign sat behind it.", "electric-charge");
+  G("electric field|electric fields|electric field strength", "The push per coulomb that charges create at every point around them: the force a small positive test charge would feel there, divided by its charge, in N/C or V/m.", "electric-field");
+  G("field line|field lines|electric field line|electric field lines|lines of force|line of force", "A curve that follows the direction of the field at every point; electric field lines start on plus charges, end on minus ones and crowd where the field is strong.", "electric-field");
+  G("test charge|test charges", "A charge small enough not to disturb the others, used to measure the field: the field is the force on it divided by its charge.", "electric-field");
+  G("superposition principle|principle of superposition|superposition of fields", "The rule that the fields of several sources simply add as vectors at every point, each source acting as if the others were not there.", "electric-field");
+  G("electric dipole|electric dipoles", "A pair of equal and opposite charges a short distance apart, such as a polar molecule; far away its field falls off with the cube of the distance.", "electric-field");
+
+  G("electric potential|electrical potential|potential function", "The potential energy a small charge would have at a point, divided by its charge, in volts; like height in a landscape, plus charges make hills and minus charges pits.", "electric-potential");
+  G("equipotential|equipotential line|equipotential lines|equipotential surface|equipotential surfaces|equipotentials", "A line or surface on which the electric potential is the same everywhere; moving a charge along it takes no work, and field lines cross it at right angles.", "electric-potential");
+  G("volt|volts", "The SI unit of electric potential and voltage: one joule of energy for every coulomb of charge (V = J/C).", "electric-potential");
+  G("voltmeter|voltmeters", "An instrument that measures the voltage between the two points its leads touch.", "electric-potential");
+
+  G("chemical equation|chemical equations|balanced equation|balanced equations|balanced chemical equation", "A line such as CH₄ + 2 O₂ → CO₂ + 2 H₂O that shows which substances react and in what numbers; balanced when every element (and the charge) counts the same on both sides.", "balancing-equations");
+  G("stoichiometric coefficient|stoichiometric coefficients|coefficients of the equation", "The number in front of a formula in a chemical equation: how many molecules (or moles) of that substance take part.", "balancing-equations");
+  G("reactant|reactants", "A substance that is used up in a chemical reaction; it is written on the left of the arrow.", "balancing-equations");
+  G("law of conservation of mass|conservation of mass|mass conservation", "In a chemical reaction the total mass stays the same, because atoms are only regrouped, never made or destroyed (Lavoisier, 1789).", "balancing-equations");
+  G("chemical formula|chemical formulas|molecular formula|molecular formulas", "The symbols of the elements in a substance with subscripts for how many atoms of each, such as H₂O for water; it may not be changed when balancing.", "balancing-equations");
+
+  G("Charles's law|Charles' law|Charles law", "At a fixed pressure, the volume of a gas is proportional to its absolute temperature: double the kelvins and the volume doubles.", "gas-laws");
+  G("Gay-Lussac's law|pressure law|Amontons's law", "At a fixed volume, the pressure of a gas is proportional to its absolute temperature.", "gas-laws");
+  G("Avogadro's law|Avogadro's hypothesis|Avogadro's principle", "Equal volumes of all gases at the same temperature and pressure hold the same number of molecules, so the volume is proportional to the amount of gas.", "gas-laws");
+  G("Dalton's law|law of partial pressures|Dalton's law of partial pressures", "The total pressure of a gas mixture is the sum of the pressures each gas would exert alone.", "gas-laws");
+  G("partial pressure|partial pressures", "The share of a mixture's pressure that comes from one of its gases: its mole fraction times the total pressure.", "gas-laws");
+  G("molar volume|molar volumes", "The volume taken by one mole of a gas; for an ideal gas it depends only on temperature and pressure: 22.711 L at 0 °C and 1 bar.", "gas-laws");
+  G("mole fraction|mole fractions", "The share of all the molecules in a mixture that belong to one substance; the mole fractions add up to 1.", "gas-laws");
+  G("standard temperature and pressure|STP|standard conditions for gases", "Reference conditions for gases; IUPAC uses 273.15 K (0 °C) and 100 kPa (1 bar) since 1982, while older books use 101.325 kPa (1 atm).", "gas-laws");
 
   window.GLOSSARY = out;
 })();

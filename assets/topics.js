@@ -216,6 +216,21 @@ window.TOPICS = [
   { slug: "momentum-impulse", cat: "mech", year: 1687, title: "Momentum and impulse",
     who: "Isaac Newton (1687)", paper: "Philosophiae Naturalis Principia Mathematica (1687)",
     blurb: "To stop a moving egg you must take away its momentum, force times time. Take more time and the force can be small: that is all a cushion does." },
+  { slug: "electric-charge", cat: "em", year: 1733, title: "Electric charge and static electricity",
+    who: "Charles François de Cisternay du Fay (1733), Benjamin Franklin (1747)", paper: "Du Fay's letter on two kinds of electricity, Philosophical Transactions 38 (1734)",
+    blurb: "Charge comes in plus and minus, is never created or destroyed, and moves by rubbing, touching and induction. That is why a rubbed balloon sticks to a wall that has no charge at all." },
+  { slug: "electric-field", cat: "em", year: 1839, title: "Electric field and field lines",
+    who: "Michael Faraday (lines of force, 1830s), James Clerk Maxwell (1856)", paper: "Experimental Researches in Electricity, volume 1 (1839)",
+    blurb: "A charge fills the space around it with a field: at every point, an arrow that tells any other charge which way it is pushed and how hard." },
+  { slug: "electric-potential", cat: "em", year: 1828, title: "Electric potential and voltage",
+    who: "George Green (potential function, 1828), Alessandro Volta (1800)", paper: "An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism (1828)",
+    blurb: "Voltage is energy per charge, like height in a landscape: plus charges make hills, minus charges make pits, and the field points straight downhill." },
+  { slug: "balancing-equations", cat: "stoich", year: 1789, title: "Chemical equations and balancing",
+    who: "Antoine Lavoisier (1789), John Dalton (1808)", paper: "Traité élémentaire de chimie (1789)",
+    blurb: "Atoms are neither made nor destroyed in a reaction, only regrouped, so a chemical equation must count the same atoms of every element on both sides." },
+  { slug: "gas-laws", cat: "stoich", year: 1834, title: "Gas laws and molar volume",
+    who: "Robert Boyle (1662), Jacques Charles and Joseph Louis Gay-Lussac (1787–1802), John Dalton (1801), Amedeo Avogadro (1811), Émile Clapeyron (1834)", paper: "Clapeyron, \"Mémoire sur la puissance motrice de la chaleur\" (1834)",
+    blurb: "Pressure, volume, temperature and amount of a gas are tied together by pV = nRT, so a mole of any gas takes up the same room: 22.71 litres at 0 °C and 1 bar." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

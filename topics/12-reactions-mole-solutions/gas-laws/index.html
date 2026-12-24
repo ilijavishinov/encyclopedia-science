@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gas laws and molar volume</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="gas-laws" data-noterms="dalton">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A gas is a crowd of tiny molecules flying in all directions, far apart from each other, bouncing off the walls. Every bounce gives the wall a small push, and the pushes add up to the pressure. Squeeze the crowd into half the room and every patch of wall gets hit twice as often: twice the pressure. Warm it up and the molecules fly faster, hitting harder and more often. Add more molecules and there are more hits. Because the molecules themselves take up almost none of the room, it does not matter what they are: a mole of light helium and a mole of heavy carbon dioxide fill the same volume under the same conditions.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The molecules of a gas fly around and hit the walls; the pressure is the total push of these hits on each square metre.</li>
+    <li>Squeeze the gas into a smaller volume at the same temperature: each wall is hit more often, and the pressure rises in proportion (Boyle).</li>
+    <li>Heat it: faster molecules push harder. A free piston rises until the pressure is back to the outside value, so the volume grows with the absolute temperature (Charles); a locked piston stays put and the pressure grows instead (Gay-Lussac).</li>
+    <li>Add molecules: more hits. At the same pressure and temperature the volume grows with the amount of gas, whatever the gas is (Avogadro).</li>
+    <li>All four rules are one law, $pV = nRT$. At 0 °C and 1 bar one mole of any gas takes up 22.71 litres.</li>
+    <li>In a mixture every gas pushes as if it were alone; the pressures simply add (Dalton).</li>
+  </ol>
+</div>
+<h2>Four rules, one law</h2>
+<p>In 1662 Robert Boyle trapped air in the short arm of a J-shaped glass tube with mercury and poured in more mercury: doubling the pressure halved the volume of the air. Edme Mariotte found the same in France in 1676. Guillaume Amontons noticed in 1702 that heated air in a closed vessel pushes harder. Around 1787 Jacques Charles found that different gases expand by the same fraction when warmed, but he never published it; Joseph Louis Gay-Lussac measured it carefully and published in 1802, crediting Charles. John Dalton described in 1801 how the gases in a mixture share the pressure, and in 1811 Amedeo Avogadro proposed that equal volumes of all gases, at the same temperature and pressure, hold equal numbers of molecules. In 1834 Émile Clapeyron combined these rules into one equation of state. The straight lines of Charles and Gay-Lussac, extended backwards, all reach zero volume or pressure at about −273 °C: the first hint of an <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">absolute zero</a> of temperature.</p>
+<p>The law is used everywhere gases are measured: to fill tyres and diving tanks, to size air bags, to work out how much carbon dioxide a reaction gives off, and to weigh a gas by measuring its volume. Why it works, molecule by molecule, is the subject of <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>; this page uses it as a chemist's tool.</p>
+$$ p_1 V_1 = p_2 V_2 \qquad \frac{V_1}{T_1} = \frac{V_2}{T_2} \qquad \frac{p_1}{T_1} = \frac{p_2}{T_2} \qquad \frac{V_1}{n_1} = \frac{V_2}{n_2} $$
+<span class="fx"><b>In words:</b> these are the four classic rules, each with two of the four quantities held fixed. Boyle's law: at fixed temperature, squeeze the gas to half its volume and its pressure doubles. Charles's law: at fixed pressure, the volume is proportional to the absolute temperature. Gay-Lussac's law: at fixed volume, the pressure is proportional to the absolute temperature. Avogadro's law: at fixed pressure and temperature, the volume is proportional to the amount of gas. The temperature must always be in <a href="../../01-foundations/si-units/index.html">kelvins</a>: warming from 10 °C to 20 °C does not double anything, it raises the absolute temperature from 283 K to 293 K, by 3.5 %.<span class="sym">$p$ — pressure (Pa); $V$ — volume (m³; 1 L = 10⁻³ m³); $T$ — absolute temperature (K); $n$ — amount of gas (mol); indices 1 and 2 — before and after</span></span>
+$$ pV = nRT $$
+<span class="fx"><b>In words:</b> the ideal gas law holds all four rules at once: pressure times volume is proportional to the amount of gas and to its absolute temperature. The constant of proportionality is the same for every gas, which is why a mole of any gas takes the same volume. With $p$ in pascals and $V$ in cubic metres, $pV$ is an energy in joules; with $V$ in litres it gives kilopascals directly. Real gases follow it closely as long as the molecules are far apart: for air at room conditions the error is below 0.1 %, but it grows at high pressure and near the temperature where the gas turns liquid.<span class="sym">$R = 8.314\,462\,618\,\mathrm{J/(mol\,K)}$ — molar gas constant (exact in the SI: the Boltzmann constant times the Avogadro constant)</span></span>
+$$ V_m = \frac{V}{n} = \frac{RT}{p} = 22.711\,\mathrm{L/mol} \quad (273.15\,\mathrm{K},\ 100\,\mathrm{kPa}) $$
+<span class="fx"><b>In words:</b> the molar volume is the room taken by one mole of gas. It depends only on temperature and pressure, not on the gas: at 0 °C and 1 bar (IUPAC's standard conditions since 1982) it is 22.711 L, at 0 °C and 1 atmosphere (101.325 kPa, the older standard) 22.414 L, and at 25 °C and 1 bar 24.790 L, the volume of a cube 29 cm on each side. So a balanced equation that makes 1 mol of gas makes 22.7 L of it at 0 °C and 1 bar, whatever gas it is; its mass, by contrast, follows the <a href="../../12-reactions-mole-solutions/mole/index.html">molar mass</a>.<span class="sym">$V_m$ — molar volume (L/mol)</span></span>
+$$ p = p_1 + p_2 + p_3 + \cdots, \qquad p_i = x_i\, p $$
+<span class="fx"><b>In words:</b> Dalton's law of partial pressures: in a mixture each gas pushes on the walls as if the others were not there, and the total pressure is the sum. Each gas's share, its partial pressure, is its fraction of the molecules times the total. Dry air at 100 kPa is 78.08 kPa of nitrogen, 20.95 kPa of oxygen, 0.93 kPa of argon and 0.04 kPa of carbon dioxide. Partial pressures matter to the body: divers breathing air deep down get more oxygen and nitrogen per breath, and climbers on high mountains less.<span class="sym">$p_i$ — partial pressure of gas $i$ (Pa); $x_i$ — its mole fraction, its share of all the molecules</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Degrees Celsius work too."</b> Only absolute temperatures are proportional: 20 °C is not twice as hot as 10 °C for a gas, and 0 °C does not mean zero volume.</li>
+  <li><b>"Heavy gases take more room."</b> A mole of carbon dioxide (44 g) and a mole of helium (4 g) fill the same volume at the same temperature and pressure; the heavy gas is simply denser.</li>
+  <li><b>"Molecules swell when a gas is heated."</b> They stay the same size; they move faster, and the gas expands because their hits push the piston out.</li>
+  <li><b>"A gas presses mostly downwards."</b> Its pressure acts equally in all directions on every wall, because the molecules fly in all directions.</li>
+</ul></div>
+<p><b>About the model.</b> The gas is ideal: its molecules take up no room and do not attract each other. The cylinder's height is drawn in proportion to the volume (up to 60 L, where a stop holds the piston), and each dot stands for one thirtieth of a mole; the dots fly at speeds in proportion to the real root-mean-square speed $\sqrt{3RT/M}$, but very slowed down. With the piston free, the outside pushes with exactly 1 bar (100 kPa) and the piston is weightless. Air is taken as dry, with its four main gases.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>At the start, 1 mol of nitrogen at 273.15 K (0 °C) in 22.71 L presses with 100.0 kPa, 1 bar: the molar volume is 22.710 L/mol. Switch the gas to dry air or to half helium: the pressure stays 100.0 kPa, only the mass changes, from 28.01 g to 28.97 g or 16.01 g.</li>
+  <li>Boyle: halve the volume to 11.36 L and the pressure doubles to 199.9 kPa, while $pV/(nT)$ stays 8.314 J/(mol K). Choose the Boyle graph and press ▶: the measured points trace the hyperbola as the piston is pushed from 50 L to 5 L.</li>
+  <li>Charles: set the piston free and double the temperature from 273.15 K to 546.30 K: the volume doubles from 22.71 L to 45.42 L. Now go from 10 °C to 20 °C instead: the volume only grows from 23.54 L to 24.37 L, by 3.5 %, because the absolute temperature rose from 283 K to 293 K.</li>
+  <li>Gay-Lussac: lock the piston at 22.71 L, choose its graph and press ▶: heating from 100 K to 600 K raises the pressure from 36.6 kPa to 219.7 kPa along a straight line whose dashed extension hits zero at 0 K, −273.15 °C.</li>
+  <li>Avogadro: with the piston free, double the amount to 2 mol: the volume doubles to 45.42 L, and the molar volume stays 22.71 L/mol. Heat these 2 mol to 600 K and the piston hits its stop at 60 L, so the pressure rises above 1 bar to 166.3 kPa.</li>
+  <li>Dalton: choose dry air: the stacked bar splits the 100.0 kPa into 78.08 kPa of nitrogen, 20.95 kPa of oxygen, 0.93 kPa of argon and 0.04 kPa of carbon dioxide.</li>
+</ul></div>
+<div class="refs">References: R. Boyle, "A Defence of the Doctrine Touching the Spring and Weight of the Air" (London, 1662); J. L. Gay-Lussac, "Recherches sur la dilatation des gaz et des vapeurs", Annales de Chimie 43, 137–175 (1802); A. Avogadro, "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps", Journal de Physique 73, 58–76 (1811); É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", Journal de l'École Polytechnique 14, 153–190 (1834); NIST, CODATA 2022 values of the molar gas constant and the molar volume of an ideal gas; IUPAC, "Quantities, Units and Symbols in Physical Chemistry" (Green Book), 3rd edition (2007), standard pressure; OpenStax, "Chemistry 2e", chapter 9 (Gases) (2019); NOAA, composition of dry air.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RG = 8.314462618, PEXT = 100, VMAX = 60, PER = 30;   // molar gas constant J/(mol K) (CODATA 2022, exact); outside pressure on the free piston (kPa); top stop (L); dots per mole
+const GAS = { N2: ["nitrogen N₂", 28.014, "s1"], O2: ["oxygen O₂", 31.998, "s8"], Ar: ["argon Ar", 39.948, "s7"], CO2: ["carbon dioxide CO₂", 44.009, "ink2"], He: ["helium He", 4.0026, "s4"] };   // name, molar mass (g/mol), colour
+const MIX = { n2: { N2: 1 }, air: { N2: 0.7808, O2: 0.2095, Ar: 0.0093, CO2: 0.0004 }, hen2: { He: 0.5, N2: 0.5 } };   // mole fractions (dry air)
+const P = new L.Plot("#c", { height: 300, xlim: [0, 10], ylim: [0, 10], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const Q = new L.Plot("#c2", { height: 240, xlim: [0, 60], ylim: [0, 300], pad: { l: 56, r: 16, t: 12, b: 36 } });
+const ui = L.controls("#ctl", {
+  gas: { type: "select", label: "gas", options: { n2: "nitrogen", air: "dry air (N₂, O₂, Ar, CO₂)", hen2: "half helium, half nitrogen" }, value: "n2" },
+  law: { type: "select", label: "graph", options: { boyle: "Boyle: p against V (n, T fixed)", charles: "Charles: V against T (n, p fixed)", gay: "Gay-Lussac: p against T (n, V fixed)", avo: "Avogadro: V against n (p, T fixed)" }, value: "boyle" },
+  n: { label: "amount of gas n", min: 0.1, max: 2, step: 0.05, value: 1, fmt: (v) => (+v).toFixed(2) + " mol" },
+  T: { label: "temperature T", min: 100, max: 600, step: 0.05, value: 273.15, fmt: (v) => (+v).toFixed(2) + " K (" + (v - 273.15).toFixed(2).replace("-", "−") + " °C)" },
+  piston: { type: "select", label: "piston", options: { locked: "locked: you set the volume", free: "free: 1 bar outside" }, value: "locked" },
+  V: { label: "volume V", min: 2, max: VMAX, step: 0.01, value: 22.71, fmt: (v) => (+v).toFixed(2) + " L" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the experiment of this law", primary: true, id: "play" }, { label: "Clear the trail", onClick: () => { TRAIL = []; draw(); } }] },
+}, (key) => { loop.stop(); if (key === "V" && ui.v.piston === "free") ui.set("piston", "locked", false); if (key === "law") TRAIL = []; sync(); draw(); });
+let TRAIL = [], SW = null;
+const R0 = L.Random(7), DOTS = L.range(2 * PER).map(() => ({ u: 0.04 + 0.92 * R0.u(), v: 0.04 + 0.92 * R0.u(), a: 2 * Math.PI * R0.u() }));
+function sync() { if (ui.v.piston === "free") ui.set("V", L.clamp(ui.v.n * RG * ui.v.T / PEXT, 2, VMAX), false); }
+function state() { const n = ui.v.n, T = ui.v.T, V = ui.v.V, p = n * RG * T / V; return { n, T, V, p }; }   // p in kPa when V is in litres
+function gasOf(i, N) { const mix = MIX[ui.v.gas], ks = Object.keys(mix); let c = 0; for (const k of ks) { c += mix[k]; if ((i + 0.5) / N < c) return k; } return ks[ks.length - 1]; }
+const molarMass = () => Object.entries(MIX[ui.v.gas]).reduce((s, [k, x]) => s + x * GAS[k][1], 0);
+function moveDots(dt) {   // speeds in proportion to sqrt(3RT/M), slowed down about 2000 times
+  const { V, T } = state(), N = Math.round(PER * ui.v.n), hgt = 8.2 * V / VMAX;
+  for (let i = 0; i < N; i++) { const d = DOTS[i], vr = Math.sqrt(3 * RG * T / (GAS[gasOf(i, N)][1] * 1e-3)) / 2000; let du = vr * Math.cos(d.a) * dt / 3.4, dv = vr * Math.sin(d.a) * dt / Math.max(hgt, 0.4);
+    d.u += du; d.v += dv; if (d.u < 0.03 || d.u > 0.97) { d.a = Math.PI - d.a; d.u = L.clamp(d.u, 0.03, 0.97); } if (d.v < 0.03 || d.v > 0.97) { d.a = -d.a; d.v = L.clamp(d.v, 0.03, 0.97); } }
+}
+const niceMax = (v) => [250, 500, 1000, 2500, 5000, 10000].find((m) => m >= v * 1.08) || 10000;
+function draw() {
+  const { n, T, V, p } = state(), c = P.ctx, N = Math.round(PER * n), x0 = 0.8, x1 = 4.2, y0 = 0.7, top = y0 + 8.2 * V / VMAX, free = ui.v.piston === "free";
+  P.clear();
+  // cylinder, piston, gas
+  P.rect(x0, y0, x1, top, { fill: L.col("s1"), alpha: 0.07 });
+  P.line([x0, x0, x1, x1], [y0 + 8.6, y0, y0, y0 + 8.6], { color: L.col("ink"), width: 2.5 });
+  P.rect(x0, top, x1, top + 0.35, { fill: L.col("ink2"), alpha: 0.85, stroke: L.col("ink"), width: 1.2 });
+  P.line([(x0 + x1) / 2, (x0 + x1) / 2], [top + 0.35, Math.min(9.7, top + 1.6)], { color: L.col("ink2"), width: 4 });
+  if (V >= VMAX - 1e-6) P.text("top stop", x1 + 0.1, top + 0.2, { size: 11, color: L.col("ink2"), align: "left" });
+  if (free) for (let k = 0; k < 3; k++) { const x = x0 + 0.6 + k * 1.1; P.arrow(x, Math.min(9.6, top + 1.25), x, top + 0.42, { color: L.col("s2"), width: 2, head: 6 }); }
+  else { P.rect(x0 - 0.25, top + 0.05, x0, top + 0.3, { fill: L.col("ink"), alpha: 1 }); P.rect(x1, top + 0.05, x1 + 0.25, top + 0.3, { fill: L.col("ink"), alpha: 1 }); }
+  P.text(free ? "free piston, 1 bar outside" : "locked piston", (x0 + x1) / 2, 9.75, { size: 11.5, align: "center", color: L.col("ink2") });
+  for (let i = 0; i < N; i++) { const d = DOTS[i], g = GAS[gasOf(i, N)]; P.dot(x0 + 0.12 + d.u * (x1 - x0 - 0.24), y0 + 0.08 + d.v * (top - y0 - 0.16), { r: 3.6, color: L.col(g[2]) }); }
+  // partial pressures, stacked
+  const pm = niceMax(p), bx0 = 6.1, bx1 = 7.0, Y = (v) => y0 + 8.2 * v / pm, mix = Object.entries(MIX[ui.v.gas]);
+  P.line([bx0 - 0.15, bx0 - 0.15], [y0, y0 + 8.2], { color: L.col("ink2"), width: 1 });
+  [0, 0.5, 1].forEach((f) => { P.line([bx0 - 0.3, bx0 - 0.15], [Y(f * pm), Y(f * pm)], { color: L.col("ink2"), width: 1 }); P.text(String(f * pm), bx0 - 0.35, Y(f * pm), { size: 10.5, align: "right", baseline: "middle", color: L.col("ink2") }); });
+  let acc = 0, lastY = -1; const labs = [];
+  for (const [k, x] of mix) { const pi = x * p; P.rect(bx0, Y(acc), bx1, Y(acc + pi), { fill: L.col(GAS[k][2]), alpha: 0.75, stroke: L.col("surface"), width: 0.8 }); labs.push([k, pi, (Y(acc) + Y(acc + pi)) / 2]); acc += pi; }
+  labs.forEach(([k, pi, y]) => { const yy = Math.max(y, lastY + 0.62); lastY = yy; P.text(GAS[k][0].split(" ").pop() + " " + (pi < 100 ? pi.toFixed(2) : pi.toFixed(1)) + " kPa", bx1 + 0.15, yy, { size: 11, baseline: "middle", color: L.col("ink") }); });
+  P.text("pressure " + p.toFixed(1) + " kPa", (bx0 + bx1) / 2 + 0.7, 9.75, { size: 12, weight: 700, align: "center", color: L.col("ink") });
+  // the chosen law
+  const law = ui.v.law, ph = free ? PEXT : p;
+  const G = { boyle: { xl: "volume V (L)", yl: "pressure p (kPa)", xr: [0, VMAX], f: (x) => n * RG * T / x, from: 2, at: [V, p], ym: niceMax(n * RG * T / 5) },
+    charles: { xl: "absolute temperature T (K)", yl: "volume V (L)", xr: [0, 650], f: (x) => n * RG * x / ph, from: 0, at: [T, V], ym: Math.max(10, n * RG * 650 / ph * 1.05) },
+    gay: { xl: "absolute temperature T (K)", yl: "pressure p (kPa)", xr: [0, 650], f: (x) => n * RG * x / V, from: 0, at: [T, p], ym: niceMax(n * RG * 650 / V) },
+    avo: { xl: "amount of gas n (mol)", yl: "volume V (L)", xr: [0, 2.1], f: (x) => x * RG * T / ph, from: 0, at: [n, V], ym: Math.max(10, 2.1 * RG * T / ph * 1.05) } }[law];
+  Q.setLimits(G.xr, [0, G.ym]); Q.clear().axes({ xlabel: G.xl, ylabel: G.yl });
+  Q.clip(true);
+  if (law === "charles" || law === "gay") { Q.fn(G.f, { from: 0, to: 100, color: L.col("s7"), width: 1.6, dash: [5, 4] }); Q.fn(G.f, { from: 100, to: 600, color: L.col("s7"), width: 2.4 }); Q.text("0 K = −273.15 °C", 4, G.ym * 0.06, { size: 11, color: L.col("ink2"), align: "left" }); }
+  else Q.fn(G.f, { from: G.from, to: G.xr[1], color: L.col("s7"), width: 2.4, n: 300 });
+  if (TRAIL.length) Q.points(TRAIL, { r: 3.2, color: L.col("s2"), ring: false });
+  Q.dot(G.at[0], G.at[1], { r: 6, color: L.col("s3") });
+  Q.clip(false);
+  const M = molarMass(), g1 = Object.keys(MIX[ui.v.gas])[0];
+  L.readout("#ro", { "pressure p": p.toFixed(1) + " kPa (" + (p / 101.325).toFixed(3) + " atm)", "volume V": V.toFixed(2) + " L", "temperature T": T.toFixed(2) + " K", "amount n": n.toFixed(2) + " mol",
+    "molar volume V / n": (V / n).toFixed(3) + " L/mol", "pV / (nT)": (p * V / (n * T)).toFixed(3) + " J/(mol K)", "mass of the gas": (n * M).toFixed(2) + " g",
+    ["rms speed of " + GAS[g1][0].split(" ").pop()]: Math.sqrt(3 * RG * T / (GAS[g1][1] * 1e-3)).toFixed(0) + " m/s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "molecules (one dot = 1/30 mol)", color: L.col("s1"), kind: "dot" }, { label: "outside pressure on a free piston", color: L.col("s2"), kind: "line" }, { label: "partial pressures, stacked", color: L.col("s1"), kind: "box" }]);
+L.legend("#leg2", [{ label: "the law for the other settings", color: L.col("s7"), kind: "line" }, { label: "extended to absolute zero", color: L.col("s7"), kind: "dash" }, { label: "measured during ▶", color: L.col("s2"), kind: "dot" }, { label: "now", color: L.col("s3"), kind: "dot" }]);
+const SWEEPS = { boyle: ["V", 50, 5, "locked"], charles: ["T", 100, 600, "free"], gay: ["T", 100, 600, "locked"], avo: ["n", 0.1, 2, "free"] };
+const loop = L.loop((dt) => {
+  dt = Math.min(dt, 0.05);
+  if (!SW) { const [k, a, b, pis] = SWEEPS[ui.v.law]; SW = { k, a, b, t: 0 }; TRAIL = []; ui.set("piston", pis, false); }
+  SW.t = Math.min(4, SW.t + dt); const v = SW.a + (SW.b - SW.a) * SW.t / 4;
+  ui.set(SW.k, SW.k === "T" ? Math.round(v * 20) / 20 : SW.k === "n" ? Math.round(v * 20) / 20 : Math.round(v * 100) / 100, false); sync();
+  const s = state(), at = { boyle: [s.V, s.p], charles: [s.T, s.V], gay: [s.T, s.p], avo: [s.n, s.V] }[ui.v.law]; const l = TRAIL[TRAIL.length - 1];
+  if (!l || Math.hypot(at[0] - l[0], at[1] - l[1]) > 0) if (TRAIL.length === 0 || SW.t - (SW.last || 0) > 0.15) { TRAIL.push(at); SW.last = SW.t; }
+  moveDots(dt); draw(); if (SW.t >= 4) { SW = null; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Run the experiment of this law", "⏸ Pause"]);
+function init() { SW = null; sync(); }
+
+// mechanism flow: hits on the walls, squeezing, heating, adding gas, pV = nRT, a mixture
+(() => {
+  const V0 = RG * 273.15 / 100, tri = (x) => { const m = ((x % 2) + 2) % 2; return m < 1 ? m : 2 - m; };
+  const R1 = L.Random(11), D = L.range(70).map(() => ({ u: R1.u(), v: R1.u(), su: 0.4 + 0.6 * R1.u(), sv: 0.4 + 0.6 * R1.u() }));
+  const cyl = (g, cx, w, V, o = {}) => {   // a cylinder of width w centred at cx; height in proportion to V (60 L = full)
+    const yb = g.H * 0.86, ht = g.H * 0.68 * V / 60, yt = yb - ht, x0 = cx - w / 2, x1 = cx + w / 2;
+    g.line([[x0, yb - g.H * 0.72], [x0, yb], [x1, yb], [x1, yb - g.H * 0.72]], { color: "ink", lw: 2.5 }); g.ctx.save(); g.ctx.fillStyle = g.a("ink2", 0.85); g.ctx.fillRect(x0, yt - 7, w, 7); g.ctx.restore();
+    const N = o.N ?? 30, sp = o.speed ?? 1, t = o.t ?? 0; for (let i = 0; i < N; i++) { const d = D[i], x = x0 + 5 + (w - 10) * tri(d.u + d.su * sp * t * 0.6), y = yb - 5 - (ht - 12) * tri(d.v + d.sv * sp * t * 0.6 * 60 / Math.max(V, 8)); g.dot(x, y, 3.6, { tone: o.tone ? o.tone(i) : "s1" }); }
+    if (o.label) g.text(cx, yb + 14, o.label, { size: 12, color: "ink2" }); return yt; };
+  const steps = [
+    { how: 0, title: "Hits on the walls make the pressure", dur: 4, text: "1 mol of nitrogen at 0 °C (273.15 K) in " + V0.toFixed(2) + " L. The molecules fly at a root-mean-square speed of 493 m/s and hit every wall; together the hits push with 100 kPa, 1 bar.",
+      draw(g, p) { const yt = cyl(g, g.W * 0.32, g.W * 0.28, V0, { t: p * 4, label: "1 mol N₂, " + V0.toFixed(2) + " L" }); g.chip(g.W * 0.72, g.H * 0.4, "p = 100.0 kPa", { tone: "s7", alpha: g.seg(p, 0.3, 0.6) }); g.chip(g.W * 0.72, g.H * 0.55, "T = 273.15 K", { alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 1, title: "Squeeze: twice the hits", dur: 4.5, text: "Push the piston down to half the volume, " + (V0 / 2).toFixed(2) + " L, at the same temperature. Every patch of wall is hit twice as often: the pressure doubles to 200.0 kPa, and $pV$ stays " + (100 * V0).toFixed(0) + " J.",
+      draw(g, p) { const V = g.lerp(V0, V0 / 2, g.ease(g.seg(p, 0.05, 0.5))); cyl(g, g.W * 0.32, g.W * 0.28, V, { t: p * 4.5, label: V.toFixed(2) + " L" }); g.chip(g.W * 0.72, g.H * 0.4, "p = " + (RG * 273.15 / V).toFixed(1) + " kPa", { tone: "s7" }); g.chip(g.W * 0.72, g.H * 0.55, "p V = " + (RG * 273.15).toFixed(0) + " J", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "Heat: faster molecules", dur: 5, text: "Back at " + V0.toFixed(2) + " L, heat to 546.3 K, twice the absolute temperature. With the piston free the gas pushes it up until the pressure is 1 bar again: the volume doubles to " + (2 * V0).toFixed(2) + " L. With the piston locked, the pressure would double instead.",
+      draw(g, p) { const e = g.ease(g.seg(p, 0.05, 0.6)), T = g.lerp(273.15, 546.3, e), V = RG * T / 100; cyl(g, g.W * 0.32, g.W * 0.28, V, { t: p * 5, speed: Math.sqrt(T / 273.15), label: V.toFixed(2) + " L at " + T.toFixed(0) + " K" }); g.chip(g.W * 0.72, g.H * 0.4, "V / T = " + (V / T * 1000).toFixed(1) + " mL/K", { tone: "s7" }); g.chip(g.W * 0.72, g.H * 0.55, "p = 100.0 kPa", { alpha: 1 }); } },
+    { how: 3, title: "Same room for a mole of any gas", dur: 4.5, text: "1 mol of helium and 1 mol of nitrogen at 0 °C and 1 bar: the same number of molecules, the same " + V0.toFixed(2) + " L. Their masses differ: 4.00 g against 28.01 g. Double the amount and the volume doubles.",
+      draw(g, p) { cyl(g, g.W * 0.25, g.W * 0.22, V0, { t: p * 4.5, speed: 2.6, tone: () => "s4", label: "1 mol He: 4.00 g" }); cyl(g, g.W * 0.62, g.W * 0.22, V0, { t: p * 4.5, label: "1 mol N₂: 28.01 g" }); g.chip(g.W * 0.88, g.H * 0.4, V0.toFixed(2) + " L each", { tone: "s7", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 4, title: "One law: pV = nRT", dur: 4, text: "All four rules in one: $pV = nRT$ with $R = 8.314$ J/(mol K). One mole at 273.15 K and 100 kPa: $V = RT/p = " + V0.toFixed(3) + "$ L. At 1 atm it is 22.414 L, at 25 °C and 1 bar 24.790 L.",
+      draw(g, p) { cyl(g, g.W * 0.22, g.W * 0.22, V0, { t: p * 4, label: "1 mol, any gas" }); const rows = [["0 °C, 1 bar", RG * 273.15 / 100], ["0 °C, 1 atm", RG * 273.15 / 101.325], ["25 °C, 1 bar", RG * 298.15 / 100]]; g.chip(g.W * 0.66, g.H * 0.18, "p V = n R T", { tone: "s7" }); rows.forEach(([l, v], k) => g.text(g.W * 0.66, g.H * (0.38 + 0.15 * k), l + ":  " + v.toFixed(3) + " L", { size: 14, bold: k === 0, alpha: g.seg(p, 0.2 + 0.2 * k, 0.4 + 0.2 * k) })); } },
+    { how: 5, title: "A mixture: the pressures add", dur: 4.5, text: "Dry air at 100 kPa: of every 100 molecules about 78 are nitrogen, 21 oxygen and 1 argon. Each gas pushes as if it were alone: 78.08 + 20.95 + 0.93 + 0.04 = 100 kPa.",
+      draw(g, p) { const tone = (i) => (i < 23 ? "s1" : i < 29 ? "s8" : "s7"); cyl(g, g.W * 0.28, g.W * 0.26, V0, { t: p * 4.5, tone, label: "1 mol of dry air" }); const parts = [["N₂", 78.08, "s1"], ["O₂", 20.95, "s8"], ["Ar", 0.93, "s7"], ["CO₂", 0.04, "ink2"]], bx = g.W * 0.62, bw = 40, yb = g.H * 0.86, hh = g.H * 0.7; let acc = 0;
+        parts.forEach(([l, v, t], k) => { const a = g.seg(p, 0.1 + 0.15 * k, 0.3 + 0.15 * k), h = hh * v / 100 * a; g.ctx.save(); g.ctx.fillStyle = g.a(t, 0.75); g.ctx.fillRect(bx, yb - acc - h, bw, h); g.ctx.restore(); if (a > 0.5) g.text(bx + bw + 8, k < 2 ? yb - acc - h / 2 : yb - hh - 14 + 16 * (k - 2) - 10, l + " " + v + " kPa", { size: 12, align: "left" }); acc += h; });
+        g.text(bx + bw / 2, yb + 14, "100 kPa in all", { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch a gas push", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

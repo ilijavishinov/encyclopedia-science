@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemical equations and balancing</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="balancing-equations" data-noterms="dalton">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a box of building bricks. You can take apart a red-and-white model and build two different models from the same bricks, but when you are done you must have exactly the bricks you started with: none appear, none vanish. A chemical reaction does the same with atoms. Molecules come apart and new ones are built, but every carbon, hydrogen and oxygen atom that went in comes out again. A chemical equation is the bookkeeping of this rebuild, and balancing it means choosing how many of each molecule take part so that the books close for every kind of atom.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Write down the correct formulas of what goes in (the reactants) and what comes out (the products). The formulas are fixed: water is always $\mathrm{H_2O}$.</li>
+    <li>Count the atoms of each element on both sides of the arrow.</li>
+    <li>Change only the numbers in front of the formulas, the coefficients, which count whole molecules. Fix one element at a time, and leave the elements that appear on their own, such as $\mathrm{O_2}$ or $\mathrm{H_2}$, for last.</li>
+    <li>Count again after every change: fixing one element can upset another. For ions, the total charge must match too.</li>
+    <li>When every count matches, the atoms are only rearranged, and so the mass before and after is the same.</li>
+  </ol>
+</div>
+<h2>Nothing is created</h2>
+<p>Burning wood leaves a little ash, while rusting iron gets heavier, so for a long time it seemed that matter could vanish or appear in reactions. Antoine Lavoisier settled the question by weighing everything, including the gases, in sealed vessels. In his <i>Traité élémentaire de chimie</i> of 1789 he set it down as a principle: in every operation there is an equal quantity of matter before and after. Others, among them Mikhail Lomonosov, had said something similar before, but Lavoisier made it the working rule of chemistry. Twenty years later John Dalton's <a href="../../10-matter-periodic-table/atoms-isotopes/index.html">atomic theory</a> explained it: matter is made of atoms that are only regrouped in a reaction. Jöns Jacob Berzelius gave the elements their one- and two-letter symbols in 1813–1814, and with them came the equations we write today. (A diagram of a reaction in Jean Beguin's chemistry textbook of 1615 is often called the first chemical equation.)</p>
+<p>Today balanced equations are the start of every chemical calculation: how much fuel a car burns per kilogram of carbon dioxide, how much fertiliser comes from a tonne of hydrogen, how much oxygen a patient's lungs must take in. The next pages turn coefficients into masses with the <a href="../../12-reactions-mole-solutions/mole/index.html">mole</a>.</p>
+<h2>What the numbers mean</h2>
+$$ \mathrm{CH_4 + 2\,O_2 \rightarrow CO_2 + 2\,H_2O} $$
+<span class="fx"><b>In words:</b> one molecule of methane reacts with two molecules of oxygen to give one molecule of carbon dioxide and two molecules of water. Count the atoms: on the left 1 carbon, 4 hydrogen and $2 \times 2 = 4$ oxygen; on the right 1 carbon, $2 \times 2 = 4$ hydrogen and $2 + 2 = 4$ oxygen. The small numbers after a symbol, the subscripts, belong to the formula and say how many atoms are in one molecule. The big numbers in front, the coefficients, say how many molecules take part; a coefficient of 1 is not written. Because a mole is just a fixed number of molecules, the same coefficients also count moles: 1 mol of methane needs 2 mol of oxygen.<span class="sym">$\mathrm{CH_4}$ — methane; $\mathrm{O_2}$ — oxygen; $\mathrm{CO_2}$ — carbon dioxide; $\mathrm{H_2O}$ — water; the arrow means "react to give"</span></span>
+$$ \sum_{\text{reactants}} \nu_i\, a_{E,i} = \sum_{\text{products}} \nu_j\, a_{E,j} \quad \text{for every element } E $$
+<span class="fx"><b>In words:</b> for each element, multiply the number of its atoms in each formula by that formula's coefficient and add up; the totals on both sides must be equal. This gives one equation for every element (and one more for the charge if ions take part), and the unknowns are the coefficients. Simple cases are solved by trying, as in the lab; for big reactions chemists and computers solve this set of equations directly. Any multiple of a solution is also a solution, so by convention we give the smallest whole numbers.<span class="sym">$\nu_i$ — coefficient of substance $i$ (a whole number); $a_{E,i}$ — number of atoms of element $E$ in one formula of substance $i$</span></span>
+$$ m_{\text{reactants}} = m_{\text{products}} $$
+<span class="fx"><b>In words:</b> if the atoms balance, so does the mass, because the mass of a substance is the sum of the masses of its atoms. For methane: 16.04 g of methane and 64.00 g of oxygen give 44.01 g of carbon dioxide and 36.03 g of water, 80.04 g on each side. Strictly speaking the energy released by burning carries away a little mass ($E = mc^2$), but for methane it is about one part in ten billion, far below anything a balance can weigh.<span class="sym">$m$ — total mass (g), here for the coefficients read as moles, with IUPAC standard atomic weights</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"To balance, change the small numbers."</b> Changing a subscript changes the substance: $\mathrm{H_2O_2}$ is hydrogen peroxide, not water. Only the coefficients may change.</li>
+  <li><b>"The number of molecules stays the same."</b> Atoms are conserved, molecules are not: in $\mathrm{N_2 + 3\,H_2 \rightarrow 2\,NH_3}$ four molecules become two.</li>
+  <li><b>"Mass disappears when something burns."</b> It goes into gases you cannot see. Weighed in a sealed flask, a burning candle loses no mass.</li>
+  <li><b>"An equation says how fast, or whether, a reaction happens."</b> It only says which atoms go where. Whether a reaction runs, and how fast, is the subject of <a href="../../13-thermochem-kinetics-equilibrium/gibbs-free-energy/index.html">thermodynamics</a> and <a href="../../13-thermochem-kinetics-equilibrium/rate-laws/index.html">kinetics</a>.</li>
+</ul></div>
+<p><b>About the model.</b> Molecules are drawn as balls stuck together. The small molecules have roughly their real shapes, flattened onto the page (water bent, carbon dioxide straight); larger ones such as glucose and the formula unit of iron oxide are just compact clusters. Iron(III) oxide is really a crystal, not a molecule. The ▶ button moves each atom of the reactants to an atom of the same element in the products; it shows the bookkeeping, not the real path of the reaction, which goes through many steps. Masses use the IUPAC standard atomic weights; for the ions the tiny mass of the electrons is ignored.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Start with "methane burns" and all coefficients 1: carbon balances, but hydrogen reads 4 against 2 and oxygen 2 against 3. Set water to 2: hydrogen turns green, oxygen is now 2 against 4. Set oxygen to 2: everything is green, and the mass reads 80.04 g in and 80.04 g out.</li>
+  <li>Choose "ammonia": the answer is 1, 3 and 2. Four molecules go in and only two come out, yet the mass stays 34.06 g: atoms are conserved, molecules are not.</li>
+  <li>Back in methane, double every coefficient to 2, 4, 2 and 4: still balanced. "Show the answer" always gives the smallest whole numbers, here 1, 2, 1, 2.</li>
+  <li>Choose "iron rusts" and press ▶ with all coefficients 1: the product side has 2 atoms missing (dashed), one iron and one oxygen. 2, 1 and 1 fixes the iron but not the oxygen (2 against 3); it takes 4, 3 and 2.</li>
+  <li>Choose "copper in a silver salt solution": with all coefficients 1 every atom matches, but the charge reads +1 against +2, so it is not balanced. With 2 silver ions and 2 silver atoms the charge is +2 on both sides: each copper atom hands two electrons to two silver ions.</li>
+</ul></div>
+<div class="refs">References: A.-L. Lavoisier, "Traité élémentaire de chimie" (Paris, 1789); J. Dalton, "A New System of Chemical Philosophy" (Manchester, 1808); M. P. Crosland, "The use of diagrams as chemical 'equations' in the lecture notes of William Cullen and Joseph Black", Annals of Science 15, 75–90 (1959); OpenStax, "Chemistry 2e", chapter 4.1 (Writing and Balancing Chemical Equations) (2019); IUPAC Commission on Isotopic Abundances and Atomic Weights, "Standard atomic weights of the elements 2021" (abridged values); IUPAC, "Quantities, Units and Symbols in Physical Chemistry" (Green Book), 3rd edition (2007).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div class="controls" id="ctl2"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const MASS = { H: 1.008, C: 12.011, N: 14.007, O: 15.999, Al: 26.982, Cl: 35.45, Fe: 55.845, Cu: 63.546, Ag: 107.87 };   // IUPAC standard atomic weights (abridged), g/mol
+const NAME = { H: "hydrogen", C: "carbon", N: "nitrogen", O: "oxygen", Al: "aluminium", Cl: "chlorine", Fe: "iron", Cu: "copper", Ag: "silver" };
+const COL = { H: "s4", C: "ink2", N: "s1", O: "s8", Al: "s7", Cl: "s3", Fe: "s2", Cu: "s5", Ag: "s6" };
+const RX = {
+  methane: { name: "methane burns", L: ["CH4", "O2"], R: ["CO2", "H2O"] },
+  hydrogen: { name: "hydrogen burns", L: ["H2", "O2"], R: ["H2O"] },
+  ammonia: { name: "ammonia from nitrogen and hydrogen", L: ["N2", "H2"], R: ["NH3"] },
+  rust: { name: "iron rusts to iron(III) oxide", L: ["Fe", "O2"], R: ["Fe2O3"] },
+  propane: { name: "propane burns", L: ["C3H8", "O2"], R: ["CO2", "H2O"] },
+  ethanol: { name: "ethanol burns", L: ["C2H5OH", "O2"], R: ["CO2", "H2O"] },
+  photo: { name: "photosynthesis, overall", L: ["CO2", "H2O"], R: ["C6H12O6", "O2"] },
+  acid: { name: "aluminium in hydrochloric acid", L: ["Al", "HCl"], R: ["AlCl3", "H2"] },
+  silver: { name: "copper in a silver salt solution (ions)", L: ["Cu", "Ag+"], R: ["Cu2+", "Ag"] },
+};
+function parse(f) {   // "Cu2+" → { atoms: ["Cu"], count: { Cu: 1 }, charge: 2 }
+  const raw = f; let charge = 0; const m = f.match(/(\d*)([+-])$/); if (m) { charge = (m[2] === "+" ? 1 : -1) * (+m[1] || 1); f = f.slice(0, -m[0].length); }
+  const atoms = [], count = {}; for (const [, el, n] of f.matchAll(/([A-Z][a-z]?)(\d*)/g)) for (let k = 0; k < (+n || 1); k++) { atoms.push(el); count[el] = (count[el] || 0) + 1; }
+  return { f, raw, atoms, count, charge, mass: atoms.reduce((s, e) => s + MASS[e], 0) };
+}
+const SUB = "₀₁₂₃₄₅₆₇₈₉", SUP = { "+": "⁺", "-": "⁻", 1: "¹", 2: "²", 3: "³" };
+const uni = (f) => { const m = f.match(/(\d*)([+-])$/), body = m ? f.slice(0, -m[0].length) : f; return body.replace(/\d/g, (d) => SUB[d]) + (m ? (m[1] ? SUP[m[1]] : "") + SUP[m[2]] : ""); };
+// shapes of the small molecules, flattened (unit: one bond); the rest are compact clusters
+const SHAPES = { H2: [[-0.45, 0], [0.45, 0]], O2: [[-0.5, 0], [0.5, 0]], N2: [[-0.5, 0], [0.5, 0]], HCl: [[-0.5, 0], [0.4, 0]],
+  H2O: [[0, 0.15], [-0.7, -0.45], [0.7, -0.45]], CO2: [[0, 0], [-1, 0], [1, 0]], CH4: [[0, 0], [-0.85, 0], [0.85, 0], [0, 0.85], [0, -0.85]],
+  NH3: [[0, 0], [-0.8, -0.45], [0.8, -0.45], [0, 0.85]], AlCl3: [[0, 0], [0, 1], [-0.87, -0.5], [0.87, -0.5]] };
+const HEX = []; for (let i = -5; i <= 5; i++) for (let j = -5; j <= 5; j++) HEX.push([i + j / 2, j * Math.sqrt(3) / 2]);
+HEX.sort((a, b) => Math.hypot(...a) - Math.hypot(...b) || Math.atan2(a[1], a[0]) - Math.atan2(b[1], b[0]));
+function shape(sp) {   // atoms of one molecule with offsets in bond units, heavy atoms first for clusters
+  if (SHAPES[sp.f]) { const order = sp.f === "HCl" ? ["H", "Cl"] : sp.atoms.slice().sort((a, b) => (a === "H") - (b === "H")); const heavy = sp.f === "CO2" ? ["C", "O", "O"] : order; return SHAPES[sp.f].map((p, k) => ({ el: heavy[k], x: p[0], y: p[1] })); }
+  const order = sp.atoms.slice().sort((a, b) => (a === "H") - (b === "H")); return order.map((el, k) => ({ el, x: HEX[k][0] * 0.95, y: HEX[k][1] * 0.95 }));
+}
+const P = new L.Plot("#c", { height: 300, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [-1, 1], ylim: [0, 1], pad: { l: 14, r: 14, t: 8, b: 30 } });
+const ui = L.controls("#ctl", {
+  rx: { type: "select", label: "reaction", options: Object.fromEntries(Object.entries(RX).map(([k, v]) => [k, v.name])), value: "methane" },
+  btns: { type: "buttons", items: [{ label: "▶ Rearrange the atoms", primary: true, id: "play" }, { label: "All coefficients 1", onClick: () => setAll(null) }, { label: "Show the answer", onClick: () => setAll(solve()) }] },
+}, () => { buildCoef(); reset(); draw(); });
+let SP = null, cu = null, u = 0, mode = "static";
+function buildCoef() {
+  const r = RX[ui.v.rx]; SP = { L: r.L.map(parse), R: r.R.map(parse) }; const el = document.querySelector("#ctl2"); el.innerHTML = ""; const spec = {};
+  [...SP.L, ...SP.R].forEach((s, k) => { spec["k" + k] = { label: "coefficient of " + uni(s.raw) + (k < SP.L.length ? " (in)" : " (out)"), min: 1, max: 12, step: 1, value: 1 }; });
+  cu = L.controls("#ctl2", spec, () => { reset(); draw(); });
+  const els = [...new Set([...SP.L, ...SP.R].flatMap((s) => s.atoms))];
+  L.legend("#leg", els.map((e) => ({ label: NAME[e] + " (" + e + ")", color: L.rgba(L.col(COL[e]), 0.75), kind: "dot" })));
+}
+const coef = () => [...SP.L, ...SP.R].map((s, k) => cu.v["k" + k]);
+function setAll(cs) { loop.stop(); [...SP.L, ...SP.R].forEach((s, k) => cu.set("k" + k, cs ? cs[k] : 1, false)); reset(); draw(); }
+function tally(cs = coef()) {   // atoms of each element, total charge and mass on each side
+  const out = { L: {}, R: {}, qL: 0, qR: 0, mL: 0, mR: 0, nL: 0, nR: 0, els: [] }, nl = SP.L.length;
+  [...SP.L, ...SP.R].forEach((s, k) => { const side = k < nl ? "L" : "R", c = cs[k]; for (const [e, n] of Object.entries(s.count)) { out[side][e] = (out[side][e] || 0) + c * n; if (!out.els.includes(e)) out.els.push(e); } out["q" + side] += c * s.charge; out["m" + side] += c * s.mass; out["n" + side] += c; });
+  out.els.forEach((e) => { out.L[e] ||= 0; out.R[e] ||= 0; }); out.ok = out.els.every((e) => out.L[e] === out.R[e]) && out.qL === out.qR; out.ions = [...SP.L, ...SP.R].some((s) => s.charge !== 0); return out;
+}
+function solve() {   // smallest whole numbers up to 12 that balance every element and the charge
+  const n = SP.L.length + SP.R.length, cs = new Array(n).fill(1); let best = null, bs = Infinity;
+  const rec = (k) => { if (k === n) { const s = L.sum(cs); if (s < bs && tally(cs).ok) { bs = s; best = cs.slice(); } return; } for (let v = 1; v <= 12; v++) { cs[k] = v; rec(k + 1); } };
+  rec(0); return best;
+}
+function layout(list, cs, x0, x1, H, r) {   // flow layout of molecules in a region; returns atoms with pixel positions, or null if it overflows
+  const atoms = [], s = 1.5 * r, gap = r * 0.9; let x = x0, y = 14, row = 0, mols = [];
+  list.forEach((sp, k) => { const sh = shape(sp), rad = Math.max(...sh.map((a) => Math.hypot(a.x, a.y))) * s + r * 1.05; for (let c = 0; c < cs[k]; c++) mols.push({ sh, rad, k, sp }); });
+  for (const m of mols) { const w = 2 * m.rad; if (x + w > x1 && x > x0) { x = x0; y += row + gap; row = 0; } m.cx = x + m.rad; m.cy = y + m.rad; x += w + gap; row = Math.max(row, w); }
+  const used = y + row; if (used > H - 8) return null;
+  const dy = (H - used) / 2 - 6;
+  for (const m of mols) m.sh.forEach((a) => atoms.push({ el: a.el, x: m.cx + a.x * s, y: m.cy + dy - a.y * s, r: a.el === "H" ? r * 0.72 : r, k: m.k, charge: m.sp.charge }));
+  return atoms;
+}
+function drawAtom(c, a, x, y, o = {}) {
+  c.save(); c.globalAlpha = o.alpha ?? 1; c.beginPath(); c.arc(x, y, a.r, 0, 2 * Math.PI);
+  if (o.ghost) { c.setLineDash([3, 3]); c.strokeStyle = L.col("ink2"); c.lineWidth = 1.2; c.stroke(); c.restore(); return; }
+  c.fillStyle = L.rgba(L.col(COL[a.el]), a.el === "C" ? 0.55 : 0.75); c.fill(); c.strokeStyle = L.col(o.ring ? "s8" : "ink2"); c.lineWidth = o.ring ? 2.6 : 1; c.stroke();
+  if (a.r >= 6) { c.fillStyle = L.col("ink"); c.font = `600 ${Math.max(8, Math.min(12, a.r * 1.05))}px system-ui, sans-serif`; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(a.el, x, y + 0.5); }
+  if (a.charge) { c.fillStyle = L.col("ink"); c.font = "600 11px system-ui, sans-serif"; c.fillText((a.charge > 1 ? a.charge : "") + "+", x + a.r * 0.95, y - a.r * 0.95); }
+  c.restore();
+}
+let LAY = null, LAYKEY = "";
+function placement() {
+  const w = P.pr - P.pl, H = P.pb - P.pt, cs = coef(), key = [ui.v.rx, cs, w, H].join("|"); if (LAY && key === LAYKEY) return LAY;
+  const nl = SP.L.length, mid = P.pl + w / 2; let r = 22, A = null, B = null;
+  for (let t = 0; t < 20 && !(A && B); t++, r *= 0.9) { A = layout(SP.L, cs.slice(0, nl), P.pl + 10, mid - 34, H, r); B = layout(SP.R, cs.slice(nl), mid + 34, P.pr - 10, H, r); }
+  // match atoms: each reactant atom goes to a free product atom of the same element
+  const free = B.map(() => true); A.forEach((a) => { const j = B.findIndex((b, i) => free[i] && b.el === a.el); a.to = j; if (j >= 0) free[j] = false; }); B.forEach((b, i) => { b.missing = free[i]; });
+  LAY = { A, B, mid }; LAYKEY = key; return LAY;
+}
+function reset() { loop.stop(); u = 0; mode = "static"; }
+function init() { reset(); }
+function draw() {
+  const c = P.ctx, { A, B, mid } = placement(), T = tally(), H = P.pb - P.pt, e = u * u * (3 - 2 * u);
+  P.clear();
+  c.save(); c.fillStyle = L.col("ink2"); c.font = "600 12px system-ui, sans-serif"; c.textAlign = "center"; c.fillText("reactants (in)", (P.pl + mid) / 2, P.pt + 12); c.fillText("products (out)", (mid + P.pr) / 2, P.pt + 12); c.restore();
+  c.save(); c.strokeStyle = L.col("ink"); c.fillStyle = L.col("ink"); c.lineWidth = 2.5; c.beginPath(); c.moveTo(mid - 18, P.pt + H / 2); c.lineTo(mid + 14, P.pt + H / 2); c.stroke(); c.beginPath(); c.moveTo(mid + 20, P.pt + H / 2); c.lineTo(mid + 10, P.pt + H / 2 - 6); c.lineTo(mid + 10, P.pt + H / 2 + 6); c.fill(); c.restore();
+  if (mode === "static") { A.forEach((a) => drawAtom(c, a, a.x, a.y)); B.forEach((b) => drawAtom(c, b, b.x, b.y)); }
+  else {
+    B.forEach((b) => drawAtom(c, b, b.x, b.y, { ghost: true }));
+    A.forEach((a) => { if (a.to < 0) return drawAtom(c, a, a.x, a.y, { ring: u >= 1, alpha: 1 }); const b = B[a.to]; drawAtom(c, { ...a, r: L.lerp(a.r, b.r, e), charge: e > 0.5 ? b.charge : a.charge }, L.lerp(a.x, b.x, e), L.lerp(a.y, b.y, e) - 40 * Math.sin(Math.PI * e) * ((a.y > H / 2) ? -1 : 1)); });
+    if (u >= 1) {
+      const left = A.filter((a) => a.to < 0).length, miss = B.filter((b) => b.missing).length;
+      c.save(); c.font = "600 12px system-ui, sans-serif"; c.textAlign = "center";
+      if (left) { c.fillStyle = L.col("s8"); c.fillText(left + " atom" + (left > 1 ? "s" : "") + " left over (red ring)", (P.pl + mid) / 2, P.pb - 6); }
+      if (miss) { c.fillStyle = L.col("s8"); c.fillText(miss + " atom" + (miss > 1 ? "s" : "") + " missing (dashed)", (mid + P.pr) / 2, P.pb - 6); }
+      if (!left && !miss && T.ok) { c.fillStyle = L.col("s3"); c.fillText("every atom found a place", (mid + P.pr) / 2, P.pb - 6); }
+      else if (!left && !miss) { c.fillStyle = L.col("s8"); c.fillText("atoms match, but the charge does not", (mid + P.pr) / 2, P.pb - 6); }
+      c.restore();
+    }
+  }
+  // atom tallies: reactants to the left, products to the right
+  const rows = [...T.els.map((el) => [el, T.L[el], T.R[el], COL[el]]), ...(T.ions ? [["charge", T.qL, T.qR, "ink2"]] : [])], M = Math.max(4, ...rows.map((r) => Math.max(r[1], r[2]))) * 1.3;
+  Q.setLimits([-M, M], [0, rows.length]); Q.clear();
+  rows.forEach(([el, a, b], i) => { const y = rows.length - 1 - i, ok = a === b, col = L.col(ok ? "s3" : "s8");
+    Q.rect(-a, y + 0.18, 0, y + 0.82, { fill: col, alpha: 0.45, stroke: col, width: 1.2 }); Q.rect(0, y + 0.18, b, y + 0.82, { fill: col, alpha: 0.45, stroke: col, width: 1.2 });
+    Q.text(String(a), -a, y + 0.5, { size: 12, weight: 700, align: "right", dx: -6, baseline: "middle", color: L.col("ink") }); Q.text(String(b), b, y + 0.5, { size: 12, weight: 700, align: "left", dx: 6, baseline: "middle", color: L.col("ink") });
+    Q.text((el === "charge" ? "charge" : el) + (ok ? "  ✓" : "  ✗"), -M, y + 0.5, { size: 13, weight: 700, align: "left", dx: 4, baseline: "middle", color: col }); });
+  Q.vline(0, { color: L.col("ink"), width: 1.5 });
+  Q.text("← in the reactants     in the products →", 0, 0, { size: 11.5, align: "center", dy: 18, color: L.col("ink2") });
+  const eq = (list, cs) => list.map((s, k) => (cs[k] > 1 ? cs[k] + " " : "") + uni(s.raw)).join(" + "), cs = coef(), nl = SP.L.length;
+  L.readout("#ro", { "equation": eq(SP.L, cs.slice(0, nl)) + " → " + eq(SP.R, cs.slice(nl)), "balanced?": T.ok ? "yes" : "not yet",
+    "mass in (coefficients as moles)": T.mL.toFixed(2) + " g", "mass out": T.mR.toFixed(2) + " g", "molecules in → out": T.nL + " → " + T.nR, ...(T.ions ? { "charge in → out": "+" + T.qL + " → +" + T.qR } : {}) });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg2", [{ label: "equal on both sides", color: L.col("s3"), kind: "box" }, { label: "not equal yet", color: L.col("s8"), kind: "box" }]);
+const loop = L.loop((dt) => { if (mode !== "anim" || u >= 1) { mode = "anim"; u = 0; } u = Math.min(1, u + Math.min(dt, 0.05) / 2.5); draw(); if (u >= 1) return false; });
+L.playButton(ui.els.play, loop, ["▶ Rearrange the atoms", "⏸ Pause"]);
+buildCoef();
+
+// mechanism flow: balancing methane step by step, then the atoms regroup
+(() => {
+  const F = ["CH4", "O2", "CO2", "H2O"].map(parse), mass = (cs) => [L.sum(cs.slice(0, 2).map((c, k) => c * F[k].mass)), L.sum(cs.slice(2).map((c, k) => c * F[k + 2].mass))];
+  const stages = [[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 2], [1, 2, 1, 2], [1, 2, 1, 2]];
+  const count = (cs) => ["C", "H", "O"].map((e) => [e, L.sum([0, 1].map((k) => cs[k] * (F[k].count[e] || 0))), L.sum([2, 3].map((k) => cs[k] * (F[k].count[e] || 0)))]);
+  const mols = (g, cs, r) => {   // molecules in a row for each side, with atoms
+    const out = [], s = 1.5 * r, y = g.H * 0.4, put = (ks, x0, x1) => { const list = []; ks.forEach((k) => { for (let c = 0; c < cs[k]; c++) list.push(k); }); const w = (x1 - x0) / list.length; list.forEach((k, i) => { const cx = x0 + w * (i + 0.5); shape(F[k]).forEach((a) => out.push({ el: a.el, k, x: cx + a.x * s, y: y - a.y * s, r: a.el === "H" ? r * 0.72 : r })); }); };
+    put([0, 1], g.W * 0.04, g.W * 0.44); put([2, 3], g.W * 0.56, g.W * 0.96); return out; };
+  const atom = (g, a, x, y, o = {}) => { g.dot(x, y, a.r, { fill: g.a(COL[a.el], a.el === "C" ? 0.55 : 0.75), stroke: o.ring ? "s8" : "ink2", lw: o.ring ? 2.4 : 1, alpha: o.alpha ?? 1 }); if (a.r >= 7) g.text(x, y + 0.5, a.el, { size: 12, bold: true, alpha: o.alpha ?? 1 }); };
+  const scene = (g, cs, o = {}) => { const r = 14, at = mols(g, cs, r); g.arrow(g.W * 0.47, g.H * 0.4, g.W * 0.53, g.H * 0.4, { color: "ink", lw: 2.5, head: 9 }); at.forEach((a) => atom(g, a, a.x, a.y, { alpha: o.dimL && a.x < g.W / 2 ? 0.35 : 1 }));
+    const lab = (k) => (cs[k] > 1 ? cs[k] + " " : "") + uni(F[k].f); g.text(g.W * 0.24, g.H * 0.12, lab(0) + "  +  " + lab(1), { size: 14, bold: true }); g.text(g.W * 0.76, g.H * 0.12, lab(2) + "  +  " + lab(3), { size: 14, bold: true }); return at; };
+  const table = (g, cs, hl, p) => { const rows = count(cs), x = g.W * 0.5, y0 = g.H * 0.68; rows.forEach(([e, a, b], i) => { const y = y0 + i * 22, ok = a === b, al = g.seg(p, 0.1 + 0.15 * i, 0.3 + 0.15 * i); g.text(x - 70, y, a + " " + e, { size: 13, bold: true, align: "right", alpha: al, color: hl === e ? "accent" : "ink" }); g.text(x, y, ok ? "=" : "≠", { size: 18, color: ok ? "s3" : "s8", alpha: al }); g.text(x + 70, y, b + " " + e, { size: 13, bold: true, align: "left", alpha: al, color: hl === e ? "accent" : "ink" }); }); };
+  const steps = [
+    { how: 0, title: "Formulas first", dur: 3.5, text: "Methane and oxygen go in, carbon dioxide and water come out. These four formulas are fixed; writing $\\mathrm{H_2O_2}$ instead of $\\mathrm{H_2O}$ would mean a different substance, hydrogen peroxide.",
+      draw(g, p) { scene(g, stages[0]); g.chip(g.W * 0.5, g.H * 0.75, "the formulas never change", { tone: "s7", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 1, title: "Count every element", dur: 4, text: "With one of each: carbon 1 and 1, fine. Hydrogen 4 on the left but 2 on the right. Oxygen 2 on the left but 2 + 1 = 3 on the right.",
+      draw(g, p) { scene(g, stages[1]); table(g, stages[1], null, p); } },
+    { how: 2, title: "Fix hydrogen with a coefficient", dur: 4.5, text: "Hydrogen sits only in methane and water. Two water molecules carry 4 hydrogen atoms: now hydrogen balances. Oxygen moves to 2 against 4.",
+      draw(g, p) { scene(g, g.seg(p, 0, 0.3) < 1 ? stages[1] : stages[2]); table(g, stages[2], "H", g.seg(p, 0.3, 1)); } },
+    { how: 3, title: "Oxygen last, then count again", dur: 4.5, text: "Oxygen appears on its own as $\\mathrm{O_2}$, so it is easy to fix last: two oxygen molecules give 4 oxygen atoms. Counting again, every element matches: $\\mathrm{CH_4 + 2\\,O_2 \\rightarrow CO_2 + 2\\,H_2O}$.",
+      draw(g, p) { scene(g, g.seg(p, 0, 0.3) < 1 ? stages[2] : stages[3]); table(g, stages[3], "O", g.seg(p, 0.3, 1)); } },
+    { how: 4, title: "The same atoms, regrouped", dur: 5, text: "Every atom on the left finds a place on the right: 9 atoms in, 9 atoms out. So the mass is the same, " + mass(stages[4])[0].toFixed(2) + " g in and " + mass(stages[4])[1].toFixed(2) + " g out for the coefficients read as moles.",
+      draw(g, p) { const r = 14, at = mols(g, stages[4], r), A = at.filter((a) => a.x < g.W / 2), B = at.filter((a) => a.x > g.W / 2), free = B.map(() => true), e = g.ease(g.seg(p, 0.05, 0.7));
+        g.text(g.W * 0.5, g.H * 0.12, "CH₄ + 2 O₂ → CO₂ + 2 H₂O", { size: 14, bold: true }); g.arrow(g.W * 0.47, g.H * 0.4, g.W * 0.53, g.H * 0.4, { color: "ink", lw: 2.5, head: 9 }); B.forEach((b) => g.ring(b.x, b.y, b.r, { tone: "ink2", lw: 1, dash: [3, 3] }));
+        A.forEach((a) => { const j = B.findIndex((b, i) => free[i] && b.el === a.el); free[j] = false; const b = B[j]; atom(g, { ...a, r: g.lerp(a.r, b.r, e) }, g.lerp(a.x, b.x, e), g.lerp(a.y, b.y, e) - 50 * Math.sin(Math.PI * e)); });
+        g.chip(g.W * 0.25, g.H * 0.8, mass(stages[4])[0].toFixed(2) + " g in", { tone: "s3", alpha: g.seg(p, 0.75, 0.9) }); g.chip(g.W * 0.75, g.H * 0.8, mass(stages[4])[1].toFixed(2) + " g out", { tone: "s3", alpha: g.seg(p, 0.8, 0.95) }); } },
+  ];
+  L.flow({ title: "Watch an equation being balanced", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

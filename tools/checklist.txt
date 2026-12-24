@@ -81,11 +81,11 @@ Phase transitions and the Ising model | many interacting parts can suddenly orde
 Blackbody radiation and the greenhouse effect | hot objects glow with a spectrum set by temperature, and greenhouse gases return part of Earth's infrared glow
 
 ## Electricity, magnetism and circuits
-Electric charge and static electricity | charge comes in plus and minus, is conserved, and moves by rubbing, conduction and induction
+Electric charge and static electricity | charge comes in plus and minus, is conserved, and moves by rubbing, conduction and induction | electric-charge
 Coulomb's law | the force between two charges grows with the charges and falls with distance squared | coulombs-law
-Electric field and field lines | a charge fills the space around it with a field that tells any test charge which way to go and how hard
+Electric field and field lines | a charge fills the space around it with a field that tells any test charge which way to go and how hard | electric-field
 Electric flux and Gauss's law | the field lines leaving any closed surface count the charge inside
-Electric potential and voltage | voltage is potential energy per charge, like height in a gravity landscape, and fields point downhill
+Electric potential and voltage | voltage is potential energy per charge, like height in a gravity landscape, and fields point downhill | electric-potential
 Capacitors and dielectrics | two plates store separated charge; capacitance grows with area, shrinks with gap and grows with an insulator inside
 Current, resistance and Ohm's law | current is charge flow per second (slow electron drift, fast signal), and in many materials it is proportional to voltage, I = V/R, with resistance set by material, length and width | ohms-law
 Electric power and energy | power is voltage times current; energy bills count kilowatt-hours
@@ -178,12 +178,12 @@ Vapour pressure, boiling and phase changes of liquids | the fastest molecules es
 Transition-metal complexes and colour | metal ions bound to ligands split their d orbitals, absorbing one colour and showing its complement
 
 ## Reactions, the mole, gases and solutions
-Chemical equations and balancing | atoms are neither created nor destroyed, so equations must have equal counts on both sides
+Chemical equations and balancing | atoms are neither created nor destroyed, so equations must have equal counts on both sides | balancing-equations
 The mole and molar mass | the mole is a counting unit of 6.022×10²³ particles that links atom masses to grams on a scale | mole
 Empirical and molecular formulas | percent composition by mass gives the simplest ratio of atoms, and molar mass fixes the true formula
 Stoichiometry and limiting reactants | balanced equations act as recipes, the reactant that runs out first limits the product, and real yields fall short
 Types of reactions in solution | precipitation, acid–base neutralisation and redox reactions can be predicted from the ions present
-Gas laws and molar volume | pressure, volume, temperature and amount of gas are linked by PV = nRT, and every gas has the same molar volume
+Gas laws and molar volume | pressure, volume, temperature and amount of gas are linked by PV = nRT, and every gas has the same molar volume | gas-laws
 Real gases | at high pressure and low temperature molecules' size and attraction make gases depart from the ideal law
 Dissolving and solubility | solvents pull solute particles apart when their attractions match ("like dissolves like"), up to a saturation limit that depends on temperature
 Concentration, molarity and dilution | concentration measures how much solute sits in a given volume, and dilution keeps moles constant while volume grows

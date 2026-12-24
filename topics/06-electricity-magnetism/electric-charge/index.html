@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electric charge and static electricity</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="electric-charge">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of charge as money in a closed village. Nobody can print it or burn it; it can only change hands. At the start every house has as much credit as debt, so nobody notices either. Rub a balloon on a woollen jumper and some electrons, the easily moved minus charges, change hands: the balloon ends up with too many, the jumper with too few by exactly the same number. Now both are charged. Hold the balloon near a wall and it sticks, although the wall has no charge of its own: the balloon pushes the wall's own electrons back a tiny bit, which leaves plus slightly nearer than minus, and the nearer one wins.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>All matter is full of charge: plus in the protons, minus in the electrons. Neutral means equal amounts of both, not none.</li>
+    <li>Rub two different materials together and some electrons cross from one to the other.</li>
+    <li>Nothing is created: what one body gains, the other loses. The total stays zero.</li>
+    <li>In an insulator (rubber, wool, plastic) the extra charge stays where it is. In a conductor (metal, a damp cloth, your body) it spreads and flows on to whatever it touches.</li>
+    <li>A charged body shifts the charges inside a neutral one, so that the opposite kind is nearer. The result is always attraction.</li>
+    <li>Give the pushed-away charge an exit to the ground, close the exit, and a conductor stays charged without ever being touched by the charged body: charging by induction.</li>
+  </ol>
+</div>
+<h2>Two kinds of electricity</h2>
+<p>The ancient Greeks knew that rubbed amber attracts straw, and our word comes from <i>elektron</i>, Greek for amber. In 1729 Stephen Gray and Granville Wheler led the "electric virtue" along a pack-thread some 800 feet (about 240 m) long, and found that it got there only if the thread hung from silk; hung from metal wire, it leaked away. So there are <b>conductors</b> and <b>insulators</b>. In a letter of December 1733 Charles François du Fay reported that there are two kinds of electricity. The kind from rubbed glass he called <i>vitreous</i>, the kind from rubbed amber or resin <i>resinous</i>; each kind repels itself and attracts the other.</p>
+<p>In 1747 Benjamin Franklin replaced the two kinds with a surplus (plus) or a shortage (minus) of a single "electric fire", which rubbing moves but does not create. He had to guess which body gained, and called the glass plus. When the <a href="../../06-electricity-magnetism/coulombs-law/index.html">electron</a> was discovered 150 years later, it turned out that the glass had <i>lost</i> the moving particles. That is why the electron's charge is called negative.</p>
+<h2>Charge is counted and conserved</h2>
+$$ q = (N_p - N_e)\, e, \qquad e = 1.602\,176\,634 \times 10^{-19}\,\mathrm{C} $$
+<span class="fx"><b>In words:</b> the charge of a body is the number of its protons minus the number of its electrons, times the elementary charge. Rubbing changes only the number of electrons; the protons sit deep in the nuclei. Because charge comes in whole steps of $e$, a body can carry 1, 2 or 3 steps, never one and a half. The steps are so small that we never notice them: a charge of $-77\,\mathrm{nC}$ on a balloon is $4.8 \times 10^{11}$ extra electrons.<span class="sym">$q$ — charge of the body, in coulombs (C); $1\,\mathrm{nC} = 10^{-9}\,\mathrm{C}$; $N_p, N_e$ — number of protons and electrons in it; $e$ — elementary charge, exact in the <a href="../../01-foundations/si-units/index.html">SI</a></span></span>
+$$ q_{\text{balloon}} + q_{\text{cloth}} = 0 \quad \text{before, during and after rubbing} $$
+<span class="fx"><b>In words:</b> the total charge of an isolated system never changes. This is the <b>conservation of charge</b>, as strict as the <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a>: no experiment has ever seen it fail, not even in nuclear reactions where particles appear and disappear. In chemistry it is the reason why <a href="../../14-acids-redox/redox/index.html">redox</a> equations must <a href="../../12-reactions-mole-solutions/balancing-equations/index.html">balance</a> in charge as well as in atoms.<span class="sym">$q_{\text{balloon}}, q_{\text{cloth}}$ — the charges of the two rubbed bodies (C), equal and opposite if they started neutral</span></span>
+<h2>Who gives and who takes</h2>
+<p>Which material ends up negative is found by trying. Ordering the results gives the <b>triboelectric series</b>, first published by Johan Carl Wilcke in 1757. A typical classroom version runs from "gives electrons away" to "takes them": glass, human hair, nylon, wool, silk, cotton, amber, rubber, polyester, PVC, Teflon. A balloon therefore becomes negative on wool or hair, but positive on Teflon. Neighbours in the list may swap places from one laboratory to the next, because moisture, dirt and the way of rubbing matter. Rubbing itself is not essential: contact is enough, and rubbing just makes more spots touch. What moves is mostly described as electrons, but ions and tiny flakes of material can carry charge too, and close up a rubbed surface is a patchwork of plus and minus areas with a small surplus of one kind. The details are still being researched.</p>
+<p>How much charge can collect? The air sets a limit. When the field at a surface reaches about $3 \times 10^6\,\mathrm{V/m}$ the air breaks down and a spark carries charge away. For a charged surface with its field on one side this means at most $\varepsilon_0 E \approx 27\,\mathrm{\mu C}$ per square metre, about one extra electron for every 60&nbsp;000 atoms of the surface. Damp air helps charge leak off much sooner, which is why static shocks are a winter nuisance in dry, heated rooms.</p>
+<h2>Why a neutral wall attracts</h2>
+<p>A wall is an insulator: its electrons stay with their molecules, but they can shift by a tiny fraction of an atom's width. This is <b>polarisation</b>. In a metal, some electrons can move through the whole piece; the shift of charge there is called <b>electrostatic induction</b>. Either way the opposite kind of charge ends up nearer, and since the <a href="../../06-electricity-magnetism/coulombs-law/index.html">electric force</a> weakens with distance, attraction beats repulsion. For a small charged body in front of a large flat wall the sum of all these little forces has a simple form:</p>
+$$ F = \beta\, \frac{k\, q^2}{(2d)^2}, \qquad \beta = \frac{\varepsilon_r - 1}{\varepsilon_r + 1} $$
+<span class="fx"><b>In words:</b> the wall pulls as if a mirror image of the charge, with the opposite sign and somewhat weaker, sat as far behind the surface as the real charge is in front of it, so $2d$ away. The charge appears squared, once for itself and once because it makes its own image. So the sign does not matter (the force is always an attraction), and twice the charge gives four times the pull.<span class="sym">$F$ — attraction (N); $k = 8.988 \times 10^9\,\mathrm{N\,m^2/C^2}$ — Coulomb constant; $q$ — charge (C); $d$ — distance from the charge to the wall (m); $\varepsilon_r$ — relative permittivity of the wall, how easily it polarises (1 for empty space, about 4 for plaster, 6 for glass; a metal acts like an infinite value, $\beta = 1$)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Rubbing creates charge."</b> It moves charge that was already there. The jumper is left with exactly the opposite charge.</li>
+  <li><b>"Neutral things contain no charge."</b> They contain huge, equal amounts of plus and minus.</li>
+  <li><b>"If two things attract, both must be charged."</b> A charged body attracts every neutral one. Only <i>repulsion</i> proves that both are charged.</li>
+  <li><b>"Positive bodies have gained protons."</b> They have lost electrons. Protons do not move when you rub something.</li>
+</ul></div>
+<p><b>About the model.</b> The charge sits evenly on a round patch 10 cm across. Its amount follows a saturation curve, $1 - e^{-n/5}$ after $n$ rubs. The final charge densities (10 µC/m² for wool, 12 for hair, 5 for cotton, 8 with the opposite sign for Teflon) are <i>assumed</i> round numbers below the air's limit of 27 µC/m²; only their signs come from the triboelectric series. The force is computed for the whole patch and its mirror image. Close to the wall it levels off at $\beta q^2 / (2 \varepsilon_0 A)$ (with $A$ the patch's area), and far away it becomes the formula above. The balloon's rubber weighs 2 g (the air inside is carried by the air outside), and the coefficient of <a href="../../02-motion-forces/friction/index.html">static friction</a> with the wall is taken as 1. The relative permittivities are typical values. In the picture the shift of the charges in the wall is enormously exaggerated.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ and watch 20 rubs on wool: the balloon ends with −77.1 nC, the jumper with +77.1 nC, and the sum stays 0. The first 5 rubs already give −49.6 nC; the last 5 add only 2.5 nC.</li>
+  <li>Look at the wall: the balloon presses against it with 25.6 mN, enough for friction to hold its weight of 19.6 mN. Go down to 9 rubs and the pull is 18.5 mN: it slides down. From 10 rubs on it sticks.</li>
+  <li>Move the balloon away: at 1 cm the pull is down to 12.4 mN, at 5 cm to 2.4 mN, at 10 cm to 0.73 mN.</li>
+  <li>Rub with Teflon instead: the balloon is now positive (+61.7 nC), the molecules in the wall turn round, and the wall still attracts (16.4 mN). With a second balloon as the cloth, nothing happens: equal materials share equally.</li>
+  <li>Replace the plaster by a metal sheet: the pull at 20 rubs of wool rises to 42.7 mN, because metal electrons are free to follow.</li>
+</ul></div>
+<div class="refs">References: C. F. de Cisternay du Fay, "A Letter … concerning Electricity", Philosophical Transactions 38, 258–266 (1734); W. B. Jensen, "The Origins of Positive and Negative in Electricity", Journal of Chemical Education 82, 988 (2005); Carolina Biological Supply, "The Triboelectric Series: An Introduction for Static Electricity Labs"; H. T. Baytekin et al., "The Mosaic of Surface Charge in Contact Electrification", Science 333, 308–312 (2011); NIST, CODATA 2022 values of the elementary charge and vacuum permittivity; D. J. Griffiths, "Introduction to Electrodynamics", chapters 3 and 4 (method of images, linear dielectrics); OpenStax, "University Physics Volume 2", chapter 5 (Electric Charges and Fields) (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const KC = 8.9875517862e9, EPS0 = 8.8541878188e-12, QE = 1.602176634e-19, G0 = 9.80665;   // CODATA 2022; standard gravity
+const A0 = 0.05, AREA = Math.PI * A0 * A0, MASS = 2e-3, MU = 1, N0 = 5, RBAL = 11, XW = 26, XC = -26;   // patch radius (m), its area, balloon mass (kg), friction, rubs to 63%; cm in the picture
+const CLOTH = { wool: ["wool jumper", -10], hair: ["human hair", -12], cotton: ["cotton shirt", -5], teflon: ["Teflon foil", 8], balloon: ["a second balloon", 0] };   // final charge density of the balloon (µC/m²), assumed
+const WALL = { plaster: ["plaster wall", 4], glass: ["window glass", 6], metal: ["metal sheet", Infinity] };
+const P = new L.Plot("#c", { height: 270, xlim: [-38, 40], ylim: [-16, 18], equal: true, pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 165, xlim: [0, 30], ylim: [-110, 110], pad: { l: 52, r: 14, t: 12, b: 34 } });
+const W = new L.Plot("#c3", { height: 175, xlim: [0, 15], ylim: [0, 30], pad: { l: 52, r: 14, t: 12, b: 34 } });
+const ui = L.controls("#ctl", {
+  n: { label: "number of rubs", min: 0, max: 30, step: 1, value: 20 },
+  d: { label: "gap between balloon and wall", min: 0, max: 15, step: 0.5, value: 0, fmt: (v) => (+v === 0 ? "touching" : (+v).toFixed(1) + " cm") },
+  cloth: { type: "select", label: "rub the balloon on", options: Object.fromEntries(Object.entries(CLOTH).map(([k, v]) => [k, v[0]])), value: "wool" },
+  wall: { type: "select", label: "wall", options: { plaster: "plaster (εr ≈ 4)", glass: "glass (εr ≈ 6)", metal: "metal sheet" }, value: "plaster" },
+  btns: { type: "buttons", items: [{ label: "▶ Rub 20 times, then to the wall", primary: true, id: "play" }, { label: "Wipe with a damp cloth", onClick: () => { loop.stop(); ui.set("n", 0, false); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+
+const chargeOf = (n, cloth) => CLOTH[cloth][1] * 1e-6 * AREA * (1 - Math.exp(-n / N0));   // C
+const beta = (wall) => { const e = WALL[wall][1]; return e === Infinity ? 1 : (e - 1) / (e + 1); };
+// force between a uniformly charged disc and its mirror image: F = beta q²/(eps0 A) · g(2d/a), with g(s) = ∫ J1(x)² e^(−s x) / x dx, g(0) = 1/2
+const J1 = (x) => { const N = 240; let s = 0; for (let k = 1; k < N; k++) { const t = Math.PI * k / N; s += Math.cos(t - x * Math.sin(t)); } return s / N; };
+const DX = 0.05, NX = 4000, JJ = new Float64Array(NX + 1); for (let i = 1; i <= NX; i++) { const j = J1(i * DX); JJ[i] = j * j / (i * DX); }
+const gCache = new Map();
+function gOf(s) { if (s <= 0) return 0.5; const key = s.toFixed(5); if (gCache.has(key)) return gCache.get(key); let S = 0; for (let i = 1; i <= NX; i++) S += (i === NX ? 1 : i % 2 ? 4 : 2) * JJ[i] * Math.exp(-s * i * DX); S *= DX / 3; gCache.set(key, S); return S; }
+const force = (q, d, wall) => beta(wall) * q * q / (EPS0 * AREA) * gOf(2 * d / A0);   // N; d in m
+
+const R0 = L.Random(4), SPOT = L.range(30).map((k) => ({ y: 4.6 * (2 * ((k * 0.618034) % 1) - 1), x: 0.5 + 3.4 * R0.u() }));   // where the charge dots sit (cm)
+let S = null;
+function init() { S = { phase: "wall", t: 0, n: ui.v.n, u: 1 }; }
+function step(dt) {   // the ▶ animation: 20 rubs, then the balloon moves to the wall
+  S.t += dt;
+  if (S.phase === "rub") { S.n = Math.min(20, S.t / 0.22); if (S.n >= 20) { S.phase = "fly"; S.t = 0; S.u = 0; } }
+  else if (S.phase === "fly") { S.u = Math.min(1, S.t / 0.9); if (S.u >= 1) { S.phase = "wall"; ui.set("n", 20, false); return false; } }
+}
+function draw() {
+  const { cloth, wall } = ui.v, d = ui.v.d / 100, q = chargeOf(S.n, cloth), F = force(q, d, wall), Wt = MASS * G0, need = Wt / MU;
+  const pos = L.col("s8"), neg = L.col("s1"), sgn = (v) => (v > 0 ? pos : neg), nd = Math.min(30, Math.round(Math.abs(q) * 1e9 / 4)), c = P.ctx;
+  const mark = (x, y, plus, r = 6.5) => { c.beginPath(); c.arc(P.X(x), P.Y(y), r, 0, 2 * Math.PI); c.fillStyle = plus ? pos : neg; c.fill(); c.strokeStyle = L.col("surface"); c.lineWidth = 1.6; c.beginPath(); c.moveTo(P.X(x) - r * 0.55, P.Y(y)); c.lineTo(P.X(x) + r * 0.55, P.Y(y)); if (plus) { c.moveTo(P.X(x), P.Y(y) - r * 0.55); c.lineTo(P.X(x), P.Y(y) + r * 0.55); } c.stroke(); };
+  P.clear();
+  // cloth on the left, wall on the right
+  P.rect(-38, -13, XC, 13, { fill: L.col("s4"), alpha: 0.22, stroke: L.col("s4"), width: 1.5 });
+  P.text(CLOTH[cloth][0], -37.5, 15.2, { size: 12, color: L.col("ink") });
+  P.rect(XW, -16, 40, 13, { fill: L.col("ink2"), alpha: 0.13, stroke: L.col("ink2"), width: 1.5 });
+  P.text(WALL[wall][0], 39.5, 15.2, { size: 12, align: "right", color: L.col("ink") });
+  for (let k = 0; k < nd; k++) mark(XC - SPOT[k].x * 1.7 - 0.8, SPOT[k].y * 1.6, q < 0);
+  // balloon
+  const xWall = XW - RBAL - ui.v.d, xRub = XC + RBAL, e = S.u * S.u * (3 - 2 * S.u);
+  const cx = S.phase === "rub" ? xRub : S.phase === "fly" ? xRub + (xWall - xRub) * e : xWall, cy = S.phase === "rub" ? 3 * Math.sin(S.t / 0.22 * Math.PI) : 0, face = S.phase === "rub" ? -1 : 1;
+  c.beginPath(); c.arc(P.X(cx), P.Y(cy), P.sx(RBAL), 0, 2 * Math.PI); c.fillStyle = L.col("s5"); c.globalAlpha = 0.28; c.fill(); c.globalAlpha = 1; c.strokeStyle = L.col("s5"); c.lineWidth = 2; c.stroke();
+  for (let k = 0; k < nd; k++) { const y = SPOT[k].y; mark(cx + face * (Math.sqrt(RBAL * RBAL - y * y) - SPOT[k].x), cy + y, q > 0); }
+  // molecules of the wall: plus and minus shifted by the balloon's field (exaggerated)
+  const near = S.phase === "rub" ? 0 : S.phase === "fly" ? e : 1;
+  for (let i = 0; i < 4; i++) for (let j = 0; j < 7; j++) {
+    const x = XW + 2 + i * 3.4, y = -14 + j * 4.2, dx = (x - XW) / 100 + d, r2 = dx * dx + (y / 100) ** 2 + A0 * A0, sh = near * L.clamp(q / 77e-9 * (wall === "metal" ? 0.95 : 0.65) * (A0 * A0 * 1.6 / r2), -1, 1);
+    c.beginPath(); c.ellipse(P.X(x), P.Y(y), P.sx(1.55), P.sx(0.95), 0, 0, 2 * Math.PI); c.strokeStyle = L.col("ink2"); c.globalAlpha = 0.5; c.lineWidth = 1; c.stroke(); c.globalAlpha = 1;
+    mark(x + sh * 0.9, y, true, 4.2); mark(x - sh * 0.9, y, false, 4.2);
+  }
+  if (S.phase === "wall" && F > 1e-5) {   // arrows: 2 px per mN
+    const L1 = F * 1e3 * 2 / P.sx(1), L2 = Wt * 1e3 * 2 / P.sx(1);
+    P.arrow(cx - 6, 0, cx - 6 + L1, 0, { color: L.col("s3"), width: 3, head: 9 }); P.text("pull " + (F * 1e3).toFixed(1) + " mN", cx - 6, 2.2, { size: 11.5, weight: 600, color: L.col("s3") });
+    P.arrow(cx - 6, 0, cx - 6, -L2, { color: L.col("ink"), width: 2.5, head: 8 }); P.text("weight " + (Wt * 1e3).toFixed(1) + " mN", cx - 6, -L2 - 1.4, { size: 11.5, align: "center", color: L.col("ink") });
+  }
+  // charge against rubs
+  const top = Math.max(20, Math.abs(CLOTH[cloth][1]) * AREA * 1e3 * 1.15);
+  Q.setLimits([0, 30], [-top, top]);
+  Q.clear().axes({ xlabel: "number of rubs", ylabel: "charge (nC)", yticks: [-80, -40, 0, 40, 80].filter((v) => Math.abs(v) < top) });
+  Q.hline(0, { color: L.col("ink2"), dash: [4, 4] });
+  Q.fn((n) => chargeOf(n, cloth) * 1e9, { from: 0, to: 30, color: L.col("s5"), width: 2.4 });
+  Q.fn((n) => -chargeOf(n, cloth) * 1e9, { from: 0, to: 30, color: L.col("s4"), width: 2.4 });
+  Q.dot(S.n, q * 1e9, { r: 5.5, color: L.col("s5") }); Q.dot(S.n, -q * 1e9, { r: 5.5, color: L.col("s4") });
+  // pull against gap
+  const F0 = force(q, 0, wall) * 1e3;
+  W.setLimits([0, 15], [0, Math.max(25, F0 * 1.12)]);
+  W.clear().axes({ xlabel: "gap between balloon and wall (cm)", ylabel: "pull of the wall (mN)" });
+  const xs = L.linspace(0, 15, 61); W.line(xs, xs.map((v) => force(q, v / 100, wall) * 1e3), { color: L.col("s3"), width: 2.4 });
+  W.clip(true); if (Math.abs(q) > 0) W.fn((v) => beta(wall) * KC * q * q / (2 * v / 100) ** 2 * 1e3, { from: 0.8, to: 15, color: L.col("ink2"), width: 1.4, dash: [5, 4] }); W.clip(false);
+  W.hline(need * 1e3, { color: L.col("s2"), dash: [2, 3], width: 1.8 });
+  W.dot(ui.v.d, F * 1e3, { r: 6, color: L.col("s3") });
+  const nC = (v) => (Math.abs(v) < 5e-12 ? "0" : (v > 0 ? "+" : "−") + Math.abs(v * 1e9).toFixed(1)) + " nC";
+  L.readout("#ro", { "charge of the balloon": nC(q), ["charge of the " + (cloth === "balloon" ? "second balloon" : "cloth")]: nC(-q), "sum": "0 nC",
+    "electrons moved": q === 0 ? "0" : (Math.abs(q) / QE / 1e11).toFixed(2) + " × 10¹¹", "pull of the wall": (F * 1e3).toFixed(F < 1e-3 ? 2 : 1) + " mN",
+    "at the wall": ui.v.d > 0 ? "not touching" : F * MU >= Wt ? "sticks (needs " + (need * 1e3).toFixed(1) + " mN)" : "slides down (needs " + (need * 1e3).toFixed(1) + " mN)" });
+}
+P.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+P.interact({ down: (x) => x > -10 && x < XW, drag: (x) => { loop.stop(); ui.set("d", L.clamp(Math.round((XW - RBAL - x) * 2) / 2, 0, 15), false); init(); draw(); } });
+L.legend("#leg", [{ label: "plus (one dot = 4 nC on balloon and cloth)", color: L.col("s8"), kind: "dot" }, { label: "minus", color: L.col("s1"), kind: "dot" }, { label: "pull of the wall (drag the balloon)", color: L.col("s3"), kind: "line" }]);
+L.legend("#leg2", [{ label: "balloon", color: L.col("s5"), kind: "line" }, { label: "cloth", color: L.col("s4"), kind: "line" }, { label: "sum: always 0", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "charged patch, 10 cm across", color: L.col("s3"), kind: "line" }, { label: "same charge in one point", color: L.col("ink2"), kind: "dash" }, { label: "needed to hold the balloon's weight", color: L.col("s2"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (S.phase === "wall") S = { phase: "rub", t: 0, n: 0, u: 0 }; const r = step(Math.min(dt, 0.05)); draw(); return r; });
+L.playButton(ui.els.play, loop, ["▶ Rub 20 times, then to the wall", "⏸ Pause"]);
+
+// mechanism flow: from neutral, by rubbing, to the wall, and charging by induction
+(() => {
+  const q20 = chargeOf(20, "wool"), Ne = Math.abs(q20) / QE;
+  const sign = (g, x, y, plus, o = {}) => { const r = o.r || 8, h = r * 0.55, col = "surface"; g.dot(x, y, r, { tone: plus ? "s8" : "s1" }); g.line([[x - h, y], [x + h, y]], { color: col, lw: 1.8 }); if (plus) g.line([[x, y - h], [x, y + h]], { color: col, lw: 1.8 }); };
+  const spots = (cx, cy, w, h, n, seed) => L.range(n).map((k) => [cx + w * (((k * 0.618034 + seed) % 1) - 0.5), cy + h * ((k + 0.5) / n - 0.5)]);
+  const ball = (g, x, y, r, tone, label) => { g.dot(x, y, r, { tone, alpha: 0.2 }); g.ring(x, y, r, { tone, lw: 2 }); if (label) g.text(x, y + r + 15, label, { size: 12, color: "ink2" }); };
+  const jumper = (g) => { const x = g.W * 0.06, y = g.H * 0.18, w = g.W * 0.26, h = g.H * 0.58; g.box(x, y, w, h, { tone: "s4" }); g.text(x + w / 2, y + h + 15, "wool jumper", { size: 12, color: "ink2" }); return { x: x + w / 2, y: y + h / 2, w, h }; };
+  const pairs = (g, j, bx, by, r, moved, p) => {   // 8 plus and 8 minus in each body, 'moved' electrons cross over
+    const jp = spots(j.x - j.w * 0.2, j.y, j.w * 0.3, j.h * 0.86, 8, 0.1), jm = spots(j.x + j.w * 0.22, j.y, j.w * 0.3, j.h * 0.86, 8, 0.4), bp = spots(bx + r * 0.3, by, r * 0.5, r * 1.3, 8, 0.2), bm = spots(bx - r * 0.35, by, r * 0.45, r * 1.3, 8, 0.7);
+    jp.forEach(([x, y]) => sign(g, x, y, true)); bp.forEach(([x, y]) => sign(g, x, y, true)); bm.forEach(([x, y]) => sign(g, x, y, false));
+    jm.forEach(([x, y], k) => { if (k % 2 === 0 && k / 2 < moved) { const u = g.seg(p, 0.1 + k * 0.08, 0.45 + k * 0.08), tx = bx - r * 0.78 + (k % 4) * 3, ty = by - r * 0.48 + k * r * 0.16; sign(g, g.lerp(x, tx, u), g.lerp(y, ty, u) - 20 * Math.sin(Math.PI * u), false); } else sign(g, x, y, false); });
+  };
+  const steps = [
+    { how: 0, title: "Neutral means equal", dur: 3.5, text: "Jumper and balloon before rubbing: eight plus and eight minus in each (standing for the roughly $3 \\times 10^{23}$ of each kind in every gram). Each sum is zero.",
+      draw(g, p) { const j = jumper(g), r = g.H * 0.28, bx = g.W * 0.7, by = j.y; ball(g, bx, by, r, "s5", "balloon"); pairs(g, j, bx, by, r, 0, 0); const a = g.seg(p, 0.3, 0.7); g.chip(j.x, g.H * 0.09, "8 − 8 = 0", { alpha: a }); g.chip(bx, g.H * 0.09, "8 − 8 = 0", { alpha: a }); } },
+    { how: 1, title: "Rubbing moves electrons", dur: 4.5, text: "Where wool and rubber touch, some electrons (blue) cross over and stay on the rubber. The protons (red) do not move.",
+      draw(g, p) { const j = jumper(g), r = g.H * 0.28, bx = g.W * 0.33 + r, by = j.y + 8 * Math.sin(p * 18) * (p < 1 ? 1 : 0); ball(g, bx, by, r, "s5", "balloon"); pairs(g, j, bx, by, r, 4, p); } },
+    { how: 2, title: "The books balance", dur: 4, text: "Four electrons changed hands: the jumper has $+4$, the balloon $-4$, together 0. In the lab, 20 rubs move " + (Ne / 1e11).toFixed(1) + " × 10¹¹ electrons: " + (q20 * 1e9).toFixed(1).replace("-", "−") + " nC on the balloon.",
+      draw(g, p) { const j = jumper(g), r = g.H * 0.28, bx = g.W * 0.7, by = j.y; ball(g, bx, by, r, "s5", "balloon"); pairs(g, j, bx, by, r, 4, 1); const a = g.seg(p, 0.1, 0.4), b = g.seg(p, 0.5, 0.8); g.chip(j.x, g.H * 0.09, "8 − 4 = +4", { tone: "s8", alpha: a }); g.chip(bx, g.H * 0.09, "8 − 12 = −4", { tone: "s1", alpha: a }); g.chip((j.x + bx) / 2 - 8, g.H * 0.93, "+4 − 4 = 0", { tone: "s3", alpha: b }); } },
+    { how: 3, title: "Insulators hold, conductors share", dur: 4.5, text: "Top: on rubber the extra electrons stay where they landed. Bottom: on a metal ball they spread out, and when a second metal ball touches, half of them move over.",
+      draw(g, p) { const y1 = g.H * 0.27, y2 = g.H * 0.72, r = g.H * 0.17, x1 = g.W * 0.4, u = g.seg(p, 0.1, 0.4), v = g.seg(p, 0.5, 0.9), x2 = g.lerp(g.W * 0.8, x1 + 2 * r + 2, u);
+        g.text(18, y1, "rubber", { size: 13, bold: true, align: "left" }); g.text(18, y2, "metal", { size: 13, bold: true, align: "left" });
+        ball(g, x1, y1, r, "s5"); ball(g, g.lerp(g.W * 0.8, x1 + 2 * r + 2, u), y1, r, "s5"); ball(g, x1, y2, r, "ink2"); ball(g, x2, y2, r, "ink2");
+        for (let k = 0; k < 8; k++) { const a = Math.PI + (k - 3.5) * 0.17, b = Math.PI / 4 * k + 0.39; sign(g, x1 + r * 0.8 * Math.cos(a), y1 + r * 0.8 * Math.sin(a), false, { r: 7 });
+          const sx = x1 + r * 0.8 * Math.cos(b), sy = y2 + r * 0.8 * Math.sin(b), go = k % 2 === 1; const c4 = Math.PI / 2 * ((k - 1) / 2) + 0.78, tx = x2 + r * 0.8 * Math.cos(c4), ty = y2 + r * 0.8 * Math.sin(c4); sign(g, go ? g.lerp(sx, tx, v) : sx, go ? g.lerp(sy, ty, v) : sy, false, { r: 7 }); }
+        g.chip(g.W * 0.8, y1, "stays put", { alpha: v }); g.chip(g.W * 0.8, y2, "4 and 4", { alpha: v }); } },
+    { how: 4, title: "A neutral wall is attracted", dur: 4.5, text: "The balloon's minus charge pushes the wall's electrons back a little. The plus ends are now nearer, so attraction beats repulsion: with 20 rubs the net pull is " + (force(q20, 0, "plaster") * 1e3).toFixed(1) + " mN when touching.",
+      draw(g, p) { const r = g.H * 0.27, bx = g.W * 0.24, by = g.H * 0.46, wx = g.W * 0.56, u = g.seg(p, 0.1, 0.45), v = g.seg(p, 0.5, 0.85); ball(g, bx, by, r, "s5", "balloon"); L.range(6).forEach((k) => sign(g, bx + r * 0.72, by + (k - 2.5) * 19, false, { r: 8 }));
+        g.box(wx, g.H * 0.08, g.W * 0.38, g.H * 0.76, {}); g.text(wx + g.W * 0.19, g.H * 0.92, "wall: 9 plus, 9 minus, neutral", { size: 12, color: "ink2" });
+        for (let i = 0; i < 3; i++) for (let j = 0; j < 3; j++) { const x = wx + g.W * (0.075 + 0.115 * i), y = g.H * (0.22 + 0.24 * j), s = 11 * u * (1 - 0.18 * i); g.ctx.save(); g.ctx.strokeStyle = g.c("ink2"); g.ctx.globalAlpha = 0.6; g.ctx.beginPath(); g.ctx.ellipse(x, y, 24, 13, 0, 0, 2 * Math.PI); g.ctx.stroke(); g.ctx.restore(); sign(g, x - s, y, true, { r: 8 }); sign(g, x + s, y, false, { r: 8 }); }
+        if (v > 0) { const x0 = bx + r + 6; g.arrow(x0, by - 14, x0 + (wx - x0 - 10) * v, by - 14, { color: "s3", lw: 4, head: 11 }); g.text((x0 + wx) / 2, by - 32, "attraction", { size: 12, color: "s3", bold: true, alpha: v }); g.arrow(x0 + (wx - x0) * 0.62, by + 18, x0 + (wx - x0) * (0.62 - 0.4 * v), by + 18, { color: "s2", lw: 2.5, head: 8 }); g.text((x0 + wx) / 2, by + 36, "repulsion", { size: 12, color: "s2", alpha: v }); } } },
+    { how: 5, title: "Charging by induction", dur: 6, text: "Hold the balloon near a metal ball: its electrons retreat to the far side. Connect that side to the ground and some leave. Cut the wire, then take the balloon away: the ball keeps a plus charge, and the balloon has lost nothing.",
+      draw(g, p) { const r = g.H * 0.25, by = g.H * 0.42, mx = g.W * 0.6, away = g.seg(p, 0.78, 1), bx = g.lerp(g.W * 0.27, r * 0.85 + 8, away), a = g.seg(p, 0.05, 0.25), out = g.seg(p, 0.38, 0.62), cut = p > 0.68;
+        ball(g, bx, by, r * 0.85, "s5", "balloon"); L.range(5).forEach((k) => sign(g, bx + r * 0.5, by + (k - 2) * 19, false, { r: 8 })); ball(g, mx, by, r, "ink2", "metal ball");
+        const gx = g.W * 0.88, gy = g.H * 0.86, wire = [[mx + r, by], [gx, by], [gx, gy]];
+        if (p > 0.3) { g.line(cut ? [[mx + r + 40, by], [gx, by], [gx, gy]] : wire, { color: "ink", lw: 2.2 }); } [0, 1, 2].forEach((k) => g.line([[gx - 20 + 6 * k, gy + 6 * k], [gx + 20 - 6 * k, gy + 6 * k]], { color: "ink", lw: 2 })); g.text(gx - 30, gy + 6, "ground", { size: 12, color: "ink2", align: "right" });
+        for (let k = 0; k < 4; k++) { const y = by + (k - 1.5) * r * 0.42, spread = r * (0.55 - 0.16 * Math.abs(k - 1.5)); const c = 0.8 + k * 1.57; sign(g, g.lerp(mx - spread * 1.2 * a - 10 * (1 - a), mx + r * 0.65 * Math.cos(c), away), g.lerp(y, by + r * 0.65 * Math.sin(c), away), true, { r: 8 });
+          const ex = mx + spread * 1.2 * a + 10 * (1 - a); if (out <= 0) sign(g, ex, y, false, { r: 8 }); else { const u = L.clamp(out * 1.6 - k * 0.2, 0, 1); if (u < 1) { const pt = g.along([[ex, y], ...wire], u); sign(g, pt[0], pt[1], false, { r: 8 }); } } }
+        if (cut) g.chip(mx, g.H * 0.08, "ball: +4", { tone: "s8" }); } },
+  ];
+  L.flow({ title: "Watch charge change hands", steps, height: (w) => Math.max(290, Math.min(350, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

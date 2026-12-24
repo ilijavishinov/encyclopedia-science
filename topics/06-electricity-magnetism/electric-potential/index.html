@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electric potential and voltage</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="electric-potential">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture a hiking map with contour lines. Every point has a height, and a ball let go anywhere rolls downhill, straight across the contour lines, fastest where they crowd together. The electric potential is such a height for charges. A plus charge raises a hill around itself, a minus charge digs a pit. A small plus charge let go anywhere "rolls" downhill, and the drop in height it rolls through, measured in volts, tells you how much energy it picks up for each coulomb. That drop between two points is what a voltmeter reads, and what the label on a battery means: a 1.5&nbsp;V cell gives every coulomb that passes through it 1.5 joules.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pushing a charge against the electric force stores energy in its position, just as lifting a stone stores energy in its height.</li>
+    <li>Divide that stored energy by the charge and you get the potential $V = U/q$, in joules per coulomb, called volts. It belongs to the place, not to the charge.</li>
+    <li>Near a plus charge the potential is high (a hill), near a minus charge it is low (a pit). With several charges the potentials simply add, as plain numbers with signs.</li>
+    <li>Points with the same potential form equipotential lines, the contour lines of the map. Moving a charge along one costs no work at all.</li>
+    <li>The field points straight downhill, across the contour lines, and is strongest where they crowd: the field is the drop in potential per metre.</li>
+    <li>A voltage is the difference in potential between two points. A charge let go turns it into kinetic energy: $\tfrac12 m v^2 = q\,\Delta V$.</li>
+  </ol>
+</div>
+<h2>From gravity to the volt</h2>
+<p>The idea came from gravity. Lagrange and Laplace found in the 1770s and 1780s that the pull of many masses is easier to compute from one single number at each point, from which the force follows by asking which way the number falls fastest. Poisson used the same trick for electric charges in 1812. In 1828 George Green, a self-taught miller from Nottingham, gave it a name: in his <i>Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism</i>, printed for 51 subscribers, he called it the <b>potential function</b>. The essay was almost forgotten until William Thomson (later Lord Kelvin) found it in 1845.</p>
+<p>Meanwhile Alessandro Volta had built the first battery in 1800, a pile of zinc and copper discs with brine-soaked cloth between them, which kept a steady "electric tension" between its ends. The unit of potential is named after him: proposed by Latimer Clark and Charles Bright in 1861, the volt was adopted by the International Electrical Congress in Paris in 1881. Today one volt is exactly one joule per coulomb. Some sizes: about 0.07&nbsp;V across the membrane of a resting nerve cell, 1.5&nbsp;V for an AA cell, 12&nbsp;V for a car battery, 230&nbsp;V (120&nbsp;V in North America) at a wall socket, and several thousand volts on a rubbed balloon.</p>
+<h2>Potential energy per charge</h2>
+$$ V = \frac{U}{q} $$
+<span class="fx"><b>In words:</b> the potential at a point is the <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">potential energy</a> a small test charge has there, divided by its charge. Twice the charge stores twice the energy, so the ratio does not depend on the test charge: it is a property of the place, like the <a href="../../06-electricity-magnetism/electric-field/index.html">electric field</a>. Unlike the field it is a single number, not an arrow. Only differences of potential can be measured; the usual choice of zero is "very far away from all charges".<span class="sym">$V$ — electric potential, in volts (V = J/C); $U$ — potential energy of the test charge (J); $q$ — test charge (C)</span></span>
+$$ V = k \sum_i \frac{Q_i}{r_i} $$
+<span class="fx"><b>In words:</b> each charge adds $kQ/r$ to the potential at a point, with its sign. A plus charge raises the potential, a minus charge lowers it, and the effects simply add as numbers, without any arrows. The potential falls with one over the distance, more slowly than the field, which falls with one over the distance squared: twice as far away from a single charge, the potential halves while the field drops to a quarter.<span class="sym">$Q_i$ — the charges (C); $r_i$ — distance from charge $i$ to the point (m); $k = 8.988 \times 10^{9}\,\mathrm{N\,m^2/C^2}$ — Coulomb constant</span></span>
+<h2>The field points downhill</h2>
+$$ E_s = -\frac{\Delta V}{\Delta s} $$
+<span class="fx"><b>In words:</b> walk a small step $\Delta s$ in some direction and see how much the potential changes. The field's part in that direction is the drop of potential per metre. Along an equipotential line nothing changes, so the field has no part along it: field lines always cross equipotentials at right angles. Straight across them, where the drop is steepest, you find the full field. This is why volts per metre and newtons per coulomb are the same unit.<span class="sym">$E_s$ — part of the field along the step (V/m = N/C); $\Delta V$ — change in potential over the step (V); $\Delta s$ — length of the step (m)</span></span>
+$$ \tfrac12 m v^2 = q\,(V_A - V_B) $$
+<span class="fx"><b>In words:</b> a charge let go at rest at A and arriving at B has turned the drop in potential energy into kinetic energy, whatever path it took. This is <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">energy conservation</a> with $U = qV$. The voltage $V_B - V_A$ is what a voltmeter shows between B and A. In atomic physics this gives a handy energy unit: one electron moved through one volt gains one <b>electronvolt</b>, $1.602\,176\,634 \times 10^{-19}\,\mathrm{J}$.<span class="sym">$m$ — mass of the charge (kg); $v$ — its speed at B (m/s); $V_A, V_B$ — potentials at the start and the end (V)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Where the potential is zero, there is no field."</b> Midway between a plus and a minus charge the potential is 0&nbsp;V, yet the field there is strong. The field depends on the <i>slope</i> of the potential, not on its height.</li>
+  <li><b>"Where there is no field, the potential is zero."</b> Midway between two equal plus charges the field cancels, but the potential is high: it is the top of a saddle.</li>
+  <li><b>"Voltage flows through a circuit."</b> Current flows; voltage is always <i>between</i> two points, like a difference in height.</li>
+  <li><b>"High voltage alone is what hurts."</b> A rubbed balloon sits at thousands of volts, but only a tiny charge can flow from it. What harms is a large current pushed through the body, which a mains socket can keep up and a balloon cannot.</li>
+</ul></div>
+<p><b>About the model.</b> The charges sit on small balls 1 cm across, held in place; outside a ball each counts as a point charge, inside it the potential is that of its surface. The picture is a flat slice through three-dimensional space that contains all the charges, and the potential is zero far away. The colours run from blue (low) to red (high), squeezed near the charges, where the potential climbs steeply; the hill shading only makes the landscape easier to see. The released test charge has a mass of 10 mg; its motion is computed with the velocity Verlet method, without gravity or air drag, and shown four times slower than real.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose "one charge" (+4 nC): A is 5 cm from it at 719 V, B is 10 cm away at 360 V. Twice as far, the potential halves. Drag A out to 10 cm as well: the field there reads 3.60 kV/m instead of 14.38 kV/m, a quarter.</li>
+  <li>In "plus and minus", A sits on the dashed 0 V line, yet the field there is 13.69 kV/m. In "two equal plus", A sits midway between the charges: the field is 0, but the potential is 1.44 kV.</li>
+  <li>Back in "plus and minus", the voltmeter reads −1.16 kV. Drag B along the contour line it sits on: the reading hardly changes. Each line you cross changes it by 250 V. Carrying the 0.5 nC test charge from A to B takes −0.581 µJ: negative, because the field does the work.</li>
+  <li>Look at the lowest plot: the field along the dashed line, worked out from the charges (green), and minus the slope of the potential curve above it (orange dots) lie on top of each other, whatever A and B you choose.</li>
+  <li>Press ▶: the test charge rolls downhill into the pit of the −4 nC charge, swings past it and climbs back up the other side. At its fastest, 0.45 s after letting go, it has dropped 2247 V and moves at 47.4 cm/s, the same as $\sqrt{2 q \Delta V / m}$ (the two readouts agree). Make the test charge negative: it rolls towards the plus charge instead, because for a minus charge the landscape is upside down. The energy drift of the computation stays below $2 \times 10^{-7}$.</li>
+  <li>Choose "unequal": B sits on the 0 V line, which is a circle 3.8 cm across around the −2 nC charge. Outside it, the larger plus charge wins.</li>
+</ul></div>
+<div class="refs">References: G. Green, "An Essay on the Application of Mathematical Analysis to the Theories of Electricity and Magnetism" (Nottingham, 1828); OpenStax, "University Physics Volume 2", chapter 7 (Electric Potential), sections 7.2–7.5 (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 24 (Electric Potential); NIST, CODATA 2022 values of the vacuum permittivity and elementary charge; BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), the volt; D. J. Griffiths, "Introduction to Electrodynamics", chapter 2.3.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const KC = 8.9875517862e9, MT = 1e-5, RB = 0.5, SLOW = 4, V0 = 1000;   // Coulomb constant (CODATA 2022); test mass 10 mg (kg); ball radius (cm); slow motion; colour scale (V)
+const PRE = { one: [[4, 0, 0]], dipole: [[4, -5, 0], [-4, 5, 0]], like: [[4, -5, 0], [4, 5, 0]], unequal: [[5, -2, 0], [-2, 2, 0]] };   // [nC, cm, cm]
+const PROBES = { one: [[5, 0], [10, 0]], dipole: [[0, 4], [3, 1]], like: [[0, 0], [0, 5]], unequal: [[0, 4], [2.762, 1.905]] };   // B on the 0 V circle
+const P = new L.Plot("#c", { height: 350, xlim: [-12, 12], ylim: [-7, 7], equal: true, pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 175, xlim: [0, 10], ylim: [-1000, 1000], pad: { l: 60, r: 14, t: 12, b: 34 } });
+const W = new L.Plot("#c3", { height: 160, xlim: [0, 10], ylim: [-1, 1], pad: { l: 60, r: 14, t: 12, b: 34 } });
+const qf = (v) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(+v).toFixed(1) + " nC";
+const fV = (v) => Math.abs(v) < 0.5 ? "0 V" : (v < 0 ? "−" : "") + (Math.abs(v) >= 1e3 ? (Math.abs(v) / 1e3).toFixed(2) + " kV" : Math.abs(v).toFixed(0) + " V");
+const ui = L.controls("#ctl", {
+  pre: { type: "select", label: "charges", options: { one: "one charge (+4 nC)", dipole: "plus and minus (±4 nC)", like: "two equal plus (+4 nC each)", unequal: "unequal: +5 and −2 nC" }, value: "dipole" },
+  qt: { label: "test charge", min: -1, max: 1, step: 0.1, value: 0.5, fmt: qf },
+  dv: { type: "select", label: "contour lines every", options: { 100: "100 V", 250: "250 V", 500: "500 V" }, value: "250" },
+  shade: { type: "check", label: "hill shading (3D look)", value: true },
+  arrows: { type: "check", label: "field arrows", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Let the test charge go at A", primary: true, id: "play" }, { label: "Put it back", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key, v) => { loop.stop(); if (key === "pre") setPreset(v.pre); BG = null; init(); draw(); });
+let C = [], A = [0, 4], B = [3, 1], S = null, BG = null, BGKEY = "";
+function setPreset(k) { C = PRE[k].map(([q, x, y]) => ({ q, x, y })); [A, B] = PROBES[k].map((p) => p.slice()); }
+function pot(x, y) {   // volts at (x, y) in cm; inside a ball the potential of its surface
+  let v = 0; for (const c of C) v += KC * c.q * 1e-9 / (Math.max(Math.hypot(x - c.x, y - c.y), RB) / 100); return v;
+}
+function field(x, y) {   // V/m (= N/C)
+  let ex = 0, ey = 0;
+  for (const c of C) { const dx = (x - c.x) / 100, dy = (y - c.y) / 100, r = Math.hypot(dx, dy); if (r < RB / 100) continue; const f = KC * c.q * 1e-9 / (r * r * r); ex += f * dx; ey += f * dy; }
+  return [ex, ey];
+}
+function init() { S = { x: A[0], y: A[1], vx: 0, vy: 0, t: 0, K: 0, trail: [A.slice()], done: false, why: "" }; S.V0 = pot(S.x, S.y); }
+const acc = (x, y) => { const [ex, ey] = field(x, y), f = ui.v.qt * 1e-9 / MT; return [f * ex, f * ey]; };   // m/s²
+const energy = () => 0.5 * MT * (S.vx ** 2 + S.vy ** 2) + ui.v.qt * 1e-9 * pot(S.x, S.y);
+function step(h = 5e-5) {   // velocity Verlet; positions in cm, speeds in m/s
+  if (S.done) return;
+  const a = acc(S.x, S.y); S.x += 100 * (S.vx * h + 0.5 * a[0] * h * h); S.y += 100 * (S.vy * h + 0.5 * a[1] * h * h);
+  const b = acc(S.x, S.y); S.vx += 0.5 * (a[0] + b[0]) * h; S.vy += 0.5 * (a[1] + b[1]) * h; S.t += h; S.K = Math.max(S.K, 0.5 * MT * (S.vx ** 2 + S.vy ** 2));
+  const l = S.trail[S.trail.length - 1]; if (Math.hypot(S.x - l[0], S.y - l[1]) > 0.1) S.trail.push([S.x, S.y]);
+  for (const c of C) if (Math.hypot(S.x - c.x, S.y - c.y) < RB + 0.25) { S.done = true; S.why = "hits a charge"; }
+  if (Math.abs(S.x) > 13 || Math.abs(S.y) > 8) { S.done = true; S.why = "leaves the picture"; }
+  if (S.t > 3) { S.done = true; S.why = "stopped after 3 s"; }
+}
+const mark = (c, X, Y, r, q) => { c.beginPath(); c.arc(X, Y, r, 0, 2 * Math.PI); c.fillStyle = q > 0 ? L.col("s8") : q < 0 ? L.col("s1") : L.col("surface"); c.fill(); c.strokeStyle = L.col("ink"); c.lineWidth = 1; c.stroke(); if (q === 0) return; c.strokeStyle = L.col("surface"); c.lineWidth = 2; c.beginPath(); c.moveTo(X - r * 0.5, Y); c.lineTo(X + r * 0.5, Y); if (q > 0) { c.moveTo(X, Y - r * 0.5); c.lineTo(X, Y + r * 0.5); } c.stroke(); };
+function background() {   // potential map, contours, arrows and charges: cached, they change only with the charges and the theme
+  const c = P.ctx, key = JSON.stringify([C, ui.v.dv, ui.v.shade, ui.v.arrows, L.col("surface"), c.canvas.width, c.canvas.height]);
+  if (BG && key === BGKEY) { c.putImageData(BG, 0, 0); return; }
+  P.clear();
+  const lx = -Math.SQRT1_2, ly = Math.SQRT1_2;   // light from the upper left
+  P.field((x, y) => {
+    const v = pot(x, y), t = Math.tanh(v / V0), col = L.div(t);
+    if (!ui.v.shade) return [col[0], col[1], col[2], 0.85];
+    const [ex, ey] = field(x, y), s = (1 - t * t) / V0 / 100, zx = -ex * s, zy = -ey * s;   // slope of the squeezed height, per cm
+    const k = L.clamp(1 - 4 * (zx * lx + zy * ly), 0.68, 1.18);
+    return [Math.min(255, col[0] * k), Math.min(255, col[1] * k), Math.min(255, col[2] * k), 0.9];
+  }, { res: 3 });
+  const dv = +ui.v.dv, lv = []; for (let v = dv; v <= 8000; v += dv) lv.push(v, -v);
+  P.contour((x, y) => pot(x, y), lv, { step: 5, color: L.col("ink"), width: 1, alpha: 0.55 });
+  P.contour((x, y) => pot(x, y), [0], { step: 5, color: L.col("ink"), width: 1.6, dash: [5, 4], alpha: 0.8 });
+  if (ui.v.arrows) for (let i = -7; i <= 7; i++) for (let j = -4; j <= 4; j++) {
+    const x = i * 1.6, y = j * 1.6; if (C.some((b) => Math.hypot(b.x - x, b.y - y) < 0.9)) continue;
+    const [a, b] = field(x, y), n = Math.hypot(a, b); if (n < 1) continue;
+    P.arrow(x - 0.42 * a / n, y - 0.42 * b / n, x + 0.42 * a / n, y + 0.42 * b / n, { color: L.col("ink"), alpha: L.clamp(0.25 + 0.3 * Math.log10(n / 1500), 0.2, 0.95), width: 1.5, head: 5 });
+  }
+  const few = C.length < 5;
+  C.forEach((b) => { mark(c, P.X(b.x), P.Y(b.y), P.sx(RB), b.q); if (few) P.text(qf(b.q), b.x, b.y, { size: 11, align: "center", dy: P.sx(RB) + 10, color: L.col("ink") }); });
+  BG = c.getImageData(0, 0, c.canvas.width, c.canvas.height); BGKEY = key;
+}
+function draw() {
+  background();
+  const c = P.ctx, VA = pot(A[0], A[1]), VB = pot(B[0], B[1]), qt = ui.v.qt;
+  P.clip(true);
+  P.line([A[0], B[0]], [A[1], B[1]], { color: L.col("ink"), width: 1.6, dash: [3, 3] });
+  if (S.trail.length > 1) P.polyline([...S.trail, [S.x, S.y]], { color: L.col("s3"), width: 3 });
+  for (const [p, lab] of [[A, "A"], [B, "B"]]) { c.beginPath(); c.arc(P.X(p[0]), P.Y(p[1]), 8, 0, 2 * Math.PI); c.fillStyle = L.col("surface"); c.fill(); c.strokeStyle = L.col("ink"); c.lineWidth = 2; c.stroke(); P.text(lab, p[0], p[1], { size: 11, weight: 700, align: "center", baseline: "middle", color: L.col("ink"), halo: false }); }
+  if (S.t > 0 || S.trail.length > 1) mark(c, P.X(S.x), P.Y(S.y), 6, qt);
+  P.clip(false);
+  // potential along the line from A to B
+  const len = Math.hypot(B[0] - A[0], B[1] - A[1]), N = 240, ux = len > 0 ? (B[0] - A[0]) / len : 1, uy = len > 0 ? (B[1] - A[1]) / len : 0;
+  const ss = L.linspace(0, Math.max(len, 1e-6), N + 1), vs = ss.map((s) => pot(A[0] + ux * s, A[1] + uy * s));
+  const lo = Math.max(-8000, Math.min(...vs)), hi = Math.min(8000, Math.max(...vs)), pad = Math.max(100, 0.12 * (hi - lo));
+  Q.setLimits([0, Math.max(len, 0.5)], [lo - pad, hi + pad]);
+  Q.clear().axes({ xlabel: "distance from A towards B (cm)", ylabel: "potential (V)" });
+  Q.hline(0, { color: L.col("ink2"), dash: [2, 4], width: 1 });
+  if (len > 0.05) {
+    Q.line(ss, vs, { color: L.col("s7"), width: 2.4 });
+    Q.hline(VA, { color: L.col("s4"), dash: [4, 3], width: 1.2 }); Q.hline(VB, { color: L.col("s2"), dash: [4, 3], width: 1.2 });
+    Q.dot(0, VA, { r: 5, color: L.col("s4") }); Q.dot(len, VB, { r: 5, color: L.col("s2") });
+    Q.text("A", 0, VA, { dx: 9, dy: -8, size: 11, weight: 700, color: L.col("ink") }); Q.text("B", len, VB, { dx: -16, dy: -8, size: 11, weight: 700, color: L.col("ink") });
+  }
+  // field along the line: from the field formula and from the slope of the potential
+  const es = ss.map((s) => { const [ex, ey] = field(A[0] + ux * s, A[1] + uy * s); return (ex * ux + ey * uy) / 1e3; });
+  const ds = ss[1] - ss[0], sl = [], sv = []; for (let i = 6; i < N; i += 12) { sl.push(ss[i]); sv.push(-(vs[i + 1] - vs[i - 1]) / (2 * ds) * 100 / 1e3); }
+  const elo = Math.max(-500, Math.min(0, ...es)), ehi = Math.min(500, Math.max(0, ...es)), ep = Math.max(1, 0.12 * (ehi - elo));
+  W.setLimits([0, Math.max(len, 0.5)], [elo - ep, ehi + ep]);
+  W.clear().axes({ xlabel: "distance from A towards B (cm)", ylabel: "field along it (kV/m)" });
+  W.hline(0, { color: L.col("ink2"), dash: [2, 4], width: 1 });
+  if (len > 0.05) { W.clip(true); W.line(ss, es, { color: L.col("s3"), width: 2.4 }); W.points(sl.map((s, i) => [s, sv[i]]), { r: 3.5, color: L.col("s2") }); W.clip(false); }
+  const [ex, ey] = field(A[0], A[1]), EA = Math.hypot(ex, ey), Vn = pot(S.x, S.y);
+  const vE = Math.sqrt(Math.max(0, 2 * qt * 1e-9 * (S.V0 - Vn) / MT)), dE = S.t > 0 && S.K > 0 ? Math.abs(energy() - qt * 1e-9 * S.V0) / Math.max(Math.abs(qt * 1e-9 * S.V0), S.K) : null;
+  const sup = (d) => [...String(d)].map((z) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[z]).join("");
+  L.readout("#ro", { "potential at A": fV(VA), "potential at B": fV(VB), "voltmeter, B minus A": fV(VB - VA), "field at A": EA < 1 ? "0" : (EA / 1e3).toFixed(2) + " kV/m",
+    "work to carry the test charge from A to B": qt === 0 ? "0" : ((qt * 1e-9 * (VB - VA)) * 1e6).toFixed(3).replace("-", "−") + " µJ",
+    ...(S.t > 0 ? { "after letting go": S.t.toFixed(3) + " s" + (S.done ? ", " + S.why : ""), "speed": (100 * Math.hypot(S.vx, S.vy)).toFixed(1) + " cm/s", "speed from the voltage dropped": (100 * vE).toFixed(1) + " cm/s",
+      ...(dE === null ? {} : { "energy drift": dE < 1e-9 ? "< 10⁻⁹" : dE.toExponential(1).replace(/e-(\d+)$/, (m, d) => " × 10⁻" + sup(d)) }) } : {}) });
+}
+P.ondraw = () => { BG = null; draw(); }; Q.ondraw = draw; W.ondraw = draw;
+let grab = null;
+P.interact({ down: (x, y) => { const d = [[A[0], A[1], "A"], [B[0], B[1], "B"], ...C.map((b, i) => [b.x, b.y, i])].map(([a, b, k]) => [Math.hypot(a - x, b - y), k]).sort((a, b) => a[0] - b[0])[0]; if (d[0] > 1.2) return false; grab = d[1]; loop.stop(); return true; },
+  drag: (x, y) => { x = L.clamp(Math.round(x * 4) / 4, -11.5, 11.5); y = L.clamp(Math.round(y * 4) / 4, -6.5, 6.5); if (grab === "A") A = [x, y]; else if (grab === "B") B = [x, y]; else { C[grab] = { q: C[grab].q, x, y }; BG = null; } init(); draw(); }, up: () => { grab = null; } });
+L.legend("#leg", [{ label: "high potential", color: L.rgbStr(L.div(0.8)), kind: "box" }, { label: "low potential", color: L.rgbStr(L.div(-0.8)), kind: "box" }, { label: "equipotential lines", color: L.col("ink2"), kind: "line" }, { label: "0 V", color: L.col("ink2"), kind: "dash" }, { label: "path of the released charge", color: L.col("s3"), kind: "line" }, { label: "drag A, B and the charges", color: L.col("ink"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "potential along the dashed line A → B", color: L.col("s7"), kind: "line" }, { label: "level of A", color: L.col("s4"), kind: "dash" }, { label: "level of B", color: L.col("s2"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "field along the line, from the charges", color: L.col("s3"), kind: "line" }, { label: "minus the slope of the potential above", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (S.done || ui.v.qt === 0) init(); const n = Math.min(400, Math.round(Math.min(dt, 0.05) / SLOW / 5e-5)); for (let i = 0; i < n && !S.done; i++) step(); draw(); if (S.done || ui.v.qt === 0) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let the test charge go at A", "⏸ Pause"]);
+setPreset("dipole");
+
+// mechanism flow: from stored energy to volts, hills and pits, contour lines, downhill field, a released charge
+(() => {
+  const kQ = KC * 4e-9, Vr = (r) => kQ / (r / 100), qT = 0.5e-9;   // +4 nC; r in cm
+  const r5 = 5, r10 = 10, W510 = qT * (Vr(r5) - Vr(r10));
+  const PA = [-2, 3], VA1 = KC * 4e-9 / (Math.hypot(PA[0] + 5, PA[1]) / 100), VA2 = -KC * 4e-9 / (Math.hypot(PA[0] - 5, PA[1]) / 100);
+  const LV = [3000, 2500, 2000, 1500, 1000, 500], rad = LV.map((v) => kQ / v * 100);   // equipotential radii (cm)
+  const rS = kQ / 2000 * 100, rE = kQ / 500 * 100, run = [];   // released from the 2000 V line to the 500 V line, integrated
+  { let r = rS / 100, v = 0, t = 0; const h = 2e-5; while (r < rE / 100 && t < 2) { const a = qT * kQ / (r * r) / MT; v += a * h; r += v * h; t += h; run.push([t, r * 100, v]); } }
+  const vEnd = run[run.length - 1][2], tEnd = run[run.length - 1][0];
+  const ball = (g, x, y, q, r = 14) => mark(g.ctx, x, y, r, q);
+  const steps = [
+    { how: 0, title: "Pushing against the force stores energy", dur: 4.5, text: "Left: lifting a stone up a hill stores energy in its height. Right: pushing a +0.5 nC charge from 10 cm to 5 cm towards a +4 nC charge takes " + (W510 * 1e6).toFixed(2) + " µJ of work, now stored in its position.",
+      draw(g, p) { const x0 = g.W * 0.04, x1 = g.W * 0.44, base = g.H * 0.82, hill = (u) => base - g.H * 0.55 * Math.exp(-((u - 0.62) ** 2) / 0.05);
+        const pts = L.range(61).map((i) => [x0 + (x1 - x0) * i / 60, hill(i / 60)]); g.line([...pts, [x1, base], [x0, base]], { color: "s4", fill: g.a("s4", 0.18), close: true, lw: 2 });
+        const u = 0.15 + 0.4 * g.seg(p, 0.1, 0.8), bx = x0 + (x1 - x0) * u; g.dot(bx, hill(u) - 9, 9, { tone: "ink2" }); g.text((x0 + x1) / 2, g.H * 0.1, "stone: energy m g h", { size: 12, color: "ink2" });
+        const s = g.W * 0.035, cx = g.W * 0.56, cy = g.H * 0.55; ball(g, cx, cy, 1); g.text(cx, cy + 28, "+4 nC", { size: 12 });
+        const r = g.lerp(r10, r5, g.seg(p, 0.1, 0.8)), tx = cx + r * s; g.arrow(tx + 46, cy, tx + 14, cy, { color: "s2", lw: 2.5, alpha: p < 0.85 ? 1 : 0.3 }); ball(g, tx, cy, 1, 8);
+        g.text(cx + r5 * s, cy - 26, "5 cm", { size: 11, color: "ink2" }); g.text(cx + r10 * s, cy - 26, "10 cm", { size: 11, color: "ink2" }); g.line([[cx + r5 * s, cy - 18], [cx + r5 * s, cy + 18]], { color: "axis", dash: [3, 3] }); g.line([[cx + r10 * s, cy - 18], [cx + r10 * s, cy + 18]], { color: "axis", dash: [3, 3] });
+        g.chip(g.W * 0.76, g.H * 0.86, "stored: " + (W510 * 1e6).toFixed(2) + " µJ", { tone: "s2", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 1, title: "Energy per coulomb: the potential", dur: 4.5, text: "At 5 cm from the +4 nC charge, 0.5 nC stores " + (0.5e-9 * Vr(5) * 1e6).toFixed(2) + " µJ, 1 nC stores twice that, −0.5 nC stores minus that. Divided by the charge, all three give " + Vr(5).toFixed(0) + " V: a property of the place.",
+      draw(g, p) { const x0 = g.W * 0.1, rows = [["+0.5 nC", 1, 9, 0.5], ["+1 nC", 1, 12, 1], ["−0.5 nC", -1, 9, -0.5]]; rows.forEach(([lab, q, r, n], k) => { const y = g.H * (0.2 + 0.28 * k), a = g.seg(p, 0.05 + 0.25 * k, 0.3 + 0.25 * k), x = g.W * 0.33; ball(g, x0, y, 1, 13); g.line([[x0 + 16, y], [x - r - 2, y]], { color: "axis", dash: [3, 4] }); if (a > 0.02) { ball(g, x, y, q, r); g.text(x, y + 22, lab, { size: 12, alpha: a }); g.text(g.W * 0.45, y, "U = " + (n * 1e-9 * Vr(5) * 1e6).toFixed(2).replace("-", "−") + " µJ", { size: 13, color: "s2", bold: true, align: "left", alpha: a }); g.chip(g.W * 0.85, y, "U ÷ q = " + Vr(5).toFixed(0) + " V", { tone: "s7", alpha: a }); } }); } },
+    { how: 2, title: "Hills, pits, and plain addition", dur: 5, text: "Plus raises the potential, minus lowers it. At the point shown, the +4 nC charge gives " + VA1.toFixed(0) + " V and the −4 nC charge " + VA2.toFixed(0).replace("-", "−") + " V. No arrows: the potential is " + (VA1 + VA2).toFixed(0) + " V. Below, the landscape along the line through both charges.",
+      draw(g, p) { const s = g.W / 24, cx = g.W / 2, cy = g.H * 0.5, X = (x) => cx + x * s, Y = (y) => cy - y * s, xp = X(PA[0]), yp = Y(PA[1]);
+        g.line([[X(-5), Y(0)], [xp, yp], [X(5), Y(0)]], { color: "axis", dash: [4, 4] }); ball(g, X(-5), Y(0), 1); ball(g, X(5), Y(0), -1); g.text(X(-5), Y(0) + 26, "+4 nC", { size: 12 }); g.text(X(5), Y(0) + 26, "−4 nC", { size: 12 }); g.dot(xp, yp, 6, { tone: "ink" });
+        const a = g.seg(p, 0.05, 0.3), b = g.seg(p, 0.3, 0.55), c = g.seg(p, 0.55, 0.8); g.chip(xp - 70, yp - 18, "+" + VA1.toFixed(0) + " V", { tone: "s8", alpha: a }); g.chip(xp + 70, yp - 18, VA2.toFixed(0).replace("-", "−") + " V", { tone: "s1", alpha: b }); g.chip(xp, yp - 46, "sum: " + (VA1 + VA2).toFixed(0) + " V", { tone: "s7", alpha: c });
+        const by = g.H * 0.86, ph = g.H * 0.09, vv = (x) => L.clamp((KC * 4e-9 / (Math.max(Math.abs(x + 5), 0.5) / 100) - KC * 4e-9 / (Math.max(Math.abs(x - 5), 0.5) / 100)) / 4000, -1, 1); g.line([[X(-11.5), by], [X(11.5), by]], { color: "axis", dash: [2, 4] });
+        const d = g.seg(p, 0.15, 0.9), pts = L.range(231).map((i) => -11.5 + 0.1 * i).filter((x) => x <= -11.5 + 23 * d).map((x) => [X(x), by - ph * vv(x)]); if (pts.length > 1) g.line(pts, { color: "s7", lw: 2.5 }); g.text(X(-11.5), by - ph - 6, "potential along the line", { size: 11, color: "ink2", align: "left" }); } },
+    { how: 3, title: "Equipotentials: the contour lines", dur: 5, text: "Around one +4 nC charge the lines of 3000, 2500, … 500 V are circles. Equal steps in volts sit ever closer together near the charge. A charge carried along the 1000 V circle never changes its energy: no work.",
+      draw(g, p) { const s = g.H * 0.4 / rad[5], cx = g.W * 0.42, cy = g.H * 0.5; rad.forEach((r, k) => { const a = g.seg(p, 0.04 + 0.08 * k, 0.16 + 0.08 * k); if (a <= 0) return; g.ctx.save(); g.ctx.globalAlpha = a; g.ring(cx, cy, r * s, { tone: k === 4 ? "s3" : "ink2", lw: k === 4 ? 2.5 : 1.3 }); g.ctx.restore(); if (k === 0 || k === 4 || k === 5) { const t = [-2.4, 0, -0.75, 0, -0.75, -0.75][k], ro = r * s + 4; g.text(cx + ro * Math.cos(t), cy + ro * Math.sin(t) - 4, LV[k] + " V", { size: 11, color: k === 4 ? "s3" : "ink2", align: k === 0 ? "right" : "left", alpha: a }); } });
+        ball(g, cx, cy, 1, 10); const u = g.seg(p, 0.6, 1), ang = Math.PI * (1.1 + 0.45 * u), r = rad[4] * s; if (p > 0.6) { ball(g, cx + r * Math.cos(ang), cy + r * Math.sin(ang), 1, 8); g.chip(g.W * 0.82, g.H * 0.5, "along 1000 V: work 0", { tone: "s3", alpha: u }); } } },
+    { how: 4, title: "The field points straight downhill", dur: 4.5, text: "The field crosses every contour line at a right angle, from high to low potential. Where the lines crowd, the drop per metre is large and the field strong: " + (kQ / (rad[1] / 100) ** 2 / 1e3).toFixed(0) + " kV/m at the 2500 V line, " + (kQ / (rad[5] / 100) ** 2 / 1e3).toFixed(1) + " kV/m at the 500 V line.",
+      draw(g, p) { const s = g.H * 0.4 / rad[5], cx = g.W * 0.42, cy = g.H * 0.5; rad.forEach((r, k) => { g.ring(cx, cy, r * s, { tone: "ink2", lw: 1.2 }); }); ball(g, cx, cy, 1, 10);
+        const a = g.seg(p, 0.1, 0.7); for (let k = 0; k < 12; k++) { const t = 2 * Math.PI * k / 12 + 0.26; [1, 3, 5].forEach((j) => { const r = rad[j] * s, E = kQ / (rad[j] / 100) ** 2, l = L.clamp(14 * Math.sqrt(E / 5e4), 5, 26) * a; if (l > 1) g.arrow(cx + r * Math.cos(t), cy + r * Math.sin(t), cx + (r + l) * Math.cos(t), cy + (r + l) * Math.sin(t), { color: "s3", lw: 1.8, head: 5 }); }); }
+        g.chip(g.W * 0.84, g.H * 0.3, "crowded: strong", { tone: "s3", alpha: g.seg(p, 0.6, 0.85) }); g.chip(g.W * 0.84, g.H * 0.7, "spread: weak", { alpha: g.seg(p, 0.7, 0.95) }); } },
+    { how: 5, title: "A released charge rolls downhill", dur: 5, text: "Let a +0.5 nC charge of 10 mg go on the 2000 V line. Pushed outwards, it reaches the 500 V line after " + (tEnd * 1e3).toFixed(0) + " ms. It has dropped 1500 V, so it gained $q\\,\\Delta V = 0.75$ µJ: $v = \\sqrt{2 q \\Delta V / m} = " + (vEnd * 100).toFixed(1) + "$ cm/s.",
+      draw(g, p) { const s = g.H * 0.4 / rad[5], cx = g.W * 0.36, cy = g.H * 0.5; rad.forEach((r, k) => g.ring(cx, cy, r * s, { tone: k === 2 || k === 5 ? "s4" : "ink2", lw: k === 2 || k === 5 ? 2.2 : 1 })); ball(g, cx, cy, 1, 10);
+        g.text(cx - rad[2] * s * 0.71 - 4, cy - rad[2] * s * 0.71 - 4, "2000 V", { size: 11, color: "s4", align: "right" }); g.text(cx + rad[5] * s * 0.71 + 4, cy - rad[5] * s * 0.71 - 4, "500 V", { size: 11, color: "s4", align: "left" });
+        const u = g.seg(p, 0.05, 0.75), k = Math.min(run.length - 1, Math.floor(u * (run.length - 1))), [, r, v] = run[k], ang = 0.45; ball(g, cx + r * s * Math.cos(ang), cy + r * s * Math.sin(ang), 1, 8);
+        g.chip(g.W * 0.82, g.H * 0.3, "speed " + (v * 100).toFixed(1) + " cm/s", { tone: "s3" }); g.chip(g.W * 0.82, g.H * 0.45, "dropped " + (2000 - kQ / (r / 100)).toFixed(0).replace("-", "−") + " V", { tone: "s4" }); } },
+  ];
+  L.flow({ title: "Watch the potential at work", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>
