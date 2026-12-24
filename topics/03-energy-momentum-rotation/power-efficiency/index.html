@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Power and efficiency</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="power-efficiency">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Carry a heavy box up the stairs slowly, or run up with it. At the top the box is equally high, so you did the same <a href="../../03-energy-momentum-rotation/work/index.html">work</a> on it both times. But running leaves you breathless, because you did that work in less time. How fast work is done is called power. A weak motor can lift anything a strong one can, given the right gears and enough patience; what the strong one buys you is speed.</p>
+  <p>No machine passes on all the energy it receives. Wires warm up, gears rub, air is stirred. Efficiency is the share that ends up doing the job you wanted. The rest does not vanish; it spreads out as heat.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The job fixes the useful work: lifting a mass $m$ through a height $h$ takes $W = mgh$, however fast you do it.</li>
+    <li>The time fixes the power: $P = W/t$. Half the time needs twice the power.</li>
+    <li>The motor turns part of the electrical energy into heat in its windings and bearings, and passes on the rest.</li>
+    <li>The gears and the rope take their share of what reaches them. Efficiencies in a chain multiply.</li>
+    <li>So the socket must deliver more than the useful power: input power = useful power divided by the overall efficiency.</li>
+  </ol>
+</div>
+<h2>How many horses is a steam engine?</h2>
+<p>Thomas Savery, who built steam pumps for mines, was already comparing his engine with teams of horses in 1702. The comparison became a unit through James Watt. He was selling improved steam engines to people who had been using horses to turn their mills, and they wanted to know how many horses an engine would replace. In 1782 he worked out from the pull and the walking pace of a mill horse that it delivers about 32,400 foot-pounds of work a minute. The next year he and his partner Matthew Boulton rounded this up to 33,000, and that is still the mechanical horsepower: 745.7 W. A 1993 study in <i>Nature</i> found the figure reasonable for a horse working all day; for a few seconds a horse can reach nearly 15 horsepower.</p>
+<p>In August 1882 the engineer William Siemens proposed naming the electrical unit of power after Watt: the power of a current of one ampere driven by one volt. One watt is one joule per second, and it is now the <a href="../../01-foundations/si-units/index.html">SI unit</a> for power of every kind, mechanical, electrical or thermal.</p>
+$$ P = \frac{W}{t} $$
+<span class="fx"><b>In words:</b> power is work divided by the time it took. Lifting 100 kg by 10 m is 9810 J of work; done in 10 s that is 981 W, done in 20 s only 490.5 W. If the work is not done at a steady rate, this gives the average power. On a graph of energy against time, power is the <a href="../../01-foundations/graphs-slopes-areas/index.html">slope</a>.<span class="sym">$P$ — power (W, watts: $1\,\mathrm{W} = 1\,\mathrm{J/s}$); $W$ — work done or energy transferred (J); $t$ — time taken (s)</span></span>
+$$ P = F\,v $$
+<span class="fx"><b>In words:</b> while a force pushes something along at speed $v$, it does work at the rate force times speed. This follows from $W = Fd$ divided by $t$. It explains why a car on a steep hill needs a low gear: with a fixed engine power, more force is only possible at a lower speed. It also explains why the last bit of top speed is so costly: <a href="../../02-motion-forces/drag-terminal-velocity/index.html">air drag</a> grows with the square of the speed, so the power to beat it grows with the cube.<span class="sym">$F$ — force along the motion (N); $v$ — speed (m/s)</span></span>
+$$ \eta = \frac{E_{\text{useful}}}{E_{\text{in}}} = \frac{P_{\text{useful}}}{P_{\text{in}}} $$
+<span class="fx"><b>In words:</b> efficiency compares what you get with what you pay for. It is a plain number between 0 and 1, usually given in percent. It can never be more than 100 %, because energy is <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conserved</a>. What counts as "useful" depends on the job: the heat of a lamp is a loss, the heat of a kettle is the point.<span class="sym">$\eta$ — efficiency, the Greek letter eta (no unit); $E_{\text{in}}$ — energy put in (J); $E_{\text{useful}}$ — energy that does the job (J)</span></span>
+$$ \eta_{\text{total}} = \eta_1 \times \eta_2 \times \dots $$
+<span class="fx"><b>In words:</b> when energy passes through several machines in a row, each takes its cut of what it receives, so the efficiencies multiply. A 90 % motor driving 80 % gears gives $0.90 \times 0.80 = 0.72$, or 72 %. A chain is always less efficient than its worst link.<span class="sym">$\eta_1, \eta_2$ — efficiencies of the stages, as fractions</span></span>
+<h2>Some real numbers</h2>
+<ul>
+  <li><b>Electric motors</b> are very good: a 7.5 kW four-pole motor of efficiency class IE3 must reach 90.4 % at full load, and a 75 kW one 95.0 %.</li>
+  <li><b>A petrol car</b> uses only about 12 to 30 % of the fuel's energy to move along the road, depending on how it is driven. Most of the rest leaves the engine as heat. Part of this is a hard limit for any engine that runs on heat, set by the <a href="../../05-heat-thermodynamics/entropy-second-law/index.html">second law of thermodynamics</a>.</li>
+  <li><b>A cyclist</b> turns roughly 20 % of the food energy used into work on the pedals. This is why cycling warms you up.</li>
+  <li><b>The electricity bill</b> counts kilowatt-hours: the energy of 1000 W for one hour, 3.6 MJ. Used without losses, one kilowatt-hour could lift 100 kg by 3670 m.</li>
+</ul>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Power is the same as energy."</b> Power is the rate, energy the amount. A kilowatt is a rate; a kilowatt-hour is an amount. There is no such thing as "kilowatts per hour" on your bill.</li>
+  <li><b>"A more powerful motor does more work."</b> It can do the same work sooner. The load at the top of the shaft has gained the same energy either way.</li>
+  <li><b>"The lost energy disappears."</b> Every joule is still there, as slightly warmer motor, gears and air. It is lost only to you.</li>
+  <li><b>"Two losses of 10 % and 20 % make 30 %."</b> The second stage loses 20 % of the 90 % it receives. The chain loses 28 %.</li>
+</ul></div>
+<p><b>About the lab.</b> An electric motor winds up a rope through a set of gears and lifts a load at a steady speed. The two efficiencies are set by you and stay constant; real ones depend on the load and the speed, and a real motor also needs a little extra power at the start to get the load moving. The energy diagram on the right (called a Sankey diagram) is drawn to scale as shares of the input: the width of each arrow is its share of the power. The lift is played at real speed if it takes 6 s or less, and faster otherwise. $g = 9.81\,\mathrm{m/s^2}$; 1 hp = 745.7 W.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (100 kg, 10 m, 10 s): the useful power is 981 W, or 1.32 hp. With a 90 % motor and 80 % gears the socket must deliver 1363 W, and 382 W ends up as heat.</li>
+  <li>Set the time to 5 s: the useful power doubles to 1962 W and the green line gets twice as steep, but the useful energy is still 9.81 kJ. At 20 s the power is 491 W.</li>
+  <li>Set both efficiencies to 50 %: only 25 % gets through, not 0 %. The input rises to 3924 W to do the same job.</li>
+  <li>Lift 1000 kg by 20 m in 60 s: 3270 W of useful power, 4.39 hp. Four of Watt's horses would not quite manage it.</li>
+</ul></div>
+<div class="refs">References: OpenStax, "University Physics Volume 1", section 7.4 Power (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 7; T. Savery, "The Miner's Friend" (London, 1702); R. D. Stevenson and R. J. Wassersug, "Horsepower from a horse", Nature 364, 195 (1993); C. W. Siemens, presidential address, Report of the 52nd Meeting of the British Association for the Advancement of Science (Southampton, 1882); NIST, "Guide for the Use of the International System of Units", Special Publication 811, appendix B.9 (horsepower); IEC 60034-30-1, "Rotating electrical machines: efficiency classes of line operated AC motors" (2014), as tabulated in an ABB technical note (2018); US Department of Energy and EPA, fueleconomy.gov, "Where the energy goes: gasoline vehicles"; T. Korff et al., "Effect of pedaling technique on mechanical effectiveness and efficiency in cyclists", Medicine and Science in Sports and Exercise 39 (2007).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, HP = 745.7;
+const P = new L.Plot("#c", { height: 310, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, 30], ylim: [0, 20], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  m: { label: "load m", min: 10, max: 1000, step: 10, value: 100, fmt: (v) => v + " kg" },
+  h: { label: "height h", min: 2, max: 20, step: 1, value: 10, fmt: (v) => v + " m" },
+  t: { label: "time for the lift t", min: 5, max: 60, step: 1, value: 10, fmt: (v) => v + " s" },
+  em: { label: "efficiency of the motor", min: 50, max: 98, step: 1, value: 90, fmt: (v) => v + " %" },
+  eg: { label: "efficiency of gears and rope", min: 50, max: 98, step: 1, value: 80, fmt: (v) => v + " %" },
+  btns: { type: "buttons", items: [{ label: "▶ Lift", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+let now = 0;   // time since the start of the lift (s)
+function init() { now = 0; }
+function model(m, h, t, em, eg) {
+  const W = m * G * h, Pu = W / t, eta = em * eg, Pin = Pu / eta;
+  return { W, Pu, eta, Pin, lossM: Pin * (1 - em), lossG: Pin * em * (1 - eg), Ein: W / eta, F: m * G, v: h / t };
+}
+const cur = () => model(ui.v.m, ui.v.h, ui.v.t, ui.v.em / 100, ui.v.eg / 100);
+const watts = (p) => (p >= 9999.5 ? (p / 1000 + 1e-9).toFixed(1) + " kW" : (p + 1e-6).toFixed(0) + " W");
+const ceilNice = (v) => { const e = 10 ** Math.floor(Math.log10(v)); for (const q of [1, 2, 2.5, 5, 10]) if (q * e >= v * 0.999999) return q * e; return 10 * e; };
+// Sankey diagram: shares of the input as band widths. x, y = top left of the input band, H = width of the full input band
+function sankey(g, x, y, W, H, em, eg, lab, show = 3) {
+  const h1 = H * (1 - em), hm = H * em, h2 = hm * (1 - eg), hu = hm * eg, r = 12, xa = x + W * 0.24, xb = Math.max(x + W * 0.56, xa + r + h1 + 40), xe = x + W - 14, drop = y + H + 44;
+  const c = g.ctx, band = (col, path) => { c.save(); c.beginPath(); path(); c.closePath(); c.fillStyle = g.c(col); c.fill(); c.restore(); };
+  band("s1", () => { c.moveTo(x, y); c.lineTo(xa, y); c.lineTo(xa, y + H); c.lineTo(x, y + H); c.lineTo(x + 12, y + H / 2); });
+  const loss = (x0, bot, h, col) => band(col, () => { const cy = bot + r, xl = x0 + r, xr = x0 + r + h, mid = (xl + xr) / 2, wing = Math.max(7, h * 0.32);
+    c.moveTo(x0, bot - h); c.arc(x0, cy, r + h, -Math.PI / 2, 0); c.lineTo(xr, drop); c.lineTo(xr + wing, drop); c.lineTo(mid, drop + 8 + h * 0.4); c.lineTo(xl - wing, drop); c.lineTo(xl, drop); c.lineTo(xl, cy); c.arc(x0, cy, r, 0, -Math.PI / 2, true); });
+  if (show >= 1) { loss(xa, y + H, h1, "s8"); band("s1", () => { c.moveTo(xa - 0.5, y); c.lineTo(xb, y); c.lineTo(xb, y + hm); c.lineTo(xa - 0.5, y + hm); }); }
+  if (show >= 2) { loss(xb, y + hm, h2, "s2"); const wing = Math.max(7, hu * 0.16);
+    band("s3", () => { c.moveTo(xb - 0.5, y); c.lineTo(xe - 16, y); c.lineTo(xe - 16, y - wing); c.lineTo(xe + 10, y + hu / 2); c.lineTo(xe - 16, y + hu + wing); c.lineTo(xe - 16, y + hu); c.lineTo(xb - 0.5, y + hu); }); }
+  g.text(x + 18, y - 24, "from the socket", { size: 11.5, align: "left", color: "ink2" }); g.text(x + 18, y - 10, lab.in, { size: 12.5, align: "left", bold: true });
+  if (show >= 1) { g.text(xa + r + h1 / 2, drop + 22 + h1 * 0.4, "motor heat", { size: 11.5, color: "ink2" }); g.text(xa + r + h1 / 2, drop + 37 + h1 * 0.4, lab.m, { size: 12.5, bold: true }); }
+  if (show >= 2) { g.text(xb + r + h2 / 2, drop + 22 + h2 * 0.4, "gear heat", { size: 11.5, color: "ink2" }); g.text(xb + r + h2 / 2, drop + 37 + h2 * 0.4, lab.g, { size: 12.5, bold: true });
+    g.text(xe - 4, y - 38, "useful: lifting", { size: 11.5, align: "right", color: "ink2" }); g.text(xe - 4, y - 24, lab.u, { size: 12.5, align: "right", bold: true }); }
+  return { xa, xb, xe, h1, hm, h2, hu };
+}
+function winch(g, x, w, top, base, frac, load, hText, o = {}) {   // tower with a load; frac = height reached, 0..1
+  const xr = x + w * 0.66, xm = x + w * 0.2, bh = 30, y0 = base - bh, y1 = top + 34, yl = y0 + (y1 - y0) * frac;
+  g.line([[x, base], [x + w, base]], { color: "ink2", lw: 2 });
+  g.line([[xm, top + 6], [xr + 10, top + 6]], { color: "ink2", lw: 4 }); g.line([[xm, base], [xm, top + 6]], { color: "ink2", lw: 4 });
+  g.line([[xm + 14, base - 18], [xm + 14, top + 14]], { color: "s7", lw: 1.8 }); g.line([[xm + 14, top + 14], [xr, top + 14]], { color: "s7", lw: 1.8 }); g.line([[xr, top + 14], [xr, yl]], { color: "s7", lw: 1.8 });
+  g.dot(xr, top + 14, 6, { tone: "ink2" }); g.dot(xm + 14, top + 14, 6, { tone: "ink2" });
+  g.box(xm - 12, base - 28, 46, 27, { fill: "s1", stroke: "s1", text: "motor", size: 11.5, r: 4, color: g.on(g.c("s1")) });
+  const bw = 58; g.box(xr - bw / 2, yl, bw, bh, { fill: "s4", stroke: "ink", text: load, size: 12, r: 3, color: g.on(g.c("s4")) });
+  if (hText) { const xh = xr + bw / 2 + 9; g.line([[xr - bw / 2 - 4, y1 + bh], [xh + 5, y1 + bh]], { color: "ink2", lw: 1, dash: [4, 3] }); g.arrow(xh, base - 2, xh, y1 + bh + 2, { color: "ink2", lw: 1.4, head: 7 }); g.text(xh + 6, (base + y1 + bh) / 2, hText, { size: 12, align: "left" }); }
+  if (o.up) g.arrow(xr, yl - 4, xr, yl - 4 - o.up, { color: "s3", lw: 3, head: 10 });
+}
+const kit = L.flow.kit(P.ctx);
+function draw() {
+  const M = cur(), f = now / ui.v.t, em = ui.v.em / 100, eg = ui.v.eg / 100;
+  P.clear(); kit.colors = {}; const W = P.sx(1), H = P.sy(1); kit.W = W; kit.H = H;
+  winch(kit, 6, W * 0.33, 14, H - 16, f, ui.v.m + " kg", ui.v.h + " m");
+  sankey(kit, W * 0.41, 64, W * 0.58, 116, em, eg, { in: watts(M.Pin) + " (100 %)", m: watts(M.lossM), g: watts(M.lossG), u: watts(M.Pu) + " (" + (M.eta * 100).toFixed(0) + " %)" });
+  const T = ui.v.t > 30 ? 60 : 30;
+  Q.setLimits([0, T], [0, ceilNice(M.Ein / 1000 * 1.05)]);
+  Q.clear().axes({ xlabel: "time (s)", ylabel: "energy so far (kJ)" });
+  Q.line([0, ui.v.t], [0, M.Ein / 1000], { color: L.col("s1"), width: 1.5, dash: [5, 4] }); Q.line([0, ui.v.t], [0, M.W / 1000], { color: L.col("s3"), width: 1.5, dash: [5, 4] });
+  if (f > 0) { Q.band([0, now], [0, M.W / 1000 * f], [0, M.Ein / 1000 * f], { color: L.col("s8"), alpha: 0.18 }); Q.line([0, now], [0, M.Ein / 1000 * f], { color: L.col("s1"), width: 3 }); Q.line([0, now], [0, M.W / 1000 * f], { color: L.col("s3"), width: 3 }); }
+  Q.dot(now, M.Ein / 1000 * f, { r: 5, color: L.col("s1") }); Q.dot(now, M.W / 1000 * f, { r: 5, color: L.col("s3") });
+  L.readout("#ro", { "useful power": watts(M.Pu), "in horsepower": (M.Pu / HP).toFixed(2) + " hp", "power from the socket": watts(M.Pin), "overall efficiency": (M.eta * 100).toFixed(1) + " %",
+    "turned into heat": watts(M.Pin - M.Pu), "useful energy, whole lift": (M.W / 1000).toFixed(2) + " kJ", "energy from the socket": (M.Ein / 1000).toFixed(2) + " kJ", "force × speed": M.F.toFixed(0) + " N × " + M.v.toFixed(2) + " m/s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "power supplied", color: L.col("s1"), kind: "box" }, { label: "useful power", color: L.col("s3"), kind: "box" }, { label: "heat in the motor", color: L.col("s8"), kind: "box" }, { label: "heat in gears and rope", color: L.col("s2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "energy taken from the socket", color: L.col("s1"), kind: "line" }, { label: "energy given to the load", color: L.col("s3"), kind: "line" }, { label: "heat so far", color: L.col("s8"), kind: "box" }]);
+const loop = L.loop((dt) => { if (now >= ui.v.t) now = 0; now = Math.min(ui.v.t, now + dt * Math.max(1, ui.v.t / 6)); draw(); if (now >= ui.v.t) return false; });
+L.playButton(ui.els.play, loop, ["▶ Lift", "⏸ Pause"]);
+
+// mechanism flow: the default lift, 100 kg, 10 m, 10 s, 90 % motor, 80 % gears
+(() => {
+  const M = model(100, 10, 10, 0.9, 0.8), lab = { in: watts(M.Pin), m: watts(M.lossM), g: watts(M.lossG), u: watts(M.Pu) };
+  const tower = (g, f, o) => winch(g, 10, g.W * 0.34, 18, g.H - 18, f, "100 kg", "10 m", o);
+  const S = (g, show) => sankey(g, g.W * 0.42, g.H * 0.24, g.W * 0.56, Math.min(116, g.H * 0.36), 0.9, 0.8, lab, show);
+  const steps = [
+    { how: 0, title: "The job", dur: 3.5, text: "Raise 100 kg by 10 m. The useful work is $100 \\times 9.81 \\times 10 = 9810$ J, at any speed.",
+      draw(g, p) { tower(g, g.seg(p, 0, 0.9)); const x = g.W * 0.5; g.text(x, g.H * 0.36, "useful work", { size: 13, align: "left", color: "ink2" }); g.text(x, g.H * 0.36 + 28, (9810 * g.seg(p, 0, 0.9)).toFixed(0) + " J", { size: 26, align: "left", bold: true, color: "s3" }); } },
+    { how: 1, title: "The time sets the power", dur: 4.5, text: "In 10 s this takes $9810/10 = 981$ W, a little more than one horsepower. In 5 s it would take 1962 W, in 20 s only 490.5 W.",
+      draw(g, p) { tower(g, 1); const x = g.W * 0.5, w = g.W * 0.3; g.text(x, g.H * 0.16, "power needed for the same 9810 J", { size: 12.5, align: "left", color: "ink2" });
+        [[20, 490.5], [10, 981], [5, 1962]].forEach(([t, pw], i) => { const y = g.H * 0.26 + i * g.H * 0.2, a = g.seg(p, i * 0.25, i * 0.25 + 0.35); g.text(x, y + 13, t + " s", { size: 13, align: "left", bold: true, alpha: a }); g.box(x + 40, y, Math.max(1, w * pw / 1962 * a), 26, { fill: i === 1 ? "s3" : "s7", stroke: i === 1 ? "s3" : "s7", r: 3, alpha: a }); g.text(x + 48 + w * pw / 1962 * a, y + 13, pw.toFixed(i ? 0 : 1) + " W", { size: 12.5, align: "left", bold: true, alpha: a }); }); } },
+    { how: 2, title: "The motor takes its cut", dur: 4, text: "Of the 1363 W from the socket, the 90 % motor passes on 1226 W. The other 136 W warm its windings and bearings.",
+      draw(g, p) { tower(g, 0.35); S(g, p > 0.35 ? 1 : 0); g.text(g.W * 0.8, g.H * 0.24 + 40, "1226 W →", { size: 13, bold: true, alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 3, title: "The gears take theirs", dur: 4, text: "The gears and the rope lose 20 % of the 1226 W that reach them: 245 W. What is left is 981 W: $0.90 \\times 0.80 = 0.72$ of the input.",
+      draw(g, p) { tower(g, 0.65); S(g, p > 0.3 ? 2 : 1); } },
+    { how: 4, title: "What the socket must supply", dur: 4.5, text: "To deliver 981 W at the hook, the socket supplies $981/0.72 = 1363$ W. Over 10 s that is 13.6 kJ in, 9.8 kJ into the load and 3.8 kJ of heat.",
+      draw(g, p) { tower(g, 1); const x = g.W * 0.48, w = g.W * 0.44, y = g.H * 0.3, u = g.seg(p, 0, 0.5), v = g.seg(p, 0.45, 0.9);
+        g.text(x, y - 14, "in: 13.6 kJ", { size: 13, bold: true, align: "left" }); g.box(x, y, Math.max(1, w * u), 34, { fill: "s1", stroke: "s1", r: 3 });
+        const y2 = y + 92; g.text(x, y2 - 14, "load: 9.8 kJ", { size: 13, bold: true, align: "left", alpha: v }); g.text(x + w, y2 - 14, "heat: 3.8 kJ", { size: 13, bold: true, align: "right", alpha: v });
+        g.box(x, y2, w * 0.72, 34, { fill: "s3", stroke: "s3", r: 3, alpha: v }); g.box(x + w * 0.72, y2, w * 0.28, 34, { fill: "s8", stroke: "s8", r: 3, alpha: v }); } },
+  ];
+  L.flow({ title: "Watch power flow through a winch", steps, height: (w) => Math.max(290, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

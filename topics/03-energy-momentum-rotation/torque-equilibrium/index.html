@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torque and static equilibrium</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="torque-equilibrium" data-noterms="work">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A small child can balance a big adult on a seesaw. The child only has to sit further out. What counts for turning is not the force alone but the force together with its distance from the pivot, and that combination is called torque. It is why a door handle is on the side away from the hinges: push right next to the hinge and the door hardly moves, however hard you try.</p>
+  <p>For something to stay at rest, two things have to balance. The forces must cancel, or it would start to move off. And the torques must cancel, or it would start to turn. A bridge, a crane, a bookshelf and your own body standing still all pass both tests.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Choose a pivot. For each force, find its lever arm: the distance from the pivot to the line along which the force acts, measured at right angles to that line.</li>
+    <li>Torque is force times lever arm. Count it positive if it would turn the object anticlockwise, negative if clockwise.</li>
+    <li>Add up all the torques, including the one from the object's own weight, which acts at its <a href="../../03-energy-momentum-rotation/centre-of-mass/index.html">centre of mass</a>.</li>
+    <li>If the sum is not zero, the object starts to turn towards the winning side.</li>
+    <li>If the sum of the torques is zero, and the support carries the whole weight so that the forces cancel too, the object stays at rest: static equilibrium.</li>
+  </ol>
+</div>
+<h2>Archimedes' lever</h2>
+<p>People used levers, balances and cranes long before anyone could explain them. Archimedes, in the third century BCE, turned the matter into a theory in his work <i>On the Equilibrium of Planes</i>. Starting from simple statements, such as "equal weights at equal distances are in equilibrium", he argued that two weights balance at distances inversely proportional to their sizes: three times the weight, a third of the distance. This is the law of the lever. The word "torque", from the Latin for "to twist", is much younger; it appeared in English in 1884 and is credited to the engineer James Thomson.</p>
+$$ \tau = r\,F\,\sin\varphi = r_\perp F $$
+<span class="fx"><b>In words:</b> torque is the force times its lever arm. Pulling at right angles to a wrench ($\sin 90° = 1$) uses its whole length; pulling along the wrench turns nothing at all. The unit is the newton metre. It looks like the joule, but torque is not an energy: here the force and the distance are at right angles, while in <a href="../../03-energy-momentum-rotation/work/index.html">work</a> they point the same way.<span class="sym">$\tau$ — torque (N m), the Greek letter tau; $r$ — distance from the pivot to the point where the force acts (m); $F$ — force (N); $\varphi$ — angle between the arm and the force; $r_\perp = r\sin\varphi$ — lever arm (m)</span></span>
+$$ \sum \vec F = 0 \qquad\text{and}\qquad \sum \tau = 0 $$
+<span class="fx"><b>In words:</b> the two conditions for static equilibrium. The first says that nothing pushes the object off, as in a <a href="../../02-motion-forces/free-body-diagrams/index.html">free-body diagram</a> of an object at rest. The second says that nothing turns it. Both are needed: two equal and opposite forces that act along different lines, like your hands on a steering wheel, add up to no force but still turn the wheel. If an object is in equilibrium the torques cancel about <i>every</i> point, so in a calculation you may choose the pivot that makes life easiest, usually where an unknown force acts.<span class="sym">$\sum$ — "add up all of them", with their signs or directions</span></span>
+$$ m_1 d_1 = m_2 d_2 $$
+<span class="fx"><b>In words:</b> the law of the lever for two weights on opposite sides of the pivot. The full balance is $m_1 g d_1 = m_2 g d_2$; $g$ is the same on both sides and drops out, so a seesaw that balances here would balance on the Moon. It also shows the bargain a lever offers: with an arm three times as long you need a third of the force, but your end has to move three times as far. The <a href="../../03-energy-momentum-rotation/work/index.html">work</a> is the same.<span class="sym">$m_1, m_2$ — masses (kg); $d_1, d_2$ — distances from the pivot (m)</span></span>
+<h2>Wrenches, cranes and falling over</h2>
+<p>Bolts are tightened to a stated torque. Volvo, for example, gives 110 N m for the wheel nuts of its V40 with steel rims. With a wrench 25 cm long that takes 440 N at the end, about the weight of a 45 kg person; with a 50 cm wrench 220 N is enough. A tower crane carries a heavy counterweight on the short arm behind its mast, so that the load on the long arm does not tip it.</p>
+<p>The same bookkeeping explains toppling. The weight acts at the centre of mass. As long as that is above the area enclosed by the feet, the torque of the weight pulls a slightly tilted object back upright. Once the centre of mass has moved outside that area, the torque turns it further over. This is why racing cars are low and wide, and why you lean forward before you can get up from a chair.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The heavier side always goes down."</b> The side with the larger torque goes down. In the lab 10 kg can beat 30 kg.</li>
+  <li><b>"If the forces cancel, nothing happens."</b> The object's centre of mass stays put, but the object may still start to spin.</li>
+  <li><b>"Balanced means half the weight on each side."</b> It means equal torques. A hammer balanced on a finger has the short heavy side and the long light side.</li>
+  <li><b>"The pivot does nothing."</b> It pushes up with the whole weight of beam and loads. It has no torque about itself only because its lever arm is zero.</li>
+</ul></div>
+<p><b>About the lab.</b> A stiff, uniform beam 4 m long rests on a pivot 0.9 m above the ground; its weight acts at its middle (the cross). The three loads are treated as points on the beam. While you set things up the beam is held level. Press ▶ to let go: if there is a net torque, the beam turns according to the rotational form of Newton's second law, until one end hits the ground (RK4, steps of 1 ms, no friction). A real seesaw with its loads sitting above the pivot is a bit less stable than this one, and a child at rest on a balanced seesaw needs only a small push to go up. $g = 9.81\,\mathrm{m/s^2}$; anticlockwise torques are positive.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults: A (30 kg, 1.5 m to the left) has +441.5 N m; B (20 kg) and C (10 kg) on the right have −294.3 and −49.1. The net torque is +98.1 N m, and the left side goes down in 1.11 s.</li>
+  <li>Drag C out to the 1.5 m mark, on top of B: its torque triples to −147.2 N m, the net is 0.0, and the beam stays level when you let go.</li>
+  <li>Reset, then press "Pivot to the balance point". The pivot moves to −0.14 m, the centre of mass of beam and loads. The net torque is zero again, and the pivot still carries 686.7 N, the whole weight.</li>
+  <li>Set B to 0 kg, C to 10 kg and A to 30 kg. Put A at −0.6 m and C at +2.0 m: 10 kg beats 30 kg, with a net torque of −19.6 N m.</li>
+</ul></div>
+<div class="refs">References: Archimedes, "On the Equilibrium of Planes", Book I, in T. L. Heath (ed.), "The Works of Archimedes" (Cambridge University Press, 1897); OpenStax, "University Physics Volume 1", sections 10.6 Torque and 12.1 Conditions for static equilibrium (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 10 and 12; "Torque", Merriam-Webster dictionary (word origin, first use about 1884); Volvo Cars, V40 owner's manual, "Wheel nuts".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, LEN = 4, HP = 0.9, DT = 0.001, TONE = ["s1", "s2", "s7"], NAME = ["A", "B", "C"];
+const P = new L.Plot("#c", { height: 270, xlim: [-2.7, 2.7], ylim: [-0.45, 2.55], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 5], ylim: [-500, 500], pad: { l: 60, r: 14, t: 14, b: 30 } });
+const R3 = new L.Plot("#c3", { height: 170, xlim: [-2, 2], ylim: [-500, 500], pad: { l: 60, r: 14, t: 12, b: 38 } });
+const kit = L.flow.kit(P.ctx), onFill = (name) => kit.on(L.col(name));
+const POS0 = [-1.5, 1.5, 0.5];
+let pos = POS0.slice(), pv = 0, th = 0, w = 0, t = 0, drag = -1;   // load positions, pivot (m), tilt (rad, anticlockwise), its rate, time since letting go
+const kgf = (v) => v + " kg";
+const ui = L.controls("#ctl", {
+  a: { label: "load A", min: 0, max: 50, step: 1, value: 30, fmt: kgf }, b: { label: "load B", min: 0, max: 50, step: 1, value: 20, fmt: kgf },
+  c: { label: "load C", min: 0, max: 50, step: 1, value: 10, fmt: kgf }, M: { label: "mass of the beam", min: 0, max: 30, step: 1, value: 10, fmt: kgf },
+  p: { label: "position of the pivot", min: -1.5, max: 1.5, step: 0.05, value: 0, fmt: (v) => fx(v, 2) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Let go", primary: true, id: "play" }, { label: "Hold level", onClick: () => { loop.stop(); init(); draw(); } },
+    { label: "Pivot to the balance point", onClick: () => { loop.stop(); init(); const b = balance(); if (b !== null) { ui.set("p", b, false); pv = b; } draw(); } },
+    { label: "Reset", onClick: () => { loop.stop(); pos = POS0.slice(); [["a", 30], ["b", 20], ["c", 10], ["M", 10], ["p", 0]].forEach(([k, v]) => ui.set(k, v, false)); pv = 0; init(); draw(); } }] },
+}, (k, v) => { loop.stop(); if (k === "p") pv = v; init(); draw(); });
+function fx(v, d) { return (Math.abs(v) < 0.5 * 10 ** -d ? 0 : +v).toFixed(d).replace("-", "−"); }
+const masses = () => [ui.v.a, ui.v.b, ui.v.c];
+// torques about the pivot at p with the beam level: loads A, B, C and the beam's own weight (acts at x = 0)
+const torques = (p) => [...masses().map((m, i) => -m * G * (pos[i] - p)), -ui.v.M * G * (0 - p)];
+const netT = (p) => L.sum(torques(p));
+const total = () => L.sum(masses()) + ui.v.M;
+const balance = () => (total() > 0 ? L.sum(masses().map((m, i) => m * pos[i])) / total() : null);
+const inertia = (p) => L.sum(masses().map((m, i) => m * (pos[i] - p) ** 2)) + ui.v.M * (LEN * LEN / 12 + p * p);
+const limit = (s) => Math.asin(Math.min(1, HP / (LEN / 2 + s * pv)));   // tilt at which the end touches the ground: s = +1 left end, -1 right end
+function init() { th = 0; w = 0; t = 0; }
+const landed = () => th >= limit(1) - 1e-9 || th <= -limit(-1) + 1e-9;
+function step() {   // RK4 for I dω/dt = τ cos θ (the lever arms shrink as cos θ when the beam tilts)
+  const T = netT(pv), I = inertia(pv), f = (a) => (Math.abs(T) < 1e-9 || I <= 0 ? 0 : T * Math.cos(a) / I), h = DT;
+  const k1 = [w, f(th)], k2 = [w + h / 2 * k1[1], f(th + h / 2 * k1[0])], k3 = [w + h / 2 * k2[1], f(th + h / 2 * k2[0])], k4 = [w + h * k3[1], f(th + h * k3[0])];
+  th += h / 6 * (k1[0] + 2 * k2[0] + 2 * k3[0] + k4[0]); w += h / 6 * (k1[1] + 2 * k2[1] + 2 * k3[1] + k4[1]); t += h;
+  if (landed()) { th = th > 0 ? limit(1) : -limit(-1); w = 0; }
+}
+const done = () => landed() || t >= 4;
+const size = (m) => 24 + 5.5 * Math.cbrt(m);   // side of a load on the drawing (pixels)
+function boxes() {   // where each load sits (beam coordinates, px above the beam): loads close together are stacked
+  const m = masses(), out = [];
+  [0, 1, 2].filter((i) => m[i] > 0).forEach((i) => { const s = size(m[i]); let up = 0; out.forEach((q) => { if (Math.abs(P.sx(pos[i] - pos[q.i])) < (s + q.s) / 2) up = Math.max(up, q.up + q.s); }); out.push({ i, s, up }); });
+  return out;
+}
+function draw() {
+  const m = masses(), T = torques(pv), net = L.sum(T), ctx = P.ctx, col = (n) => L.col(n);
+  P.clear();
+  P.line([-2.7, 2.7], [0, 0], { color: col("ink2"), width: 2.5 });
+  const px = P.X(pv), py = P.Y(HP), S = P.sx(1), Sy = P.sy(1), k = S / Sy;
+  ctx.save(); ctx.beginPath(); ctx.moveTo(px, py + 4); ctx.lineTo(px - 24, P.Y(0)); ctx.lineTo(px + 24, P.Y(0)); ctx.closePath(); ctx.fillStyle = col("ink2"); ctx.fill(); ctx.restore();
+  // the beam and everything on it, turned about the pivot (drawn in pixels; the drawing's vertical scale only sets the pivot height)
+  const vis = landed() ? Math.asin(L.clamp(P.sy(HP) / (S * (LEN / 2 + Math.sign(th) * pv)), -1, 1)) * Math.sign(th) : th * Math.asin(L.clamp(P.sy(HP) / (S * (LEN / 2 + (Math.sign(th) || 1) * pv)), -1, 1)) / limit(Math.sign(th) || 1);
+  ctx.save(); ctx.translate(px, py); ctx.rotate(-vis);
+  ctx.fillStyle = col("s4"); ctx.strokeStyle = col("ink"); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.rect(S * (-LEN / 2 - pv), -5, S * LEN, 10); ctx.fill(); ctx.stroke();
+  ctx.font = "10.5px sans-serif"; ctx.textAlign = "center"; ctx.textBaseline = "top";
+  for (let q = -4; q <= 4; q++) { const x = S * (q / 2 - pv); ctx.strokeStyle = col("ink"); ctx.beginPath(); ctx.moveTo(x, -5); ctx.lineTo(x, q % 2 ? 0 : 5); ctx.stroke(); }
+  { const x = S * (0 - pv); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(x - 5, -5); ctx.lineTo(x + 5, 5); ctx.moveTo(x + 5, -5); ctx.lineTo(x - 5, 5); ctx.stroke(); }
+  boxes().forEach(({ i, s, up }) => { const x = S * (pos[i] - pv), y = -5 - up - s; ctx.fillStyle = col(TONE[i]); ctx.strokeStyle = col("ink"); ctx.lineWidth = 1.2; ctx.beginPath(); ctx.rect(x - s / 2, y, s, s); ctx.fill(); ctx.stroke();
+    ctx.fillStyle = onFill(TONE[i]); ctx.textBaseline = "middle"; ctx.font = "700 12.5px sans-serif"; ctx.fillText(NAME[i], x, y + s / 2 - 5); ctx.font = "600 10.5px sans-serif"; ctx.fillText(m[i] + " kg", x, y + s / 2 + 8); });
+  ctx.restore();
+  if (th === 0) { for (let q = -2; q <= 2; q++) if (Math.abs(q - pv) > 0.2) P.text(fx(q, 0) + " m", q, HP, { size: 10.5, align: "center", color: col("ink2"), dy: 15 });
+    m.forEach((mm, i) => { const x = pos[i] + 0.07 * [0, 1, 2].filter((j) => j < i && m[j] > 0 && Math.abs(pos[j] - pos[i]) < 0.05).length; if (mm > 0) P.arrow(x, HP - 0.17, x, HP - 0.17 - 0.62 * mm / 50, { color: col(TONE[i]), width: 3, head: 8 }); }); }
+  const bal = Math.abs(net) < 0.05;
+  P.text(bal ? "balanced: net torque 0" : (net > 0 ? "↺ left side goes down" : "right side goes down ↻"), 0, 2.38, { size: 13.5, weight: 700, align: "center", color: bal ? col("s3") : col("s8") });
+  const lab = [...NAME, "beam", "net"], v = [...T, net], cols = [...TONE, "s4", bal ? "s3" : "s8"], top = Math.max(100, ...v.map(Math.abs)) * 1.28;
+  Q.setLimits([0, 5], [-top, top]);
+  Q.clear().axes({ ylabel: "torque (N m)", xticks: [] });
+  Q.hline(0, { color: col("ink2"), width: 1.2 });
+  v.forEach((q, i) => { const x = i + 0.5; Q.rect(x - 0.3, 0, x + 0.3, q, { color: col(cols[i]), alpha: 1 }); Q.text(fx(q, 1), x, q, { size: 11.5, weight: 700, align: "center", color: col("ink"), dy: q >= 0 ? -10 : 10 }); Q.text(lab[i], x, -top, { size: 12, align: "center", weight: 700, color: col("ink"), dy: 13 }); });
+  Q.text("↺ anticlockwise", 4.98, top, { size: 11, align: "right", color: col("ink2"), dy: 8 }); Q.text("↻ clockwise", 4.98, -top, { size: 11, align: "right", color: col("ink2"), dy: -9 });
+  const b = balance(), e = Math.max(100, Math.abs(netT(-2)), Math.abs(netT(2))) * 1.05;
+  const e10 = 10 ** Math.floor(Math.log10(e)), tk = [5, 2, 1].find((q) => q * e10 <= 0.95 * e || q === 1) * e10;
+  R3.setLimits([-2, 2], [-e, e]);
+  R3.clear().axes({ xlabel: "position of the pivot (m)", ylabel: "net torque (N m)", yticks: [-tk, 0, tk] });
+  R3.hline(0, { color: col("ink2"), width: 1.2 }); R3.fn((x) => netT(x), { from: -2, to: 2, color: col("ink"), width: 2.5 });
+  if (b !== null) { R3.vline(b, { color: col("s3"), dash: [5, 4], width: 1.6 }); R3.text("balance point " + fx(b, 2) + " m", b, e * 0.82, { size: 11.5, weight: 700, color: col("s3"), dx: b > 0.6 ? -8 : 8, align: b > 0.6 ? "right" : "left" }); }
+  R3.dot(pv, net, { r: 6, color: bal ? col("s3") : col("s8") });
+  L.readout("#ro", { "net torque about the pivot": fx(net, 1) + " N m", "push of the pivot upwards": (total() * G).toFixed(1) + " N", "positions of A, B, C": pos.map((q) => fx(q, 1)).join(", ") + " m", "pivot": fx(pv, 2) + " m",
+    "balance point": b === null ? "–" : fx(b, 2) + " m", "since letting go": t.toFixed(2) + " s" + (landed() ? " (on the ground)" : "") });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+P.interact({ down: (x, y) => { drag = -1; const X = P.X(x), Y = P.Y(y); boxes().forEach(({ i, s, up }) => { const by = P.Y(HP) - 5 - up; if (Math.abs(X - P.X(pos[i])) < s / 2 + 5 && (th !== 0 || (Y < by + 8 && Y > by - s - 8))) drag = i; }); if (drag < 0) return false; loop.stop(); init(); draw(); return true; },
+  drag: (x) => { if (drag >= 0) { pos[drag] = L.clamp(Math.round(x * 10) / 10, -2, 2); init(); draw(); } }, up: () => { drag = -1; } });
+L.legend("#leg", [{ label: "loads: drag them along the beam", color: L.col("s1"), kind: "box" }, { label: "beam; × marks its centre of mass", color: L.col("s4"), kind: "box" }, { label: "arrows: weights", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop((dt) => { if (done()) init(); for (let i = 0; i < Math.round(dt / DT) && !done(); i++) step(); draw(); if (done()) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let go", "⏸ Pause"]);
+
+// mechanism flow: beam with A (30 kg at -1.5 m), B (20 kg at 1.5 m), C (10 kg at 0.5 m, then at 1.5 m)
+(() => {
+  const mA = 30, mB = 20, mC = 10, W = (m) => m * G, tq = (m, x) => -m * G * x, f1 = (v) => fx(v, 1);
+  const scene = (g, xc, tilt, o = {}) => { const S = Math.min(130, (g.W - 60) / 4.3), cx = g.W * 0.5, cy = g.H * 0.46, X = (x) => cx + S * x, al = o.dim || (() => 1);
+    g.line([[20, cy + 62], [g.W - 20, cy + 62]], { color: "ink2", lw: 2 }); g.line([[cx, cy + 4], [cx - 20, cy + 62], [cx + 20, cy + 62]], { color: "ink2", fill: "ink2", close: true });
+    const c = g.ctx; c.save(); c.translate(cx, cy); c.rotate(-tilt); g.box(-2 * S, -5, 4 * S, 10, { fill: "s4", stroke: "ink", r: 2, lw: 1.2 }); g.line([[-5, -5], [5, 5]], { color: "ink", lw: 2 }); g.line([[5, -5], [-5, 5]], { color: "ink", lw: 2 });
+    const same = Math.abs(xc - 1.5) < 0.3; [[mA, -1.5, "s1", "A", 0], [mB, 1.5, "s2", "B", 0], [mC, xc, "s7", "C", same ? 44 : 0]].forEach(([m, x, tn, nm, up], i) => { const s = i === 0 ? 48 : i === 1 ? 44 : 38; g.box(S * x - s / 2, -5 - s - up, s, s, { fill: tn, stroke: "ink", r: 3, text: nm + " " + m, size: 12.5, color: g.on(g.c(tn)), alpha: al(i) }); });
+    c.restore(); return { S, cx, cy, X }; };
+  const list = (g, xc, k, hl) => { const y = g.H * 0.8, items = [["A", tq(mA, -1.5), "s1"], ["B", tq(mB, 1.5), "s2"], ["C", tq(mC, xc), "s7"], ["net", tq(mA, -1.5) + tq(mB, 1.5) + tq(mC, xc), "ink"]], w = Math.min(150, (g.W - 40) / 4), x0 = g.W / 2 - 1.5 * w;
+    items.forEach(([nm, v, tn], i) => { const a = L.clamp(k - i, 0, 1); g.text(x0 + i * w, y, nm, { size: 12, color: "ink2", alpha: a }); g.text(x0 + i * w, y + 19, (v > 0.05 ? "+" : "") + f1(v) + " N m", { size: 13, bold: true, color: i === 3 ? (Math.abs(v) < 0.05 ? "s3" : "s8") : "ink", alpha: a }); }); };
+  const run = (() => { const T0 = tq(mA, -1.5) + tq(mB, 1.5) + tq(mC, 0.5), I = mA * 2.25 + mB * 2.25 + mC * 0.25 + 10 * 16 / 12; let a = 0, v = 0; const out = [0]; while (a < Math.asin(HP / 2) && out.length < 5000) { v += T0 * Math.cos(a) / I * DT; a += v * DT; out.push(a); } return out; })();
+  const steps = [
+    { how: 0, title: "Forces and lever arms", dur: 3.5, text: "A (30 kg) presses down with 294.3 N, 1.5 m to the left of the pivot. The weight points straight down, so its lever arm is the full 1.5 m.",
+      draw(g, p) { const s = scene(g, 0.5, 0, { dim: (i) => (i ? 0.3 : 1) }), a = g.seg(p, 0.05, 0.45), b = g.seg(p, 0.45, 0.8); g.arrow(s.X(-1.5), s.cy + 8, s.X(-1.5), s.cy + 54, { p: a, color: "s1", lw: 4, head: 11 }); g.text(s.X(-1.5) + 10, s.cy + 34, "294.3 N", { size: 12.5, bold: true, align: "left", alpha: a });
+        const y = s.cy - 78; g.arrow(s.cx, y, s.X(-1.5), y, { p: b, color: "ink", lw: 2, head: 8 }); g.line([[s.cx, y - 6], [s.cx, s.cy - 8]], { color: "ink2", lw: 1.2, dash: [3, 3], alpha: b }); g.text((s.cx + s.X(-1.5)) / 2, y - 12, "lever arm 1.5 m", { size: 12.5, bold: true, alpha: b }); } },
+    { how: 1, title: "Torque = force × lever arm", dur: 4, text: "$294.3 \\times 1.5 = 441.5$ N m. On the left the weight would turn the beam anticlockwise, so it counts as positive.",
+      draw(g, p) { const s = scene(g, 0.5, 0, { dim: (i) => (i ? 0.3 : 1) }); g.arrow(s.X(-1.5), s.cy + 8, s.X(-1.5), s.cy + 54, { color: "s1", lw: 4, head: 11 }); const r = 74, pts = L.linspace(Math.PI * 0.32, Math.PI * (0.32 + 0.4 * g.seg(p, 0.1, 0.7)), 24).map((a) => [s.cx + r * Math.cos(a), s.cy - r * Math.sin(a)]); g.line(pts, { color: "s1", lw: 4 });
+        const e = pts[23], d = pts[22]; g.arrow(d[0], d[1], e[0] + (e[0] - d[0]) * 2, e[1] + (e[1] - d[1]) * 2, { color: "s1", lw: 4, head: 13 }); list(g, 0.5, g.seg(p, 0.5, 0.9)); } },
+    { how: 2, title: "Add them all up", dur: 4.5, text: "B gives $-20 \\times 9.81 \\times 1.5 = -294.3$ N m, C gives −49.1. The beam's own weight acts right above the pivot and gives nothing. The sum is +98.1 N m.",
+      draw(g, p) { const s = scene(g, 0.5, 0), a = g.seg(p, 0, 0.3); [[-1.5, 30, "s1"], [1.5, 20, "s2"], [0.5, 10, "s7"]].forEach(([x, m, tn]) => g.arrow(s.X(x), s.cy + 8, s.X(x), s.cy + 8 + 46 * m / 30, { p: a, color: tn, lw: 4, head: 9 })); list(g, 0.5, 1 + 3 * g.seg(p, 0.2, 0.9)); } },
+    { how: 3, title: "Not zero: it turns", dur: 4, text: "Let go, and the beam turns anticlockwise. The left end reaches the ground after " + ((run.length - 1) * DT).toFixed(2) + " s.",
+      draw(g, p) { const i = Math.round((run.length - 1) * Math.min(1, p / 0.8)), S = Math.min(130, (g.W - 60) / 4.3); scene(g, 0.5, run[i] / run[run.length - 1] * Math.asin(Math.min(1, 57 / (2 * S)))); g.text(g.W / 2, 20, "t = " + (i * DT).toFixed(2) + " s", { size: 14, bold: true }); list(g, 0.5, 4); } },
+    { how: 4, title: "Balanced", dur: 5, text: "Move C out to 1.5 m: its torque becomes −147.2 N m and the sum is zero. The pivot pushes up with 686.7 N, exactly the whole weight. Forces and torques both cancel, and the beam stays level.",
+      draw(g, p) { const x = 0.5 + 1.0 * g.seg(p, 0, 0.45), a = g.seg(p, 0.6, 0.9), s = scene(g, x, 0); list(g, x, 4); g.arrow(s.cx, s.cy + 56, s.cx, s.cy + 10, { p: a, color: "s3", lw: 5, head: 13 }); g.chip(s.cx, s.cy - 34, "686.7 N up", { tone: "s3", size: 12.5, alpha: a }); } },
+  ];
+  L.flow({ title: "Watch a beam find its balance", steps, height: (w) => Math.max(280, Math.min(330, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

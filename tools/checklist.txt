@@ -31,14 +31,14 @@ Drag and terminal velocity | air resistance grows with speed until it balances w
 Work | a force does work when it moves something along its direction, W = F d cos theta | work
 Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv² | work-energy-theorem
 Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant | energy-conservation
-Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring
+Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring | springs-hookes-law
 Potential energy diagrams | reading motion from an energy landscape: turning points, stable and unstable equilibria
-Power and efficiency | power is the rate of doing work; efficiency is the useful fraction of energy delivered
+Power and efficiency | power is the rate of doing work; efficiency is the useful fraction of energy delivered | power-efficiency
 Momentum and impulse | momentum p = mv changes by the impulse, force times time, so softer impacts mean smaller peak forces | momentum-impulse
 Conservation of momentum and collisions | in a closed system total momentum is conserved; elastic collisions also keep kinetic energy | momentum-collisions
-Centre of mass | the average position of mass, which moves as if all external forces acted on it
-Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius
-Torque and static equilibrium | torque is force times lever arm; balanced objects need zero net force and zero net torque
+Centre of mass | the average position of mass, which moves as if all external forces acted on it | centre-of-mass
+Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius | rotational-kinematics
+Torque and static equilibrium | torque is force times lever arm; balanced objects need zero net force and zero net torque | torque-equilibrium
 Moment of inertia and rotational dynamics | rotational inertia depends on how mass is spread from the axis, and torque = I alpha
 Angular momentum and its conservation | spinning things keep L = I omega unless torqued, so pulling mass inward speeds the spin
 Newton's law of universal gravitation | every mass attracts every other with a force proportional to the masses and inverse to the distance squared | universal-gravitation

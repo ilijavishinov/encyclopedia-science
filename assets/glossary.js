@@ -14,7 +14,7 @@
   G("SI prefix|unit prefix", "A word or letter in front of a unit that multiplies it by a power of ten, such as kilo (k, a thousand) or micro (µ, a millionth).", "si-units");
   G("newton", "The SI unit of force: the force that changes the speed of one kilogram by one metre per second every second (1 N = 1 kg·m/s²).", "si-units");
   G("joule", "The SI unit of energy and work: one newton pushing through one metre (1 J = 1 N·m).", "si-units");
-  G("watt", "The SI unit of power: one joule per second.", "si-units");
+  G("watt", "The SI unit of power: one joule per second.", "power-efficiency");
   G("kelvin", "The SI unit of temperature. A step of one kelvin is the same size as one degree Celsius, but the scale starts at absolute zero (0 K = −273.15 °C).", "si-units");
   G("ampere", "The SI unit of electric current: about 6.24 × 10¹⁸ elementary charges passing a point each second.", "si-units");
   G("candela", "The SI unit of luminous intensity: how bright a light source looks to the human eye in a given direction.", "si-units");
@@ -76,7 +76,7 @@
   G("inelastic collision|perfectly inelastic collision", "A collision in which part of the kinetic energy turns into heat, sound or deformation; in a perfectly inelastic one the bodies stick together.", "momentum-collisions");
   G("coefficient of restitution", "Speed of separation divided by speed of approach in a collision: 1 for perfectly elastic, 0 when the bodies stick together.", "momentum-collisions");
   G("isolated system", "A group of bodies on which no outside force (or no net outside force) acts, so that their total momentum is conserved.", "momentum-collisions");
-  G("centre of mass|center of mass", "The mass-weighted average position of a group of bodies; with no outside force it moves at a constant velocity, even through collisions.", "momentum-collisions");
+  G("centre of mass|center of mass", "The mass-weighted average position of an object or a group of bodies. It moves as if all the mass were there and all the outside forces acted on it; with none, its velocity never changes.", "centre-of-mass");
   G("Newton's third law|third law of motion", "When one body pushes on another, the other pushes back with a force of the same size in the opposite direction.", "newtons-third-law");
 
   G("gravitational constant|Newtonian constant of gravitation", "The constant G in Newton's law of gravitation, 6.67430 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2022); first measured through Cavendish's experiment of 1798.", "universal-gravitation");
@@ -88,8 +88,8 @@
   G("weightlessness|weightless", "The feeling of having no weight, felt in free fall: gravity still acts, but nothing pushes back on you.", "universal-gravitation");
 
   G("simple harmonic motion|SHM|harmonic oscillator", "Back-and-forth motion in which the acceleration is proportional to the displacement from the middle and points back towards it; the position follows a sine curve and the period does not depend on the amplitude.", "simple-harmonic-motion");
-  G("Hooke's law", "A spring's force is proportional to its stretch or compression, F = −kx, as long as it is not stretched too far.", "simple-harmonic-motion");
-  G("spring constant|spring stiffness", "The force needed per metre of stretch of a spring (N/m): a large value means a stiff spring.", "simple-harmonic-motion");
+  G("Hooke's law", "A spring's force is proportional to its stretch or compression, F = −kx, as long as it is not stretched too far.", "springs-hookes-law");
+  G("spring constant|spring stiffness", "The force needed per metre of stretch of a spring (N/m): a large value means a stiff spring.", "springs-hookes-law");
   G("restoring force", "A force that always pulls a displaced object back towards its resting position.", "simple-harmonic-motion");
   G("amplitude", "The largest displacement from the middle in an oscillation or a wave.", "simple-harmonic-motion");
   G("period of oscillation|oscillation period", "The time of one full back-and-forth cycle, in seconds.", "simple-harmonic-motion");
@@ -622,6 +622,29 @@
   G("reference frame|reference frames|frame of reference|frames of reference", "The object treated as standing still, with axes and a clock, relative to which positions and velocities are measured.", "relative-velocity");
   G("Galilean transformation", "The rule for changing between two frames that move steadily relative to each other: subtract V·t from positions and V from velocities; accelerations stay the same. It holds for speeds far below that of light.", "relative-velocity");
   G("principle of relativity|Galilean relativity", "The laws of motion are the same in every frame moving at a constant velocity, so no experiment inside a steadily moving cabin can show that it moves (Galileo, 1632).", "relative-velocity");
+
+  G("elastic potential energy|elastic energy", "The energy stored in a stretched or squeezed spring, ½kx² for a spring that obeys Hooke's law; it is given back when the spring returns to its natural length.", "springs-hookes-law");
+  G("natural length", "The length of a spring when nothing pulls or pushes on it; stretch and compression are measured from here.", "springs-hookes-law");
+  G("elastic limit", "The largest stretch after which a material still returns to its original shape; beyond it, it stays bent or stretched for good.", "springs-hookes-law");
+  G("useful power|average power|mechanical power", "The rate at which work is done or energy is delivered, in watts (joules per second).", "power-efficiency");
+  G("horsepower", "An old unit of power from the days of the steam engine: 745.7 W for the mechanical horsepower, 735.5 W for the metric one.", "power-efficiency");
+  G("kilowatt-hour|kilowatt-hours|kWh", "An amount of energy: what 1000 W deliver in one hour, 3.6 million joules. Electricity bills count in it.", "power-efficiency");
+  G("Sankey diagram|energy flow diagram", "A picture of flows in which the width of each arrow is proportional to the amount flowing, often used to show where energy goes.", "power-efficiency");
+  G("efficiency", "The share of the energy put in that ends up doing the wanted job; it can never exceed 100 %.", "power-efficiency");
+  G("centre of gravity|center of gravity|centres of gravity", "The point where the whole weight of an object can be taken to act; in the uniform gravity near the ground it is the same point as the centre of mass.", "centre-of-mass");
+  G("internal force|internal forces", "A force that one part of an object or system exerts on another part; internal forces cancel in pairs and cannot move the centre of mass.", "centre-of-mass");
+  G("barycentre|barycenter", "The common centre of mass around which two or more bodies in space orbit, such as the Earth and the Moon.", "centre-of-mass");
+  G("radian|radians", "The natural unit of angle: the angle whose arc is as long as the radius, about 57.3°. A full turn is 2π radians.", "rotational-kinematics");
+  G("angular velocity|angular velocities", "How fast an angle changes, in radians per second; it is the same for every point of a stiff turning object.", "rotational-kinematics");
+  G("angular acceleration|angular accelerations", "How fast the angular velocity changes, in radians per second squared.", "rotational-kinematics");
+  G("tangential acceleration", "The part of a circling point's acceleration that lies along its path and changes its speed: radius times angular acceleration.", "rotational-kinematics");
+  G("revolutions per minute|rpm", "How many full turns something makes in a minute; 1 rpm is 2π/60, about 0.105 rad/s.", "rotational-kinematics");
+  G("torque|torques|moment of force", "The turning effect of a force about a pivot: force times lever arm, in newton metres.", "torque-equilibrium");
+  G("lever arm|lever arms|moment arm", "The distance from the pivot to the line along which a force acts, measured at right angles to that line.", "torque-equilibrium");
+  G("static equilibrium", "The state of an object at rest on which both the forces and the torques add up to zero, so that it stays at rest.", "torque-equilibrium");
+  G("law of the lever", "Two weights on a lever balance when weight times distance from the pivot is the same on both sides.", "torque-equilibrium");
+  G("newton metre|newton metres|newton meter", "The unit of torque: one newton acting on a lever arm of one metre. It is not used for energy, which is measured in joules.", "torque-equilibrium");
+  G("pivot|fulcrum", "The point or axis about which something turns, such as the support of a seesaw or the hinge of a door.", "torque-equilibrium");
 
   window.GLOSSARY = out;
 })();

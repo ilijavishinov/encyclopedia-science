@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Springs and elastic potential energy</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="springs-hookes-law" data-noterms="work, period">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>Big springs can injure. The spring that balances a 70 kg garage door has to deliver up to about 1.4 kJ to raise it by 2.1 m, and a compressed car suspension spring holds hundreds of joules. Leave removing or adjusting them to someone with the training and tools. For experiments at home use small springs, and wear eye protection.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Pull on a spring and it pulls back. Pull it twice as far and it pulls back twice as hard. While you stretch it you are doing <a href="../../03-energy-momentum-rotation/work/index.html">work</a>, and that work is not lost: it sits in the spring, waiting. Let go, and the spring gives it back by throwing something forward, as in a catapult, a pinball machine or a mousetrap. Because the pull keeps growing as you stretch, the last centimetre costs far more effort than the first, so stretching twice as far stores not twice but four times the energy.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>At its natural length the spring pulls on nothing: no stretch, no force, no stored energy.</li>
+    <li>Stretch it by $x$ and it pulls back with a force $F = kx$. Every extra centimetre adds the same number of newtons.</li>
+    <li>Your hand does work against that growing pull. The total is the average force, $\tfrac12 kx$, times the distance $x$: the spring now stores $\tfrac12 kx^2$, the area of the triangle under the force line.</li>
+    <li>Let go. The spring pulls the block forward, and the stored energy turns into <a href="../../03-energy-momentum-rotation/work-energy-theorem/index.html">kinetic energy</a>.</li>
+    <li>Back at its natural length the spring has nothing left to give. The block has all the energy, $\tfrac12 mv^2 = \tfrac12 kx^2$, and glides on at a constant speed.</li>
+  </ol>
+</div>
+<h2>"As the extension, so the force"</h2>
+<p>Robert Hooke, experimenter of the Royal Society in London, announced his discovery in 1676 as a puzzle: the letters <i>ceiiinosssttuv</i>, which hid the Latin sentence <i>ut tensio, sic vis</i>, "as the extension, so the force". Two years later he explained it in his <i>Lectures de Potentia Restitutiva, or of Spring</i>: "The Power of any Spring is in the same proportion with the Tension thereof", so that if one unit of force stretches it one space, two will stretch it two and three will stretch it three. By "power" he meant what we call force, and by "tension" the stretch.</p>
+<p>The law turned springs into measuring instruments. In a spring balance the pointer moves the same distance for every extra newton, so its scale is evenly divided. It also reaches far beyond coils of wire: a steel beam, a plank, a guitar string or a tooth all behave like very stiff springs when the deformation is small, because the bonds between their atoms do. What happens when a mass keeps bouncing on a spring is the subject of <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a>.</p>
+$$ F = k\,x $$
+<span class="fx"><b>In words:</b> the force needed to hold a spring stretched is proportional to the stretch. The spring constant $k$ says how stiff it is: 200 N/m means 2 N for each centimetre. The spring itself pulls the opposite way, back towards its natural length, which is why the law is often written with a minus sign, $F_{\text{spring}} = -kx$. Squeezing works the same way, with the push reversed. On a graph of force against stretch the law is a straight line through the origin, and $k$ is its <a href="../../01-foundations/graphs-slopes-areas/index.html">slope</a>.<span class="sym">$F$ — force that holds the spring stretched (N); $k$ — spring constant (N/m); $x$ — stretch, measured from the natural length (m)</span></span>
+$$ E_s = \tfrac12 k\,x^2 $$
+<span class="fx"><b>In words:</b> this is the <a href="../../03-energy-momentum-rotation/work/index.html">work</a> done to stretch the spring, and the energy it hands back. The force starts at zero and ends at $kx$, so on average it is $\tfrac12 kx$; times the distance $x$ this gives $\tfrac12 kx^2$. On the graph it is a triangle with base $x$ and height $kx$. Double the stretch and both the base and the height double, so the area is four times as big. Stretching and squeezing by the same amount store the same energy, because $x$ is squared.<span class="sym">$E_s$ — elastic potential energy (J)</span></span>
+$$ \tfrac12 m v^2 = \tfrac12 k x^2 \quad\Longrightarrow\quad v = x\,\sqrt{\frac{k}{m}} $$
+<span class="fx"><b>In words:</b> if no <a href="../../02-motion-forces/friction/index.html">friction</a> takes a share, all the stored energy becomes motion, as <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a> demands. The launch speed is proportional to the stretch: pull back twice as far and the block leaves twice as fast. A block four times as heavy leaves at half the speed, but with the same energy.<span class="sym">$m$ — mass launched (kg); $v$ — speed at which it leaves the spring (m/s)</span></span>
+<h2>Two springs together</h2>
+$$ k_{\text{side by side}} = k_1 + k_2, \qquad \frac{1}{k_{\text{end to end}}} = \frac{1}{k_1} + \frac{1}{k_2} $$
+<span class="fx"><b>In words:</b> springs side by side share the load: each is stretched by the full $x$ and their pulls add, so two equal springs are twice as stiff as one. Springs joined end to end share the stretch: the same force runs through both, each stretches, and the stretches add, so two equal springs are half as stiff as one. That is also why cutting a spring in half makes each half twice as stiff.<span class="sym">$k_1, k_2$ — spring constants of the two springs (N/m)</span></span>
+<h2>Where the law stops</h2>
+<p>Hooke's law is a very good approximation, not a law of nature like the conservation of energy. Pull a steel spring too far and it passes its elastic limit: the wire bends for good and the spring no longer returns to its natural length. Rubber bands never follow a straight line closely, and they give back less energy than you put in: the rest warms the rubber. A squeezed coil spring stops obeying the law when its turns touch.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Twice the stretch stores twice the energy."</b> It stores four times as much: both the force and the distance have doubled.</li>
+  <li><b>"The stored energy is force times stretch, $kx \cdot x$."</b> The force was that large only at the very end. The average is half of it, and that is where the $\tfrac12$ comes from.</li>
+  <li><b>"$x$ is the length of the spring."</b> It is the <i>change</i> in length, measured from the natural length.</li>
+  <li><b>"A stiffer spring always stores more energy."</b> For the same stretch, yes. For the same <i>force</i>, no: the softer spring stretches further and stores more, $E_s = F^2/(2k)$.</li>
+</ul></div>
+<p><b>About the lab.</b> A spring lies in a slot below a level track, fixed at its right end. A hook on its left end pushes the block. Pull the hook back, let go, and the spring drags hook and block forward until it is at its natural length again; there the hook stops and the block glides on. The model leaves out friction, air resistance and the masses of the spring and the hook. The motion is computed with the velocity Verlet method in 2000 steps per launch, not taken from the energy formula, so the agreement between the two is a real check. The launch is over in less than half a second, so the animation is slowed down; the readout says by how much. $g = 9.81\,\mathrm{m/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (200 N/m, pulled back 10 cm, 0.5 kg): the spring pulls with 20.0 N and stores 1.00 J. Press ▶: the block leaves at 2.00 m/s with all of it, and the total reads 1.00 J all the way.</li>
+  <li>Pull back 20 cm (drag the block or use the slider): the force doubles to 40.0 N, but the energy goes up four times, to 4.00 J. The block leaves twice as fast, at 4.00 m/s.</li>
+  <li>Back at 10 cm, make the block 2 kg, four times heavier: the energy is still 1.00 J, and the launch speed halves to 1.00 m/s.</li>
+  <li>With 0.5 kg again, choose two springs side by side: 40.0 N, 2.00 J, 2.83 m/s. End to end: 10.0 N, 0.50 J, 1.41 m/s.</li>
+</ul></div>
+<div class="refs">References: R. Hooke, "A Description of Helioscopes, and Some Other Instruments" (London, 1676); R. Hooke, "Lectures de Potentia Restitutiva, or of Spring, Explaining the Power of Springing Bodies" (London, 1678); OpenStax, "University Physics Volume 1", sections 7.1 Work and 8.1 Potential energy of a system (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 7 and 8; R. P. Feynman, R. B. Leighton and M. Sands, "The Feynman Lectures on Physics", Vol. II, chapter 38 (Elasticity) (1964).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, NAT = 22, TRACK = 0.8;   // drawn natural length (cm), length of track after the launch (m)
+const P = new L.Plot("#c", { height: 185, xlim: [-27, 92], ylim: [-5.6, 6.4], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 205, xlim: [0, 20], ylim: [0, 50], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const E3 = new L.Plot("#c3", { height: 190, xlim: [0, 20], ylim: [0, 5], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const kit = L.flow.kit(P.ctx), onFill = (name) => kit.on(L.col(name));
+const ui = L.controls("#ctl", {
+  k: { label: "spring constant k (each spring)", min: 50, max: 500, step: 10, value: 200, fmt: (v) => v + " N/m" },
+  x: { label: "pulled back by x", min: 1, max: 20, step: 1, value: 10, fmt: (v) => v + " cm" },
+  m: { label: "mass of the block", min: 0.1, max: 2, step: 0.1, value: 0.5, fmt: (v) => (+v).toFixed(1) + " kg" },
+  arr: { type: "select", label: "springs", options: { one: "one spring", par: "two side by side", ser: "two end to end" }, value: "one" },
+  btns: { type: "buttons", items: [{ label: "▶ Let go", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+const kEff = (k, arr) => (arr === "par" ? 2 * k : arr === "ser" ? k / 2 : k);
+let st = null;
+function init() {
+  const k = kEff(ui.v.k, ui.v.arr), m = ui.v.m, x0 = ui.v.x / 100;
+  st = { k, m, x0, p: -x0, v: 0, t: 0, tq: Math.PI / 2 * Math.sqrt(m / k), gone: false };   // p: position of the block's rear (m), 0 = natural length
+}
+function step() {   // one velocity Verlet step; the spring only pulls while it is stretched
+  const s = st, h = s.tq / 2000, a = (p) => (p < 0 ? -s.k * p / s.m : 0), a0 = a(s.p);
+  s.p += s.v * h + 0.5 * a0 * h * h; s.v += 0.5 * (a0 + a(s.p)) * h; s.t += h;
+  if (s.p >= 0) s.gone = true;
+}
+const finished = () => st.p >= TRACK || st.t >= 6 * st.tq;
+function advance(T) { while (st.t < T - 1e-12 && !finished()) step(); }
+const stretch = () => Math.max(0, -st.p), stored = () => 0.5 * st.k * stretch() ** 2, kinetic = () => 0.5 * st.m * st.v * st.v;
+function coilPts(x0, x1, y, amp, n) {
+  const pts = [[x0, y]], a = x0 + (x1 - x0) * 0.06, b = x1 - (x1 - x0) * 0.06;
+  pts.push([a, y]); for (let i = 0; i < 2 * n; i++) pts.push([a + (b - a) * (i + 0.5) / (2 * n), y + (i % 2 ? -amp : amp)]); pts.push([b, y], [x1, y]);
+  return pts;
+}
+const ceilNice = (v) => { const e = 10 ** Math.floor(Math.log10(v)); for (const q of [1, 2, 2.5, 5, 10]) if (q * e >= v * 0.999999) return q * e; return 10 * e; };
+function drawScene() {
+  const s = stretch() * 100, bx = st.p * 100, arr = ui.v.arr, col = L.col("s1"), hookX = -s;
+  P.clear();
+  P.line([-27, 92], [0, 0], { color: L.col("ink2"), width: 2.5 });
+  P.line([0, 0], [0, 5.2], { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  P.text("natural length", 0, 4.9, { size: 11, dx: 6, color: L.col("ink2") });
+  const ys = arr === "par" ? [-1.9, -3.9] : [-2.6];
+  ys.forEach((y) => { if (arr === "ser") { const mid = (hookX + NAT) / 2; P.polyline(coilPts(hookX, mid, y, 0.9, 6), { color: col, width: 2 }); P.polyline(coilPts(mid, NAT, y, 0.9, 6), { color: L.col("s7"), width: 2 }); P.dot(mid, y, { r: 3.5, color: L.col("ink") }); }
+    else P.polyline(coilPts(hookX, NAT, y, 0.9, 12), { color: col, width: 2 }); });
+  P.rect(NAT, -4.9, NAT + 1.6, 0, { color: L.col("ink2"), alpha: 0.9, stroke: L.col("ink2") });
+  P.text("fixed end", NAT + 2.6, -2.6, { size: 11, color: L.col("ink2") });
+  P.line([hookX - 0.5, hookX - 0.5], [ys[ys.length - 1], 2.6], { color: L.col("ink"), width: 4 });
+  const bw = 9, bh = 3.4;
+  P.rect(bx, 0.1, bx + bw, bh, { color: L.col("s4"), alpha: 1, stroke: L.col("ink"), width: 1.5 });
+  P.text(ui.v.m.toFixed(1) + " kg", bx + bw / 2, bh / 2 + 0.05, { size: 11.5, weight: 700, align: "center", color: onFill("s4"), halo: false });
+  if (s > 0.05) {
+    const len = 4 + 26 * st.k * s / 100 / 200;   // arrow: 26 cm on the drawing per 200 N
+    P.arrow(bx + bw, bh / 2, bx + bw + len, bh / 2, { color: L.col("s2"), width: 3.5, head: 11 });
+    P.text("F = " + (st.k * s / 100).toFixed(1) + " N", bx + bw + len + 1, bh / 2, { size: 11.5, weight: 700, color: L.col("s2") });
+    P.arrow(0, 4.6, -s, 4.6, { color: L.col("ink2"), width: 1.4, head: 7 });
+    if (s >= 7) P.text("x = " + s.toFixed(1) + " cm", -s / 2, 4.6, { size: 11, align: "center", color: L.col("ink"), dy: -9 });
+  }
+  if (st.gone) P.text("gliding on at " + st.v.toFixed(2) + " m/s", Math.min(76, Math.max(38, bx + bw / 2)), 4.9, { size: 12, weight: 700, align: "center", color: L.col("s3") });
+}
+function draw() {
+  drawScene();
+  const s = stretch() * 100, x0 = st.x0 * 100, k1 = ui.v.k / 100, k = st.k / 100, Us = stored(), Ek = kinetic(), U0 = 0.5 * st.k * st.x0 ** 2;
+  Q.setLimits([0, 20], [0, ceilNice(Math.max(k, k1) * 20)]);
+  Q.clear().axes({ xlabel: "stretch x (cm)", ylabel: "force (N)" });
+  Q.polyline([[0, 0], [x0, 0], [x0, k * x0], [0, 0]], { color: L.col("s2"), width: 1, dash: [3, 3] });
+  Q.area([0, x0], [0, k * x0], { color: L.col("s3"), alpha: st.t > 0 ? 0.18 : 0.02 });
+  Q.area([0, s], [0, k * s], { color: L.col("s2"), alpha: 0.32 });
+  if (ui.v.arr !== "one") Q.fn((x) => k1 * x, { from: 0, to: 20, color: L.col("ink2"), width: 1.6, dash: [6, 4] });
+  Q.fn((x) => k * x, { from: 0, to: 20, color: L.col("s1"), width: 2.5 });
+  Q.dot(s, k * s, { r: 6, color: L.col("s2") });
+  if (x0 >= 5) Q.text(U0.toFixed(2) + " J", x0 * 0.68, k * x0 * 0.26, { size: 12.5, weight: 700, align: "center", color: L.col("ink") });
+  E3.setLimits([0, 20], [0, ceilNice(0.5 * st.k * 0.04)]);
+  E3.clear().axes({ xlabel: "stretch x (cm)", ylabel: "energy (J)" });
+  E3.fn((x) => 0.5 * st.k * (x / 100) ** 2, { from: 0, to: 20, color: L.col("s2"), width: 2.5 });
+  E3.fn((x) => U0 - 0.5 * st.k * (x / 100) ** 2, { from: 0, to: x0, color: L.col("s3"), width: 2, dash: [6, 4] });
+  E3.dot(s, Us, { r: 6, color: L.col("s2") }); E3.dot(s, Ek, { r: 6, color: L.col("s3") });
+  L.readout("#ro", { "force of the spring": (st.k * s / 100).toFixed(1) + " N", "stored in the spring": Us.toFixed(2) + " J", "kinetic energy of the block": Ek.toFixed(2) + " J",
+    "total": (Us + Ek).toFixed(2) + " J", "speed now": st.v.toFixed(2) + " m/s", "launch speed x√(k/m)": (st.x0 * Math.sqrt(st.k / st.m)).toFixed(2) + " m/s",
+    "combined spring constant": st.k.toFixed(0) + " N/m", "time to let go": (st.tq * 1000).toFixed(0) + " ms (shown " + Math.round(1.2 / st.tq) + "× slower)" });
+}
+P.ondraw = draw; Q.ondraw = draw; E3.ondraw = draw;
+P.interact({ down: (x, y) => { if (x > -st.x0 * 100 - 6 && x < -st.x0 * 100 + 14) { loop.stop(); return true; } return false; },
+  drag: (x) => { const v = L.clamp(Math.round(4 - x), 1, 20); if (v !== ui.v.x || st.t > 0) { ui.set("x", v, false); init(); draw(); } } });
+L.legend("#leg", [{ label: "spring", color: L.col("s1"), kind: "line" }, { label: "pull of the spring on the block", color: L.col("s2"), kind: "line" }, { label: "drag the block to pull it back", color: L.col("s4"), kind: "box" }]);
+L.legend("#leg2", [{ label: "force F = kx", color: L.col("s1"), kind: "line" }, { label: "one spring alone (for two springs)", color: L.col("ink2"), kind: "dash" }, { label: "area = energy still in the spring", color: L.col("s2"), kind: "box" }, { label: "area already handed over", color: L.col("s3"), kind: "box" }]);
+L.legend("#leg3", [{ label: "stored energy ½kx²", color: L.col("s2"), kind: "line" }, { label: "kinetic energy after letting go", color: L.col("s3"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (finished()) init(); advance(st.t + dt * st.tq / 1.2); draw(); if (finished()) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let go", "⏸ Pause"]);
+
+// mechanism flow: 200 N/m, 10 cm, 0.5 kg
+(() => {
+  const k = 200, x0 = 0.1, m = 0.5, U = 0.5 * k * x0 * x0;
+  const scene = (g, xcm, blockCm, o = {}) => {   // xcm: stretch now; blockCm: rear of the block
+    const s = Math.min(6.2, (g.W - 40) / 74), X = (c) => 20 + (14 + c) * s, y = g.H * 0.27;
+    g.line([[14, y], [g.W - 14, y]], { color: "ink2", lw: 2.5 });
+    g.line([[X(0), y], [X(0), y - 60]], { color: "ink2", lw: 1.2, dash: [4, 4] });
+    g.line(coilPts(X(-xcm), X(NAT), y + 22, 8, 12), { color: "s1", lw: 2.2 });
+    g.box(X(NAT), y + 4, 9, 36, { fill: "ink2", stroke: "ink2", r: 2 });
+    g.line([[X(-xcm) - 3, y + 22], [X(-xcm) - 3, y - 26]], { color: "ink", lw: 4 });
+    const bx = X(blockCm), bw = 54; g.box(bx, y - 36, bw, 35, { fill: "s4", stroke: "ink", text: "0.5 kg", size: 12, r: 3, color: g.on(g.c("s4")) });
+    if (o.F) { const len = 10 + 90 * xcm / 10; if (xcm > 0.05) { g.arrow(bx + bw, y - 18, bx + bw + len, y - 18, { color: "s2", lw: 3.5, head: 11 }); g.text(bx + bw + len + 8, y - 18, (k * xcm / 100).toFixed(0) + " N", { size: 12.5, bold: true, color: "s2", align: "left" }); } }
+    return { X, y, bx, bw };
+  };
+  const graph = (g, xcm, o = {}) => {   // small force-stretch graph under the scene
+    const gx = 58, gw = Math.min(230, g.W * 0.36), gy = g.H * 0.47, gh = g.H * 0.4, GX = (c) => gx + gw * c / 12, GY = (F) => gy + gh * (1 - F / 24);
+    g.line([[gx, gy], [gx, gy + gh], [gx + gw, gy + gh]], { color: "axis", lw: 1.5 });
+    g.text(gx + gw / 2, gy + gh + 26, "stretch (cm)", { size: 11, color: "ink2" }); g.text(gx - 8, gy - 8, "force (N)", { size: 11, color: "ink2", align: "left" });
+    [5, 10].forEach((c) => g.text(GX(c), gy + gh + 11, String(c), { size: 10.5, color: "ink2" })); [10, 20].forEach((F) => g.text(gx - 6, GY(F), String(F), { size: 10.5, color: "ink2", align: "right" }));
+    if (o.full) g.line([[GX(0), GY(0)], [GX(10), GY(0)], [GX(10), GY(20)]], { color: "s3", lw: 1, fill: g.a("s3", 0.22), close: true });
+    if (o.area && xcm > 0.05) g.line([[GX(0), GY(0)], [GX(xcm), GY(0)], [GX(xcm), GY(2 * xcm)]], { color: "s2", lw: 1, fill: g.a("s2", 0.35), close: true });
+    g.line([[GX(0), GY(0)], [GX(o.line ?? 12), GY(2 * (o.line ?? 12))]], { color: "s1", lw: 2.5 });
+    g.dot(GX(xcm), GY(2 * xcm), 5.5, { tone: "s2" });
+    return { GX, GY };
+  };
+  const bars = (g, us, ek) => { const x = g.W * 0.58, w = g.W * 0.26, y = g.H * 0.55, h = 24;
+    [["stored in the spring", us, "s2"], ["kinetic energy", ek, "s3"]].forEach(([nm, v, t], i) => { const yy = y + i * 60; g.text(x, yy - 11, nm, { size: 12, align: "left" }); g.box(x, yy, w, h, { r: 3, lw: 1 });
+      if (v > 0.004) g.box(x, yy, w * v / U, h, { fill: t, stroke: t, r: 3 }); g.text(x + w + 8, yy + h / 2, v.toFixed(2) + " J", { size: 12.5, bold: true, align: "left" }); }); };
+  const steps = [
+    { how: 0, title: "Natural length", dur: 2.5, text: "The spring ($k = 200$ N/m) is relaxed. Nothing pulls on the 0.5 kg block, and nothing is stored.",
+      draw(g, p) { scene(g, 0, 0); graph(g, 0); bars(g, 0, 0); } },
+    { how: 1, title: "Pull back: the force grows", dur: 4, text: "Each centimetre adds 2 N: 10 N at 5 cm, 20 N at 10 cm. That is $F = kx$.",
+      draw(g, p) { const x = 10 * g.seg(p, 0, 0.9); scene(g, x, -x, { F: true }); graph(g, x); g.wrap(g.W * 0.56, g.H * 0.58, "x = " + x.toFixed(1) + " cm", 200, { size: 15, bold: true }); g.text(g.W * 0.56, g.H * 0.58 + 34, "F = 2 N/cm × " + x.toFixed(1) + " cm = " + (2 * x).toFixed(0) + " N", { size: 13, align: "left", bold: true, color: "s2" }); } },
+    { how: 2, title: "The work is stored", dur: 4, text: "On average the hand pulled with 10 N over 0.10 m: 1.00 J. That is the area of the triangle: half of 0.10 m × 20 N.",
+      draw(g, p) { const u = g.seg(p, 0, 0.8); scene(g, 10, -10, { F: true }); const { GX, GY } = graph(g, 10, {}); const q = 10 * u; g.line([[GX(0), GY(0)], [GX(q), GY(0)], [GX(q), GY(2 * q)]], { color: "s2", lw: 1, fill: g.a("s2", 0.4), close: true }); bars(g, U * u * u, 0); } },
+    { how: 3, title: "Let go: energy changes hands", dur: 4.5, text: "The spring pulls the block forward. Halfway back, at 5 cm, it still holds 0.25 J, a quarter; 0.75 J is already motion.",
+      draw(g, p) { const x = 10 * Math.cos(Math.PI / 3 * g.seg(p, 0, 0.85)); scene(g, x, -x, { F: true }); graph(g, x, { full: true, area: true }); const us = 0.5 * k * (x / 100) ** 2; bars(g, us, U - us); } },
+    { how: 4, title: "The block leaves", dur: 4, text: "At the natural length the spring is empty. The block has the whole 1.00 J, so $v = \\sqrt{2 \\times 1.00/0.5} = 2.00$ m/s, and it keeps that speed.",
+      draw(g, p) { const u = Math.min(1, p / 0.9), b = u < 0.15 ? -5 * (1 - u / 0.15) : 38 * (u - 0.15) / 0.85, x = Math.max(0, -b); const S = scene(g, x, b, { F: true }); graph(g, x, { full: true, area: true }); const us = 0.5 * k * (x / 100) ** 2; bars(g, us, U - us);
+        g.chip(S.bx + S.bw / 2, S.y - 52, "2.00 m/s", { tone: "s3", alpha: g.seg(p, 0.6, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch a spring store and release energy", steps, height: (w) => Math.max(320, Math.min(370, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

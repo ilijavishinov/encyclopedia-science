@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rotational kinematics</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="rotational-kinematics" data-noterms="period, work, slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Two children ride a merry-go-round, one near the middle, one at the edge. Which one is faster? Both come round once in the same time, so in one sense they are equally fast. But the child at the edge covers a much bigger circle in that time, and feels it. We need two kinds of speed: how fast the <i>angle</i> changes, which is the same for every point of the wheel, and how fast each point moves along its own circle, which grows with its distance from the axle.</p>
+  <p>The good news is that turning needs no new mathematics. Angle takes the place of position, and all you know about <a href="../../02-motion-forces/position-velocity/index.html">velocity</a> and <a href="../../02-motion-forces/constant-acceleration/index.html">constant acceleration</a> carries over.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Measure the angle in radians: the length of the arc divided by the radius. One full turn is $2\pi \approx 6.28$ radians.</li>
+    <li>The angular velocity $\omega$ says how many radians the wheel turns each second. Every point of the wheel shares it.</li>
+    <li>The angular acceleration $\alpha$ says how much $\omega$ changes each second. A steady $\alpha$ makes $\omega$ grow in a straight line and the angle in a parabola.</li>
+    <li>Multiply by the radius to get back to metres: a point at distance $r$ moves at $v = r\omega$. Twice as far out means twice as fast.</li>
+    <li>Each point is accelerated in two ways: $r\alpha$ along its path as the wheel speeds up, and $r\omega^2$ towards the axle, because it is always turning.</li>
+  </ol>
+</div>
+<h2>Why radians?</h2>
+<p>Dividing a circle into 360 degrees is a habit from ancient astronomy, handy but arbitrary. The radian is built into the circle itself: it is the angle at which the arc is as long as the radius, about 57.3°. With it the link between angle and distance is simply arc = radius × angle, without any conversion factor. The name is younger than the idea. It first appeared in print in 1873, in examination questions set by the engineer James Thomson at Queen's College, Belfast. Thomson was the elder brother of Lord Kelvin, and also gave us the word <a href="../../03-energy-momentum-rotation/torque-equilibrium/index.html">torque</a>.</p>
+$$ \theta = \frac{s}{r} $$
+<span class="fx"><b>In words:</b> the angle in radians is the arc length measured in radii. Because it is a length divided by a length it has <a href="../../01-foundations/dimensional-analysis/index.html">no dimension</a>; "rad" is written only as a reminder. Degrees do not work in the formulas on this page: convert first, $180° = \pi$ rad.<span class="sym">$\theta$ — angle turned (rad); $s$ — arc length (m); $r$ — distance from the axle (m)</span></span>
+$$ \omega = \frac{\Delta\theta}{\Delta t}, \qquad \alpha = \frac{\Delta\omega}{\Delta t} $$
+<span class="fx"><b>In words:</b> angular velocity is the change of angle per second; angular acceleration is the change of angular velocity per second. Anticlockwise counts as positive, clockwise as negative. For a wheel with steady $\omega$ one turn takes $2\pi/\omega$ seconds. Machines are usually rated in revolutions per minute: $1\,\text{rpm} = 2\pi/60 = 0.1047$ rad/s.<span class="sym">$\omega$ — angular velocity (rad/s); $\alpha$ — angular acceleration ($\mathrm{rad/s^2}$); $\Delta t$ — a short time (s)</span></span>
+$$ \omega = \omega_0 + \alpha t, \qquad \theta = \omega_0 t + \tfrac12 \alpha t^2, \qquad \omega^2 = \omega_0^2 + 2\alpha\theta $$
+<span class="fx"><b>In words:</b> with a constant angular acceleration these are exactly the formulas for <a href="../../02-motion-forces/constant-acceleration/index.html">motion in a straight line</a> with the letters changed. The angular velocity grows evenly. The angle is what the starting speed alone would give plus the extra from speeding up; it is the area under the graph of $\omega$ against time. The third formula leaves out the time.<span class="sym">$\omega_0$ — angular velocity at the start (rad/s); $\theta$ — angle turned since the start (rad); $t$ — time (s)</span></span>
+$$ v = r\,\omega, \qquad a_t = r\,\alpha, \qquad a_c = r\,\omega^2 $$
+<span class="fx"><b>In words:</b> multiply by the radius to translate from angles to metres. The speed $v$ points along the circle. The acceleration has two parts at right angles: $a_t$ along the path, which is there only while the wheel speeds up or slows down, and $a_c$ towards the axle, which is there whenever it turns. The second is the <a href="../../02-motion-forces/circular-motion/index.html">centripetal acceleration</a>, $v^2/r$ written with $\omega$.<span class="sym">$v$ — speed along the circle (m/s); $a_t$ — tangential acceleration ($\mathrm{m/s^2}$); $a_c$ — centripetal acceleration ($\mathrm{m/s^2}$)</span></span>
+<h2>The dictionary</h2>
+<table>
+<tr><th>straight line</th><th>rotation</th><th>translate</th></tr>
+<tr><td>position $x$ (m)</td><td>angle $\theta$ (rad)</td><td>$s = r\theta$</td></tr>
+<tr><td>velocity $v$ (m/s)</td><td>angular velocity $\omega$ (rad/s)</td><td>$v = r\omega$</td></tr>
+<tr><td>acceleration $a$ ($\mathrm{m/s^2}$)</td><td>angular acceleration $\alpha$ ($\mathrm{rad/s^2}$)</td><td>$a_t = r\alpha$</td></tr>
+<tr><td>$v = v_0 + at$</td><td>$\omega = \omega_0 + \alpha t$</td><td></td></tr>
+</table>
+<h2>From washing machines to the Earth</h2>
+<p>A washing machine drum 48 cm across that spins at 1400 rpm has $\omega = 146.6$ rad/s. Its wall moves at $0.24 \times 146.6 = 35$ m/s, and the laundry pressed against it is accelerated towards the axle at about 5200 $\mathrm{m/s^2}$, more than 500 times $g$. The water, with nothing to hold it at the holes, goes straight on and leaves.</p>
+<p>The Earth turns once in 23.93 hours (relative to the stars), so its angular velocity is only $7.29 \times 10^{-5}$ rad/s. But the radius is 6378 km, and a point on the equator moves at 465 m/s. Nearer the poles the distance to the axis shrinks, and the speed with it. A wheel that rolls without slipping uses the same rule: the car moves forward at $v = r\omega$, which is how a speedometer turns the turning of a wheel into a speed.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"All points of a wheel move at the same speed."</b> They share the angular velocity. Their speeds in metres per second grow with the distance from the axle, and the axle itself does not move at all.</li>
+  <li><b>"At steady rotation nothing accelerates."</b> The angular acceleration is zero, but every point is still accelerated towards the axle.</li>
+  <li><b>"Negative angular acceleration means slowing down."</b> It means a change towards clockwise. A wheel that already turns clockwise speeds up.</li>
+  <li><b>"Radians are just another unit, like degrees."</b> $v = r\omega$ is only true with radians. With degrees you would be wrong by a factor of 57.3.</li>
+</ul></div>
+<p><b>About the lab.</b> A stiff wheel turns with constant angular acceleration, computed from the formulas above. Three points are marked: at the rim, at two thirds and at one third of the radius. The thick trail behind each point shows where it was during the last 0.15 s (at most one turn), so the length of the trail is a picture of its speed. The arrows show the velocities; they are scaled to the fastest rim speed of the run, so compare them within one run. The wheel is drawn to scale: a 1 m wheel fills the picture.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults, at 4.0 s: the wheel has reached 6.00 rad/s (57.3 rpm) and has turned 12.00 rad, 1.91 turns. The rim moves at 3.00 m/s, the point at one third of the radius at only 1.00 m/s.</li>
+  <li>Move the time to 8 s: twice the time gives twice the angular velocity, 12.00 rad/s, but four times the angle, 48.00 rad.</li>
+  <li>Back at 4 s, double the radius to 1.00 m: the angular velocity does not change, but the rim speed doubles to 6.00 m/s.</li>
+  <li>Start at 6 rad/s with an angular acceleration of −1.5 rad/s²: the wheel slows down, stands still for an instant at 4.0 s after 12.00 rad, then turns back. At 8 s it is where it started, turning at −6.00 rad/s.</li>
+  <li>Tick the acceleration arrows, with the defaults at 4 s: 0.75 m/s² along the rim, but 18.00 m/s² towards the axle.</li>
+</ul></div>
+<div class="refs">References: OpenStax, "University Physics Volume 1", sections 10.1 Rotational variables, 10.2 Rotation with constant angular acceleration and 10.3 Relating angular and translational quantities (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 10; F. Cajori, "A History of Mathematics" (1919), and "Earliest known uses of some of the words of mathematics", MacTutor, University of St Andrews (radian); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019); NASA Space Science Data Coordinated Archive, Earth Fact Sheet (rotation period, radius).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const TMAX = 8, TRAIL = 0.15, FR = [1, 2 / 3, 1 / 3], TN = ["s1", "s2", "s3"];
+const P = new L.Plot("#c", { height: 330, equal: true, xlim: [-1.35, 3.0], ylim: [-1.2, 1.2], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 180, xlim: [0, TMAX], ylim: [0, 12], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const R3 = new L.Plot("#c3", { height: 180, xlim: [0, TMAX], ylim: [0, 50], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  w0: { label: "angular velocity at the start ω₀", min: -10, max: 10, step: 0.5, value: 0, fmt: (v) => (+v).toFixed(1).replace("-", "−") + " rad/s" },
+  al: { label: "angular acceleration α", min: -5, max: 5, step: 0.25, value: 1.5, fmt: (v) => (+v).toFixed(2).replace("-", "−") + " rad/s²" },
+  R: { label: "radius of the wheel", min: 0.2, max: 1, step: 0.05, value: 0.5, fmt: (v) => (+v).toFixed(2) + " m" },
+  t: { label: "time t", min: 0, max: TMAX, step: 0.1, value: 4, fmt: (v) => (+v).toFixed(1) + " s" },
+  acc: { type: "check", label: "show the acceleration of the rim point", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Spin", primary: true, id: "play" }, { label: "Back to t = 0", onClick: () => { loop.stop(); ui.set("t", 0, false); init(); draw(); } }] },
+}, (k) => { if (k !== "acc") loop.stop(); init(); draw(); });
+const omega = (t) => ui.v.w0 + ui.v.al * t, theta = (t) => ui.v.w0 * t + 0.5 * ui.v.al * t * t;
+let t = 4;
+function init() { t = ui.v.t; }
+const fx = (v, d = 2) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d).replace("-", "−");
+// range that contains 0 and the values, with some room
+const span = (vals) => { let a = Math.min(0, ...vals), b = Math.max(0, ...vals); if (b - a < 1e-9) b = 1; const m = 0.08 * (b - a); return [a < 0 ? a - m : 0, b > 0 ? b + m : 0]; };
+function trail(r, tt) {   // points of the path during the last TRAIL seconds, at most one turn
+  const th1 = theta(tt), n = 40, pts = [];
+  for (let i = 0; i <= n; i++) { const th = theta(Math.max(0, tt - TRAIL * i / n)); if (Math.abs(th - th1) > 6.28) break; pts.push([r * Math.cos(th), r * Math.sin(th)]); }
+  return pts;
+}
+function draw() {
+  const R = ui.v.R, w = omega(t), th = theta(t), al = ui.v.al, vm = R * Math.max(Math.abs(ui.v.w0), Math.abs(omega(TMAX)), 1e-9);
+  P.clear();
+  const circ = (r, o) => { const a = L.linspace(0, 2 * Math.PI, 90); P.line(a.map((q) => r * Math.cos(q)), a.map((q) => r * Math.sin(q)), o); };
+  circ(R, { color: L.col("ink2"), width: 5, alpha: 0.7 });
+  FR.slice(1).forEach((f) => circ(R * f, { color: L.col("ink2"), width: 1, dash: [3, 4], alpha: 0.6 }));
+  for (let k = 0; k < 6; k++) { const a = th + k * Math.PI / 3; P.line([0, R * Math.cos(a)], [0, R * Math.sin(a)], { color: L.col(k ? "neutral" : "ink"), width: k ? 1.5 : 2.5 }); }
+  P.dot(0, 0, { r: 5, color: L.col("ink") });
+  P.line([0, 1.18], [0, 0], { color: L.col("ink2"), width: 1, dash: [2, 4] });
+  FR.forEach((f, k) => { const r = R * f, x = r * Math.cos(th), y = r * Math.sin(th), v = r * w, len = 0.75 * v / vm, col = L.col(TN[k]);
+    P.polyline(trail(r, t), { color: col, width: 7, alpha: 0.35 });
+    if (Math.abs(len) > 0.012) P.arrow(x, y, x - len * Math.sin(th), y + len * Math.cos(th), { color: col, width: 3, head: 10 });
+    P.dot(x, y, { r: 6, color: col }); });
+  if (ui.v.acc) { const at = R * al, ac = R * w * w, s = 0.6 / Math.max(1e-9, Math.hypot(at, ac)), x = R * Math.cos(th), y = R * Math.sin(th);
+    if (ac * s > 0.012) P.arrow(x, y, x - ac * s * Math.cos(th), y - ac * s * Math.sin(th), { color: L.col("s8"), width: 3, head: 10 });
+    if (Math.abs(at * s) > 0.012) P.arrow(x, y, x - at * s * Math.sin(th), y + at * s * Math.cos(th), { color: L.col("s7"), width: 3, head: 10 }); }
+  // speeds of the three points as bars, on the right
+  const bx = 1.5, bw = 1.3;
+  P.text("speed along the circle, v = rω", bx, 0.92, { size: 12, weight: 700, color: L.col("ink") });
+  FR.forEach((f, k) => { const y = 0.6 - 0.48 * k, v = Math.abs(R * f * w); P.rect(bx, y - 0.09, bx + bw, y + 0.09, { color: L.col("ink2"), alpha: 0.1 }); if (v / vm > 0.002) P.rect(bx, y - 0.09, bx + bw * v / vm, y + 0.09, { color: L.col(TN[k]), alpha: 1 });
+    P.text("r = " + (R * f).toFixed(2) + " m:  " + v.toFixed(2) + " m/s", bx, y + 0.18, { size: 11.5, color: L.col("ink") }); });
+  P.text("angular velocity of all three: " + fx(w) + " rad/s", bx, -0.72, { size: 11.5, color: L.col("ink") });
+  P.text(Math.abs(w) < 0.005 ? "standing still" : w > 0 ? "turning anticlockwise (+)" : "turning clockwise (−)", bx, -0.92, { size: 11.5, color: L.col("ink2") });
+  const ts = L.linspace(0, TMAX, 81), ex = ui.v.al ? L.clamp(-ui.v.w0 / ui.v.al, 0, TMAX) : 0;
+  Q.setLimits([0, TMAX], span([omega(0), omega(TMAX)])); R3.setLimits([0, TMAX], span([theta(ex), theta(TMAX)]));
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "ω (rad/s)" });
+  if (t > 0) Q.area(L.linspace(0, t, 60), L.linspace(0, t, 60).map(omega), { color: L.col("s4"), alpha: 0.35, base: 0 });
+  Q.hline(0, { color: L.col("ink2"), width: 1 }); Q.line(ts, ts.map(omega), { color: L.col("ink"), width: 2.5 }); Q.dot(t, w, { r: 6, color: L.col("s4") });
+  if (t > 0.9) Q.text((omega(0) * w < 0 ? "net area = " : "area = ") + fx(th) + " rad", t * (Math.abs(omega(0)) > Math.abs(w) ? 0.33 : 0.67), 0.42 * (Math.abs(omega(0)) > Math.abs(w) ? omega(t * 0.33) : omega(t * 0.67)), { size: 11.5, weight: 700, align: "center", color: L.col("ink") });
+  R3.clear().axes({ xlabel: "time t (s)", ylabel: "angle θ (rad)" });
+  R3.hline(0, { color: L.col("ink2"), width: 1 }); R3.line(ts, ts.map(theta), { color: L.col("ink"), width: 2.5 }); R3.dot(t, th, { r: 6, color: L.col("s4") });
+  L.readout("#ro", { "angular velocity ω": fx(w) + " rad/s", "in revolutions per minute": fx(w * 60 / (2 * Math.PI), 1) + " rpm", "angle turned θ": fx(th) + " rad", "in turns": fx(th / (2 * Math.PI)),
+    "rim speed v = Rω": fx(R * w) + " m/s", "net arc of the rim point": fx(R * th) + " m", "along the rim, Rα": fx(R * al) + " m/s²", "towards the axle, Rω²": fx(R * w * w) + " m/s²" });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+L.legend("#leg", [{ label: "rim", color: L.col("s1"), kind: "dot" }, { label: "at 2/3 of the radius", color: L.col("s2"), kind: "dot" }, { label: "at 1/3", color: L.col("s3"), kind: "dot" }, { label: "acceleration towards the axle (if ticked)", color: L.col("s8"), kind: "line" }, { label: "along the rim (if ticked)", color: L.col("s7"), kind: "line" }]);
+const loop = L.loop((dt) => { if (t >= TMAX - 1e-9) t = 0; t = Math.min(TMAX, t + dt); ui.set("t", Math.round(t * 10) / 10, false); draw(); if (t >= TMAX - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Spin", "⏸ Pause"]);
+
+// mechanism flow: R = 0.5 m, from rest, alpha = 1.5 rad/s²; at 4 s omega = 6 rad/s
+(() => {
+  const R = 0.5, A = 1.5;
+  const wheel = (g, cx, cy, r, th, o = {}) => { g.ring(cx, cy, r, { tone: "ink2", lw: 4 }); for (let k = 0; k < 6; k++) { const a = th + k * Math.PI / 3; g.line([[cx, cy], [cx + r * Math.cos(a), cy - r * Math.sin(a)]], { color: k || o.plain ? "grid" : "ink", lw: k ? 1.5 : 2.5 }); } g.dot(cx, cy, 4, { tone: "ink" }); return (f, a = th) => [cx + r * f * Math.cos(a), cy - r * f * Math.sin(a)]; };
+  const arc = (g, cx, cy, r, a0, a1, o) => g.line(L.linspace(a0, a1, 60).map((a) => [cx + r * Math.cos(a), cy - r * Math.sin(a)]), o);
+  const geo = (g) => ({ cx: g.W * 0.27, cy: g.H * 0.52, r: Math.min(g.W * 0.2, g.H * 0.38), tx: g.W * 0.56 });
+  const steps = [
+    { how: 0, title: "An angle in radians", dur: 4.5, text: "Lay the radius along the rim: that arc spans one radian, about 57.3°. A full turn holds $2\\pi \\approx 6.28$ of them.",
+      draw(g, p) { const { cx, cy, r, tx } = geo(g), u = 2 * Math.PI * g.seg(p, 0.1, 0.9), n = Math.min(6, Math.floor(u + 1e-9)); wheel(g, cx, cy, r, 0, { plain: true });
+        for (let k = 0; k < 7; k++) { const a0 = k, a1 = Math.min(u, k + 1); if (a1 > a0) { arc(g, cx, cy, r, a0, a1, { color: ["s1", "s2", "s3", "s4", "s5", "s7", "s8"][k], lw: 7 }); const am = (a0 + a1) / 2; if (a1 - a0 > 0.9) g.text(cx + (r + 18) * Math.cos(am), cy - (r + 18) * Math.sin(am), String(k + 1), { size: 13, bold: true }); } }
+        const [x, y] = [cx + r * Math.cos(u), cy - r * Math.sin(u)]; g.line([[cx, cy], [cx + r, cy]], { color: "ink", lw: 2.5 }); g.line([[cx, cy], [x, y]], { color: "ink", lw: 2.5 });
+        g.text(tx, g.H * 0.4, "angle = " + u.toFixed(2) + " rad", { size: 17, bold: true, align: "left" }); g.text(tx, g.H * 0.4 + 28, "= " + (u * 180 / Math.PI).toFixed(0) + "°, " + (u / 2 / Math.PI).toFixed(2) + " turn", { size: 13.5, align: "left", color: "ink2" }); } },
+    { how: 1, title: "Every point shares ω", dur: 4, text: "Turning steadily at $\\omega = 1.5$ rad/s, all three points sweep the same angle in the same time: here 3 rad in 2 s.",
+      draw(g, p) { const { cx, cy, r, tx } = geo(g), th = 3 * Math.min(1, p / 0.9), pt = wheel(g, cx, cy, r, th); g.line([[cx, cy], ...L.linspace(0, th, 40).map((a) => [cx + r * Math.cos(a), cy - r * Math.sin(a)])], { color: g.a("s4", 0.1), fill: g.a("s4", 0.25), close: true, lw: 1 });
+        FR.forEach((f, k) => { arc(g, cx, cy, r * f, 0, th, { color: TN[k], lw: 3 }); const [x, y] = pt(f); g.dot(x, y, 6, { tone: TN[k] }); });
+        g.text(tx, g.H * 0.36, "after " + (th / 1.5).toFixed(1) + " s:", { size: 14, align: "left", color: "ink2" }); g.text(tx, g.H * 0.36 + 28, "all have turned " + th.toFixed(2) + " rad", { size: 15, bold: true, align: "left" }); } },
+    { how: 2, title: "Speeding up", dur: 5, text: "From rest with $\\alpha = 1.5$ rad/s², $\\omega$ grows by 1.5 rad/s every second. After 4 s it is 6 rad/s, and the angle is the area of the triangle: $\\tfrac12 \\times 4 \\times 6 = 12$ rad.",
+      draw(g, p) { const { cx, cy, r, tx } = geo(g), t1 = 4 * Math.min(1, p / 0.92), th = 0.5 * A * t1 * t1, pt = wheel(g, cx, cy, r, th); FR.forEach((f, k) => g.dot(...pt(f), 6, { tone: TN[k] }));
+        const w = g.W * 0.34, h = g.H * 0.5, y0 = g.H * 0.74, X = (q) => tx + w * q / 4, Y = (q) => y0 - h * q / 6.5; g.line([[X(0), Y(0)], [X(t1), Y(0)], [X(t1), Y(A * t1)]], { color: "s4", fill: g.a("s4", 0.35), close: true, lw: 1 }); g.line([[tx, y0 - h], [tx, y0], [tx + w, y0]], { color: "axis", lw: 1.5 }); g.line([[X(0), Y(0)], [X(t1), Y(A * t1)]], { color: "ink", lw: 2.5 });
+        [1, 2, 3, 4].forEach((q) => g.text(X(q), y0 + 12, q + " s", { size: 11, color: "ink2" })); [3, 6].forEach((q) => g.text(tx - 7, Y(q), String(q), { size: 11, color: "ink2", align: "right" })); g.text(tx - 4, y0 - h - 14, "ω (rad/s)", { size: 11.5, color: "ink2", align: "left" });
+        g.text(tx, y0 + 36, "ω = " + (A * t1).toFixed(1) + " rad/s,  θ = " + th.toFixed(1) + " rad", { size: 13.5, bold: true, align: "left" }); } },
+    { how: 3, title: "Times the radius: speed", dur: 4.5, text: "At 6 rad/s the rim ($r = 0.50$ m) moves at $0.50 \\times 6 = 3.00$ m/s; points at 0.33 m and 0.17 m at 2.00 and 1.00 m/s.",
+      draw(g, p) { const { cx, cy, r, tx } = geo(g), th = 0.9 + 1.2 * p, pt = wheel(g, cx, cy, r, th), u = g.seg(p, 0.1, 0.6); FR.forEach((f, k) => { const [x, y] = pt(f), l = r * 0.75 * f * u; if (l > 6) g.arrow(x, y, x - l * Math.sin(th), y - l * Math.cos(th), { color: TN[k], lw: 3, head: 10 }); g.dot(x, y, 6, { tone: TN[k] }); });
+        FR.forEach((f, k) => { const y = g.H * 0.26 + k * g.H * 0.21, w = g.W * 0.32, a = g.seg(p, 0.2 + k * 0.15, 0.5 + k * 0.15); g.text(tx, y - 11, "r = " + (R * f).toFixed(2) + " m: " + (R * f * 6).toFixed(2) + " m/s", { size: 13, bold: true, align: "left", alpha: a }); g.box(tx, y, Math.max(1, w * f * a), 18, { fill: TN[k], stroke: TN[k], r: 3, alpha: a }); }); } },
+    { how: 4, title: "Two accelerations", dur: 4.5, text: "At that moment the rim point is accelerated by $r\\alpha = 0.75$ m/s² along its path and by $r\\omega^2 = 0.50 \\times 6^2 = 18$ m/s² towards the axle.",
+      draw(g, p) { const { cx, cy, r, tx } = geo(g), th = 0.7, pt = wheel(g, cx, cy, r, th), [x, y] = pt(1), a = g.seg(p, 0.05, 0.45), b = g.seg(p, 0.45, 0.8), l = r * 0.85, m = Math.max(36, l * 0.75 / 18);
+        g.arrow(x, y, x - l * Math.cos(th), y + l * Math.sin(th), { p: a, color: "s8", lw: 4, head: 12 }); g.arrow(x, y, x - m * Math.sin(th), y - m * Math.cos(th), { p: b, color: "s7", lw: 4, head: 9 }); g.dot(x, y, 6, { tone: "s1" });
+        g.chip(tx, g.H * 0.36, "towards the axle: 18 m/s²", { tone: "s8", align: "left", size: 12.5, alpha: a }); g.chip(tx, g.H * 0.36 + 40, "along the path: 0.75 m/s²", { tone: "s7", align: "left", size: 12.5, alpha: b }); g.text(tx, g.H * 0.36 + 72, "(short arrow drawn longer than to scale)", { size: 11, align: "left", color: "ink2", alpha: b }); } },
+  ];
+  L.flow({ title: "Watch a wheel start turning", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centre of mass</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="centre-of-mass" data-noterms="period, work">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Throw a hammer so that it spins. Its head and its handle trace loops and wiggles that look hopeless to describe. Yet one point in the hammer, close to the heavy head, sails through the air along the same smooth curve as a thrown ball. That point is the centre of mass: the average position of all the hammer's mass, with heavy parts counting for more. It is also the point where you can balance the hammer on a finger.</p>
+  <p>The reason is that the parts of the hammer only push and pull on each other, and such forces come in equal and opposite pairs. They can swing the parts around the centre of mass, but they cannot move the centre of mass itself. Only a force from outside, such as gravity, can do that.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Take every part of the object with its mass and its position.</li>
+    <li>Average the positions, giving each part a weight equal to its mass. The result lies closer to the heavier parts: that is the centre of mass.</li>
+    <li>The parts pull on each other with equal and opposite forces. In the sum over the whole object these internal forces cancel.</li>
+    <li>What is left is the outside force. The centre of mass moves as if all the mass sat there and the whole outside force acted there: a thrown object's centre of mass follows a parabola while the parts circle around it.</li>
+    <li>Even an explosion cannot change this. The pieces of a firework fly apart, but their common centre of mass goes on along the same parabola until a piece hits the ground.</li>
+  </ol>
+</div>
+<h2>From balancing weights to the Solar System</h2>
+<p>Archimedes, in the third century BCE, wrote a treatise <i>On the Equilibrium of Planes</i>, in which he worked out the balance points, the "centres of gravity", of triangles, parallelograms and other flat shapes. Isaac Newton found what the point is good for in the study of motion. A corollary to his laws in the <i>Principia</i> (1687) says that the common centre of gravity of two or more bodies does not change its state of motion or rest because of the actions of the bodies on each other. It applies to the Solar System as well as to a hammer.</p>
+<p>The Earth and the Moon, for example, both circle their common centre of mass. The Moon has 0.0123 times the Earth's mass and is 384,400 km away, which puts that point about 4670 km from the Earth's centre: still inside the Earth, whose radius is 6378 km. Astronomers find planets of other stars by the small wobble of the star around such a common centre.</p>
+$$ x_{\text{cm}} = \frac{m_1 x_1 + m_2 x_2}{m_1 + m_2} $$
+<span class="fx"><b>In words:</b> multiply each mass by its position, add, and divide by the total mass. With equal masses it is the midpoint. With 3 kg at one end of a 1.2 m rod and 1 kg at the other, it is $1 \times 1.2/4 = 0.3$ m from the heavy end: three times the mass, a third of the distance.<span class="sym">$x_{\text{cm}}$ — position of the centre of mass (m); $m_1, m_2$ — masses (kg); $x_1, x_2$ — their positions (m)</span></span>
+$$ \vec r_{\text{cm}} = \frac{1}{M}\sum_i m_i\,\vec r_i $$
+<span class="fx"><b>In words:</b> the same average for any number of parts and in all directions: do it separately for the sideways and the up-and-down <a href="../../01-foundations/vectors/index.html">components</a>. The sign $\sum$ means "add up over all parts". For a uniform, symmetric object the centre of mass is at its centre. It need not lie in the material at all: that of a ring is in the empty middle.<span class="sym">$\vec r_i$ — position of part $i$ (m); $m_i$ — its mass (kg); $M$ — total mass (kg)</span></span>
+$$ M\,\vec a_{\text{cm}} = \vec F_{\text{outside}} $$
+<span class="fx"><b>In words:</b> <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> for the whole object. Add up the law for every part; by the <a href="../../02-motion-forces/newtons-third-law/index.html">third law</a> all the forces between the parts cancel, and only the outside forces remain. In free flight that is just the weight $M\vec g$, so the centre of mass is a <a href="../../02-motion-forces/projectile-motion/index.html">projectile</a> with $\vec a_{\text{cm}} = \vec g$. This is why the simple laws of motion, written for points, work for cars, cats and planets.<span class="sym">$\vec a_{\text{cm}}$ — acceleration of the centre of mass ($\mathrm{m/s^2}$); $\vec F_{\text{outside}}$ — sum of the forces from outside (N)</span></span>
+$$ \vec v_{\text{cm}} = \frac{\vec p_{\text{total}}}{M} $$
+<span class="fx"><b>In words:</b> the velocity of the centre of mass is the total <a href="../../03-energy-momentum-rotation/momentum-impulse/index.html">momentum</a> divided by the total mass. So "the momentum of an isolated system stays the same" and "its centre of mass moves at a constant velocity" are two ways to say one thing. It is why the centre-of-mass dot under the <a href="../../03-energy-momentum-rotation/momentum-collisions/index.html">colliding gliders</a> never notices the collision.<span class="sym">$\vec v_{\text{cm}}$ — velocity of the centre of mass (m/s); $\vec p_{\text{total}}$ — sum of $m_i\vec v_i$ over all parts (kg m/s)</span></span>
+<h2>Balance and bodies</h2>
+<p>Near the Earth's surface gravity pulls on every part in proportion to its mass, so its total turning effect is the same as if the whole weight acted at the centre of mass. That is why the point is also called the centre of gravity, and why an object balances on a support directly below it. The page on <a href="../../03-energy-momentum-rotation/torque-equilibrium/index.html">torque</a> shows this with a seesaw.</p>
+<p>Your own centre of mass moves when you change your shape. Raise your arms and it rises; bend over far enough and it leaves your body. High jumpers use this: with the back arched over the bar, as in the style Dick Fosbury made famous at the 1968 Olympics, the body goes over while the centre of mass can, in principle, pass under the bar.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A spinning object flies differently from one that does not spin."</b> Without air, the centre of mass follows the same path. (In air, spin does matter: it curves the flight of a ball.)</li>
+  <li><b>"The centre of mass is the middle."</b> Only if the mass is spread evenly. A hammer balances near its head.</li>
+  <li><b>"There are equal masses on both sides of the balance point."</b> Not in general. Mass times distance is equal on both sides: 3 kg at 0.3 m balances 1 kg at 0.9 m.</li>
+  <li><b>"An explosion throws the centre of mass forward or up."</b> The forces are internal; they cannot. A rocket is no exception: the rocket gains speed, and the exhaust goes the other way.</li>
+</ul></div>
+<p><b>About the lab.</b> The hammer is two small masses, 4 kg together, joined by a stiff rod 1.2 m long that weighs nothing. Each mass is moved separately by Newton's second law, with gravity and the pull of the rod as the only forces (RK4, steps of 1 ms). The green dot is then worked out from the two positions with the formula above. The dashed parabola is drawn independently, for a single point thrown at the same speed, and the readout compares the two. The firework is a 4 kg shell that bursts after 0.8 s into six pieces, one of them heavy; the burst gives the pieces random velocities whose momenta add up to zero. There is no air in the lab. The run ends when the first part touches the ground, because then the ground becomes a new outside force. It is shown at half speed. $g = 9.81\,\mathrm{m/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults: the head and the handle loop around, but the centre of mass, 0.30 m from the head, stays on the dashed parabola. The gap between the two stays under 0.001 mm.</li>
+  <li>Look at the lower graph: the vertical speeds of the two parts swing up and down, while that of the centre of mass falls along a straight line, 9.81 m/s every second.</li>
+  <li>Set the head's share to 50 %: the centre of mass moves to the middle of the rod (0.60 m) and both ends make equal loops. At 90 % it is only 0.12 m from the head.</li>
+  <li>Set the spin to 0 and then to 3 turns per second: the parts move in completely different ways, but the green path is the same.</li>
+  <li>Choose the firework: at the burst six pieces fly apart, and the green dot continues as if nothing had happened.</li>
+</ul></div>
+<div class="refs">References: Archimedes, "On the Equilibrium of Planes", in T. L. Heath (ed.), "The Works of Archimedes" (Cambridge University Press, 1897); I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687), Laws of Motion, Corollary IV; OpenStax, "University Physics Volume 1", section 9.6 Center of mass (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 9; NASA Space Science Data Coordinated Archive, Moon Fact Sheet and Earth Fact Sheet (masses, distance, radius).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, MT = 4, ROD = 1.2, Y0 = 1.6, DT = 0.001, TB = 0.8;   // total mass (kg), rod length (m), start height of the centre of mass (m), step (s), burst time (s)
+const P = new L.Plot("#c", { height: 330, equal: true, xlim: [-1, 14], ylim: [0, 8], pad: { l: 42, r: 10, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 2.5], ylim: [-20, 20], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  what: { type: "select", label: "what is thrown", options: { hammer: "spinning hammer", fire: "firework shell that bursts" }, value: "hammer" },
+  share: { label: "mass in the head / largest piece", min: 50, max: 90, step: 5, value: 75, fmt: (v) => v + " %" },
+  spin: { label: "spin (hammer only)", min: -3, max: 3, step: 0.25, value: 1.5, fmt: (v) => (+v).toFixed(2) + " turns/s" },
+  v: { label: "launch speed", min: 7, max: 14, step: 0.5, value: 11, fmt: (v) => (+v).toFixed(1) + " m/s" },
+  ang: { label: "launch angle", min: 40, max: 80, step: 5, value: 60, fmt: (v) => v + "°" },
+  paths: { type: "check", label: "show the paths of the parts", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Throw", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+// hammer: s = [x1, y1, vx1, vy1, x2, y2, vx2, vy2]; the stiff rod pulls the two masses together with force T
+function derivH(s, m1, m2) {
+  const dx = s[4] - s[0], dy = s[5] - s[1], ux = s[6] - s[2], uy = s[7] - s[3], d = Math.hypot(dx, dy), mu = m1 * m2 / (m1 + m2);
+  const T = mu * (ux * ux + uy * uy) / d, nx = dx / d, ny = dy / d;
+  return [s[2], s[3], T / m1 * nx, -G + T / m1 * ny, s[6], s[7], -T / m2 * nx, -G - T / m2 * ny];
+}
+function rk4H(s, m1, m2, h) {
+  const add = (a, b, c) => a.map((v, i) => v + c * b[i]), k1 = derivH(s, m1, m2), k2 = derivH(add(s, k1, h / 2), m1, m2), k3 = derivH(add(s, k2, h / 2), m1, m2), k4 = derivH(add(s, k3, h), m1, m2);
+  return s.map((v, i) => v + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]));
+}
+// whole run, computed once per setting: frames[i] = {t, parts: [[x, y, vx, vy], ...]}, and the masses before and after the burst
+function simulate(o) {
+  const th = o.ang * Math.PI / 180, vx = o.v * Math.cos(th), vy = o.v * Math.sin(th), f = o.share / 100, fr = [];
+  if (o.what === "hammer") {
+    const m1 = MT * f, m2 = MT - m1, r1 = ROD * m2 / MT, r2 = ROD - r1, w = 2 * Math.PI * o.spin;   // head up, handle end down; positive spin = anticlockwise
+    let s = [0, Y0 + r1, vx - w * r1, vy, 0, Y0 - r2, vx + w * r2, vy];
+    for (let i = 0; i < 6000; i++) { fr.push({ t: i * DT, parts: [s.slice(0, 4), s.slice(4)] }); s = rk4H(s, m1, m2, DT); if (s[1] < 0.02 || s[5] < 0.02) break; }
+    return { fr, m: [m1, m2], burst: Infinity, vx, vy };
+  }
+  const R = L.Random(7), n = 5, m = [MT * f, ...Array(n).fill(MT * (1 - f) / n)], u = [[0, 0]];
+  for (let k = 0; k < n; k++) { const a = 2 * Math.PI * (k + 0.25 + 0.5 * R.u()) / n, q = 4 + 3 * R.u(); u.push([q * Math.cos(a), q * Math.sin(a)]); }
+  u[0] = [0, 1].map((c) => -L.sum(u.slice(1).map((q, k) => m[k + 1] * q[c])) / m[0]);   // the big piece recoils: the added momenta sum to zero
+  let parts = [[0, Y0, vx, vy]], burst = Infinity;
+  for (let i = 0; i < 6000; i++) {
+    fr.push({ t: i * DT, parts: parts.map((q) => q.slice()) });
+    parts = parts.map(([x, y, a, b]) => [x + a * DT, y + b * DT - 0.5 * G * DT * DT, a, b - G * DT]);
+    if (parts.some((q) => q[1] < 0.02)) break;
+    if (burst === Infinity && (i + 1) * DT >= TB) { burst = i + 1; const [x, y, a, b] = parts[0]; parts = m.map((_, k) => [x, y, a + u[k][0], b + u[k][1]]); }
+  }
+  return { fr, m, burst, vx, vy };
+}
+let run = null, idx = 0, maxGap = 0, showAll = false;
+const massOf = (i) => (i >= run.burst || ui.v.what === "hammer" ? run.m : [MT]);
+function com(i) { const q = run.fr[i].parts, m = massOf(i), M = L.sum(m); return [0, 1, 2, 3].map((c) => L.sum(q.map((r, k) => m[k] * r[c])) / M); }
+const ideal = (t) => [run.vx * t, Y0 + run.vy * t - 0.5 * G * t * t];
+function init() {
+  run = simulate(ui.v); idx = 0; run.com = run.fr.map((_, i) => com(i));
+  maxGap = Math.max(...run.fr.map((q, i) => { const b = ideal(q.t); return Math.hypot(run.com[i][0] - b[0], run.com[i][1] - b[1]); }));
+  let x0 = -1, x1 = 1, y1 = 3; run.fr.forEach((q) => q.parts.forEach((r) => { x0 = Math.min(x0, r[0]); x1 = Math.max(x1, r[0]); y1 = Math.max(y1, r[1]); }));
+  P.setLimits([x0 - 0.5, x1 + 0.5], [0, y1 + 0.4]);
+  const last = run.fr[run.fr.length - 1].t, vs = run.fr.flatMap((q) => q.parts.map((r) => r[3]));
+  Q.setLimits([0, last * 1.02], [Math.min(...vs) * 1.1 - 0.5, Math.max(...vs) * 1.1 + 0.5]);
+}
+const TONE = ["s1", "s2", "s2", "s2", "s2", "s2"];
+const every = (a, b, n) => { const o = []; for (let i = a; i < b; i += n) o.push(i); o.push(b); return o; };
+function draw() {
+  const ham = ui.v.what === "hammer", q = run.fr[idx], c = run.com[idx], n0 = ham ? 0 : Math.min(run.burst, run.fr.length - 1);
+  P.clear().axes({ xlabel: "distance (m)", ylabel: "height (m)" });
+  const tEnd = run.fr[run.fr.length - 1].t + 0.05, ts = L.linspace(0, tEnd, 80).map(ideal).filter((p) => p[1] >= 0);
+  P.polyline(ts, { color: L.col("ink2"), width: 1.5, dash: [5, 5] });
+  if (ui.v.paths) {
+    if (ham) [0, 1].forEach((k) => P.polyline(every(0, idx, 8).map((i) => run.fr[i].parts[k].slice(0, 2)), { color: L.col(TONE[k]), width: 1.4, alpha: 0.75 }));
+    else if (idx > n0) run.m.forEach((_, k) => P.polyline(every(n0, idx, 8).map((i) => run.fr[i].parts[k].slice(0, 2)), { color: L.col(TONE[k]), width: 1.4, alpha: 0.75 }));
+  }
+  if (ham) every(0, idx, 200).slice(0, -1).forEach((i) => { const [a, b] = run.fr[i].parts; P.line([a[0], b[0]], [a[1], b[1]], { color: L.col("ink2"), width: 2, alpha: 0.35 }); });
+  P.polyline(every(0, idx, 8).map((i) => run.com[i].slice(0, 2)), { color: L.col("s3"), width: 3 });
+  if (ham) { const [a, b] = q.parts; P.line([a[0], b[0]], [a[1], b[1]], { color: L.col("ink"), width: 4 }); }
+  const m = massOf(idx);
+  q.parts.slice().map((r, k) => [r, k]).reverse().forEach(([r, k]) => P.dot(r[0], r[1], { r: 3.5 + 5.5 * Math.cbrt(m[k] / 3), color: L.col(TONE[k]) }));
+  P.dot(c[0], c[1], { r: 5, color: L.col("s3") });
+  const T = every(0, run.fr.length - 1, 8);
+  Q.clear().axes({ xlabel: "time (s)", ylabel: "vertical speed (m/s)", yticks: [-30, -20, -10, 0, 10, 20, 30].filter((q) => q >= Q.o.ylim[0] && q <= Q.o.ylim[1]) });
+  Q.hline(0, { color: L.col("ink2"), width: 1 });
+  Q.line(T.map((i) => run.fr[i].t), T.map((i) => run.com[i][3]), { color: L.col("ink2"), width: 1.5, dash: [5, 5] });
+  const U = every(0, idx, 8);
+  if (ham) [0, 1].forEach((k) => Q.line(U.map((i) => run.fr[i].t), U.map((i) => run.fr[i].parts[k][3]), { color: L.col(TONE[k]), width: 1.8 }));
+  else if (idx > n0) run.m.forEach((_, k) => { const V = every(n0, idx, 8); Q.line(V.map((i) => run.fr[i].t), V.map((i) => run.fr[i].parts[k][3]), { color: L.col(TONE[k]), width: 1.8 }); });
+  Q.line(U.map((i) => run.fr[i].t), U.map((i) => run.com[i][3]), { color: L.col("s3"), width: 3 }); Q.dot(q.t, c[3], { r: 5, color: L.col("s3") });
+  const rel = q.parts[0], d1 = ham ? Math.hypot(rel[0] - c[0], rel[1] - c[1]) : null;
+  L.readout("#ro", { "centre of mass": "(" + c[0].toFixed(2) + ", " + c[1].toFixed(2) + ") m", "its velocity": ("(" + c[2].toFixed(2) + ", " + c[3].toFixed(2) + ") m/s").replace("-", "−"),
+    ...(ham ? { "distance from the head": d1.toFixed(2) + " m" } : { "pieces": idx >= run.burst ? "6" : "1 (not burst yet)" }),
+    "largest gap to the parabola": maxGap < 1e-6 ? "under 0.001 mm" : (maxGap * 1000).toFixed(3) + " mm", "highest point of the centre": Math.max(...run.com.map((r) => r[1])).toFixed(2) + " m", "time": q.t.toFixed(2) + " s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "head, or largest piece", color: L.col("s1"), kind: "dot" }, { label: "handle end, or small pieces", color: L.col("s2"), kind: "dot" }, { label: "centre of mass, from the parts", color: L.col("s3"), kind: "dot" }, { label: "path of a single thrown point", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "head / largest piece", color: L.col("s1"), kind: "line" }, { label: "handle end / small pieces", color: L.col("s2"), kind: "line" }, { label: "centre of mass", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => { const n = run.fr.length - 1; if (idx >= n) idx = 0; idx = Math.min(n, idx + Math.max(1, Math.round(dt * 0.5 / DT))); draw(); if (idx >= n) return false; });
+L.playButton(ui.els.play, loop, ["▶ Throw", "⏸ Pause"]);
+
+// mechanism flow: the default hammer (3 kg head, 1 kg end, 1.2 m), then the burst
+(() => {
+  const H = simulate({ what: "hammer", share: 75, spin: 1.5, v: 11, ang: 60 }), F = simulate({ what: "fire", share: 75, spin: 0, v: 11, ang: 60 });
+  const cm = (q, m) => { const M = L.sum(m); return [0, 1].map((c) => L.sum(q.map((r, k) => m[k] * r[c])) / M); };
+  const bar = (g, y, a = 1) => { const x0 = g.W * 0.2, w = g.W * 0.6; g.line([[x0, y], [x0 + w, y]], { color: "ink", lw: 5, alpha: a }); g.dot(x0, y, 22, { tone: "s1", alpha: a }); g.dot(x0 + w, y, 15, { tone: "s2", alpha: a });
+    g.text(x0, y, "3 kg", { size: 12.5, bold: true, color: g.on(g.c("s1")), alpha: a }); g.text(x0 + w, y, "1 kg", { size: 11, bold: true, color: g.on(g.c("s2")), alpha: a }); return { x0, w, xc: x0 + w / 4 }; };
+  const dim = (g, x1, x2, y, s, a = 1) => { g.line([[x1, y], [x2, y]], { color: "ink2", lw: 1.4, alpha: a }); [x1, x2].forEach((x) => g.line([[x, y - 5], [x, y + 5]], { color: "ink2", lw: 1.4, alpha: a })); g.text((x1 + x2) / 2, y + 13, s, { size: 12, alpha: a }); };
+  const view = (g, R) => { let x1 = 1, y1 = 1; R.fr.forEach((q) => q.parts.forEach((r) => { x1 = Math.max(x1, r[0]); y1 = Math.max(y1, r[1]); })); const s = Math.min((g.W - 60) / (x1 + 1.6), (g.H - 34) / (y1 + 0.3)), ox = (g.W - s * (x1 + 1)) / 2 + s * 0.6, M = (x, y) => [ox + x * s, g.H - 18 - y * s];
+    g.line([[14, g.H - 18], [g.W - 14, g.H - 18]], { color: "ink2", lw: 2 }); const pts = []; for (let t = 0; t < 3; t += 0.03) { const p = [R.vx * t, Y0 + R.vy * t - 0.5 * G * t * t]; if (p[1] < 0) break; pts.push(M(p[0], p[1])); } g.line(pts, { color: "ink2", lw: 1.4, dash: [5, 5] }); return M; };
+  const steps = [
+    { how: 0, title: "The parts and their masses", dur: 3, text: "Our hammer: a 3 kg head and a 1 kg handle end, joined by a light, stiff rod 1.2 m long.",
+      draw(g, p) { const y = g.H * 0.42, b = bar(g, y); dim(g, b.x0, b.x0 + b.w, y + 50, "1.2 m", g.seg(p, 0.3, 0.7)); } },
+    { how: 1, title: "The weighted average", dur: 4.5, text: "Measured from the head: $(3 \\times 0 + 1 \\times 1.2)/4 = 0.30$ m. The rod balances there, because $3 \\times 0.3 = 1 \\times 0.9$.",
+      draw(g, p) { const y = g.H * 0.38, b = bar(g, y), a = g.seg(p, 0.15, 0.5), z = g.seg(p, 0.5, 0.85); g.line([[b.xc, y + 6], [b.xc - 16, y + 36], [b.xc + 16, y + 36]], { color: "ink2", fill: "ink2", close: true, alpha: a }); g.dot(b.xc, y, 8, { tone: "s3", stroke: "surface", alpha: a }); g.text(b.xc, y - 26, "centre of mass", { size: 12.5, bold: true, color: "s3", alpha: a });
+        dim(g, b.x0, b.xc, y + 62, "0.3 m", z); dim(g, b.xc, b.x0 + b.w, y + 62, "0.9 m", z); g.text((b.x0 + b.xc) / 2, y + 96, "3 × 0.3 = 0.9", { size: 12, bold: true, color: "s1", alpha: z }); g.text((b.xc + b.x0 + b.w) / 2, y + 96, "1 × 0.9 = 0.9", { size: 12, bold: true, color: "s2", alpha: z }); } },
+    { how: 2, title: "Internal forces cancel", dur: 4, text: "When the hammer spins, the rod pulls the head and the handle end towards each other with equal and opposite forces. Their sum is zero, so they cannot move the centre of mass.",
+      draw(g, p) { const y = g.H * 0.4, b = bar(g, y), a = g.seg(p, 0, 0.5), l = 74; g.dot(b.xc, y, 8, { tone: "s3", stroke: "surface" }); g.arrow(b.x0 + 26, y - 34, b.x0 + 26 + l, y - 34, { p: a, color: "s7", lw: 3.5, head: 11 }); g.arrow(b.x0 + b.w - 20, y - 34, b.x0 + b.w - 20 - l, y - 34, { p: a, color: "s7", lw: 3.5, head: 11 });
+        g.text(b.x0 + 26 + l / 2, y - 52, "pull on the head", { size: 12, alpha: a }); g.text(b.x0 + b.w - 20 - l / 2, y - 52, "pull on the end", { size: 12, alpha: a }); g.chip(g.W / 2, y + 62, "sum of the internal forces = 0", { tone: "s7", alpha: g.seg(p, 0.55, 0.85) }); } },
+    { how: 3, title: "Thrown: only gravity counts", dur: 6, text: "The hammer leaves at 11 m/s, turning 1.5 times a second. Head and end loop around, while the centre of mass keeps to the dashed parabola of a single thrown point.",
+      draw(g, p) { const M = view(g, H), n = Math.round((H.fr.length - 1) * Math.min(1, p / 0.95)); [0, 1].forEach((k) => { const pts = []; for (let i = 0; i <= n; i += 12) pts.push(M(...H.fr[i].parts[k])); g.line(pts, { color: k ? "s2" : "s1", lw: 1.6, alpha: 0.8 }); });
+        const cs = []; for (let i = 0; i <= n; i += 12) cs.push(M(...cm(H.fr[i].parts, H.m))); g.line(cs, { color: "s3", lw: 3 });
+        for (let i = 0; i < n; i += 190) g.line([M(...H.fr[i].parts[0]), M(...H.fr[i].parts[1])], { color: "ink2", lw: 2, alpha: 0.35 });
+        const q = H.fr[n].parts, a = M(...q[0]), b = M(...q[1]), c = M(...cm(q, H.m)); g.line([a, b], { color: "ink", lw: 4 }); g.dot(a[0], a[1], 9, { tone: "s1" }); g.dot(b[0], b[1], 6, { tone: "s2" }); g.dot(c[0], c[1], 5, { tone: "s3", stroke: "surface" }); } },
+    { how: 4, title: "Even a burst does not matter", dur: 6, text: "A 4 kg firework shell bursts after 0.8 s: one 3 kg piece and five of 0.2 kg. The pieces fly apart, and their centre of mass (green) goes on along the same parabola.",
+      draw(g, p) { const M = view(g, F), n = Math.round((F.fr.length - 1) * Math.min(1, p / 0.95)), q = F.fr[n].parts, b = F.burst, m = n >= b ? F.m : [MT];
+        if (n > b) F.m.forEach((_, k) => { const pts = []; for (let i = b; i <= n; i += 12) pts.push(M(...F.fr[i].parts[k])); pts.push(M(...q[k])); g.line(pts, { color: k ? "s2" : "s1", lw: 1.6, alpha: 0.8 }); });
+        const cs = []; for (let i = 0; i <= n; i += 12) cs.push(M(...cm(F.fr[i].parts, i >= b ? F.m : [MT]))); g.line(cs, { color: "s3", lw: 3 });
+        if (n >= b) { const [bx, by] = M(...cm(F.fr[b].parts, F.m)); g.ring(bx, by, 9, { tone: "s4", lw: 2.5 }); g.text(bx - 14, by - 14, "burst", { size: 12, bold: true, align: "right" }); }
+        q.map((r, k) => [r, k]).reverse().forEach(([r, k]) => { const [x, y] = M(...r); g.dot(x, y, k ? 4.5 : 9, { tone: k ? "s2" : "s1" }); }); const c = M(...cm(q, m)); g.dot(c[0], c[1], 5, { tone: "s3", stroke: "surface" }); } },
+  ];
+  L.flow({ title: "Watch the centre of mass keep its path", steps, height: (w) => Math.max(290, Math.min(350, w * 0.54)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { idx = run.fr.length - 1; draw(); }, init);
+</script>
+</body></html>
