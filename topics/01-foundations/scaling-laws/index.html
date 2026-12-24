@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ratios, proportionality and scaling laws</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="scaling-laws" data-noterms="range, component">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Take a sugar cube and build a cube twice as wide, twice as deep and twice as high. You need not two sugar cubes but eight. Yet a person looking at one side sees only four times the area. So when things grow, their insides grow faster than their outsides, and their outsides faster than their length. That simple fact runs through all of nature. A bone holds a load with its cross-section, an area, but the load it has to hold is the weight of the body, a volume. Scale an animal up and the weight outruns the bones; scale it down and the bones have strength to spare. This is why an elephant cannot be a mouse drawn large, and why an ant needs no magic to carry many times its own weight.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Ask "what happens when it doubles?" If twice as much of one gives twice as much of the other, the two are proportional.</li>
+    <li>Scale every length by a factor $k$, keeping the shape and the material. Every area, such as skin or the cross-section of a bone, grows by $k^2$.</li>
+    <li>Every volume, and so every weight, grows by $k^3$.</li>
+    <li>Compare the two: strength (an area) against weight (a volume) changes by $k^2/k^3 = 1/k$. Ten times larger means ten times weaker for its weight; a hundred times smaller means a hundred times stronger.</li>
+    <li>To stay as strong, a larger body has to change its shape: its bones must grow in thickness faster than in length.</li>
+  </ol>
+</div>
+<h2>Galileo and the giant's bones</h2>
+<p>In his last book, <i>Two New Sciences</i> (1638), Galileo opened with a question from the Venice shipyard: why does a large ship need far more support than a small one of the same shape and wood? He answered that size itself matters. In the Second Day he drew a bone three times as long as another and thickened until it could do the same job for a correspondingly larger animal; it looks grotesquely fat. A giant with our proportions, he wrote, would either need a harder material for his bones or be weaker than we are, and beyond some height he would fall and be crushed under his own weight. "Thus a small dog could probably carry on his back two or three dogs of his own size; but I believe that a horse could not carry even one of his own size."</p>
+<p>In his essay <i>On Being the Right Size</i> (1926) the biologist J. B. S. Haldane put numbers to it. The giants in his childhood edition of <i>The Pilgrim's Progress</i> were ten times as tall as a man, so a thousand times as heavy, on bones with a hundred times the cross-section. Every square centimetre had to carry ten times the usual load, and since a human thigh bone breaks under about ten times a person's weight, they would have broken their thighs with every step. Engineers meet the same law when a model aircraft, a bridge or a chemical reactor is built full size.</p>
+<h2>Proportional to a power</h2>
+$$ y = C\,x^{p} \quad\Longrightarrow\quad \frac{y_2}{y_1} = \left(\frac{x_2}{x_1}\right)^{p} $$
+<span class="fx"><b>In words:</b> many laws of nature say "this grows like some power of that". Then you never need the constant $C$: only the ratios matter. When $x$ doubles, $y$ becomes $2^p$ times as large: twice for $p = 1$ (the price of apples), four times for $p = 2$ (the area of a circle against its radius), eight times for $p = 3$, half for $p = -1$ (the travel time against the speed). On a graph with two logarithmic axes such a law is a straight line, and its slope is $p$.<span class="sym">$x, y$ — two quantities; $C$ — a constant (its unit makes the units match); $p$ — the exponent (no unit); $x_1, x_2$ and $y_1, y_2$ — values before and after</span></span>
+<h2>The square-cube law</h2>
+$$ L = k\,L_0, \qquad A = k^2 A_0, \qquad V = k^3 V_0 $$
+<span class="fx"><b>In words:</b> multiply all lengths by $k$ and keep the shape. An area is a length times a length, so it picks up $k$ twice; a volume picks it up three times. It does not matter how complicated the shape is, a cube, a person or a cat, because any shape can be thought of as many tiny cubes. A person of 1.70 m and 70 kg, made ten times as tall, is 17 m tall, has 100 times the skin and weighs 1000 times as much, 70 tonnes.<span class="sym">$k$ — scale factor (no unit); $L$ — a length (m); $A$ — an area (m²); $V$ — a volume (m³), and with the same material the mass (kg) follows it; index 0 — before scaling</span></span>
+$$ \frac{\text{strength}}{\text{weight}} \propto \frac{k^2}{k^3} = \frac{1}{k} $$
+<span class="fx"><b>In words:</b> a bone, a rope or a muscle is as strong as its cross-section is large, because the load is shared by all the fibres side by side. Weight grows with volume. So the number of its own weights that a body can carry falls in step with its size. The sign $\propto$ is read "is proportional to". If a human thigh bone breaks under about ten body weights, a person shrunk to the 5 mm of an ant would have bones good for 3400 body weights.<span class="sym">strength — the largest force before breaking (N); weight — the force of gravity on the body (N); the ratio has no unit</span></span>
+<p>That is about what real ants show. In 2014 engineers at Ohio State University pulled at the necks of Allegheny mound ants in a centrifuge: they tore at 3400 to 5000 times the ant's weight. A neck pulled apart is not a leg pressed together, so the close match is partly luck, but the size of the number is no miracle, only arithmetic.</p>
+<p>Area against volume decides much more. Heat leaves through the skin but is made throughout the body, so a mouse cools far faster than a horse and has to eat much more for its weight. Measured over many mammals, the energy used at rest grows roughly as mass to the power 3/4, a rule found by Max Kleiber in 1932 that is still debated. Air drag acts on an area and weight on a volume, so the steady <a href="../../02-motion-forces/drag-terminal-velocity/index.html">falling speed</a> grows as $\sqrt{k}$: a mouse can survive a fall that kills a person.</p>
+<p>And real large animals? They do not simply have ever fatter bones. The skeleton is about 4 % of a mouse's weight and 13 % of an elephant's, more, but far less than equal strength would need. Large mammals mostly solve the problem by standing straighter: with nearly vertical legs the bones are squeezed rather than bent.</p>
+<h2>The inverse-square law: spreading over a sphere</h2>
+$$ I = \frac{P}{4\pi r^2} $$
+<span class="fx"><b>In words:</b> the light of a lamp spreads over an ever larger sphere. The area of a sphere grows as $r^2$, so each square metre gets a share that falls as $1/r^2$: twice as far, a quarter; three times as far, a ninth. Sunlight brings $1361\,\mathrm{W/m^2}$ to the Earth's distance. Mars is 1.524 times as far from the Sun and gets $1361 / 1.524^2 = 586\,\mathrm{W/m^2}$, less than half. No constant was needed, only the ratio of the distances.<span class="sym">$I$ — intensity, the power arriving on each square metre (W/m²); $P$ — total power sent out equally in all directions (W); $r$ — distance (m)</span></span>
+<p>The same geometry stands behind <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">gravity</a> and the <a href="../../06-electricity-magnetism/coulombs-law/index.html">force between charges</a>, which also fall to a quarter at twice the distance.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Twice as big means twice as heavy."</b> Twice as long, wide and high means eight times as heavy. Always ask which size is meant.</li>
+  <li><b>"An ant the size of a person could lift a lorry."</b> Enlarged to our size it would keep an ant's shape and lose the advantage of being small: its legs would not even hold it.</li>
+  <li><b>"Larger things are simply stronger."</b> In total, yes: a giant's bone carries 100 times more. For its weight it is ten times weaker, and that is what counts when it must carry itself.</li>
+  <li><b>"Any two things that grow together are proportional."</b> Proportional means that doubling one doubles the other. A child's height grows with age, but a 10-year-old is not twice as tall as a 5-year-old.</li>
+</ul></div>
+<p><b>About the lab.</b> A person of 1.70 m and 70 kg, with 1.8 m² of skin and thigh bones that break under ten body weights (Haldane's round figure), is scaled in every direction by the same factor. "Bones" means cross-section only: bending, buckling and the jolts of running, which make things worse for a giant, are left out, and so is the extra weight of thicker bones. The falling speed starts from 55 m/s for a person and assumes the same drag coefficient at every size.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press <b>×2</b>: height 3.40 m, skin ×4, mass ×8 to 560 kg. The bones now carry 5 body weights instead of 10.</li>
+  <li>Press <b>Giant ×10</b>: the mass is 70 tonnes and the bones carry exactly one body weight. Standing on one leg already brings the bone to its breaking point.</li>
+  <li>Tick "thicken the bones to keep up": the giant's bones carry 10 body weights again, but they must be 31.6 times as thick instead of 10 times. Look at the legs.</li>
+  <li>Press <b>Ant size</b>: 5 mm tall, 1.8 mg, bones good for 3400 body weights, and a top falling speed of only 3.0 m/s.</li>
+  <li>In the graph, count squares: one step of ten to the right lifts the blue line by one step, the green line by two and the orange line by three. The purple line drops by one.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Dialogues Concerning Two New Sciences" (1638; English translation by H. Crew and A. de Salvio, 1914), First and Second Day; J. B. S. Haldane, "On Being the Right Size" (Harper's Magazine, 1926; in "Possible Worlds", 1927); M. A. Peterson, "Galileo's discovery of scaling laws", American Journal of Physics 70, 575 (2002); V. Nguyen, B. Lilly and C. Castro, "The exoskeletal structure and tensile loading behavior of an ant neck joint", Journal of Biomechanics 47, 497 (2014); M. Kleiber, "Body size and metabolism", Hilgardia 6, 315 (1932); H. D. Prange, J. F. Anderson and H. Rahn, "Scaling of Skeletal Mass to Body Mass in Birds and Mammals", The American Naturalist 113, 103 (1979) (skeleton = 0.061 × mass<sup>1.09</sup>, in kg); A. A. Biewener, "Biomechanics of mammalian terrestrial locomotion", Science 250, 1097 (1990); NASA Goddard, Mars Fact Sheet (solar irradiance and distances).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="cp"></canvas><canvas id="cg"></canvas><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const H0 = 1.70, M0 = 70, A0 = 1.8, CAP0 = 10, VT0 = 55;   // a person: height (m), mass (kg), skin (m²), breaking load (body weights), falling speed (m/s)
+const KMIN = -2.6, KMAX = 1;
+let K = 10;
+const PP = new L.Plot("#cp", { height: 210, xlim: [0, 1], ylim: [0, 1], pad: { l: 8, r: 8, t: 6, b: 6 } });
+const PG = new L.Plot("#cg", { height: 92, xlim: [-0.5, 3.8], ylim: [0, 1], pad: { l: 14, r: 14, t: 24, b: 34 } });
+const P = new L.Plot("#c", { height: 280, xlim: [KMIN, KMAX], ylim: [-8, 4], pad: { l: 56, r: 14, t: 12, b: 36 } });
+const setK = (k) => { loop.stop(); K = k; ui.set("lk", Math.round(Math.log10(k) * 100) / 100, false); draw(); };
+const ui = L.controls("#ctl", {
+  lk: { label: "scale factor k (all lengths)", min: KMIN, max: KMAX, step: 0.01, value: 1, fmt: () => "× " + num(K) },
+  thick: { type: "check", label: "thicken the bones to keep up", value: false },
+  pre: { type: "buttons", items: [{ label: "Ant size", onClick: () => setK(0.005 / H0) }, { label: "Mouse size", onClick: () => setK(0.09 / H0) }, { label: "×1", onClick: () => setK(1) }, { label: "×2", onClick: () => setK(2) }, { label: "Giant ×10", onClick: () => setK(10) }] },
+  btns: { type: "buttons", items: [{ label: "▶ Grow from ant to giant", primary: true, id: "play" }] },
+}, (key) => { if (key === "lk") { loop.stop(); K = +(10 ** ui.v.lk).toPrecision(2); ui.set("lk", ui.v.lk, false); } draw(); });
+const sup = (n) => String(n).split("").map((c) => ({ "-": "⁻" }[c] || "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c])).join("");
+function num(v) { if (v >= 1e6 || v < 1e-3) { const e = Math.floor(Math.log10(v) + 1e-9); return (v / 10 ** e).toFixed(1).replace(".0", "") + " × 10" + sup(e); } return String(+v.toPrecision(v >= 1000 ? 4 : 3)); }
+const len = (m) => (m >= 1 ? m.toFixed(2) + " m" : m >= 0.01 ? (m * 100).toFixed(1) + " cm" : (m * 1000).toFixed(1) + " mm");
+const area = (a) => (a >= 0.1 ? num(a) + " m²" : a >= 1e-4 ? num(a * 1e4) + " cm²" : num(a * 1e6) + " mm²");
+const mass = (m) => (m >= 1000 ? num(m / 1000) + " t" : m >= 1 ? num(m) + " kg" : m >= 1e-3 ? num(m * 1e3) + " g" : num(m * 1e6) + " mg");
+const bw = (v) => num(v) + (Math.abs(v - 1) < 1e-9 ? " body weight" : " body weights");
+const state = (k) => ({ h: H0 * k, A: A0 * k * k, m: M0 * k ** 3, cap: ui.v.thick ? CAP0 : CAP0 / k, bone: ui.v.thick ? k ** 1.5 : k, vt: VT0 * Math.sqrt(k) });
+
+function figure(c, x, yb, H, f, col) {   // a person H px tall; f = leg thickness relative to normal proportions
+  c.save(); c.fillStyle = col; c.strokeStyle = col; c.lineCap = "butt"; c.lineJoin = "round";
+  c.beginPath(); c.arc(x, yb - 0.925 * H, 0.075 * H, 0, 7); c.fill();
+  const bw = Math.max(0.24, 0.13 * f) * H; c.beginPath(); if (c.roundRect) c.roundRect(x - bw / 2, yb - 0.835 * H, bw, 0.37 * H, 0.05 * H); else c.rect(x - bw / 2, yb - 0.835 * H, bw, 0.37 * H); c.fill();
+  c.lineWidth = 0.055 * H; [-1, 1].forEach((s) => { c.beginPath(); c.moveTo(x + s * (bw / 2 + 0.01 * H), yb - 0.8 * H); c.lineTo(x + s * (bw / 2 + 0.07 * H), yb - 0.44 * H); c.stroke(); });
+  const lw = 0.06 * f * H, gap = Math.max(0.065 * H, lw * 0.56); c.lineWidth = Math.max(0.6, lw); [-1, 1].forEach((s) => { c.beginPath(); c.moveTo(x + s * gap, yb - 0.48 * H); c.lineTo(x + s * gap, yb); c.stroke(); });
+  c.restore();
+}
+function draw() {
+  const k = K, S = state(k), cL = L.col("s1"), cA = L.col("s3"), cV = L.col("s2"), cR = L.col("s7");
+  // the person and the scaled person, drawn to the same scale
+  PP.clear(); const c = PP.ctx, W = PP.W, yb = 176, big = Math.max(1, k), px = 158 / big, x1 = W * 0.3, x2 = W * 0.68;
+  c.strokeStyle = L.col("axis"); c.lineWidth = 1.5; c.beginPath(); c.moveTo(14, yb); c.lineTo(W - 14, yb); c.stroke();
+  figure(c, x1, yb, px, 1, L.col("ink2")); figure(c, x2, yb, px * k, S.bone / k, cV);
+  if (px * k < 14) { c.strokeStyle = cV; c.lineWidth = 1.5; c.beginPath(); c.arc(x2, yb - px * k / 2, 10, 0, 7); c.stroke(); }
+  PP.text("person: 1.70 m, 70 kg", x1, yb + 17, { px: true, align: "center", size: 12.5 });
+  PP.text("scaled ×" + num(k) + ": " + len(S.h) + ", " + mass(S.m), x2, yb + 17, { px: true, align: "center", size: 12.5, weight: 650 });
+  // gauge: body weights the bones can carry
+  const g = Math.log10(S.cap);
+  PG.clear().axes({ xlabel: "times its own weight (log scale)", y: false, xticks: [0, 1, 2, 3], xfmt: (v) => String(10 ** v), grid: false });
+  PG.rect(-0.5, 0.15, 0, 0.85, { color: L.col("s8"), alpha: 0.35 }); PG.rect(-0.5, 0.15, 3.8, 0.85, { fill: false, stroke: L.col("axis") });
+  PG.rect(-0.5, 0.28, g, 0.72, { color: cR, alpha: 0.9 });
+  PG.vline(1, { color: L.col("ink2"), dash: [4, 3] }); PG.vline(0, { color: L.col("s8"), width: 2 });
+  PG.text("load the thigh bone can carry: " + bw(S.cap), PG.pl, 11, { px: true, size: 12.5, weight: 650 });
+  PG.text("person", 1, 0.5, { dx: 5, size: 11.5 });
+  // log–log graph
+  P.clear().axes({ xlabel: "scale factor k (log scale)", ylabel: "times the original (log scale)", xticks: [-2, -1, 0, 1], yticks: [-8, -6, -4, -2, 0, 2, 4], xfmt: (v) => (v < 0 ? "1/" + 10 ** -v : String(10 ** v)), yfmt: (v) => (v === 0 ? "1" : "10" + sup(v)) });
+  const lk = Math.log10(k); [[1, cL], [2, cA], [3, cV]].forEach(([p, col]) => { P.line([KMIN, KMAX], [p * KMIN, p * KMAX], { color: col, width: 2.5 }); });
+  P.line([KMIN, KMAX], ui.v.thick ? [0, 0] : [-KMIN, -KMAX], { color: cR, width: 2.5, dash: [7, 4] });
+  P.vline(lk, { color: L.col("ink2"), dash: [3, 3] });
+  [[1, cL], [2, cA], [3, cV]].forEach(([p, col]) => P.dot(lk, p * lk, { r: 5.5, color: col })); P.dot(lk, ui.v.thick ? 0 : -lk, { r: 5.5, color: cR });
+  L.readout("#ro", { "height": len(S.h) + " (×" + num(k) + ")", "skin area": area(S.A) + " (×" + num(k * k) + ")", "mass": mass(S.m) + " (×" + num(k ** 3) + ")",
+    "bones carry": bw(S.cap), "bone thickness": "×" + num(S.bone), "skin per kg": num(S.A / S.m) + " m²/kg", "top falling speed": S.vt.toFixed(1) + " m/s" });
+}
+[PP, PG, P].forEach((q) => (q.ondraw = draw));
+P.interact({ down: (x) => { setK(+(10 ** L.clamp(x, KMIN, KMAX)).toPrecision(2)); return true; }, drag: (x) => setK(+(10 ** L.clamp(x, KMIN, KMAX)).toPrecision(2)) });
+L.legend("#leg", [{ label: "length ×k", color: L.col("s1"), kind: "line" }, { label: "area, strength ×k²", color: L.col("s3"), kind: "line" }, { label: "volume, weight ×k³", color: L.col("s2"), kind: "line" }, { label: "strength ÷ weight", color: L.col("s7"), kind: "dash" }]);
+let lk = KMAX;
+const loop = L.loop((dt) => { if (lk >= KMAX) lk = Math.log10(0.005 / H0); lk = Math.min(KMAX, lk + dt * 0.45); K = 10 ** lk; ui.set("lk", Math.round(lk * 100) / 100, false); draw(); if (lk >= KMAX) return false; });
+L.playButton(ui.els.play, loop, ["▶ Grow from ant to giant", "⏸ Pause"]);
+function init() { K = 10; ui.set("lk", 1, false); ui.set("thick", false, false); }
+
+// mechanism flow: sugar cubes, then a table on legs
+(() => {
+  const cube = (g, x, y, n, u, o = {}) => {   // n×n×n unit cubes, u px per unit; (x, y) = the bottom corner nearest to us
+    const cx = Math.cos(Math.PI / 6) * u, sy = 0.5 * u, a = o.alpha ?? 1, pt = (i, j, k) => [x + (i - j) * cx, y - (i + j) * sy - k * u];
+    const face = (f, tone, al) => { for (let p = 0; p < n; p++) for (let q = 0; q < n; q++) g.line([f(p, q), f(p + 1, q), f(p + 1, q + 1), f(p, q + 1)], { color: "ink2", fill: g.a(tone, al), lw: 1, close: true, alpha: a }); };
+    face((p, q) => pt(p, 0, q), o.right || "s2", 0.4); face((p, q) => pt(0, p, q), "s2", 0.25); face((p, q) => pt(p, q, n), "s2", 0.12);
+    return { top: pt(n / 2, n / 2, n), pt };
+  };
+  const row = (g, p, o = {}) => {   // the three cubes side by side
+    const u = Math.min(38, g.W / 14, (g.H - 130) / 6), xs = [g.W * 0.16, g.W * 0.43, g.W * 0.77], y = g.H - 78;
+    [1, 2, 3].forEach((n, i) => { const a = o.show ? g.seg(p, o.show[i], o.show[i] + 0.2) : 1; cube(g, xs[i], y, n, u, { right: o.right, alpha: a }); if (o.lab) { g.text(xs[i], y + 20, o.lab[i][0], { size: 13, bold: true, alpha: a }); g.text(xs[i], y + 38, o.lab[i][1], { size: 12, color: "ink2", alpha: a }); } });
+    return { xs, y, u };
+  };
+  const table = (g, x, yb, n, u, leg, o = {}) => {   // a block n units wide on four legs, leg = thickness in units
+    const w = n * u, h = n * u * 0.55, lh = n * u * 0.8, lw = leg * u; g.box(x - w / 2, yb - lh - h, w, h, { tone: "s2", r: 3, text: o.w, size: 13 });
+    [-1, 1].forEach((s) => { ctxRect(g, x + s * (w / 2 - lw / 2 - 1) - lw / 2, yb - lh, lw, lh, o.tone || "s3"); });
+  };
+  const ctxRect = (g, x, y, w, h, tone) => { g.ctx.save(); g.ctx.fillStyle = g.c(tone); g.ctx.fillRect(x, y, w, h); g.ctx.restore(); };
+  const steps = [
+    { how: 0, title: "What happens when it doubles?", dur: 4, text: "Three cubes of sugar cubes, 1, 2 and 3 pieces wide. The edge is proportional to the number of pieces along it: twice the pieces, twice the edge.",
+      draw(g, p) { row(g, p, { show: [0, 0.3, 0.6], lab: [["edge ×1", "1 piece"], ["edge ×2", "2 pieces"], ["edge ×3", "3 pieces"]] }); g.text(g.W / 2, 18, "same shape, larger size", { size: 13, bold: true }); } },
+    { how: 1, title: "Areas grow by k²", dur: 4, text: "Count the squares on one side: 1, then 2 × 2 = 4, then 3 × 3 = 9. Any area does the same, also the skin of a cat or the cross-section of a bone.",
+      draw(g, p) { const R = row(g, 1, { right: "s3", lab: [["area ×1", "1 square"], ["area ×4", "2 × 2 squares"], ["area ×9", "3 × 3 squares"]] }); const cx = Math.cos(Math.PI / 6) * R.u;
+        [1, 2, 3].forEach((n, i) => { const m = Math.floor(n * n * g.seg(p, i * 0.3, i * 0.3 + 0.35) + 1e-6); for (let q = 0; q < m; q++) { const a = q % n, b = Math.floor(q / n); g.text(R.xs[i] + (a + 0.5) * cx, R.y - (a + 0.5) * 0.5 * R.u - (b + 0.5) * R.u, String(q + 1), { size: 12, bold: true }); } }); } },
+    { how: 2, title: "Volumes grow by k³", dur: 4, text: "Now count the pieces inside: 1, then 2 × 2 × 2 = 8, then 3 × 3 × 3 = 27. Weight counts pieces, so three times as wide means 27 times as heavy.",
+      draw(g, p) { const R = row(g, 1, { lab: [["weight ×1", "1 piece"], ["weight ×8", "2 × 2 × 2 pieces"], ["weight ×27", "3 × 3 × 3 pieces"]] }); [1, 8, 27].forEach((v, i) => g.chip(R.xs[i], R.y - (2 * (i + 1)) * R.u - 16, String(Math.max(1, Math.round(v * g.seg(p, 0.15 + i * 0.2, 0.45 + i * 0.25)))) + (v > 1 ? " pieces" : " piece"), { tone: "s2" })); } },
+    { how: 3, title: "Weight outruns strength", dur: 5, text: "Put a block on legs and enlarge everything ×3. The weight is 27 times as large but the legs' cross-section only 9 times: every square centimetre of leg carries 3 times the load.",
+      draw(g, p) { const yb = g.H - 62, u = Math.min(62, (g.H - 110) / 4.2), a = g.seg(p, 0.1, 0.5), n = 1 + 2 * a; g.line([[20, yb], [g.W - 20, yb]], { color: "axis" });
+        table(g, g.W * 0.2, yb, 1, u, 0.18, { w: "1" }); table(g, g.W * 0.62, yb, n, u, 0.18 * n, { w: a > 0.98 ? "weight 27" : "", tone: a > 0.98 ? "s8" : "s3" });
+        g.text(g.W * 0.2, yb + 18, "weight 1, leg area 1", { size: 12.5 }); g.text(g.W * 0.2, yb + 37, "load on the legs: 1", { size: 12.5, bold: true });
+        const b = g.seg(p, 0.55, 0.8); g.text(g.W * 0.62, yb + 18, "weight 27, leg area 9", { size: 12.5, alpha: b }); g.text(g.W * 0.62, yb + 37, "load on the legs: 27 / 9 = 3", { size: 12.5, bold: true, color: "s8", alpha: b }); } },
+    { how: 3, title: "Small is strong", dur: 4.5, text: "Go the other way. At a tenth of the size the weight is 1/1000 but the legs still have 1/100 of the area: the load on them is only a tenth. Ants live in that world.",
+      draw(g, p) { const yb = g.H - 62, u = Math.min(150, (g.H - 110) / 1.5), a = g.seg(p, 0.1, 0.5), n = 1 - 0.9 * a; g.line([[20, yb], [g.W - 20, yb]], { color: "axis" });
+        table(g, g.W * 0.27, yb, 1, u, 0.18, { w: "weight 1" }); table(g, g.W * 0.72, yb, n, u, 0.18 * n, {}); const b = g.seg(p, 0.55, 0.8); g.ring(g.W * 0.72, yb - 0.07 * u, 20, { tone: "s3", alpha: b });
+        g.text(g.W * 0.27, yb + 18, "weight 1, leg area 1", { size: 12.5 }); g.text(g.W * 0.27, yb + 37, "load on the legs: 1", { size: 12.5, bold: true });
+        g.text(g.W * 0.72, yb + 18, "weight 1/1000, leg area 1/100", { size: 12.5, alpha: b }); g.text(g.W * 0.72, yb + 37, "load on the legs: 1/10", { size: 12.5, bold: true, alpha: b }); } },
+    { how: 4, title: "A giant needs another shape", dur: 5, text: "To carry 27 times the weight with the same load per area, the legs need 27 times the area. They must be √27 = 5.2 times as thick, not 3 times: the large one looks stocky.",
+      draw(g, p) { const yb = g.H - 62, u = Math.min(62, (g.H - 110) / 4.2), a = g.seg(p, 0.15, 0.6), t = 0.18 * (3 + 2.196 * a); g.line([[20, yb], [g.W - 20, yb]], { color: "axis" });
+        table(g, g.W * 0.2, yb, 1, u, 0.18, { w: "1" }); table(g, g.W * 0.62, yb, 3, u, t, { w: "weight 27", tone: a > 0.98 ? "s3" : "s8" });
+        g.text(g.W * 0.2, yb + 18, "leg thickness 1", { size: 12.5 }); g.text(g.W * 0.2, yb + 37, "load on the legs: 1", { size: 12.5, bold: true });
+        g.text(g.W * 0.62, yb + 18, "leg thickness " + (3 + 2.196 * a).toFixed(1) + ", leg area " + ((3 + 2.196 * a) ** 2).toFixed(0), { size: 12.5 }); g.text(g.W * 0.62, yb + 37, "load on the legs: " + (27 / (3 + 2.196 * a) ** 2).toFixed(1), { size: 12.5, bold: true }); } },
+  ];
+  L.flow({ title: "Watch size change the rules", steps, height: (w) => Math.max(300, Math.min(370, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

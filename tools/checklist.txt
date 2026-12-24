@@ -6,18 +6,18 @@ What science is: models, predictions and tests | how physicists and chemists bui
 SI units and prefixes | the seven base units, how every other unit is built from them, and prefixes from nano to giga | si-units
 Scientific notation and orders of magnitude | writing very large and very small numbers as a times ten to the n, and comparing quantities by their powers of ten | scientific-notation
 Unit conversion and dimensional analysis | carrying units through a calculation like algebra, and using dimensions to check or even guess a formula | dimensional-analysis
-Estimation and Fermi problems | getting within a factor of ten with rough numbers, and why errors in many factors partly cancel
+Estimation and Fermi problems | getting within a factor of ten with rough numbers, and why errors in many factors partly cancel | fermi-estimation
 Measurement uncertainty, accuracy and precision | random versus systematic error, significant figures and why the mean of repeated readings is more trustworthy | measurement-uncertainty
-Graphs, slopes and areas | reading a graph as a story: slope is a rate, area under the curve is an accumulation
+Graphs, slopes and areas | reading a graph as a story: slope is a rate, area under the curve is an accumulation | graphs-slopes-areas
 Scalars and vectors | quantities that need a direction, drawing arrows, adding them tip to tail and splitting them into components | vectors
-Ratios, proportionality and scaling laws | what "doubles when", inverse-square and square-cube laws, and why giants and ants differ
+Ratios, proportionality and scaling laws | what "doubles when", inverse-square and square-cube laws, and why giants and ants differ | scaling-laws
 
 ## Motion and forces
-Position, displacement and velocity | where something is, how far it moved net, and how fast its position changes, including the difference between speed and velocity
+Position, displacement and velocity | where something is, how far it moved net, and how fast its position changes, including the difference between speed and velocity | position-velocity
 Motion graphs: x–t, v–t and a–t | how the three graphs of one motion are linked by slopes and areas | motion-graphs
 Acceleration and the constant-acceleration equations | what acceleration is and the four equations that tie distance, time, speeds and acceleration together | constant-acceleration
 Free fall | every object near Earth falls with the same acceleration when air is negligible | free-fall
-Relative velocity and reference frames | motion looks different from different moving viewpoints, and velocities add as vectors
+Relative velocity and reference frames | motion looks different from different moving viewpoints, and velocities add as vectors | relative-velocity
 Projectile motion | horizontal and vertical motions are independent: constant velocity sideways, free fall up and down | projectile-motion
 Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull | circular-motion
 Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change | inertia

@@ -25,15 +25,15 @@
   G("scalar|scalars", "A quantity fully described by one number with a unit, with no direction: mass, time, temperature, energy.", "vectors");
   G("magnitude", "The size of a vector: the length of its arrow, always zero or positive, in the vector's unit.", "vectors");
   G("component|components", "The part of a vector along one axis: its shadow on the x axis (x component) or the y axis (y component). Components can be negative.", "vectors");
-  G("displacement", "The straight-line change of position from start to finish, with its direction; not the same as the distance travelled along the path.", "vectors");
+  G("displacement", "The straight-line change of position from start to finish, with its direction; not the same as the distance travelled along the path.", "position-velocity");
   G("resultant", "The single vector that has the same effect as several vectors together: their sum.", "vectors");
   G("triangle inequality", "The rule that one side of a triangle is never longer than the other two together; for vectors, the length of a sum is at most the sum of the lengths.", "vectors");
 
-  G("velocity", "How fast something moves and in which direction: the change in position per unit time, a vector (m/s).", "motion-graphs");
-  G("acceleration", "How fast the velocity changes: the change in velocity per unit time (m/s²). It can mean speeding up, slowing down or turning.", "motion-graphs");
-  G("distance travelled", "The total length of path covered, always positive, whatever the direction; compare displacement.", "motion-graphs");
-  G("tangent line|tangent", "A straight line that just touches a curve at one point and has the same steepness there; its slope is the curve's rate of change at that moment.", "motion-graphs");
-  G("slope|gradient", "The steepness of a graph: how much it rises divided by how far it runs. On an x–t graph the slope is the velocity.", "motion-graphs");
+  G("velocity", "How fast something moves and in which direction: the change in position per unit time, a vector (m/s).", "position-velocity");
+  G("acceleration", "How fast the velocity changes: the change in velocity per unit time (m/s²). It can mean speeding up, slowing down or turning.", "constant-acceleration");
+  G("distance travelled", "The total length of path covered, always positive, whatever the direction; compare displacement.", "position-velocity");
+  G("tangent line|tangent", "A straight line that just touches a curve at one point and has the same steepness there; its slope is the curve's rate of change at that moment.", "graphs-slopes-areas");
+  G("slope|gradient", "The steepness of a graph: how much it rises divided by how far it runs. On an x–t graph the slope is the velocity.", "graphs-slopes-areas");
   G("mean speed theorem|Merton rule", "A body that speeds up uniformly covers the same distance as one that moves all the time at the average of its start and end speeds (Oxford, 1330s).", "motion-graphs");
 
   G("constant acceleration|uniform acceleration", "Motion in which the velocity changes by the same amount every second; the velocity–time graph is a straight line.", "constant-acceleration");
@@ -81,7 +81,7 @@
 
   G("gravitational constant|Newtonian constant of gravitation", "The constant G in Newton's law of gravitation, 6.67430 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2022); first measured through Cavendish's experiment of 1798.", "universal-gravitation");
   G("law of universal gravitation|Newton's law of gravitation|universal gravitation", "Every two masses attract each other with a force G m₁ m₂ / r², proportional to both masses and inversely proportional to the square of their distance.", "universal-gravitation");
-  G("inverse-square law|inverse square law|inverse square", "A rule where an effect falls off with the square of the distance: twice as far gives a quarter, three times as far a ninth.", "universal-gravitation");
+  G("inverse-square law|inverse square law|inverse square", "A rule where an effect falls off with the square of the distance: twice as far gives a quarter, three times as far a ninth.", "scaling-laws");
   G("gravitational acceleration|acceleration due to gravity", "The acceleration of a freely falling body, g = GM/R² at a planet's surface: 9.81 m/s² on Earth (9.82 mean, 9.78 at the equator, 9.83 at the poles).", "universal-gravitation");
   G("torsion balance", "An instrument that measures tiny forces by how much they twist a thin hanging wire; Cavendish used one to measure gravity between lead balls.", "universal-gravitation");
   G("free fall", "Motion under gravity alone. Objects in free fall feel weightless, including astronauts orbiting the Earth.", "free-fall");
@@ -601,6 +601,27 @@
   G("molar volume|molar volumes", "The volume taken by one mole of a gas; for an ideal gas it depends only on temperature and pressure: 22.711 L at 0 °C and 1 bar.", "gas-laws");
   G("mole fraction|mole fractions", "The share of all the molecules in a mixture that belong to one substance; the mole fractions add up to 1.", "gas-laws");
   G("standard temperature and pressure|STP|standard conditions for gases", "Reference conditions for gases; IUPAC uses 273.15 K (0 °C) and 100 kPa (1 bar) since 1982, while older books use 101.325 kPa (1 atm).", "gas-laws");
+
+  G("Fermi problem|Fermi question|Fermi questions|Fermi problems|Fermi estimate|back-of-the-envelope estimate", "A question answered by splitting it into a few rough guesses and multiplying them, aiming for the right order of magnitude rather than an exact number.", "fermi-estimation");
+  G("geometric mean", "The middle value on a multiplying scale: the square root of the product of two numbers. The geometric mean of 1 and 100 is 10.", "fermi-estimation");
+  G("Monte Carlo simulation|Monte Carlo method", "Working out how uncertain a result is by computing it many times with randomly chosen inputs and looking at the spread of the answers.", "fermi-estimation");
+  G("lognormal distribution|lognormal", "A distribution whose logarithm follows a bell curve: being twice as large is as likely as being half as large. Products of many independent factors tend towards it.", "fermi-estimation");
+  G("secant line|secant", "A straight line through two points of a curve; its slope is the average rate of change between them.", "graphs-slopes-areas");
+  G("rate of change|rates of change", "How much one quantity changes per unit of another, for example litres per minute; on a graph it is the slope.", "graphs-slopes-areas");
+  G("area under the curve|area under the graph|area under a curve", "The area between a graph and its horizontal axis, counted as negative below the axis. It is the total that has added up, with the unit (vertical unit) × (horizontal unit).", "graphs-slopes-areas");
+  G("fundamental theorem of calculus|fundamental theorem", "The rule that finding slopes and finding areas are opposite operations: the slope of the area collected so far is the height of the original graph.", "graphs-slopes-areas");
+  G("square-cube law", "When a body is enlarged k times in every direction, its areas grow by k² but its volume and weight by k³, so strength and surface fall behind weight.", "scaling-laws");
+  G("scaling law|scaling laws|power law|power laws", "A relation in which one quantity grows as a fixed power of another; on a graph with two logarithmic axes it is a straight line whose slope is the power.", "scaling-laws");
+  G("directly proportional|proportionality", "Two quantities are directly proportional if doubling one doubles the other: their ratio stays constant.", "scaling-laws");
+  G("inversely proportional|inverse proportion", "Two quantities are inversely proportional if doubling one halves the other: their product stays constant.", "scaling-laws");
+  G("Kleiber's law", "The observation that the energy an animal uses at rest grows roughly as its mass to the power 3/4 (Max Kleiber, 1932); the exact exponent is debated.", "scaling-laws");
+  G("average velocity|mean velocity", "Displacement divided by the time taken, with a sign or direction; zero for any trip that ends where it began.", "position-velocity");
+  G("average speed", "Distance travelled divided by the time taken; never negative, and never smaller than the size of the average velocity.", "position-velocity");
+  G("instantaneous velocity", "The velocity at one moment: the displacement in a very short time divided by that time, or the slope of the position–time graph there.", "position-velocity");
+  G("relative velocity|relative velocities", "The velocity of one object as measured by another; the difference of their velocities in any common frame of reference.", "relative-velocity");
+  G("reference frame|reference frames|frame of reference|frames of reference", "The object treated as standing still, with axes and a clock, relative to which positions and velocities are measured.", "relative-velocity");
+  G("Galilean transformation", "The rule for changing between two frames that move steadily relative to each other: subtract V·t from positions and V from velocities; accelerations stay the same. It holds for speeds far below that of light.", "relative-velocity");
+  G("principle of relativity|Galilean relativity", "The laws of motion are the same in every frame moving at a constant velocity, so no experiment inside a steadily moving cabin can show that it moves (Galileo, 1632).", "relative-velocity");
 
   window.GLOSSARY = out;
 })();

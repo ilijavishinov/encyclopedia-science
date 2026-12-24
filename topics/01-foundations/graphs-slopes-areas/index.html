@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graphs, slopes and areas</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="graphs-slopes-areas">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>You open the tap over an empty bath, slowly at first and then further and further. A graph of the flow, in litres per minute, tells the whole story if you know the three things to look at. The <b>height</b> of the curve says how much water is coming out right now. The <b>slope</b>, how steeply the curve climbs, says how quickly you are opening the tap. And the <b>area</b> under the curve says how much water is already in the bath, because every minute adds (litres per minute) × (one minute). Height, slope and area answer three different questions, and mixing them up is the most common mistake in reading graphs. Once you can tell them apart you can read any graph in science: a car's speed, a battery's current, a patient's temperature.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Read the axes first: what is plotted, against what, in which units. The height of the curve is the value at that moment.</li>
+    <li>For a slope, take two points and divide the rise by the run. The unit is (vertical unit) per (horizontal unit).</li>
+    <li>On a curve the slope changes from place to place. Move the two points closer together: the line through them settles on the tangent line, whose slope is the rate of change at that one point.</li>
+    <li>For an area, cut the graph into thin strips and add up height × width. The thinner the strips, the closer the sum comes to the true area. The unit is (vertical unit) × (horizontal unit).</li>
+    <li>Plot the area collected so far as a new graph. Its slope at every moment equals the height of the first graph: slope and area undo each other.</li>
+  </ol>
+</div>
+<h2>From Archimedes' slices to the bathtub</h2>
+<p>Finding areas by slicing is far older than graphs. In the 3rd century BCE Archimedes found the area of a piece of a parabola by filling it with ever smaller triangles. Around 1350 Nicole Oresme in Paris drew a changing quantity as a figure, a row of upright lines whose heights show its strength at each moment, and read a total from the area. The coordinates we plot in go back to René Descartes and Pierre de Fermat in the 1630s. In the later 17th century Isaac Newton and Gottfried Wilhelm Leibniz turned slopes and areas into a general method, the calculus, by showing that the two are opposite operations.</p>
+<p>You do not need calculus for this page. Two divisions and a sum are enough, and they work on measured data for which no formula exists: a doctor's chart, a rain gauge, an electricity meter.</p>
+<h2>Slope: a rate of change</h2>
+$$ \text{slope} = \frac{\text{rise}}{\text{run}} = \frac{\Delta q}{\Delta t} = \frac{q(t + h) - q(t)}{h} $$
+<span class="fx"><b>In words:</b> take the value now and the value a little later, subtract, and divide by the time between them. If the flow goes from 3.6 to 6.4 litres per minute in 2 minutes, it grows on average by 1.4 L/min every minute. A line through two points of a curve is called a secant. When the gap $h$ shrinks, the secant turns until it only touches the curve: it has become the tangent, and its slope is the rate of change at that single moment.<span class="sym">$q$ — flow, the quantity on the vertical axis (L/min); $t$ — time (min); $h = \Delta t$ — the gap, or run (min); $\Delta q$ — the rise (L/min); slope — (L/min) per minute</span></span>
+<p>A slope has a sign. Uphill (positive) means growing, flat (zero) means not changing at that moment, downhill (negative) means shrinking. The top of a hill has slope zero, although the value there is the largest of all.</p>
+<h2>Area: an accumulation</h2>
+$$ V \approx q_1\,\Delta t + q_2\,\Delta t + \dots + q_n\,\Delta t, \qquad \Delta t = \frac{t}{n} $$
+<span class="fx"><b>In words:</b> pretend the flow is steady during each short strip of time. Then each strip brings (flow × duration), which is the area of a rectangle, and the total volume is the sum of the rectangles. If the flow is rising, taking its value at the start of each strip gives too little and taking it at the end gives too much; the truth lies between, and the two close in on it as the strips get thinner.<span class="sym">$V$ — volume collected (L); $q_1, \dots, q_n$ — flow in each strip (L/min); $\Delta t$ — width of a strip (min); $n$ — number of strips</span></span>
+<p>The units do the bookkeeping: litres per minute times minutes leaves litres. The "area" is measured not in square metres but in whatever the two axes multiply to. Under a graph of speed (m/s) against time (s) it is a distance in metres; under a graph of power (W) against time it is an energy in joules. Where the curve runs below the axis the area counts as negative: water is draining out.</p>
+<h2>Slope and area undo each other</h2>
+$$ \frac{V(t + h) - V(t)}{h} \approx q(t) $$
+<span class="fx"><b>In words:</b> during a short time $h$ the bath gains the thin strip $q(t) \times h$. Divide that gain by $h$ and the flow comes back. So the slope of the volume graph is the height of the flow graph, at every moment. This is the heart of calculus, called its fundamental theorem.<span class="sym">$V(t)$ — volume collected up to time $t$ (L); $q(t)$ — flow at that time (L/min); $h$ — a short time (min)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The highest point is where it changes fastest."</b> Height is the value, slope is the change. At the very top of a smooth hump the slope is zero.</li>
+  <li><b>"When the flow falls, the bath empties."</b> As long as the flow is above zero the bath keeps filling, only more slowly. It empties when the flow is negative.</li>
+  <li><b>"A slope is an angle."</b> The angle on the page depends on how the axes are stretched. The slope is a ratio of two measured quantities with a unit; read it from the axis numbers.</li>
+  <li><b>"To get a rate, divide the value by the time."</b> $q/t$ is the slope of the line from the origin, not of the curve. Use differences: change divided by change.</li>
+</ul></div>
+<p><b>About the lab.</b> The upper graph is the flow into a bath, the lower one the volume collected since $t = 0$. The ready-made curves have exact slopes and areas to compare with. For a curve that you draw yourself, the slope is measured across 0.2 minutes and the area is summed over 1000 thin strips. On the next pages the same two ideas link position, velocity and acceleration: see <a href="../../02-motion-forces/motion-graphs/index.html">motion graphs</a>.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the opening tap at $t = 6$ min, the secant with a gap of 2 min has slope 1.40. Shrink the gap to 1, 0.5 and 0.01 min: 1.30, 1.25, 1.20. It settles on the slope of the tangent, 1.20 (L/min)/min.</li>
+  <li>Six strips measured at their start give 5.50 L; the exact volume is 7.20 L. Measured at their end they give 9.10 L, too much. With 100 strips the two are 7.09 and 7.31 L.</li>
+  <li>Choose the hump and move the point to the top at 5 min: the flow is at its largest, 10 L/min, but its slope is 0. In the lower graph the volume climbs fastest exactly there.</li>
+  <li>Choose "in, then out": after 5 minutes the volume is at its largest, 31.8 L, although the flow is zero at that moment. At 10 minutes the bath is empty again: the two areas cancel.</li>
+  <li>Choose "draw your own" and paint a curve with the mouse or a finger. Can you draw one whose volume stops growing for a while?</li>
+</ul></div>
+<div class="refs">References: Archimedes, "Quadrature of the Parabola", in T. L. Heath (ed.), "The Works of Archimedes" (Cambridge University Press, 1897); M. Clagett, "Nicole Oresme and the Medieval Geometry of Qualities and Motions" (University of Wisconsin Press, 1968); C. B. Boyer, "The History of the Calculus and Its Conceptual Development" (Dover, 1959); OpenStax, "Calculus Volume 1", sections 2.1, 3.1 and 5.1–5.3 (2016); L. C. McDermott, M. L. Rosenquist and E. H. van Zee, "Student difficulties in connecting graphs and physics: examples from kinematics", American Journal of Physics 55, 503 (1987).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><canvas id="cv"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const T = 10, W2 = 2 * Math.PI / T;
+const CURVES = {   // flow q (L/min), its exact slope and the exact area from 0
+  tap: { q: (t) => 0.1 * t * t, s: (t) => 0.2 * t, V: (t) => 0.1 * t ** 3 / 3 },
+  steady: { q: () => 6, s: () => 0, V: (t) => 6 * t },
+  closing: { q: (t) => 10 - t, s: () => -1, V: (t) => 10 * t - t * t / 2 },
+  hump: { q: (t) => 0.4 * t * (T - t), s: (t) => 0.4 * (T - 2 * t), V: (t) => 0.4 * (T * t * t / 2 - t ** 3 / 3) },
+  wave: { q: (t) => 10 * Math.sin(W2 * t), s: (t) => 10 * W2 * Math.cos(W2 * t), V: (t) => 10 / W2 * (1 - Math.cos(W2 * t)) },
+};
+const NG = 200, own = L.range(NG + 1).map((i) => { const t = i * T / NG; return 6 * Math.exp(-(((t - 3) / 1.5) ** 2)) + 4 * Math.exp(-(((t - 7.5) / 1.2) ** 2)); });
+const cumOwn = new Float64Array(1001);
+const ownQ = (t) => { const u = L.clamp(t, 0, T) / T * NG, i = Math.min(NG - 1, Math.floor(u)); return own[i] + (own[i + 1] - own[i]) * (u - i); };
+function sumOwn() { cumOwn[0] = 0; for (let i = 1; i <= 1000; i++) cumOwn[i] = cumOwn[i - 1] + 0.005 * (ownQ((i - 1) * 0.01) + ownQ(i * 0.01)); }
+CURVES.own = { q: ownQ, s: (t) => { const a = Math.max(0, t - 0.1), b = Math.min(T, t + 0.1); return (ownQ(b) - ownQ(a)) / (b - a); },
+  V: (t) => { const u = L.clamp(t, 0, T) * 100, i = Math.min(999, Math.floor(u)); return cumOwn[i] + (cumOwn[i + 1] - cumOwn[i]) * (u - i); } };
+
+const P = new L.Plot("#c", { height: 290, xlim: [0, T], ylim: [0, 11], pad: { l: 54, r: 14, t: 24, b: 24 } });
+const PV = new L.Plot("#cv", { height: 200, xlim: [0, T], pad: { l: 54, r: 14, t: 24, b: 36 } });
+const ui = L.controls("#ctl", {
+  curve: { type: "select", label: "flow into the bath", options: { tap: "opening the tap further and further", steady: "steady flow", closing: "closing the tap evenly", hump: "open, then close (hump)", wave: "in, then out", own: "draw your own" }, value: "tap" },
+  rule: { type: "select", label: "height of each strip taken at", options: { left: "its start", right: "its end", mid: "its middle" }, value: "left" },
+  t: { label: "point at time t (min)", min: 0, max: T, step: 0.1, value: 6, fmt: (v) => (+v).toFixed(1) + " min" },
+  h: { label: "gap h of the secant (min)", min: 0.01, max: 4, step: 0.01, value: 2, fmt: (v) => (+v).toFixed(2) + " min" },
+  n: { label: "number of strips n", min: 1, max: 100, step: 1, value: 6 },
+  btns: { type: "buttons", items: [{ label: "▶ Refine both", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { if (key !== "curve" && key !== "rule") loop.stop(); draw(); });
+const C = () => CURVES[ui.v.curve];
+function strips() {   // [start, width, height] of every strip from 0 to t
+  const t = +ui.v.t, n = +ui.v.n, w = t / n, o = { left: 0, mid: 0.5, right: 1 }[ui.v.rule];
+  return L.range(n).map((i) => [i * w, w, C().q((i + o) * w)]);
+}
+function secant() {   // forward gap; near the right edge it looks backwards
+  const t = +ui.v.t, h = +ui.v.h, b = t + h <= T + 1e-9 ? t + h : t - h;
+  return { b, s: (C().q(b) - C().q(t)) / (b - t) };
+}
+const f2 = (x) => { const s = (Math.abs(x) < 5e-3 ? 0 : x).toFixed(2); return s.replace("-", "−"); };
+const TS = L.linspace(0, T, 301);
+function draw() {
+  const c = C(), t = +ui.v.t, q = c.q(t), S = c.s(t), V = c.V(t), sec = secant(), st = strips(), sum = L.sum(st.map((r) => r[1] * r[2]));
+  const cQ = L.col("s1"), cT = L.col("s3"), cS = L.col("s7"), cA = L.col("s2"), neg = ui.v.curve === "wave";
+  P.setLimits(null, neg ? [-11.5, 11.5] : [0, 11.5]);
+  P.clear().axes({ ylabel: "flow q (L/min)", xAxisAt0: true });
+  P.clip(true);
+  st.forEach(([a, w, y]) => P.rect(a, 0, a + w, y, { color: y >= 0 ? cA : L.col("s5"), alpha: 0.28, stroke: st.length <= 50 ? L.rgba(y >= 0 ? cA : L.col("s5"), 0.8) : null }));
+  P.line(TS, TS.map(c.q), { color: cQ, width: 2.5 });
+  P.line([0, T], [q + sec.s * (0 - t), q + sec.s * (T - t)], { color: cS, width: 1.8, dash: [6, 4] });
+  P.line([t - 2, t + 2], [q - 2 * S, q + 2 * S], { color: cT, width: 3 });
+  P.clip(false);
+  P.dot(sec.b, c.q(sec.b), { r: 4.5, color: cS }); P.dot(t, q, { r: 6, color: cQ });
+  P.text(ui.v.curve === "own" ? "paint here with the mouse or a finger" : "drag the point along the curve", P.pr - 2, 11, { px: true, align: "right", size: 12, color: L.col("ink2") });
+  const Vs = TS.map(c.V), top = Math.max(...Vs, 1) * 1.12, lo = Math.min(0, ...Vs) * 1.1;
+  PV.setLimits(null, [lo, top]);
+  PV.clear().axes({ xlabel: "time t (min)", ylabel: "volume V (L)", yticks: L.niceTicks(lo, top, 4) });
+  PV.line(TS, Vs, { color: L.rgba(cA, 0.35), width: 2 });
+  const k = TS.filter((s) => s <= t + 1e-9); PV.line(k.concat(t), k.map(c.V).concat(V), { color: cA, width: 2.5 });
+  PV.clip(true).line([t - 1.5, t + 1.5], [V - 1.5 * q, V + 1.5 * q], { color: cQ, width: 3 }).clip(false);
+  PV.vline(t, { color: L.col("ink2"), dash: [3, 3] }); PV.dot(t, V, { r: 6, color: cA });
+  PV.text("slope here = " + f2(q) + " L/min = height above", PV.pr - 2, 11, { px: true, align: "right", size: 12, color: L.col("ink2") });
+  L.readout("#ro", { "height: flow q": f2(q) + " L/min", "slope of the secant": f2(sec.s) + " (L/min)/min", "slope of the tangent": f2(S) + " (L/min)/min",
+    "area of the strips": f2(sum) + " L", [ui.v.curve === "own" ? "area, 1000 fine strips" : "exact area: volume V"]: f2(V) + " L", "error of the strips": f2(sum - V) + " L" });
+}
+P.ondraw = PV.ondraw = draw;
+L.legend("#leg", [{ label: "flow q", color: L.col("s1"), kind: "line" }, { label: "secant over the gap h", color: L.col("s7"), kind: "dash" }, { label: "tangent", color: L.col("s3"), kind: "line" }, { label: "strips / volume", color: L.col("s2"), kind: "box" }, { label: "strips below zero (outflow)", color: L.col("s5"), kind: "box" }]);
+let last = null;
+function paint(x, y) {   // write the drawn stroke into the table
+  const i = L.clamp(Math.round(x / T * NG), 0, NG), v = L.clamp(y, 0, 11), a = last || [i, v], n = Math.max(1, Math.abs(i - a[0]));
+  for (let k = 0; k <= n; k++) own[Math.round(a[0] + (i - a[0]) * k / n)] = a[1] + (v - a[1]) * k / n;
+  last = [i, v]; sumOwn(); draw();
+}
+const moveTo = (x) => { loop.stop(); ui.set("t", Math.round(L.clamp(x, 0, T) * 10) / 10, false); draw(); };
+P.interact({ down: (x, y) => { if (ui.v.curve === "own") { last = null; paint(x, y); } else moveTo(x); return true; }, drag: (x, y) => (ui.v.curve === "own" ? paint(x, y) : moveTo(x)), up: () => { last = null; } });
+PV.interact({ down: (x) => { moveTo(x); return true; }, drag: (x) => moveTo(x) });
+let u = 0;
+const loop = L.loop((dt) => {   // the gap shrinks while the strips multiply
+  if (u >= 1) u = 0; u = Math.min(1, u + dt / 6);
+  ui.set("h", Math.max(0.01, Math.round(400 * Math.pow(0.0025, u)) / 100), false); ui.set("n", Math.round(Math.pow(100, u)), false); draw();
+  if (u >= 1) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Refine both", "⏸ Pause"]);
+function init() { u = 0; sumOwn(); ui.set("curve", "tap", false); ui.set("rule", "left", false); ui.set("t", 6, false); ui.set("h", 2, false); ui.set("n", 6, false); }
+
+// mechanism flow: the opening tap, q = 0.1 t², read as height, slope and area
+(() => {
+  const q = (t) => 0.1 * t * t, V = (t) => 0.1 * t ** 3 / 3, TT = L.linspace(0, 10, 101);
+  const plot = (g, y0, y1, ymax, name, ticks, xlab) => {
+    const l = 66, r = g.W - 22, X = (t) => l + t / 10 * (r - l), Y = (v) => y1 - v / ymax * (y1 - y0);
+    g.line([[l, y0 - 6], [l, y1], [r, y1]], { color: "axis", lw: 1.2 });
+    ticks.forEach((v) => { g.line([[l - 4, Y(v)], [l, Y(v)]], { color: "axis" }); g.text(l - 8, Y(v), String(v), { size: 11, align: "right", color: "ink2" }); });
+    [0, 2, 4, 6, 8, 10].forEach((t) => { g.line([[X(t), y1], [X(t), y1 + 4]], { color: "axis" }); g.text(X(t), y1 + 14, String(t), { size: 11, color: "ink2" }); });
+    g.text(l + 8, y0 - 2, name, { size: 12, align: "left", bold: true }); if (xlab) g.text(r, y1 + 29, "time (min)", { size: 11, align: "right", color: "ink2" });
+    return { X, Y };
+  };
+  const curve = (g, P, f, to = 10, color = "s1", o = {}) => g.line(TT.filter((t) => t <= to + 1e-9).map((t) => [P.X(t), P.Y(f(t))]), { color, lw: 2.6, ...o });
+  const one = (g) => plot(g, 26, g.H - 40, 11, "flow (L/min)", [0, 5, 10], true);
+  const rects = (g, P, n, a = 1) => { const w = 6 / n; for (let i = 0; i < n; i++) { const y = P.Y(q(i * w)); g.line([[P.X(i * w), P.Y(0)], [P.X(i * w), y], [P.X((i + 1) * w), y], [P.X((i + 1) * w), P.Y(0)]], { color: "s2", fill: g.a("s2", 0.28), lw: n > 30 ? 0.4 : 1.2, alpha: a, close: true }); } };
+  const steps = [
+    { how: 0, title: "Read the height", dur: 3.5, text: "Across: time in minutes. Up: flow in litres per minute. At 6 minutes the curve is at 3.6, so 3.6 litres per minute are running in.",
+      draw(g, p) { const P = one(g); curve(g, P, q); const a = g.seg(p, 0.1, 0.45), b = g.seg(p, 0.45, 0.85); g.line([[P.X(6), P.Y(0)], [P.X(6), P.Y(3.6 * a)]], { color: "ink2", dash: [4, 4] }); if (b > 0) g.line([[P.X(6), P.Y(3.6)], [P.X(6 - 6 * b), P.Y(3.6)]], { color: "ink2", dash: [4, 4] }); g.dot(P.X(6), P.Y(3.6), 6, { tone: "s1", alpha: a }); g.chip(P.X(0) + 34, P.Y(3.6) - 15, "3.6 L/min", { tone: "s1", alpha: g.seg(p, 0.8, 1), align: "left" }); } },
+    { how: 1, title: "Rise over run", dur: 4.5, text: "Between 6 and 10 minutes the flow rises from 3.6 to 10. Rise 6.4 divided by run 4 gives a slope of 1.6 L/min per minute, on average.",
+      draw(g, p) { const P = one(g); curve(g, P, q, 10, "s1", { alpha: 0.5 }); const a = g.seg(p, 0.05, 0.35), b = g.seg(p, 0.35, 0.65), c = g.seg(p, 0.65, 0.9);
+        g.arrow(P.X(6), P.Y(3.6), P.X(10), P.Y(3.6), { p: a, color: "ink2", lw: 2 }); g.text(P.X(8), P.Y(3.6) + 14, "run 4 min", { size: 12, alpha: a });
+        g.arrow(P.X(10), P.Y(3.6), P.X(10), P.Y(10), { p: b, color: "ink2", lw: 2 }); g.text(P.X(10) - 8, P.Y(5.2), "rise 6.4 L/min", { size: 12, align: "right", alpha: b });
+        g.line([[P.X(6), P.Y(3.6)], [P.X(10), P.Y(10)]], { color: "s7", lw: 3, alpha: c }); g.dot(P.X(6), P.Y(3.6), 6, { tone: "s1" }); g.dot(P.X(10), P.Y(10), 6, { tone: "s7", alpha: b }); g.chip(P.X(5.6), P.Y(8.2), "slope 6.4 / 4 = 1.6", { tone: "s7", alpha: c, align: "right" }); } },
+    { how: 2, title: "Bring the points together", dur: 6, text: "Shrink the run to 2, then 1, then 0.1 minutes: the slope goes 1.6, 1.4, 1.3, 1.21. It settles at 1.2, the slope of the line that just touches the curve.",
+      draw(g, p) { const P = one(g); curve(g, P, q, 10, "s1", { alpha: 0.5 }); const hs = [4, 2, 1, 0.1], k = Math.min(3, Math.floor(p * 4.2)), f = g.seg(p * 4.2 - k, 0, 0.5), h = k ? g.lerp(hs[k - 1], hs[k], Math.min(1, f)) : 4, s = (q(6 + h) - 3.6) / h, end = p > 0.97;
+        const x0 = 3.6, x1 = 9.8; g.line([[P.X(x0), P.Y(3.6 + s * (x0 - 6))], [P.X(x1), P.Y(3.6 + s * (x1 - 6))]], { color: end ? "s3" : "s7", lw: 3 });
+        g.dot(P.X(6 + h), P.Y(q(6 + h)), 6, { tone: "s7" }); g.dot(P.X(6), P.Y(3.6), 6, { tone: "s1" });
+        hs.forEach((v, i) => g.text(P.X(0) + 22, 58 + i * 20, "run " + v + " min: slope " + ["1.6", "1.4", "1.3", "1.21"][i], { size: 12.5, align: "left", bold: i === k, color: i === k ? "ink" : "ink2", alpha: i <= k ? 1 : 0 }));
+        g.chip(P.X(0) + 22, 62 + 4 * 20, "tangent: slope 1.2", { tone: "s3", align: "left", alpha: g.seg(p, 0.95, 1) }); } },
+    { how: 3, title: "Add up strips", dur: 6, text: "Each strip is flow × time. Three strips of 2 minutes give 0 + 0.8 + 3.2 = 4.0 litres, 12 strips give 6.3 and 60 strips 7.0. The sum closes in on the true area, 7.2 litres.",
+      draw(g, p) { const P = one(g), ns = [3, 12, 60], k = Math.min(2, Math.floor(p * 3.2)); rects(g, P, ns[k]); curve(g, P, q);
+        ns.forEach((n, i) => g.text(P.X(0) + 22, 58 + i * 20, n + " strips: " + ["4.0", "6.3", "7.0"][i] + " L", { size: 12.5, align: "left", bold: i === k, color: i === k ? "ink" : "ink2", alpha: i <= k ? 1 : 0 }));
+        g.chip(P.X(0) + 22, 62 + 3 * 20, "area: 7.2 L", { tone: "s2", align: "left", alpha: g.seg(p, 0.9, 1) }); } },
+    { how: 4, title: "Plot the area as a new graph", dur: 5, text: "Let time run and write down the area so far. The volume starts slowly, reaches 7.2 litres at 6 minutes and 33.3 litres at 10 minutes.",
+      draw(g, p) { const m = g.H / 2, A = plot(g, 20, m - 22, 11, "flow (L/min)", [0, 10]), B = plot(g, m + 22, g.H - 38, 36, "volume (L)", [0, 30], true), t = 10 * g.seg(p, 0, 0.9);
+        const pts = TT.filter((s) => s <= t).map((s) => [A.X(s), A.Y(q(s))]); if (pts.length > 1) g.line([[A.X(0), A.Y(0)], ...pts, [A.X(t), A.Y(q(t))], [A.X(t), A.Y(0)]], { color: "s2", fill: g.a("s2", 0.28), lw: 0.5, close: true });
+        curve(g, A, q); curve(g, B, V, t, "s2"); g.dot(A.X(t), A.Y(q(t)), 5, { tone: "s1" }); g.dot(B.X(t), B.Y(V(t)), 5, { tone: "s2" }); g.line([[A.X(t), A.Y(q(t))], [B.X(t), B.Y(0)]], { color: "ink2", dash: [3, 4], lw: 1 });
+        g.chip(Math.max(B.X(3), B.X(t) - 16), B.Y(V(t)) - 2, V(t).toFixed(1) + " L", { tone: "s2", align: "right", alpha: g.seg(p, 0.15, 0.3) }); } },
+    { how: 4, title: "Its slope gives the flow back", dur: 4.5, text: "At 6 minutes the volume graph rises by 3.6 litres per minute, exactly the height of the flow graph at 6 minutes. Slope undoes area.",
+      draw(g, p) { const m = g.H / 2, A = plot(g, 20, m - 22, 11, "flow (L/min)", [0, 10]), B = plot(g, m + 22, g.H - 38, 36, "volume (L)", [0, 30], true); curve(g, A, q); curve(g, B, V, 10, "s2");
+        const a = g.seg(p, 0.1, 0.45), b = g.seg(p, 0.55, 0.85); g.line([[B.X(6 - 2 * a), B.Y(7.2 - 2 * 3.6 * a)], [B.X(6 + 2.6 * a), B.Y(7.2 + 2.6 * 3.6 * a)]], { color: "s1", lw: 3 }); g.dot(B.X(6), B.Y(7.2), 5, { tone: "s2" });
+        g.chip(B.X(5.4), B.Y(17), "slope 3.6 L/min", { tone: "s1", align: "right", alpha: a }); g.line([[A.X(6), A.Y(0)], [A.X(6), A.Y(3.6)]], { color: "s1", lw: 4, alpha: b }); g.dot(A.X(6), A.Y(3.6), 6, { tone: "s1", alpha: b }); g.chip(A.X(5.4), A.Y(6), "height 3.6 L/min", { tone: "s1", align: "right", alpha: b }); } },
+  ];
+  L.flow({ title: "Watch a graph being read", steps, height: (w) => Math.max(320, Math.min(390, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Position, displacement and velocity</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="position-velocity">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>You leave home, walk to the shop, notice you forgot your wallet and walk back. Your legs say you walked 800 metres. A friend who saw you at the door before and after says you have not moved at all. Both are right, because they answer different questions. The legs measure <b>distance</b>, all the ground covered. The friend compares two <b>positions</b>, and the change between them, the <b>displacement</b>, is zero. Speed and velocity differ in the same way: speed asks how fast the ground passes under your feet, velocity asks how fast, <i>and in which direction</i>, your position changes. Physics is built on position and velocity, because they tell you where a thing will be next.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Draw a line along the path, choose a zero point (the origin) and a positive direction. Now one number with a sign, the position $x$, says where something is.</li>
+    <li>Displacement is the new position minus the old one. It has a sign: plus to the right, minus to the left. The way in between does not matter.</li>
+    <li>Distance adds up every metre walked, forwards or back. It can only grow.</li>
+    <li>Average velocity is displacement divided by time; average speed is distance divided by time. They differ as soon as you turn round.</li>
+    <li>Plot position against time. The steepness of the graph at a moment is the velocity at that moment: uphill is moving right, flat is standing still, downhill is moving left.</li>
+  </ol>
+</div>
+<h2>Putting a number on "where"</h2>
+<p>"Where is it?" only has an answer relative to something: 40 metres past the church, kilometre 12 of the motorway. The habit of answering with numbers on axes comes from René Descartes and Pierre de Fermat in the 1630s. Speed is older in use but was long hard to define: the ancient Greeks compared distances with distances and times with times, and did not write "metres per second", a distance divided by a time. The step to the speed at a single instant needed the idea of a slope on a graph, the subject of <a href="../../01-foundations/graphs-slopes-areas/index.html">Graphs, slopes and areas</a>.</p>
+<p>Today a phone does all this for you. It finds its position by satellite many times a minute, and from the changes in position it works out how fast you move and which way, how far you have walked and when you will arrive. This page stays on a straight line, where the direction is just a sign. In the plane, position, displacement and velocity become <a href="../../01-foundations/vectors/index.html">vectors</a>.</p>
+<h2>Displacement and distance</h2>
+$$ \Delta x = x_2 - x_1 $$
+<span class="fx"><b>In words:</b> displacement is where you are now minus where you started. Going from $x = 2\,\mathrm{m}$ to $x = 10\,\mathrm{m}$ is a displacement of $+8\,\mathrm{m}$; from 10 back to 4 it is $-6\,\mathrm{m}$. For the whole trip from 2 to 4 it is only $+2\,\mathrm{m}$, although the distance walked is $8 + 6 = 14\,\mathrm{m}$. The size of the displacement can never be larger than the distance.<span class="sym">$\Delta x$ — displacement (m), "delta x", the change in $x$; $x_1, x_2$ — position at the start and at the end (m)</span></span>
+<h2>Average velocity and average speed</h2>
+$$ \bar v = \frac{\Delta x}{\Delta t}, \qquad \text{average speed} = \frac{\text{distance}}{\Delta t} $$
+<span class="fx"><b>In words:</b> both divide by the time that passed, but velocity uses the displacement and speed uses the distance. On the trip above, 10 seconds long, the average velocity is $+0.2\,\mathrm{m/s}$ and the average speed $1.4\,\mathrm{m/s}$. A runner who does one lap of a track has an average velocity of exactly zero. On the position graph, the average velocity is the slope of the straight line from the starting point to the end point.<span class="sym">$\bar v$ — average velocity (m/s, with a sign); $\Delta t$ — the time taken (s); average speed — (m/s, never negative)</span></span>
+<h2>Velocity at one moment</h2>
+$$ v = \frac{\Delta x}{\Delta t} \quad \text{for a very short } \Delta t $$
+<span class="fx"><b>In words:</b> to know how fast something moves right now, measure how far it gets in a very short time and divide. On the graph this is the slope of the tangent, the line that just touches the curve. Its size, without the sign, is the speed that a car's speedometer shows. When Usain Bolt ran 100 metres in 9.58 seconds in Berlin in 2009 his average velocity was $10.4\,\mathrm{m/s}$, but he started from zero and reached about $12.3\,\mathrm{m/s}$ at his fastest.<span class="sym">$v$ — velocity at that moment, also called instantaneous velocity (m/s); $|v|$ — speed (m/s)</span></span>
+<h2>Constant velocity: predicting the future</h2>
+$$ x = x_0 + v\,t $$
+<span class="fx"><b>In words:</b> if the velocity stays the same, every second adds the same step to the position. The graph is a straight line that starts at height $x_0$ and climbs by $v$ each second. Two people walk towards each other from $-5\,\mathrm{m}$ and $+5\,\mathrm{m}$ at $1\,\mathrm{m/s}$ each: their lines cross after 5 s, at $x = 0$. When velocity changes, you need <a href="../../02-motion-forces/constant-acceleration/index.html">acceleration</a>.<span class="sym">$x_0$ — position at time zero (m); $v$ — constant velocity (m/s); $t$ — time (s)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Speed and velocity are two words for the same thing."</b> Speed has no direction. Two cars passing each other at 50 km/h have the same speed and opposite velocities.</li>
+  <li><b>"A negative velocity means slowing down."</b> It means moving in the negative direction, as fast as you like.</li>
+  <li><b>"A negative position means it has moved backwards."</b> It only means being on the other side of the zero point. Move the zero point and all positions change, but no displacement and no velocity does.</li>
+  <li><b>"Average speed is the average of the speeds."</b> Drive 30 km at 60 km/h and the same 30 km back at 30 km/h: that takes 1.5 hours for 60 km, so 40 km/h, not 45. The slow part lasts longer and counts more.</li>
+  <li><b>"The position graph is a picture of the path."</b> The walker stays on a flat line; a hill in the graph means going away and coming back.</li>
+</ul></div>
+<p><b>About the lab.</b> A walker on a straight track. In the trip and at constant velocity the walker changes speed instantly, which no real person can; the positions are exact. When you drag the walker, he follows your pointer at up to 4 m/s, a run, and the lab records his position 50 times per second. The next page, <a href="../../02-motion-forces/motion-graphs/index.html">Motion graphs</a>, adds graphs of velocity and acceleration.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ Run with "a trip there and back". After 4 s position is 10 m, displacement and distance are both 8 m. At the end the displacement is only 2 m, but the distance is 14 m.</li>
+  <li>Drag along the graph and watch the green tangent: its slope is +2 m/s, then 0, then −1.5 m/s. The purple line from the start gives the average velocity, 0.20 m/s at the end. No single moment of the trip had that velocity.</li>
+  <li>Choose "constant velocity", start at −5 m with 1 m/s: the walker passes the origin after 5 s. The average velocity and the velocity now are the same all the way.</li>
+  <li>Same setting with −1 m/s: the graph slopes down and the velocity is negative, but the speed is still 1 m/s.</li>
+  <li>Choose "drag the walker", press ▶ Run and pull the walker along the track so that your graph copies the dashed one. Which part is hardest? The readout gives your average miss in metres.</li>
+</ul></div>
+<div class="refs">References: OpenStax, "University Physics Volume 1", sections 3.1 Position, displacement and average velocity and 3.2 Instantaneous velocity and speed (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 2 (Motion along a straight line); L. C. McDermott, M. L. Rosenquist and E. H. van Zee, "Student difficulties in connecting graphs and physics: examples from kinematics", American Journal of Physics 55, 503 (1987); R. K. Thornton and D. R. Sokoloff, "Learning motion concepts using real-time microcomputer-based laboratory tools", American Journal of Physics 58, 858 (1990); World Athletics, men's 100 metres world record (9.58 s, Berlin, 16 August 2009); "Multicomponent Velocity Measurement for Linear Sprinting: Usain Bolt's 100 m World-Record Analysis", Bioengineering 10, 1254 (2023) (top speed 12.3 m/s).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="ct"></canvas><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const TEND = 10, DT = 0.02, NS = Math.round(TEND / DT), VMAX = 4;
+const TRIP = { t: [0, 4, 6, 10], x: [2, 10, 10, 4] };   // corner points of the trip
+const PT = new L.Plot("#ct", { height: 150, ylim: [0, 1], pad: { l: 54, r: 16, t: 8, b: 34 } });
+const P = new L.Plot("#c", { height: 330, xlim: [0, TEND], pad: { l: 54, r: 16, t: 12, b: 36 } });
+let t = TEND, rec = null, target = 2, held = false;
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "motion", options: { trip: "a trip there and back", cons: "constant velocity", drag: "drag the walker yourself" }, value: "trip" },
+  x0: { label: "start position x₀ (constant velocity)", min: -5, max: 5, step: 0.5, value: -5, fmt: (v) => v + " m" },
+  v: { label: "velocity v (constant velocity)", min: -1.5, max: 1.5, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " m/s" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, (key) => { loop.stop(); if (key !== "mode") ui.set("mode", "cons", false); setup(); t = ui.v.mode === "drag" ? 0 : TEND; draw(); });
+const tripX = (s) => { let k = 0; while (k < 2 && s > TRIP.t[k + 1]) k++; return TRIP.x[k] + (TRIP.x[k + 1] - TRIP.x[k]) * (s - TRIP.t[k]) / (TRIP.t[k + 1] - TRIP.t[k]); };
+const tripV = (s) => (s < 4 ? 2 : s < 6 ? 0 : -1.5);
+function setup() {   // tables of position, velocity and distance every 0.02 s
+  const m = ui.v.mode, f = m === "cons" ? (s) => +ui.v.x0 + ui.v.v * s : tripX, g = m === "cons" ? () => +ui.v.v : tripV;
+  rec = { x: [], v: [], d: [], n: 0 };
+  if (m === "drag") { target = 2; rec.x[0] = 2; rec.v[0] = 0; rec.d[0] = 0; return; }
+  for (let i = 0; i <= NS; i++) { rec.x[i] = f(i * DT); rec.v[i] = g(i === NS ? TEND - DT : i * DT); rec.d[i] = i ? rec.d[i - 1] + Math.abs(rec.x[i] - rec.x[i - 1]) : 0; }
+  rec.n = NS;
+}
+function walk() {   // one 0.02 s step of the walker following the pointer
+  const i = rec.n, v = L.clamp((target - rec.x[i]) / 0.15, -VMAX, VMAX);
+  rec.v[i + 1] = v; rec.x[i + 1] = rec.x[i] + v * DT; rec.d[i + 1] = rec.d[i] + Math.abs(v) * DT; rec.n = i + 1;
+}
+const lims = () => (ui.v.mode === "cons" ? [-20, 20] : [-2, 12]);
+const f2 = (x) => (Math.abs(x) < 5e-3 ? 0 : x).toFixed(2).replace("-", "−");
+function walker(c, x, y, dir, phase, col) {   // y = ground, in pixels
+  const h = 46, s = dir ? Math.sin(phase) * 9 : 5;   // legs apart when standing
+  c.save(); c.strokeStyle = col; c.fillStyle = col; c.lineWidth = 4; c.lineCap = "round"; c.lineJoin = "round";
+  c.beginPath(); c.arc(x + 1.5 * dir, y - h, 6.5, 0, 7); c.fill();
+  c.beginPath(); c.moveTo(x, y - h + 8); c.lineTo(x, y - 20); c.moveTo(x, y - 20); c.lineTo(x + s, y - 1); c.moveTo(x, y - 20); c.lineTo(x - s, y - 1); c.stroke();
+  c.lineWidth = 3; c.beginPath(); c.moveTo(x, y - h + 13); c.lineTo(x - s * 0.9, y - 22); c.moveTo(x, y - h + 13); c.lineTo(x + s * 0.9, y - 22); c.stroke(); c.restore();
+}
+function draw() {
+  const i = Math.min(rec.n, Math.round(t / DT)), x = rec.x[i], v = rec.v[i], d = rec.d[i], xs = rec.x[0], lim = lims(), dx = x - xs, tt = i * DT;
+  const cX = L.col("s2"), cD = L.col("s1"), cT = L.col("s3"), cA = L.col("s7");
+  // track
+  PT.setLimits(lim, null); PT.clear().axes({ xlabel: "position x (m)", y: false, grid: false });
+  const c = PT.ctx, y = PT.pb - 26; c.strokeStyle = L.col("axis"); c.lineWidth = 2; c.beginPath(); c.moveTo(PT.pl, y); c.lineTo(PT.pr, y); c.stroke();
+  c.strokeStyle = L.col("ink2"); c.setLineDash([3, 3]); c.lineWidth = 1.2; c.beginPath(); c.moveTo(PT.X(0), PT.pt + 14); c.lineTo(PT.X(0), PT.pb); c.stroke(); c.setLineDash([]);
+  PT.text("origin", PT.X(0), PT.pt + 6, { px: true, align: "center", size: 11.5, color: L.col("ink2") });
+  PT.dot(xs, PT.iy(y), { r: 5, color: L.col("ink2") }); PT.text("start", PT.X(xs), y - 14, { px: true, align: "center", size: 11.5, color: L.col("ink2") });
+  if (Math.abs(dx) > 0.02) PT.arrow(xs, PT.iy(y + 13), x, PT.iy(y + 13), { color: cD, width: 3, head: 9 });
+  walker(c, PT.X(x), y, Math.sign(v), x * 4, cX);
+  if (Math.abs(v) > 0.02) { const px = PT.X(x), s = v * 20; PT.arrow(PT.ix(px), PT.iy(y - 66), PT.ix(px + s), PT.iy(y - 66), { color: cT, width: 3, head: 9 }); }
+  // position–time graph
+  P.setLimits(null, lim); P.clear().axes({ xlabel: "time t (s)", ylabel: "position x (m)", xAxisAt0: true, yticks: L.niceTicks(lim[0], lim[1], 7) });
+  const ts = L.range(rec.n + 1).map((k) => k * DT);
+  if (ui.v.mode === "drag") P.line(TRIP.t, TRIP.x, { color: L.col("ink2"), width: 2, dash: [6, 5] });
+  else P.line(ts, rec.x, { color: L.rgba(cX, 0.3), width: 2 });
+  if (i > 0) P.line(ts.slice(0, i + 1), rec.x.slice(0, i + 1), { color: cX, width: 3 });
+  if (tt > 0.05) {
+    P.line([0, tt], [xs, x], { color: cA, width: 2, dash: [6, 4] });
+    P.clip(true).line([tt - 1.3, tt + 1.3], [x - 1.3 * v, x + 1.3 * v], { color: cT, width: 3 }).clip(false);
+    if (Math.abs(dx) > 0.02) P.arrow(tt, xs, tt, x, { color: cD, width: 2.5, head: 9 });
+  }
+  P.line([0, tt], [xs, xs], { color: L.col("ink2"), width: 1, dash: [2, 3] }); P.dot(tt, x, { r: 6, color: cX });
+  const ro = { "time t": tt.toFixed(2) + " s", "position x": f2(x) + " m", "displacement Δx": f2(dx) + " m", "distance walked": f2(d) + " m",
+    "velocity now": f2(v) + " m/s", "speed now": f2(Math.abs(v)) + " m/s", "average velocity": tt ? f2(dx / tt) + " m/s" : "–", "average speed": tt ? f2(d / tt) + " m/s" : "–" };
+  if (ui.v.mode === "drag" && i > 0) ro["average miss"] = f2(miss()) + " m";
+  L.readout("#ro", ro);
+}
+const miss = () => L.mean(L.range(1, rec.n + 1).map((k) => Math.abs(rec.x[k] - tripX(k * DT))));
+PT.ondraw = P.ondraw = draw;
+L.legend("#leg", [{ label: "position", color: L.col("s2"), kind: "line" }, { label: "displacement since the start", color: L.col("s1"), kind: "line" }, { label: "velocity now (tangent)", color: L.col("s3"), kind: "line" }, { label: "average velocity since the start", color: L.col("s7"), kind: "dash" }, { label: "trip to copy (drag mode)", color: L.col("ink2"), kind: "dash" }]);
+const aim = (x) => { target = L.clamp(x, ...lims()); };
+PT.interact({ down: (x) => { if (ui.v.mode !== "drag") return false; aim(x); if (rec.n === 0) ui.els.play.click(); return true; }, drag: aim });
+const scrub = (x) => { loop.stop(); t = L.clamp(x, 0, rec.n * DT); draw(); };
+P.interact({ down: (x) => { if (ui.v.mode === "drag" && rec.n < NS) return false; scrub(x); return true; }, drag: scrub });
+const loop = L.loop((dt) => {
+  if (ui.v.mode === "drag") { if (rec.n >= NS) { setup(); t = 0; } t = Math.min(TEND, t + dt); while (rec.n < Math.round(t / DT)) walk(); }
+  else { if (t >= TEND) t = 0; t = Math.min(TEND, t + dt); }
+  draw(); if (t >= TEND) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+function init() { loop.stop(); ui.set("mode", "trip", false); ui.set("x0", -5, false); ui.set("v", 1, false); setup(); t = TEND; }
+
+// mechanism flow: the trip 2 m → 10 m → rest → 4 m
+(() => {
+  const geo = (g) => { const l = 40, r = g.W - 40; return { X: (x) => l + (x + 1) / 12.5 * (r - l), l, r }; };
+  const track = (g, y) => { const G = geo(g); g.arrow(G.l, y, G.r, y, { color: "ink2", lw: 1.8 }); for (let x = 0; x <= 11; x++) { g.line([[G.X(x), y - 4], [G.X(x), y + 4]], { color: "ink2" }); if (x % 2 === 0) g.text(G.X(x), y + 16, String(x), { size: 11.5, color: "ink2" }); } g.text(G.r, y + 32, "position x (m)", { size: 11.5, align: "right", color: "ink2" }); return G; };
+  const man = (g, X, y, x, dir) => walker(g.ctx, X(x), y - 3, dir, x * 4, g.c("s2"));
+  const pos = (u) => tripX(u), dirAt = (u) => Math.sign(u >= 10 ? 0 : tripV(u));
+  const plot = (g) => { const l = 62, r = g.W - 22, y0 = 22, y1 = g.H - 44, X = (s) => l + s / 10.4 * (r - l), Y = (x) => y1 - x / 11.5 * (y1 - y0);
+    g.line([[l, y0 - 8], [l, y1], [r, y1]], { color: "axis" }); [0, 2, 4, 6, 8, 10].forEach((q) => { g.text(l - 9, Y(q), String(q), { size: 11, align: "right", color: "ink2" }); g.line([[l - 4, Y(q)], [l, Y(q)]], { color: "axis" }); g.text(X(q), y1 + 14, String(q), { size: 11, color: "ink2" }); g.line([[X(q), y1], [X(q), y1 + 4]], { color: "axis" }); });
+    g.text(l + 8, y0 - 4, "position x (m)", { size: 12, bold: true, align: "left" }); g.text(r, y1 + 30, "time (s)", { size: 11.5, align: "right", color: "ink2" }); return { X, Y }; };
+  const path = (g, P, to, o = {}) => { const pts = []; for (let s = 0; s <= to + 1e-9; s += 0.1) pts.push([P.X(s), P.Y(tripX(Math.min(s, 10)))]); if (pts.length > 1) g.line(pts, { color: "s2", lw: 3, ...o }); };
+  const steps = [
+    { how: 0, title: "Choose a zero and a direction", dur: 4, text: "Put the origin at the lamp post and count metres to the right as positive. The walker stands at x = 2 m: one number says where he is.",
+      draw(g, p) { const y = g.H * 0.6, G = track(g, y), a = g.seg(p, 0.1, 0.35), b = g.seg(p, 0.45, 0.8); g.line([[G.X(0), y], [G.X(0), y - 96]], { color: "ink2", lw: 4, alpha: a }); g.dot(G.X(0), y - 100, 8, { tone: "s4", alpha: a }); g.chip(G.X(0), y + 44, "origin x = 0", { tone: "ink2", alpha: a });
+        man(g, G.X, y, 2, 0); g.chip(G.X(2) + 16, y - 58, "x = 2 m", { tone: "s2", alpha: b, align: "left" }); } },
+    { how: 1, title: "Displacement: new minus old", dur: 4.5, text: "He walks to x = 10 m. The displacement is 10 − 2 = +8 m, an arrow from the old position to the new one.",
+      draw(g, p) { const y = g.H * 0.6, G = track(g, y), u = 4 * g.seg(p, 0.05, 0.75), x = pos(u); g.dot(G.X(2), y, 5, { tone: "ink2" }); man(g, G.X, y, x, p < 0.75 ? 1 : 0); if (x > 2.1) g.arrow(G.X(2), y + 46, G.X(x), y + 46, { color: "s1", lw: 4, head: 10 }); g.chip(G.X(6), y + 68, "displacement 10 − 2 = +8 m", { tone: "s1", alpha: g.seg(p, 0.75, 0.95) }); } },
+    { how: 2, title: "Distance keeps adding up", dur: 5, text: "He rests, then walks back to x = 4 m. The displacement for the whole trip shrinks to 4 − 2 = +2 m, while the distance has grown to 8 + 6 = 14 m.",
+      draw(g, p) { const y = g.H * 0.6, G = track(g, y), u = 6 + 4 * g.seg(p, 0.05, 0.75), x = pos(u); g.dot(G.X(2), y, 5, { tone: "ink2" }); man(g, G.X, y, x, p < 0.75 ? -1 : 0);
+        g.arrow(G.X(2), y - 84, G.X(10), y - 84, { color: "s4", lw: 3 }); g.text(G.X(4.5), y - 96, "8 m", { size: 12, bold: true }); if (x < 9.9) g.arrow(G.X(10), y - 72, G.X(x), y - 72, { color: "s4", lw: 3 }); g.text(G.X(8), y - 58, "6 m back", { size: 12, bold: true, alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(G.X(6), y - 118, "distance 8 + 6 = 14 m", { tone: "s4", alpha: g.seg(p, 0.75, 0.95) }); g.arrow(G.X(2), y + 46, G.X(x), y + 46, { color: "s1", lw: 4, head: 10 }); g.chip(G.X(2), y + 68, "displacement +2 m", { tone: "s1", alpha: g.seg(p, 0.75, 0.95), align: "left" }); } },
+    { how: 3, title: "Two averages", dur: 4.5, text: "The trip took 10 s. Average velocity: +2 m / 10 s = +0.2 m/s. Average speed: 14 m / 10 s = 1.4 m/s.",
+      draw(g, p) { const w = (g.W - 60) / 2, h = Math.min(170, g.H - 60), y = (g.H - h) / 2, a = g.seg(p, 0, 0.3), b = g.seg(p, 0.45, 0.75);
+        [[20, "s1", "average velocity", "displacement / time", "+2 m / 10 s", "+0.2 m/s", a], [40 + w, "s4", "average speed", "distance / time", "14 m / 10 s", "1.4 m/s", b]].forEach(([x, tone, n, f, c, r, al]) => { g.box(x, y, w, h, { tone, alpha: al }); g.text(x + w / 2, y + h * 0.16, n, { size: 14, bold: true, alpha: al }); g.text(x + w / 2, y + h * 0.38, f, { size: 12.5, color: "ink2", alpha: al }); g.text(x + w / 2, y + h * 0.57, c, { size: 14, alpha: al }); g.text(x + w / 2, y + h * 0.81, r, { size: 20, bold: true, alpha: al }); }); } },
+    { how: 4, title: "The trip becomes a graph", dur: 5.5, text: "Mark the position at every moment. Walking right draws a line going up, resting a flat line, walking back a line going down.",
+      draw(g, p) { const P = plot(g), s = 10 * g.seg(p, 0.02, 0.9); path(g, P, s); g.dot(P.X(s), P.Y(tripX(s)), 6, { tone: "s2" }); [[2, 6, "going right", -12, "right"], [5, 10, "resting", 0, "center"], [8.2, 6.7, "coming back", 12, "left"]].forEach(([q, x, n, dx, al], k) => g.text(P.X(q) + dx, P.Y(x) + (k === 1 ? -14 : -4), n, { size: 12.5, align: al, alpha: g.seg(p, 0.3 + k * 0.22, 0.4 + k * 0.22) })); } },
+    { how: 4, title: "Slope is velocity", dur: 5.5, text: "Read rise over run in each part: +8 m in 4 s is +2 m/s, 0 m in 2 s is 0, and −6 m in 4 s is −1.5 m/s. The sign is the direction, the size is the speed.",
+      draw(g, p) { const P = plot(g); path(g, P, 10, { alpha: 0.45 }); [[0, 4, "8 m / 4 s = +2 m/s", 0.05], [4, 6, "0 m/s", 0.35], [6, 10, "−6 m / 4 s = −1.5 m/s", 0.6]].forEach(([a, b, n, st], k) => { const al = g.seg(p, st, st + 0.22); if (al <= 0) return; const xa = tripX(a), xb = tripX(b);
+          g.line([[P.X(a), P.Y(xa)], [P.X(a + (b - a) * al), P.Y(xa + (xb - xa) * al)]], { color: "s3", lw: 4 }); if (k !== 1) g.line([[P.X(a), P.Y(xa)], [P.X(b), P.Y(xa)], [P.X(b), P.Y(xb)]], { color: "ink2", dash: [4, 4], lw: 1.2, alpha: al * (k ? 0.5 : 1) });
+          const at = [[P.X(2.6), P.Y(0.9), "center"], [P.X(5), P.Y(8.9), "center"], [P.X(7.3), P.Y(4.4), "center"]][k]; g.chip(at[0], at[1], n, { tone: "s3", align: at[2], alpha: al }); }); } },
+  ];
+  L.flow({ title: "Watch a walk turn into numbers", steps, height: (w) => Math.max(300, Math.min(370, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

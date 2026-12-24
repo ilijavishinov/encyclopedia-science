@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relative velocity and reference frames</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="relative-velocity">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>You sit in a train and walk to the dining car at a comfortable pace. For the passengers you move slowly. For a farmer watching from a field you rush past at the speed of the train plus your walk. Who is right? Both, because a velocity always means "relative to something", and they compare you with different things. A river makes it visible. The water carries everything in it downstream, like a moving carpet. A boat steers straight for the other bank, and for a swimmer drifting along with the current it does go straight. From the bank you see the carpet move too, and the boat's path is slanted. To go from one view to the other you only have to add the velocity of the carpet.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Say relative to what you measure. The object you treat as standing still, with its axes and clock, is your reference frame.</li>
+    <li>In the water's frame the river is a still pond: the boat goes exactly where it points, at its own speed.</li>
+    <li>In the bank's frame the whole pond moves downstream. The boat's velocity is the sum of two arrows: boat relative to water plus water relative to bank.</li>
+    <li>The parts at right angles do not disturb each other: the part across the river sets the crossing time, the part along it sets the drift.</li>
+    <li>To land straight across, point the boat upstream until its upstream part cancels the current. That costs some of the speed across, so the crossing takes longer.</li>
+  </ol>
+</div>
+<h2>Galileo below deck</h2>
+<p>If the Earth moves, people objected in Galileo's time, why do we not feel it, and why does a stone dropped from a tower not land far behind? In his <i>Dialogue Concerning the Two Chief World Systems</i> (1632) Galileo answered with a ship. Shut yourself with a friend in a cabin below deck, with butterflies, a bowl of fish and a bottle dripping into a vessel beneath it. While the ship lies still, watch how the insects fly to all sides, how the fish swim and how the drops fall straight into the vessel. Then let the ship sail as fast as you like, as long as its motion is steady. Nothing in the cabin changes. The drops still hit the vessel, and nothing you do in there tells you whether the ship moves.</p>
+<p>That is the principle of relativity: the laws of motion are the same in every frame that moves at a steady velocity, and none of these frames is the "really resting" one. It is why you can pour coffee in an airliner at 900 km/h. Today the bookkeeping of velocities is daily work for pilots, who add the wind, for sailors, who add the tide, and for air-traffic radar.</p>
+<h2>Adding velocities</h2>
+$$ \vec v_{\text{boat, bank}} = \vec v_{\text{boat, water}} + \vec v_{\text{water, bank}} $$
+<span class="fx"><b>In words:</b> read the labels like dominoes: boat to water, water to bank, together boat to bank. Lay the two arrows tip to tail; the arrow from the first tail to the last tip is the velocity seen from the bank. In one dimension this is plain addition with signs: walking at 1 m/s forwards in a train at 30 m/s makes 31 m/s over the ground, walking backwards 29 m/s. A sum of arrows at an angle is shorter than the sum of their lengths, as on the page about <a href="../../01-foundations/vectors/index.html">vectors</a>.<span class="sym">$\vec v_{\text{A, B}}$ — velocity of A as measured by B, an arrow with a direction (m/s)</span></span>
+$$ x' = x - V\,t \qquad\Longrightarrow\qquad v' = v - V, \qquad a' = a $$
+<span class="fx"><b>In words:</b> the same event has a position $x$ in one frame and $x'$ in a frame moving along at velocity $V$; the moving frame's zero point has run ahead by $V t$. So all velocities differ by the same $V$. But since $V$ is constant, <i>changes</i> of velocity do not differ at all: both observers measure the same acceleration, hence the same forces. That is why the drops in the cabin fall as usual. This change of frame is called the Galilean transformation.<span class="sym">$x, v, a$ — position (m), velocity (m/s) and acceleration (m/s²) in the first frame; $x', v', a'$ — the same in the moving frame; $V$ — velocity of the moving frame (m/s); $t$ — time (s)</span></span>
+<h2>Crossing a river</h2>
+$$ T = \frac{W}{u\cos\varphi}, \qquad d = \left(c - u\sin\varphi\right) T $$
+<span class="fx"><b>In words:</b> split the boat's own velocity into a part across, $u\cos\varphi$, and a part upstream, $u\sin\varphi$. Only the part across brings you to the other side, so it alone sets the time $T$. During that time the current $c$ carries you down while your upstream part fights it; what is left over is the drift $d$. The current does not appear in the formula for $T$: a stronger current does not make the crossing longer or shorter, it only moves the landing point.<span class="sym">$W$ — width of the river (m); $u$ — speed of the boat through the water (m/s); $\varphi$ — heading, the angle upstream from straight across; $c$ — speed of the current (m/s); $T$ — crossing time (s); $d$ — drift downstream (m)</span></span>
+$$ \sin\varphi = \frac{c}{u} $$
+<span class="fx"><b>In words:</b> to land exactly opposite, the drift must be zero, so the upstream part of the boat's velocity must equal the current. With $u = 2\,\mathrm{m/s}$ and $c = 1\,\mathrm{m/s}$ the sine is one half and the heading 30° upstream. If the current is as fast as the boat or faster, no heading works, because a sine cannot exceed 1: you will land downstream whatever you do.<span class="sym">$\varphi$ — the heading that lands straight across</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The bank shows the true motion, the water only an apparent one."</b> Neither is truer. The bank itself moves with the turning Earth, and the Earth around the Sun. Choose the frame that makes the problem easy.</li>
+  <li><b>"A current makes the crossing take longer."</b> Not if you keep pointing straight across. Time is lost only when you turn upstream to fight the drift.</li>
+  <li><b>"Aim straight across and you land straight across."</b> You land downstream, by (current) × (crossing time).</li>
+  <li><b>"A stone dropped from the mast of a moving ship falls behind."</b> It keeps the ship's forward velocity while it falls and, apart from air resistance, lands at the foot of the mast.</li>
+</ul></div>
+<p><b>Where the rule ends.</b> Simple addition is an extremely good approximation, not the last word. For two velocities along the same line Einstein found in 1905 that the sum $v + V$ must be divided by $1 + vV/c_0^2$, where $c_0 = 299\,792\,458\,\mathrm{m/s}$ is the speed of light. For the walk in the train the correction is about 3 parts in $10^{16}$; near the speed of light it changes everything, and time itself depends on the frame: see <a href="../../08-relativity-quantum/time-dilation/index.html">Time dilation</a>.</p>
+<p><b>About the lab.</b> The river is 100 m wide and the current is the same everywhere; real rivers are slower near the banks. The boat reaches its speed at once and keeps its heading. The small orange log simply floats. Both pictures show the same crossing at the same moment; only the frame differs.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With boat 2 m/s, current 1 m/s and heading 0°, the crossing takes 50.0 s and the boat lands 50.0 m downstream. In the water's frame it goes straight and always stays level with the log, while the bank slides past.</li>
+  <li>Change only the current, from 0 to 3 m/s: the time stays 50.0 s, the drift grows from 0 to 150 m.</li>
+  <li>Current 1 m/s again, press <b>Aim straight across</b>: the heading turns to 30.0° and the drift is zero, but the crossing now takes 57.7 s. Seen from the bank the boat creeps sideways like a crab at 1.73 m/s.</li>
+  <li>Set the current to 2.5 m/s, faster than the boat, and press the button again. Landing opposite is impossible; the lab chooses the heading with the least drift, 53.1°, and you land 75.0 m downstream after 83.3 s.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Dialogue Concerning the Two Chief World Systems" (1632), Second Day (English translation by S. Drake, University of California Press, 1953, pp. 186–187); OpenStax, "University Physics Volume 1", section 4.5 Relative motion in one and two dimensions (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 4 (Motion in two and three dimensions: relative motion); A. Einstein, "Zur Elektrodynamik bewegter Körper", Annalen der Physik 17, 891 (1905); NIST, CODATA value of the speed of light in vacuum.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><canvas id="cw"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const W = 100;                       // width of the river (m)
+const XL = [-90, 170], YL = [-14, 114];
+const PB = new L.Plot("#c", { height: 330, xlim: XL, ylim: YL, equal: true, pad: { l: 10, r: 10, t: 24, b: 24 } });
+const PW = new L.Plot("#cw", { height: 330, xlim: XL, ylim: YL, equal: true, pad: { l: 10, r: 10, t: 24, b: 24 } });
+let t = 0, impossible = false;
+const ui = L.controls("#ctl", {
+  u: { label: "boat speed through the water u", min: 0.5, max: 4, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) + " m/s" },
+  c: { label: "current c", min: 0, max: 3, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " m/s" },
+  phi: { label: "heading φ (upstream +)", min: -70, max: 80, step: 0.1, value: 0, fmt: (v) => (+v).toFixed(1) + "°" },
+  btns: { type: "buttons", items: [{ label: "▶ Cross", primary: true, id: "play" }, { label: "Aim straight across", onClick: aim }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { loop.stop(); impossible = false; t = calc().T; draw(); });
+function calc(u = +ui.v.u, c = +ui.v.c, phi = ui.v.phi * Math.PI / 180) {   // x downstream, y across; both velocities in m/s
+  const wx = -u * Math.sin(phi), wy = u * Math.cos(phi), T = W / wy;
+  return { wx, wy, bx: wx + c, by: wy, c, T, drift: (wx + c) * T, speed: Math.hypot(wx + c, wy), track: Math.atan2(wx + c, wy) * 180 / Math.PI };
+}
+function aim() {
+  loop.stop(); const u = +ui.v.u, c = +ui.v.c; impossible = c >= u;   // too strong a current: sin φ = u/c gives the least drift
+  const phi = impossible ? Math.asin(Math.min(1, u / c)) : Math.asin(c / u);
+  ui.set("phi", Math.min(80, Math.round(phi * 1800 / Math.PI) / 10), false); t = calc().T; draw();
+}
+const f1 = (x) => (Math.abs(x) < 0.05 ? 0 : x).toFixed(1).replace("-", "−");
+function boat(P, x, y, phi) {   // a pointed hull, bow along the heading
+  const c = P.ctx, X = P.X(x), Y = P.Y(y); c.save(); c.translate(X, Y); c.rotate(-phi * Math.PI / 180);
+  c.beginPath(); c.moveTo(0, -15); c.quadraticCurveTo(8, -4, 6, 11); c.lineTo(-6, 11); c.quadraticCurveTo(-8, -4, 0, -15); c.closePath();
+  c.fillStyle = L.col("s1"); c.fill(); c.lineWidth = 1.5; c.strokeStyle = L.col("surface"); c.stroke(); c.restore();
+}
+let zoom = 1;
+function frames() {   // zoom and shift the two maps so that the whole crossing fits
+  const S = calc(), ends = [S.bx * S.T, S.wx * S.T], w = Math.min(1600, Math.max(260, ...ends.map((e) => Math.abs(e) + 70))); zoom = w / 260;
+  [PB, PW].forEach((P, k) => { const lo = Math.min(-30, ends[k] - 40), hi = Math.max(30, ends[k] + 40), x0 = zoom === 1 && lo >= XL[0] && hi <= XL[1] ? XL[0] : L.clamp(XL[0] * zoom, hi - w, Math.max(lo, hi - w)); P.setLimits([x0, x0 + w], [50 - 64 * zoom, 50 + 64 * zoom]); });
+}
+function scene(P, water) {   // water = true: draw in the frame of the water
+  const S = calc(), now = Math.min(t, S.T), sh = water ? -S.c * now : 0;   // how far the bank has moved in this frame
+  P.clear(); const c = P.ctx, x0 = P.xlim[0], x1 = P.xlim[1], land = L.rgba(L.col("s6"), L.isDark() ? 0.35 : 0.22);
+  P.clip(true);
+  P.rect(x0, 0, x1, W, { color: L.col("s1"), alpha: 0.09 });
+  P.rect(x0, P.ylim[0], x1, 0, { fill: land, alpha: 1 }); P.rect(x0, W, x1, P.ylim[1], { fill: land, alpha: 1 });
+  P.hline(0, { color: L.col("s6"), width: 2 }); P.hline(W, { color: L.col("s6"), width: 2 });
+  for (let k = Math.ceil((x0 - sh) / 20); k * 20 + sh <= x1; k++) [[0, -5], [W, W + 5]].forEach(([a, b]) => P.line([k * 20 + sh, k * 20 + sh], [a, b], { color: L.col("s6"), width: 1.5 }));   // posts every 20 m
+  // ripples that belong to the water
+  const wsh = water ? 0 : S.c * now, step = 40 * Math.ceil(zoom); c.save(); c.strokeStyle = L.rgba(L.col("s1"), 0.45); c.lineWidth = 1.3;
+  for (let j = 0; j < 5; j++) for (let k = Math.floor((x0 - wsh) / step) - 1; k * step + wsh <= x1 + step; k++) { const X = P.X(k * step + wsh + (j % 2) * step / 2), Y = P.Y(10 + j * 20); c.beginPath(); c.moveTo(X - 8, Y); c.quadraticCurveTo(X - 4, Y - 4, X, Y); c.quadraticCurveTo(X + 4, Y + 4, X + 8, Y); c.stroke(); }
+  c.restore();
+  const vx = water ? S.wx : S.bx, x = vx * now, y = S.by * now;
+  P.line([0, vx * S.T], [0, W], { color: L.rgba(L.col("ink2"), 0.8), width: 1.3, dash: [3, 4] }); P.line([0, x], [0, y], { color: L.col(water ? "s1" : "s7"), width: 3 });
+  P.points([[sh, 0]], { r: 6, color: L.col("ink") }); P.points([[sh, W]], { r: 6, color: L.col("s3") });
+  // the log: released at the dock with the boat, floats a little off the bank
+  const lx = water ? 0 : S.c * now; P.line([lx - 5 * zoom, lx + 5 * zoom], [8, 8], { color: L.col("s4"), width: 6 });
+  boat(P, x, y, +ui.v.phi);
+  const q = 14 * zoom, hy = y, cv = L.col("s1");   // velocity arrows: one length for 1 m/s in both maps
+  if (water) P.arrow(x, hy, x + S.wx * q, hy + S.wy * q, { color: cv, width: 3 });
+  else { P.arrow(x, hy, x + S.wx * q, hy + S.wy * q, { color: cv, width: 2.5 }); if (S.c) P.arrow(x + S.wx * q, hy + S.wy * q, x + S.bx * q, hy + S.by * q, { color: L.col("s2"), width: 2.5 }); P.arrow(x, hy, x + S.bx * q, hy + S.by * q, { color: L.col("s7"), width: 3.5 }); }
+  P.clip(false);
+  P.text(water ? "seen from the water (drifting with the log)" : "seen from the bank", 12, 12, { px: true, size: 13, weight: 650 });
+  P.text("t = " + now.toFixed(1) + " s", P.W - 12, 12, { px: true, size: 12.5, align: "right", color: L.col("ink2") });
+  P.text(water ? (S.c ? "in this view the banks slide upstream" : "no current: both views are the same") : "current →   posts every 20 m", 12, P.pb + 13, { px: true, size: 12, color: L.col("ink2") });
+}
+function draw() {
+  frames(); const S = calc(); scene(PB, false); scene(PW, true);
+  const need = +ui.v.c < +ui.v.u ? f1(Math.asin(ui.v.c / ui.v.u) * 180 / Math.PI) + "°" : "impossible";
+  L.readout("#ro", { "crossing time": S.T.toFixed(1) + " s", "lands downstream by": f1(S.drift) + " m", "speed over the ground": S.speed.toFixed(2) + " m/s", "speed through the water": (+ui.v.u).toFixed(2) + " m/s",
+    "direction over the ground": f1(Math.abs(S.track)) + "° " + (Math.abs(S.track) < 0.05 ? "(straight across)" : S.track > 0 ? "downstream" : "upstream"), "heading to land opposite": need + (impossible ? " (least drift shown)" : "") });
+}
+PB.ondraw = PW.ondraw = draw;
+L.legend("#leg", [{ label: "boat relative to water", color: L.col("s1"), kind: "line" }, { label: "water relative to bank", color: L.col("s2"), kind: "line" }, { label: "sum: boat relative to bank", color: L.col("s7"), kind: "line" }, { label: "start", color: L.col("ink"), kind: "dot" }, { label: "point straight across", color: L.col("s3"), kind: "dot" }, { label: "floating log", color: L.col("s4"), kind: "line" }]);
+const loop = L.loop((dt) => { const T = calc().T; if (t >= T) t = 0; t = Math.min(T, t + dt * 10); draw(); if (t >= T) return false; });
+L.playButton(ui.els.play, loop, ["▶ Cross", "⏸ Pause"]);
+function init() { loop.stop(); impossible = false; ui.set("u", 2, false); ui.set("c", 1, false); ui.set("phi", 0, false); t = 25; }
+
+// mechanism flow: u = 2 m/s, c = 1 m/s, river 100 m wide
+(() => {
+  const river = (g, o = {}) => {   // o.sh: shift of the banks (m), o.wsh: shift of the ripples (m)
+    const top = 40, bot = g.H - 40, m = (bot - top) / 100, x0 = o.x0 ?? g.W * 0.3, X = (x) => x0 + x * m, Y = (y) => bot - y * m;
+    g.ctx.save(); g.ctx.fillStyle = g.a("s1", 0.1); g.ctx.fillRect(12, top, g.W - 24, bot - top); g.ctx.fillStyle = g.a("s6", 0.22); g.ctx.fillRect(12, top - 16, g.W - 24, 16); g.ctx.fillRect(12, bot, g.W - 24, 16); g.ctx.restore();
+    g.line([[12, top], [g.W - 12, top]], { color: "s6", lw: 2 }); g.line([[12, bot], [g.W - 12, bot]], { color: "s6", lw: 2 });
+    const xm = (12 - x0) / m, xM = (g.W - 12 - x0) / m, sh = o.sh || 0, w = o.wsh || 0;
+    for (let k = Math.ceil((xm - sh) / 20); k * 20 + sh < xM; k++) { const p = X(k * 20 + sh); g.line([[p, top], [p, top - 10]], { color: "s6" }); g.line([[p, bot], [p, bot + 10]], { color: "s6" }); }
+    for (let j = 0; j < 4; j++) for (let k = Math.ceil((xm - w) / 40); k * 40 + w + (j % 2) * 20 < xM - 6; k++) { const p = X(k * 40 + w + (j % 2) * 20), q = Y(14 + j * 24); if (p < 26) continue; g.line([[p - 8, q], [p - 4, q - 3], [p, q], [p + 4, q + 3], [p + 8, q]], { color: g.a("s1", 0.5), lw: 1.3 }); }
+    g.dot(X(sh), Y(0), 5, { tone: "ink" }); g.dot(X(sh), Y(100), 5, { tone: "s3" }); return { X, Y, m };
+  };
+  const hull = (g, x, y, phi) => { const c = g.ctx; c.save(); c.translate(x, y); c.rotate(-phi * Math.PI / 180); c.beginPath(); c.moveTo(0, -16); c.quadraticCurveTo(9, -4, 7, 12); c.lineTo(-7, 12); c.quadraticCurveTo(-9, -4, 0, -16); c.closePath(); c.fillStyle = g.c("s1"); c.fill(); c.lineWidth = 1.5; c.strokeStyle = g.c("surface"); c.stroke(); c.restore(); };
+  const log = (g, R, x) => g.line([[R.X(x - 5), R.Y(8)], [R.X(x + 5), R.Y(8)]], { color: "s4", lw: 6 });
+  const steps = [
+    { how: 0, title: "Relative to what?", dur: 4, text: "A log drifts down the river at 1 m/s. Seen from the bank the log moves and the posts stand still. For a frog on the log it is the other way round: the log rests and the posts pass by.",
+      draw(g, p) { const d = 50 * g.seg(p, 0, 0.85), R = river(g, { wsh: d }); log(g, R, d); g.arrow(R.X(d + 7), R.Y(8), R.X(d + 27), R.Y(8), { color: "s2", lw: 3, head: 9 }); g.chip(R.X(d + 10), R.Y(8) - 24, "log: 1 m/s relative to the bank", { tone: "s2", align: "left", alpha: g.seg(p, 0.4, 0.6) }); g.text(R.X(0) - 10, R.Y(100) - 27, "bank with posts every 20 m", { size: 12, align: "left", color: "ink2" }); } },
+    { how: 1, title: "In the water's frame", dur: 5, text: "Drift along with the water. The boat, pointing straight across at 2 m/s, goes straight across and needs 100 m / 2 m/s = 50 s. It is the banks that slide away, 1 m every second.",
+      draw(g, p) { const s = 50 * g.seg(p, 0, 0.9), R = river(g, { sh: -s, x0: g.W * 0.5 }); log(g, R, 0); g.line([[R.X(0), R.Y(0)], [R.X(0), R.Y(2 * s)]], { color: "s1", lw: 3 }); hull(g, R.X(0), R.Y(2 * s), 0); g.chip(R.X(0) + 18, R.Y(50), "straight, 2 m/s", { tone: "s1", align: "left", alpha: g.seg(p, 0.55, 0.7) }); g.chip(24, R.Y(50), "view from the water", { tone: "ink2", align: "left" }); g.arrow(R.X(-s) - 10, R.Y(100) - 27, R.X(-s) - 60, R.Y(100) - 27, { color: "s6", lw: 2.5 }); g.text(R.X(-s) + 2, R.Y(100) - 27, "banks slide this way", { size: 12, align: "left", color: "ink2" }); } },
+    { how: 2, title: "In the bank's frame", dur: 5, text: "Stand on the bank and watch the same crossing. The boat still points straight across, but the water carries it along: it lands 50 m downstream. Boat and log stay level with each other.",
+      draw(g, p) { const s = 50 * g.seg(p, 0, 0.9), R = river(g, { wsh: s }); log(g, R, s); g.line([[R.X(0), R.Y(0)], [R.X(s), R.Y(2 * s)]], { color: "s7", lw: 3 }); g.line([[R.X(s), R.Y(10)], [R.X(s), R.Y(Math.max(10, 2 * s - 8))]], { color: "ink2", dash: [3, 4], lw: 1 }); hull(g, R.X(s), R.Y(2 * s), 0); g.chip(24, R.Y(50), "view from the bank", { tone: "ink2", align: "left" });
+        const a = g.seg(p, 0.88, 1); g.arrow(R.X(0) + 7, R.Y(100) - 24, R.X(50), R.Y(100) - 24, { color: "s2", lw: 3, alpha: a }); g.text(R.X(50) + 12, R.Y(100) - 24, "drift 50 m", { size: 12.5, bold: true, align: "left", alpha: a }); } },
+    { how: 2, title: "Add the arrows", dur: 5, text: "Boat relative to water: 2 m/s across. Water relative to bank: 1 m/s along. Tip to tail they give the velocity seen from the bank: √(2² + 1²) = 2.24 m/s, slanted 26.6° downstream.",
+      draw(g, p) { const s = Math.min(105, (g.H - 90) / 2), x = g.W * 0.4, y = g.H - 40, a = g.seg(p, 0, 0.25), b = g.seg(p, 0.3, 0.55), c = g.seg(p, 0.6, 0.85); g.arrow(x, y, x, y - 2 * s, { p: a, color: "s1", lw: 5, head: 13 }); g.chip(x - 14, y - s, "boat, water: 2 m/s", { tone: "s1", align: "right", alpha: a });
+        g.arrow(x, y - 2 * s, x + s, y - 2 * s, { p: b, color: "s2", lw: 5, head: 13 }); g.chip(x + s / 2, y - 2 * s - 20, "water, bank: 1 m/s", { tone: "s2", alpha: b }); g.arrow(x, y, x + s, y - 2 * s, { p: c, color: "s7", lw: 6, head: 14 }); g.chip(x + s / 2 + 20, y - s, "boat, bank: 2.24 m/s", { tone: "s7", align: "left", alpha: c }); } },
+    { how: 3, title: "Across and along do not mix", dur: 5, text: "Try three currents: 0, 1 and 2 m/s. The part across stays 2 m/s, so all three crossings take 50 s. Only the drift changes: 0, 50 and 100 m.",
+      draw(g, p) { const s = 50 * g.seg(p, 0, 0.85), R = river(g, { x0: g.W * 0.2 }), a = g.seg(p, 0.82, 0.95); g.line([[R.X(-14), R.Y(2 * s)], [R.X(130), R.Y(2 * s)]], { color: "ink2", dash: [4, 5], lw: 1 }); [0, 1, 2].forEach((c, k) => { g.line([[R.X(0), R.Y(0)], [R.X(c * s), R.Y(2 * s)]], { color: ["s3", "s7", "s2"][k], lw: 3 }); hull(g, R.X(c * s), R.Y(2 * s), 0); g.chip(R.X(c * 50) + 16, R.Y(100) + 24, ["no drift", "50 m", "100 m"][k], { tone: ["s3", "s7", "s2"][k], align: "left", alpha: a }); }); g.text(R.X(104), R.Y(30), "all after " + s.toFixed(0) + " s", { size: 13, bold: true, align: "left" }); } },
+    { how: 4, title: "Steer upstream to land opposite", dur: 6, text: "Point 30° upstream: 1 m/s of the boat's 2 m/s now cancels the current. What is left, 1.73 m/s, goes straight across. The crossing takes 57.7 s instead of 50.",
+      draw(g, p) { const T = 57.735, s = T * g.seg(p, 0, 0.85), R = river(g, { wsh: s, x0: g.W * 0.34 }), y = R.Y(1.732 * s), x = R.X(0); g.line([[x, R.Y(0)], [x, y]], { color: "s7", lw: 3 }); hull(g, x, y, 30);
+        const q = Math.min(58, g.H / 6), ox = g.W * 0.72, oy = g.H * 0.78, a = g.seg(p, 0.1, 0.3); g.arrow(ox, oy, ox - q, oy - 1.732 * q, { color: "s1", lw: 4, p: a, head: 11 }); g.arrow(ox - q, oy - 1.732 * q, ox, oy - 1.732 * q, { color: "s2", lw: 4, p: g.seg(p, 0.3, 0.5), head: 11 }); g.arrow(ox, oy, ox, oy - 1.732 * q, { color: "s7", lw: 5, p: g.seg(p, 0.5, 0.7), head: 12 });
+        g.text(ox - q / 2 - 12, oy - 0.8 * q, "2 m/s", { size: 12.5, align: "right", bold: true, alpha: a }); g.text(ox - q / 2, oy - 1.732 * q - 14, "1 m/s", { size: 12.5, bold: true, alpha: g.seg(p, 0.35, 0.5) }); g.text(ox + 12, oy - 0.85 * q, "1.73 m/s", { size: 12.5, align: "left", bold: true, alpha: g.seg(p, 0.55, 0.7) }); g.chip(24, R.Y(50), "view from the bank", { tone: "ink2", align: "left" }); } },
+  ];
+  L.flow({ title: "Watch one crossing from two sides", steps, height: (w) => Math.max(300, Math.min(370, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

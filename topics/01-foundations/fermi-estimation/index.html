@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estimation and Fermi problems</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="fermi-estimation" data-noterms="range, distribution">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>How many piano tuners work in Chicago? Nobody carries that number around, yet you can get close without looking anything up. You know roughly how many people live in a big city, you can guess how many of them own a piano, how often a piano is tuned, and how many a tuner can manage in a year. Each guess is rough, some too high and some too low, and that is the trick: the mistakes pull in different directions and partly undo each other. Like a walk made of a few steps with random directions, you seldom end up as far away as the steps laid end to end would reach. The aim is not the right digits but the right size: is it 5, 50 or 5000?</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Split the question into three to five factors that you can guess, and check that their units multiply to the unit you want.</li>
+    <li>For each factor write down a best guess and an honest range: "good to within a factor of 2", say, written ×/÷ 2.</li>
+    <li>Multiply the best guesses (and divide where the unit says so). One or two digits are enough.</li>
+    <li>Combine the ranges. On a scale where every step is a multiplication, independent errors are steps left and right that partly cancel, so the total range is much narrower than the worst case.</li>
+    <li>Check the result against anything you know. If it is off by far more than your range, one of the guesses, or the way you split the question, is wrong: that is where you learn something.</li>
+  </ol>
+</div>
+<h2>Scraps of paper at the first atomic bomb</h2>
+<p>At dawn on 16 July 1945 Enrico Fermi stood about ten miles from the Trinity test, the first explosion of an atomic bomb. When the blast reached him, some 40 seconds after the flash, he let small pieces of paper fall from about six feet and saw the moving air shift them by about 2.5 metres. From that he estimated on the spot a blast equal to ten thousand tons of TNT. The official figure today is 21 thousand tons, and a reassessment published by Los Alamos scientists in 2021 gives 24.8 ± 2 thousand tons. With paper scraps for an instrument, he was off by a little more than a factor of two.</p>
+<p>Fermi was famous for such estimates and set them to his students; the piano tuners of Chicago are the example always told about him. In 1963 the physicist Philip Morrison gave the exercise its name, the <b>Fermi question</b>. Scientists and engineers still begin with one, before building an experiment, writing a program or believing a headline, because a five-minute estimate shows at once whether an idea is reasonable or off by a factor of a thousand.</p>
+<h2>Multiply simple guesses</h2>
+$$ N \approx \frac{P \times p \times f}{w} = \frac{3\,000\,000 \times 0.02 \times 1}{1000} = 60 $$
+<span class="fx"><b>In words:</b> three million people, one piano for every 50 of them, and one tuning per piano per year make 60 000 tunings a year. A tuner who does four a day on 250 working days manages 1000, so the city can keep about 60 tuners busy. Follow the units as in <a href="../../01-foundations/dimensional-analysis/index.html">dimensional analysis</a>: people × pianos per person × tunings per piano per year ÷ (tunings per tuner per year) leaves tuners.<span class="sym">$N$ — number of tuners; $P$ — people in the city; $p$ — pianos per person; $f$ — tunings per piano per year; $w$ — tunings one tuner does per year</span></span>
+<p>Is it right? There is no official count of piano tuners. The US Bureau of Labor Statistics counted 6170 employed repairers and tuners of musical instruments of every kind in May 2023, not including the self-employed. Chicago has 0.83 % of the country's people, and that share of 6170 is 51. That is not quite the same thing, but it says our 60 has the right size.</p>
+<h2>When you have no idea: guess the ends, not the middle</h2>
+$$ x_{\text{best}} = \sqrt{x_{\text{low}} \times x_{\text{high}}} $$
+<span class="fx"><b>In words:</b> if a number escapes you, first find a value that is surely too small and one that is surely too large. Then take the geometric mean, the value that is as many times larger than the low end as it is smaller than the high end. A person owns more than 0.002 pianos on average and fewer than 0.2: the geometric mean is 0.02, ten times away from each end. The ordinary average, 0.101, would sit close to the high end and ignore the low one.<span class="sym">$x_{\text{low}}, x_{\text{high}}$ — values you are confident are too low and too high (same unit); $x_{\text{best}}$ — best guess (same unit)</span></span>
+<h2>Why the errors partly cancel</h2>
+<p>"Within a factor of 3" means anything from a third of the guess to three times the guess. On an ordinary ruler that range is lopsided, but on a <a href="../../01-foundations/scientific-notation/index.html">logarithmic scale</a>, where equal steps multiply, it reaches equally far both ways. Multiplying the factors becomes adding their steps, and random steps add up like uncertainties in <a href="../../01-foundations/measurement-uncertainty/index.html">measurement</a>: by squares.</p>
+$$ \ln U = \sqrt{(\ln u_1)^2 + (\ln u_2)^2 + \dots + (\ln u_n)^2} $$
+<span class="fx"><b>In words:</b> turn each "within a factor of $u$" into a step length with the logarithm, square the steps, add them, take the root, and turn the result back into a factor. With $n$ equally good guesses this is $U = u^{\sqrt n}$: four guesses, each good to a factor of 3, give a product good to a factor of $3^2 = 9$, not $3^4 = 81$. The largest single uncertainty dominates, so spend your time on improving that one.<span class="sym">$u_1, \dots, u_n$ — uncertainty factor of each guess (no unit, 1 would be exact); $U$ — uncertainty factor of the product; here both are 95 % ranges; $\ln$ — natural logarithm (any base gives the same $U$)</span></span>
+$$ \ln U = \sqrt{(1-\rho)\left[(\ln u_1)^2 + \dots + (\ln u_n)^2\right] + \rho\,\left(\ln u_1 + \dots + \ln u_n\right)^2} $$
+<span class="fx"><b>In words:</b> the cancelling needs mistakes that have nothing to do with each other. If you are an optimist who pushes every guess the same way, the errors add up instead. The number $\rho$ says how strongly the errors go together: at 0 they are independent and this is the formula above, at 1 they all lean the same way and the range is the full worst case, $u_1 \times u_2 \times \dots \times u_n$.<span class="sym">$\rho$ — correlation of the errors, counted in the direction that raises the answer (0 to 1, no unit)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Rough guesses in, garbage out."</b> A product of rough guesses has a known, limited roughness. It cannot tell 50 from 60, but it can rule out 5000.</li>
+  <li><b>"With more factors the estimate always gets better."</b> Each extra factor adds its own error. Splitting helps only when the pieces are easier to guess than the whole.</li>
+  <li><b>"Errors always cancel."</b> Only independent ones do, and only partly. A bias shared by all the guesses does not cancel at all.</li>
+  <li><b>"More digits make it more accurate."</b> 60 and 58.73 carry the same information here. Write "about 60".</li>
+</ul></div>
+<p><b>About the lab.</b> Each guess is treated as a lognormal distribution: a bell curve on the logarithmic axis, centred on the best guess, with 95 % of the possibilities within ×/÷ $u$. The lab draws 4000 random versions of every factor (a Monte Carlo simulation) and multiplies them. The ranges are our own judgement, as they always are in a Fermi problem. Reference values: the tuners as explained above; petrol, 136.53 billion US gallons in 2025 according to the US Energy Information Administration, which is $5.17 \times 10^{11}$ litres; red blood cells, $2.5 \times 10^{13}$ in a 70 kg man according to a careful count from 2016.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Leave the piano tuners as they are. The best guess is 60 and the 95 % range runs from about 14 to 270, a factor of about 4.5 either way, although the four uncertainties multiplied together would allow a factor of 15.6.</li>
+  <li>Choose "Practice: five equal guesses". Each is good to a factor of 3; the product is good to about a factor of 12, while the worst case is 243.</li>
+  <li>Still there, slide "errors lean the same way" to 1: the cloud spreads out to the full worst case and nothing cancels any more.</li>
+  <li>Back to the piano tuners, drag the end of the "pianos per person" bar inwards from ×/÷ 3 to ×/÷ 1.5: the total drops from 4.5 to about 3.0. Doing the same to the number of people (from 1.3 to 1) changes almost nothing.</li>
+</ul></div>
+<div class="refs">References: E. Fermi, "My Observations During the Explosion at Trinity on July 16, 1945" (Los Alamos; text at atomicarchive.com); H. D. Selby et al., "A New Yield Assessment for the Trinity Nuclear Test, 75 Years Later", Nuclear Technology 207 (2021); P. Morrison, "Fermi Questions", American Journal of Physics 31, 626 (1963); US Bureau of Labor Statistics, "Occupational Employment and Wages, May 2023: 49-9063 Musical Instrument Repairers and Tuners"; US Census Bureau, 2020 Census (Chicago 2 746 388; United States 331 449 281); US Energy Information Administration, "Use of gasoline"; R. Sender, S. Fuchs and R. Milo, "Revised Estimates for the Number of Human and Bacteria Cells in the Body", PLoS Biology 14, e1002533 (2016); L. Weinstein and J. A. Adam, "Guesstimation" (Princeton University Press, 2008).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="cf"></canvas><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const PROB = {
+  tuners: { unit: "tuners", ref: 51, refName: "share of US count", f: [
+    ["people in Chicago", 3e6, 1.3, 1, ""], ["pianos per person", 0.02, 3, 1, ""], ["tunings per piano per year", 1, 2, 1, ""], ["÷ tunings per tuner per year", 1000, 2, -1, ""]] },
+  petrol: { unit: "litres per year", ref: 136.53e9 * 3.785411784, refName: "EIA figure for 2025", f: [
+    ["people in the USA", 3.3e8, 1.1, 1, ""], ["cars per person", 0.8, 1.5, 1, ""], ["km per car per year", 20000, 1.5, 1, " km"], ["litres per km", 0.1, 1.5, 1, " L"]] },
+  blood: { unit: "cells", ref: 2.5e13, refName: "Sender et al. 2016", f: [
+    ["litres of blood in a person", 5, 1.3, 1, " L"], ["share of blood that is red cells", 0.4, 1.5, 1, ""], ["÷ volume of one cell", 1e-13, 2, -1, " L"]] },
+  equal: { unit: "", ref: null, refName: "", f: [1, 2, 3, 4, 5].map((k) => ["guess " + k, 10, 3, 1, ""]) },
+};
+const N = 4000, Z95 = 1.959964, SPAN = 1.65;
+const R = L.Random(1945), Z0 = L.range(N).map(() => R.n()), ZE = L.range(5).map(() => L.range(N).map(() => R.n()));
+let fac = [], shown = N, logs = [], stats = null, grab = null;
+const PF = new L.Plot("#cf", { height: 268, xlim: [-SPAN, SPAN], ylim: [0, 1], pad: { l: 12, r: 12, t: 6, b: 34 } });
+const P = new L.Plot("#c", { height: 230, pad: { l: 12, r: 12, t: 26, b: 36 } });
+const ui = L.controls("#ctl", {
+  prob: { type: "select", label: "question", options: { tuners: "Piano tuners in Chicago", petrol: "Petrol burnt by US cars in a year", blood: "Red blood cells in your body", equal: "Practice: five equal guesses" }, value: "tuners" },
+  rho: { label: "errors lean the same way ρ", min: 0, max: 1, step: 0.05, value: 0 },
+  all: { label: "set every range to ×/÷", min: 1, max: 10, step: 0.1, value: 3, fmt: (v) => "×/÷ " + (+v).toFixed(1) },
+  btns: { type: "buttons", items: [{ label: "▶ Draw random versions", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => {
+  loop.stop(); shown = N;
+  if (key === "prob") load();
+  if (key === "all") fac.forEach((f) => (f.u = +ui.v.all));
+  compute(); draw();
+});
+const sup = (n) => String(n).split("").map((c) => ({ "-": "⁻" }[c] || "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c])).join("");
+function big(v) {   // two significant digits, plain up to a million
+  if (!(v > 0)) return "–";
+  const e = Math.floor(Math.log10(v) + 1e-9);
+  if (e >= 6 || e < -3) { const m = v / 10 ** e; return m.toFixed(1).replace(".0", "") + " × 10" + sup(e); }
+  return String(+v.toPrecision(2));
+}
+function load() { fac = PROB[ui.v.prob].f.map(([name, g, u, p, un]) => ({ name, g0: g, g, u, p, un })); }
+const best = () => fac.reduce((a, f) => a * f.g ** f.p, 1);
+const ruleU = () => { const l = fac.map((f) => Math.log(f.u)), r = +ui.v.rho; return Math.exp(Math.sqrt((1 - r) * L.sum(l.map((x) => x * x)) + r * L.sum(l) ** 2)); };
+const worst = () => fac.reduce((a, f) => a * f.u, 1);
+function compute() {   // log10 of the product for every random version
+  const a = Math.sqrt(+ui.v.rho), b = Math.sqrt(1 - ui.v.rho), lb = Math.log10(best()), s = fac.map((f) => Math.log10(f.u) / Z95);
+  logs = L.range(N).map((i) => { let q = lb; for (let k = 0; k < fac.length; k++) q += s[k] * (a * Z0[i] + b * ZE[k][i]); return q; });
+  const so = logs.slice().sort((x, y) => x - y), lo = L.quantile(so, 0.025), hi = L.quantile(so, 0.975);
+  stats = { lo: 10 ** lo, hi: 10 ** hi, U: 10 ** ((hi - lo) / 2), in10: logs.filter((q) => Math.abs(q - lb) <= 1).length / N };
+}
+const rowY = (k) => { const h = (PF.pb - PF.pt) / (fac.length + 1); return PF.pt + k * h + Math.min(27, h * 0.68); };
+const off = (f) => Math.log10(f.g / f.g0) * f.p;
+function draw() {
+  const pr = PROB[ui.v.prob], cF = L.col("s1"), cP = L.col("s2"), tick = [-1, 0, 1];
+  // rows: one bar per guess, then the product, all as "times the best guess"
+  PF.clear().axes({ xlabel: "how far off: times the starting guess (log scale)", y: false, xticks: [-1.5, -1, -0.5, 0, 0.5, 1, 1.5], xfmt: (v) => ({ "-1": "÷10", "-0.5": "÷3.2", 0: "×1", 0.5: "×3.2", 1: "×10" }[v] || (v < 0 ? "÷32" : "×32")) });
+  const bar = (y, c, w, col, lw) => { const x = PF.ctx, l = PF.X(Math.max(-SPAN, c - w)), r = PF.X(Math.min(SPAN, c + w)); x.save(); x.strokeStyle = col; x.lineCap = "round"; x.lineWidth = lw; x.beginPath(); x.moveTo(l, y); x.lineTo(r, y); x.stroke(); x.restore(); };
+  const dot = (y, c, col, r) => { const x = PF.ctx; x.save(); x.beginPath(); x.arc(PF.X(c), y, r, 0, 7); x.fillStyle = col; x.fill(); x.lineWidth = 1.5; x.strokeStyle = L.col("surface"); x.stroke(); x.restore(); };
+  fac.forEach((f, k) => {
+    const y = rowY(k), c = off(f), w = Math.log10(f.u);
+    bar(y, c, w, L.rgba(cF, 0.45), 7); dot(y, c - w, cF, 4.5); dot(y, c + w, cF, 4.5); dot(y, c, L.col("ink"), 4);
+    PF.text(f.name + ": " + big(f.g) + f.un, PF.pl + 2, y - 16, { px: true, size: 12 });
+    PF.text("×/÷ " + f.u.toFixed(1), PF.pr - 2, y - 16, { px: true, size: 12, align: "right", color: L.col("ink2") });
+  });
+  const y = rowY(fac.length), c = fac.reduce((a, f) => a + off(f), 0), U = ruleU();
+  bar(y, c, Math.log10(worst()), L.rgba(L.col("ink2"), 0.55), 2); bar(y, c, Math.log10(U), cP, 7); dot(y, c, L.col("ink"), 4);
+  PF.text("product", PF.pl + 2, y - 16, { px: true, size: 12, weight: 650 });
+  PF.text("×/÷ " + U.toFixed(1) + " (worst case " + worst().toFixed(1) + ")", PF.pr - 2, y - 16, { px: true, size: 12, align: "right", weight: 650 });
+  // the cloud of products
+  const mid = Math.log10(fac.reduce((a, f) => a * f.g0 ** f.p, 1)), x0 = mid - 2.5, x1 = mid + 2.5, H = L.histogram(logs.slice(0, shown), x0, x1, 50), top = Math.max(...H.counts, 4) * 1.12;
+  P.setLimits([x0, x1], [0, top]);
+  const ticks = L.range(Math.ceil(x0), Math.floor(x1) + 1);
+  P.clear().axes({ xlabel: "answer" + (pr.unit ? " (" + pr.unit + ")" : "") + ", log scale", y: false, xticks: ticks, xfmt: (v) => (v >= 0 && v < 5 ? String(10 ** v) : "10" + sup(v)) });
+  const l95 = Math.log10(stats.lo), h95 = Math.log10(stats.hi);
+  P.rect(l95, 0, h95, top, { color: cP, alpha: 0.12 });
+  P.bars(H.centers, H.counts, H.width, { color: cP });
+  P.vline(Math.log10(best()), { color: L.col("ink"), width: 2 });
+  if (pr.ref) P.vline(Math.log10(pr.ref), { color: L.col("s3"), width: 2.5, dash: [6, 4] });
+  P.text(shown + " random versions; 95 % lie in the shaded band", P.pl + 2, 12, { px: true, size: 12, color: L.col("ink2") });
+  L.legend("#leg", [{ label: "range of one guess (95 %)", color: cF, kind: "line" }, { label: "range of the product", color: cP, kind: "line" }, { label: "worst case", color: L.col("ink2"), kind: "line" }, { label: "best guess", color: L.col("ink"), kind: "line" }].concat(pr.ref ? [{ label: "reference: " + pr.refName, color: L.col("s3"), kind: "dash" }] : []));
+  const ro = { "best guess": big(best()), "95 % range": big(stats.lo) + " to " + big(stats.hi), "range factor, simulated": "×/÷ " + stats.U.toFixed(1), "range factor, formula": "×/÷ " + U.toFixed(1), "worst case": "×/÷ " + worst().toFixed(1), "chance to be within ×/÷ 10": L.pct(stats.in10, 1) };
+  if (pr.ref) ro["reference"] = big(pr.ref);
+  L.readout("#ro", ro);
+}
+PF.ondraw = P.ondraw = draw;
+// drag a bar's end to change its range, its middle to change the guess
+PF.interact({
+  down: (x, y, e) => {
+    const py = e.clientY - PF.canvas.getBoundingClientRect().top; let k = -1, bd = 16;
+    fac.forEach((f, i) => { const d = Math.abs(py - rowY(i)); if (d < bd) { bd = d; k = i; } });
+    if (k < 0) return false;
+    const f = fac[k], c = off(f), w = Math.log10(f.u);
+    if (x < c - w - 0.12 || x > c + w + 0.12) return false;
+    grab = { f, mid: Math.abs(x - c) < Math.min(0.08, w * 0.5) }; loop.stop(); shown = N; return true;
+  },
+  drag: (x) => { if (!grab) return; const f = grab.f;
+    if (grab.mid) f.g = f.g0 * 10 ** (L.clamp(x, -1, 1) * f.p); else f.u = 10 ** L.clamp(Math.abs(x - off(f)), 0, 1);
+    compute(); draw(); },
+  up: () => { grab = null; },
+});
+const loop = L.loop((dt) => { if (shown >= N) shown = 0; shown = Math.min(N, shown + Math.max(1, Math.round((shown < 60 ? 25 : 1100) * dt))); draw(); if (shown >= N) return false; });
+L.playButton(ui.els.play, loop, ["▶ Draw random versions", "⏸ Pause"]);
+function init() { shown = N; load(); compute(); }
+
+// mechanism flow: the piano tuners, with one random version followed step by step along the log axis
+(() => {
+  const F = [["people in Chicago", "3 000 000", 1.3, "×"], ["pianos per person", "1 / 50", 3, "×"], ["tunings per piano, per year", "1", 2, "×"], ["tunings per tuner, per year", "1000", 2, "÷"]];
+  const T = ["s1", "s3", "s7", "s4"];
+  const E = [1.1, 0.5, 1.4, 1.2];                                  // how far each factor pushes the answer in this example
+  const cum = [60]; E.forEach((e) => cum.push(cum[cum.length - 1] * e));   // 60, 66, 33, 46.2, 55.4
+  const rows = (g, a, o = {}) => F.forEach(([n, v, u, op], k) => {
+    const h = Math.min(46, (g.H - 90) / 4 - 8), y = 16 + k * (h + 9), w = Math.min(420, g.W * 0.62), x = 18, al = a(k);
+    g.box(x, y, w, h, { tone: T[k], alpha: al }); g.text(x + 14, y + h / 2, op, { size: 17, bold: true, alpha: al });
+    g.text(x + 34, y + h / 2, n, { size: 13, align: "left", alpha: al, max: w - 150 });
+    g.text(x + w - 12, y + h / 2, v, { size: 14, align: "right", bold: true, alpha: al * (o.val ? o.val(k) : 1) });
+    if (o.rng) g.chip(x + w + 14, y + h / 2, "×/÷ " + u, { tone: T[k], align: "left", alpha: o.rng(k) });
+  });
+  const axis = (g, y, l = 46, r = g.W - 46) => {
+    const lo = Math.log10(2.5), hi = Math.log10(1500), X = (v) => l + ((Math.log10(v) - lo) / (hi - lo)) * (r - l);
+    g.line([[l, y], [r, y]], { color: "axis", lw: 1.5 });
+    [3, 10, 30, 100, 300, 1000].forEach((v) => { g.line([[X(v), y - 4], [X(v), y + 4]], { color: "axis" }); g.text(X(v), y + 16, String(v), { size: 11, color: "ink2" }); });
+    g.text((l + r) / 2, y + 34, "number of tuners (every step along this axis is a multiplication)", { size: 11.5, color: "ink2", max: r - l });
+    return X;
+  };
+  const RR = L.Random(7), sims = L.range(260).map(() => 60 * Math.exp(L.sum(F.map((f) => (Math.log(f[2]) / 1.96) * RR.n()))));
+  const steps = [
+    { how: 0, title: "Split the question", dur: 4, text: "How many piano tuners are there in Chicago? Nobody knows, but four smaller questions lead there, and their units multiply to \"tuners\".",
+      draw(g, p) { rows(g, (k) => g.seg(p, k * 0.2, k * 0.2 + 0.2), { val: () => 0 }); g.text(g.W / 2, g.H - 34, "people × pianos/person × tunings/piano ÷ tunings/tuner = tuners", { size: 13, bold: true, alpha: g.seg(p, 0.8, 1), max: g.W - 24 }); } },
+    { how: 1, title: "Guess each one, with a range", dur: 4.5, text: "Write a round number for each and say how far off it could be. The number of people is easy (×/÷ 1.3), the pianos are the weak spot (×/÷ 3).",
+      draw(g, p) { rows(g, () => 1, { val: (k) => g.seg(p, k * 0.12, k * 0.12 + 0.15), rng: (k) => g.seg(p, 0.5 + k * 0.1, 0.6 + k * 0.1) }); } },
+    { how: 2, title: "Multiply the best guesses", dur: 4.5, text: "3 000 000 people × 1/50 = 60 000 pianos, tuned once a year = 60 000 tunings. Divided by 1000 per tuner: about 60 tuners.",
+      draw(g, p) { rows(g, () => 0.55); const s = ["60 000 pianos", "60 000 tunings a year", "60 tuners"], w = (g.W - 60) / 3; s.forEach((t, i) => { const a = g.seg(p, i * 0.28, i * 0.28 + 0.25); g.box(18 + i * (w + 12), g.H - 62, w, 42, { tone: i === 2 ? "s2" : null, text: t, size: 13, alpha: a, glow: i === 2 ? a : 0 }); }); } },
+    { how: 3, title: "One set of errors: a walk on the log axis", dur: 6, text: "Suppose the true factors push the answer by ×1.1, ×0.5, ×1.4 and ×1.2. The steps go right, left, right, right, and end at 55, close to where they began.",
+      draw(g, p) { const y = g.H - 64, X = axis(g, y); g.line([[X(60), 26], [X(60), y]], { color: "ink2", dash: [4, 4], lw: 1 }); g.text(X(60), 14, "guess: 60", { size: 12, bold: true });
+        const h = (y - 50) / 4;
+        E.forEach((e, k) => { const a = g.seg(p, k * 0.2, k * 0.2 + 0.2), yy = 40 + (k + 0.5) * h; if (a <= 0) return;
+          const xa = X(cum[k]), xb = X(cum[k + 1]); g.line([[xa, yy - h], [xa, yy]].map(([q, r]) => [q, k ? r : Math.max(r, 34)]), { color: "grid", lw: 1 });
+          g.arrow(xa, yy, xb, yy, { p: a, color: T[k], lw: 4, head: 9 }); g.text(X(60) + 34, yy, F[k][0] + " ×" + e, { size: 12, align: "left", alpha: a, max: g.W - X(60) - 40 }); });
+        const q = g.seg(p, 0.82, 0.95); g.dot(X(cum[4]), y, 7, { tone: "s2", alpha: q }); g.chip(X(cum[4]) - 14, y - 16, "ends at 55", { tone: "s2", alpha: q, align: "right" }); } },
+    { how: 3, title: "Many sets of errors: the cloud", dur: 5, text: "Repeat with other random errors. Most versions pile up near 60; 95 % lie within ×/÷ 4.5 of it. All four errors at their limit together (×/÷ 15.6) hardly ever happens.",
+      draw(g, p) { const y = g.H - 64, X = axis(g, y), n = Math.round(260 * g.seg(p, 0, 0.75)), st = {}; const dx = 7;
+        sims.slice(0, n).forEach((v) => { const b = Math.round(X(v) / dx); st[b] = (st[b] || 0) + 1; g.dot(b * dx, y - 4 - st[b] * Math.min(6.2, (y - 70) / 32), 2.7, { tone: "s2" }); });
+        const a = g.seg(p, 0.75, 0.9); g.line([[X(60 / 4.46), 44], [X(60 * 4.46), 44]], { color: "s2", lw: 5, alpha: a }); g.text(X(60), 32, "95 % range: 13 to 270", { size: 12, bold: true, alpha: a });
+        g.line([[X(60 / 15.6), 16], [X(60 * 15.6), 16]], { color: "ink2", lw: 2, alpha: a }); g.text(X(60 * 15.6), 30, "worst case", { size: 11.5, color: "ink2", align: "right", alpha: a }); } },
+    { how: 4, title: "Check against something known", dur: 4.5, text: "US statistics count 6170 instrument repairers and tuners. Chicago has 0.83 % of the people, so its share is 51. Our 60 has the right size; a result of 5000 would have exposed a mistake.",
+      draw(g, p) { const y = g.H * 0.6, X = axis(g, y), a = g.seg(p, 0.1, 0.4), b = g.seg(p, 0.45, 0.75); g.line([[X(60 / 4.46), y - 26], [X(60 * 4.46), y - 26]], { color: "s2", lw: 6, alpha: 0.6 }); g.dot(X(60), y - 26, 6, { tone: "s2" });
+        g.chip(X(60) + 12, y - 52, "estimate 60", { tone: "s2", align: "left", alpha: Math.max(0.2, a) }); g.line([[X(51), y - 84], [X(51), y]], { color: "s3", lw: 2, dash: [5, 4], alpha: b }); g.chip(X(51), y - 94, "share of the US count: 51", { tone: "s3", alpha: b }); } },
+  ];
+  L.flow({ title: "Watch an estimate being built", steps, height: (w) => Math.max(300, Math.min(370, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

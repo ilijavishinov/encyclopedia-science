@@ -231,6 +231,21 @@ window.TOPICS = [
   { slug: "gas-laws", cat: "stoich", year: 1834, title: "Gas laws and molar volume",
     who: "Robert Boyle (1662), Jacques Charles and Joseph Louis Gay-Lussac (1787–1802), John Dalton (1801), Amedeo Avogadro (1811), Émile Clapeyron (1834)", paper: "Clapeyron, \"Mémoire sur la puissance motrice de la chaleur\" (1834)",
     blurb: "Pressure, volume, temperature and amount of a gas are tied together by pV = nRT, so a mole of any gas takes up the same room: 22.71 litres at 0 °C and 1 bar." },
+  { slug: "fermi-estimation", cat: "found", year: 1945, title: "Estimation and Fermi problems",
+    who: "Enrico Fermi (1945)", paper: "E. Fermi, My Observations During the Explosion at Trinity on July 16, 1945 (Los Alamos)",
+    blurb: "Split an impossible question into a few easy guesses and multiply: the errors partly cancel, so the answer usually lands within a factor of ten." },
+  { slug: "graphs-slopes-areas", cat: "found", year: null, title: "Graphs, slopes and areas",
+    who: "Archimedes (3rd century BCE); Nicole Oresme (c. 1350); Isaac Newton and Gottfried Wilhelm Leibniz (1660s–1680s)", paper: "",
+    blurb: "Reading a graph as a story: the slope tells how fast something changes, the area underneath tells how much has added up." },
+  { slug: "scaling-laws", cat: "found", year: 1638, title: "Ratios, proportionality and scaling laws",
+    who: "Galileo Galilei (1638); J. B. S. Haldane (1926)", paper: "Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638), Second Day",
+    blurb: "Make something twice as large and its surface grows four times, its weight eight times: why giants would break their legs and ants look so strong." },
+  { slug: "position-velocity", cat: "motion", year: null, title: "Position, displacement and velocity",
+    who: "", paper: "",
+    blurb: "Where you are, how far you have moved in total and which way, and how fast your position changes: three questions with three different answers." },
+  { slug: "relative-velocity", cat: "motion", year: 1632, title: "Relative velocity and reference frames",
+    who: "Galileo Galilei (1632)", paper: "Dialogo sopra i due massimi sistemi del mondo (1632), Second Day",
+    blurb: "The same boat moves differently for someone on the bank and someone drifting with the water; to change viewpoint, add the velocities as arrows." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.
