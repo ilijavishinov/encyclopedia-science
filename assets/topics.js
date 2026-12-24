@@ -156,6 +156,21 @@ window.TOPICS = [
   { slug: "galvanic-cells", cat: "acidredox", year: 1836, title: "Galvanic cells and electrode potentials",
     who: "Alessandro Volta (1800), John Frederic Daniell (1836)", paper: "J. F. Daniell, On voltaic combinations, Philosophical Transactions of the Royal Society 126 (1836)",
     blurb: "Put the two halves of a redox reaction in separate beakers, and the electrons have to take the wire: a battery whose voltage comes from a table of electrode potentials." },
+  { slug: "free-fall", cat: "motion", year: 1638, title: "Free fall",
+    who: "Galileo Galilei (1638)", paper: "Discorsi e dimostrazioni matematiche intorno a due nuove scienze (1638)",
+    blurb: "Without air in the way, a hammer and a feather fall side by side: every object near the Earth gains 9.81 m/s of speed each second." },
+  { slug: "drag-terminal-velocity", cat: "motion", year: 1687, title: "Drag and terminal velocity",
+    who: "Isaac Newton (1687), George Gabriel Stokes (1851)", paper: "Philosophiae Naturalis Principia Mathematica, Book II (1687)",
+    blurb: "Air pushes back harder the faster you go, until the drag balances your weight: the top speed of a falling skydiver, raindrop or shuttlecock." },
+  { slug: "pressure-depth", cat: "waves", year: 1653, title: "Density, pressure and hydraulics",
+    who: "Evangelista Torricelli (1643), Blaise Pascal (1653)", paper: "Traité de l'équilibre des liqueurs (written about 1653, printed 1663)",
+    blurb: "Pressure is force per area; in a fluid it grows with depth, is the same at the same depth whatever the vessel's shape, and a push on a closed fluid reaches every part of it, which lets a hand lift a car." },
+  { slug: "bernoulli", cat: "waves", year: 1738, title: "Fluid flow and Bernoulli's equation",
+    who: "Daniel Bernoulli (1738), Leonhard Euler (1757)", paper: "Hydrodynamica (1738)",
+    blurb: "Water must speed up to squeeze through a narrow pipe, and the push that speeds it up comes from a pressure drop: fast flow means low pressure." },
+  { slug: "gibbs-free-energy", cat: "kinetics", year: 1876, title: "Entropy and Gibbs free energy",
+    who: "J. Willard Gibbs (1876), Hermann von Helmholtz (1882)", paper: "On the Equilibrium of Heterogeneous Substances (1876–1878)",
+    blurb: "Whether a reaction runs by itself depends on two things, the heat it gives off and the disorder it creates, combined in ΔG = ΔH − TΔS; temperature decides which one wins." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

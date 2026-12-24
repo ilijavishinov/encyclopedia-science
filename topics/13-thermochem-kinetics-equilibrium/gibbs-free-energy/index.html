@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entropy and Gibbs free energy</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="gibbs-free-energy">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Some reactions run by themselves, like iron rusting or ice melting on a warm day, and others never do unless you force them. It is tempting to think that the ones that run are the ones that release heat, but ice melting takes in heat, and so does a chemical cold pack. The real rule is the second law of thermodynamics: a change happens by itself if it increases the total entropy, of the chemicals and of their surroundings together. Released heat spreads out into the surroundings and raises their entropy; extra freedom for the molecules (a solid turning into a liquid, a gas being produced) raises the entropy of the chemicals. The Gibbs energy adds up both effects in one number, measured in kilojoules, and its sign tells you which way a reaction goes.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>At constant temperature and pressure a reaction exchanges heat $\Delta H$ with its surroundings: a negative $\Delta H$ (exothermic) means heat flows out into them.</li>
+    <li>Heat $q$ flowing into surroundings at temperature $T$ raises their entropy by $q/T$, so the surroundings gain $-\Delta H/T$: a big effect when it is cold, a small one when it is hot.</li>
+    <li>The chemicals themselves change their entropy by $\Delta S$: positive when they gain freedom (melting, dissolving, making gas), negative when they lose it.</li>
+    <li>The reaction runs by itself if the total entropy grows, $\Delta S - \Delta H/T > 0$. Multiplying by $-T$ turns this into $\Delta G = \Delta H - T\Delta S < 0$.</li>
+    <li>Because the term $T\Delta S$ grows with temperature, the sign of $\Delta G$ can flip at $T = \Delta H/\Delta S$: ice melts above 273 K, limestone breaks down above about 1100 K.</li>
+  </ol>
+</div>
+<h2>From Berthelot's heat rule to Gibbs's free energy</h2>
+<p>In the 1850s–1870s the chemists Julius Thomsen in Copenhagen and Marcellin Berthelot in Paris measured the heat of thousands of reactions and proposed that a reaction runs by itself if, and only if, it releases heat. The rule works surprisingly often at room temperature, but not always: salts that cool water as they dissolve, ice melting, and many reactions that reverse at high temperature break it. The answer came from the American physicist Josiah Willard Gibbs at Yale. In his long paper "On the Equilibrium of Heterogeneous Substances", published in the <i>Transactions of the Connecticut Academy of Arts and Sciences</i> in 1876 and 1878, he combined the first and second laws of thermodynamics into energy functions whose minimum marks equilibrium. Hermann von Helmholtz reached the same idea independently in 1882 and coined the name "free energy", the part of the energy that is free to do work.</p>
+<p>The quantity $G = H - TS$ is now called the Gibbs energy (IUPAC recommends "Gibbs energy" rather than "Gibbs free energy"). Gilbert N. Lewis and Merle Randall's book of 1923 made tables of its values standard in chemistry. Today the Gibbs energy decides the yield of an ammonia plant, the voltage of a battery (<a href="../../14-acids-redox/galvanic-cells/index.html">$\Delta G = -nFE$</a>), which minerals form in rocks, and how much energy a cell gets from burning sugar. This page builds on <a href="../../05-heat-thermodynamics/entropy-second-law/index.html">entropy and the second law</a> and on <a href="../../13-thermochem-kinetics-equilibrium/chemical-equilibrium/index.html">chemical equilibrium</a>.</p>
+<h2>The entropy of the surroundings and the Gibbs energy</h2>
+$$ \Delta S_\text{surr} = -\frac{\Delta H}{T} $$
+<span class="fx"><b>In words:</b> the heat a reaction releases ($-\Delta H$) goes into the surroundings, a large reservoir at temperature $T$, and raises their entropy by heat divided by temperature. The same 10 kJ makes much more difference to cold surroundings than to hot ones, just as a gift of 10 euros matters more to someone who has little.<span class="sym">$\Delta S_\text{surr}$ — entropy change of the surroundings (J/K per mole of reaction); $\Delta H$ — enthalpy change of the reaction, the heat taken in at constant pressure (J/mol; negative = heat released); $T$ — absolute temperature (K)</span></span>
+$$ \Delta G = \Delta H - T\Delta S = -T\left(\Delta S - \frac{\Delta H}{T}\right) = -T\,\Delta S_\text{total} $$
+<span class="fx"><b>In words:</b> the Gibbs energy change is minus the temperature times the total entropy change of chemicals plus surroundings. A negative $\Delta G$ means the total entropy grows: the reaction can run by itself, and $-\Delta G$ is the most useful (non-expansion) work it can deliver, for example as electricity. A positive $\Delta G$ means it runs only the other way, or if something drives it. $\Delta G = 0$ means equilibrium.<span class="sym">$\Delta G$ — Gibbs energy change (J/mol, usually quoted in kJ/mol); $\Delta S$ — entropy change of the chemicals themselves (J/(mol·K))</span></span>
+$$ T^{*} = \frac{\Delta H}{\Delta S} $$
+<span class="fx"><b>In words:</b> when $\Delta H$ and $\Delta S$ have the same sign, the two effects fight, and the temperature at which they balance is the switch-over point. For melting ice, $6010\,\mathrm{J/mol} \div 22.0\,\mathrm{J/(mol\,K)} = 273\,\mathrm{K}$, the melting point. When they have opposite signs there is no switch: an exothermic reaction that also increases entropy runs at every temperature, and the reverse case never does. This estimate treats $\Delta H$ and $\Delta S$ as constant, which is a fair approximation over a few hundred kelvin.<span class="sym">$T^{*}$ — switch-over temperature (K), where the standard $\Delta G$ is zero</span></span>
+$$ \Delta G^\circ = -RT \ln K $$
+<span class="fx"><b>In words:</b> the standard Gibbs energy change (all substances at 1 bar or 1 mol/L) sets the <a href="../../13-thermochem-kinetics-equilibrium/chemical-equilibrium/index.html">equilibrium constant</a>. Every 5.7 kJ/mol of $-\Delta G^\circ$ at 25 °C multiplies $K$ by ten. So "$\Delta G^\circ$ negative" does not mean "goes to completion": it means $K > 1$, products favoured at equilibrium; at $\Delta G^\circ = 0$, $K = 1$.<span class="sym">$\Delta G^\circ$ — standard Gibbs energy change (J/mol); $R$ — molar gas constant, $8.314\,462\,618\,\mathrm{J/(mol\,K)}$ (exact, CODATA 2018); $K$ — equilibrium constant (no unit)</span></span>
+<h2>Four kinds of reaction</h2>
+<p>The signs of $\Delta H$ and $\Delta S$ sort every reaction into one of four groups. <b>Heat out, entropy up</b> ($\Delta H &lt; 0$, $\Delta S &gt; 0$): runs at every temperature, like most combustions. <b>Heat in, entropy down</b>: never runs by itself. <b>Heat out, entropy down</b>, like the ammonia synthesis $\mathrm{N_2 + 3H_2 \rightarrow 2NH_3}$, where four molecules of gas become two: favoured at low temperature, so industrial plants face a dilemma between yield (low $T$) and speed (high $T$) and solve it with high pressure and a catalyst. <b>Heat in, entropy up</b>, like melting, boiling, dissolving ammonium nitrate or burning limestone into lime: only above $T^{*}$.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Only exothermic reactions run by themselves."</b> Berthelot's rule fails: ammonium nitrate dissolves in water by itself while taking in heat (that is how a cold pack works), because the dissolved ions gain much more entropy.</li>
+  <li><b>"Spontaneous means fast."</b> Diamond turning into graphite has $\Delta G^\circ = -2.9\,\mathrm{kJ/mol}$, but at room temperature it is immeasurably slow. $\Delta G$ says whether a reaction can go, not how fast: that is <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">activation energy</a>.</li>
+  <li><b>"Entropy always increases."</b> The entropy of the chemicals can fall, as when water freezes or ammonia forms; what must grow is the total, including the surroundings warmed by the released heat.</li>
+  <li><b>"A negative ΔG° means the reaction goes to completion."</b> It means products are favoured at equilibrium, $K &gt; 1$. The actual $\Delta G$ also depends on how much product is already there, and it reaches zero at equilibrium.</li>
+</ul></div>
+<p><b>About the lab.</b> $\Delta H$ and $\Delta S$ are treated as constant at their values for 25 °C and standard states (1 bar for gases, 1 mol/L for dissolved ions), so the lines are straight; in reality both drift slowly with temperature, and the phases are kept fixed (for example the ammonia stays a gas). The presets use standard enthalpies of formation and entropies from the OpenStax Chemistry tables (based on NBS/NIST data), and for calcite the NBS/CRC values ($\Delta_f H^\circ = -1207.6\,\mathrm{kJ/mol}$, $S^\circ = 91.7\,\mathrm{J/(mol\,K)}$). Because the 25 °C values are used, water's predicted boiling point is 370 K instead of the measured 372.8 K at 1 bar, and limestone's switch-over comes out at about 1120 K (845 °C), while in real kilns calcite gives off CO<sub>2</sub> at 1 bar close to 900 °C. The equilibrium constant is $K = e^{-\Delta G^\circ/RT}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose "ice melting" ($\Delta H = +6.01\,\mathrm{kJ/mol}$, $\Delta S = +22.0\,\mathrm{J/(mol\,K)}$): at 263 K (−10 °C) $\Delta G = +0.22\,\mathrm{kJ/mol}$ and the total entropy would fall, so ice stays ice. Slide to 283 K: $\Delta G = -0.22\,\mathrm{kJ/mol}$, it melts. The line crosses zero at 273.2 K.</li>
+  <li>Choose "limestone to lime": at 298 K, $\Delta G = +131.45\,\mathrm{kJ/mol}$ and $K = 9\times10^{-24}$: no lime at all. The line crosses zero at 1118.5 K; at 1300 K $\Delta G = -29.1\,\mathrm{kJ/mol}$ and $K = 15$.</li>
+  <li>Choose "ammonia synthesis": exothermic but entropy falls, so the line rises. At 298 K $\Delta G = -32.8\,\mathrm{kJ/mol}$ ($K = 5.5\times10^{5}$); above 463 K it turns positive; at 700 K, near industrial conditions, $K = 3\times10^{-4}$, so the plants need high pressure to get a useful yield.</li>
+  <li>Choose "cold pack": ammonium nitrate dissolving takes in 28.1 kJ/mol, yet $\Delta G = -4.34\,\mathrm{kJ/mol}$ at 298 K. Watch the entropy bars: the system gains more than the surroundings lose.</li>
+</ul></div>
+<div class="refs">References: J. W. Gibbs, "On the Equilibrium of Heterogeneous Substances", Transactions of the Connecticut Academy of Arts and Sciences 3, 108–248 (1876) and 343–524 (1878); H. von Helmholtz, "Die Thermodynamik chemischer Vorgänge", Sitzungsberichte der Akademie der Wissenschaften zu Berlin (1882); G. N. Lewis and M. Randall, "Thermodynamics and the Free Energy of Chemical Substances" (McGraw-Hill, 1923); P. Atkins and J. de Paula, "Physical Chemistry" (Oxford University Press), chapters on the second law and chemical equilibrium; OpenStax, "Chemistry 2e" (2019), sections 16.4 (Free energy) and appendix G (Standard thermodynamic properties); D. D. Wagman et al., "The NBS tables of chemical thermodynamic properties", Journal of Physical and Chemical Reference Data 11, supplement 2 (1982); IUPAC, "Quantities, Units and Symbols in Physical Chemistry" (Green Book, 3rd edition, 2007); NIST, CODATA 2018 value of the molar gas constant.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 290, xlim: [0, 1500], ylim: [-1, 1], pad: { l: 56, r: 12, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 4], ylim: [-1, 1], pad: { l: 56, r: 12, t: 12, b: 26 } });
+const R = 8.314462618;
+const PRE = {   // ΔH (kJ/mol) and ΔS (J/(mol K)) at 25 °C, from standard formation enthalpies and entropies
+  ice: { name: "ice melting: H₂O(s) → H₂O(l)", dH: 6.01, dS: 22.0, T: 263 },
+  boil: { name: "water boiling: H₂O(l) → H₂O(g)", dH: 44.01, dS: 118.80, T: 350 },
+  lime: { name: "limestone to lime: CaCO₃ → CaO + CO₂", dH: 179.19, dS: 160.20, T: 298 },
+  nh3: { name: "ammonia synthesis: N₂ + 3H₂ → 2NH₃", dH: -91.8, dS: -198.1, T: 298 },
+  cold: { name: "cold pack: NH₄NO₃(s) → NH₄⁺(aq) + NO₃⁻(aq)", dH: 28.06, dS: 108.72, T: 298 },
+  diam: { name: "diamond → graphite", dH: -1.89, dS: 3.36, T: 298 },
+};
+const ui = L.controls("#ctl", {
+  pre: { type: "select", label: "reaction", options: Object.fromEntries(Object.entries(PRE).map(([k, v]) => [k, v.name]).concat([["custom", "custom (set ΔH and ΔS)"]])), value: "ice" },
+  dH: { label: "ΔH, heat taken in (kJ/mol)", min: -300, max: 300, step: 0.01, value: 6.01, fmt: (v) => (+v).toFixed(2) + " kJ/mol" },
+  dS: { label: "ΔS of the chemicals (J/(mol·K))", min: -300, max: 300, step: 0.01, value: 22.0, fmt: (v) => (+v).toFixed(2) + " J/(mol·K)" },
+  T: { label: "temperature T", min: 1, max: 2000, step: 1, value: 263, fmt: (v) => v + " K (" + (v - 273.15).toFixed(0) + " °C)" },
+  btns: { type: "buttons", items: [{ label: "▶ Sweep the temperature", primary: true, id: "play" }] },
+}, (key) => {
+  if (key === "pre" && PRE[ui.v.pre]) { const p = PRE[ui.v.pre]; ui.set("dH", p.dH, false); ui.set("dS", p.dS, false); ui.set("T", p.T, false); }
+  else if (key === "dH" || key === "dS") ui.set("pre", "custom", false);
+  draw();
+});
+const dG = (T) => ui.v.dH - T * ui.v.dS / 1000;   // kJ/mol
+const sci = (x) => { if (!isFinite(x)) return x > 0 ? "∞" : "0"; if (x === 0) return "0"; const e = Math.floor(Math.log10(x)); if (e >= -2 && e < 4) return x.toPrecision(3);
+  const m = x / 10 ** e, sup = String(e).split("").map((c) => c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""); return m.toFixed(1) + " × 10" + sup; };
+const Kof = (T) => { const ln = -dG(T) * 1000 / (R * T); return ln > 700 ? Infinity : Math.exp(ln); };
+function switchT() { const t = ui.v.dH * 1000 / ui.v.dS; return ui.v.dS !== 0 && t > 0 ? t : NaN; }
+function draw() {
+  const dH = ui.v.dH, dS = ui.v.dS, T = ui.v.T, Ts = switchT(), g = dG(T);
+  const Tx = Math.max(T * 1.15, isFinite(Ts) && Ts < 2000 ? L.clamp(2.2 * Ts, 400, 2000) : 1500);
+  const ys = [0, dH, dH - Tx * dS / 1000, -Tx * dS / 1000], y0 = Math.min(...ys), y1 = Math.max(...ys), pad = (y1 - y0) * 0.1 + 0.5;
+  P.setLimits([0, Tx], [y0 - pad, y1 + pad]);
+  P.clear().axes({ xlabel: "temperature T (K)", ylabel: "energy (kJ/mol)" });
+  P.rect(0, P.ylim[0], Tx, 0, { fill: L.col("s3"), alpha: 0.1 });
+  P.text("ΔG < 0: runs by itself", Tx * 0.99, P.ylim[0], { size: 11, color: L.col("s3"), align: "right", baseline: "bottom", dy: -4 });
+  P.text("ΔG > 0: needs a push", Tx * 0.99, P.ylim[1], { size: 11, color: L.col("ink2"), align: "right", baseline: "top", dy: 4 });
+  P.hline(0, { color: L.col("ink2"), width: 1.2 });
+  P.hline(dH, { color: L.col("s2"), width: 1.5, dash: [6, 4] });
+  P.fn((t) => -t * dS / 1000, { from: 0, to: Tx, color: L.col("s7"), width: 1.5, dash: [3, 3] });
+  P.fn(dG, { from: 0, to: Tx, color: L.col("s1"), width: 3 });
+  if (isFinite(Ts) && Ts <= Tx) { P.vline(Ts, { color: L.col("ink2"), dash: [2, 3] }); P.marker(Ts, 0, { r: 6, color: L.col("ink") });
+    P.text("switch at " + Ts.toFixed(1) + " K", Ts, 0, { size: 11.5, color: L.col("ink"), align: Ts > Tx * 0.7 ? "right" : "left", dx: Ts > Tx * 0.7 ? -8 : 8, dy: dS > 0 ? -12 : 12 }); }
+  P.vline(T, { color: L.col("s1"), width: 1, dash: [4, 4] });
+  P.dot(T, g, { r: 6, color: g < 0 ? L.col("s3") : L.col("s8") });
+  // entropy bookkeeping at T
+  const sSys = dS, sSur = -dH * 1000 / T, sTot = sSys + sSur, vals = [sSys, sSur, sTot];
+  const m = Math.max(5, ...vals.map(Math.abs)) * 1.25;
+  Q.setLimits([0, 4], [-m, m]);
+  Q.clear().axes({ ylabel: "entropy change (J/(mol·K))", x: false });
+  Q.hline(0, { color: L.col("ink2"), width: 1.2 });
+  const cols = [L.col("s7"), L.col("s2"), sTot > 0 ? L.col("s3") : L.col("s8")], labs = ["chemicals ΔS", "surroundings −ΔH/T", "total"];
+  vals.forEach((v, i) => { const x = 0.5 + i * 1.2; Q.rect(x, Math.min(0, v), x + 0.8, Math.max(0, v), { fill: cols[i], alpha: 0.8 });
+    Q.text(labs[i] + ": " + (v >= 0 ? "+" : "") + v.toFixed(2), x + 0.4, v, { size: 11.5, color: L.col("ink"), baseline: v >= 0 ? "bottom" : "top", dy: v >= 0 ? -3 : 3 }); });
+  const kind = dH < 0 ? (dS > 0 ? "runs at every temperature" : "runs below the switch temperature") : (dS > 0 ? "runs above the switch temperature" : "never runs by itself");
+  L.readout("#ro", { "ΔG = ΔH − TΔS": (g >= 0 ? "+" : "") + g.toFixed(2) + " kJ/mol", "ΔH / −TΔS": dH.toFixed(2) + " / " + (-T * dS / 1000).toFixed(2) + " kJ/mol",
+    "total entropy change": (sTot >= 0 ? "+" : "") + sTot.toFixed(2) + " J/(mol·K)", "equilibrium constant K": sci(Kof(T)),
+    "switch temperature ΔH/ΔS": isFinite(Ts) ? Ts.toFixed(1) + " K (" + (Ts - 273.15).toFixed(0) + " °C)" : "none", "this kind of reaction": kind,
+    ["verdict at " + T + " K"]: g < 0 ? "runs by itself" : g > 0 ? "does not run by itself" : "at equilibrium" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+let sweep = -1;
+function init() { sweep = -1; }
+const loop = L.loop((dt) => {   // sweep T from 1 K to the right end of the plot in about 6 s
+  const Tx = P.xlim[1];
+  if (sweep < 0) sweep = 1;
+  sweep = Math.min(Math.min(2000, Math.floor(Tx)), sweep + Tx / 6 * dt);
+  ui.set("T", Math.round(sweep), false); draw();
+  if (sweep >= Math.min(2000, Math.floor(Tx))) { sweep = -1; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Sweep the temperature", "⏸ Pause"]);
+L.legend("#leg", [{ label: "ΔG = ΔH − TΔS", color: L.col("s1"), kind: "line" }, { label: "ΔH (heat)", color: L.col("s2"), kind: "dash" }, { label: "−TΔS (entropy)", color: L.col("s7"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "chemicals' entropy ΔS", color: L.col("s7"), kind: "box" }, { label: "surroundings −ΔH/T", color: L.col("s2"), kind: "box" }, { label: "total: green = runs by itself, red = does not", color: L.col("s3"), kind: "box" }]);
+
+// mechanism flow: one mole of ice at 263 K and at 283 K
+(() => {
+  const dH = 6010, dS = 22.0;
+  const scene = (g, T, show) => {   // ice block, heat arrow from the surroundings, entropy tallies
+    const w = g.W, h = g.H, bx = w * 0.12, by = h * 0.3, bw = w * 0.26, bh = h * 0.42;
+    g.box(8, 8, w - 16, h - 16, { fill: g.a("s2", 0.06), stroke: "grid" });
+    g.text(w * 0.5, 24, "surroundings at " + T + " K (" + (T - 273.15).toFixed(0) + " °C)", { size: 12, color: "ink2" });
+    g.box(bx, by, bw, bh, { tone: "s1", text: show.melt ? "1 mol of water" : "1 mol of ice", sub: "18 g", alpha: show.melt ? 0.7 : 1 });
+    if (show.heat) { g.arrow(bx + bw + 120, by + bh / 2, bx + bw + 8, by + bh / 2, { color: "s2", lw: 4, head: 12, p: show.heat });
+      g.text(bx + bw + 64, by + bh / 2 - 16, "heat 6.01 kJ in", { size: 12, color: "s2", alpha: show.heat }); }
+    const tx = w * 0.62, rows = [];
+    if (show.sur) rows.push(["surroundings: −6010 / " + T + " =", -dH / T, "s2", show.sur]);
+    if (show.sys) rows.push(["ice → water: ΔS =", dS, "s7", show.sys]);
+    if (show.tot) rows.push(["total:", dS - dH / T, dS - dH / T > 0 ? "s3" : "s8", show.tot]);
+    rows.forEach(([lab, v, tone, al], i) => { const y = by + 10 + i * 36; g.text(tx, y, lab, { size: 12, color: "ink", align: "left", alpha: al });
+      g.text(w - 24, y, (v >= 0 ? "+" : "") + v.toFixed(2) + " J/K", { size: 12.5, color: tone, align: "right", bold: true, alpha: al }); });
+    if (show.dg) { const G = dH - T * dS; g.chip(tx + (w - 24 - tx) / 2, by + bh + 22, "ΔG = 6010 − " + T + " × 22.0 = " + (G >= 0 ? "+" : "") + G.toFixed(0) + " J", { tone: G < 0 ? "s3" : "s8" }); }
+  };
+  const steps = [
+    { how: 0, title: "Melting takes in heat", dur: 3.5,
+      text: "To melt, one mole of ice must take in $\\Delta H = +6.01$ kJ of heat from its surroundings, here a freezer at 263 K (−10 °C).",
+      draw(g, p) { scene(g, 263, { heat: g.seg(p, 0.1, 0.7) }); } },
+    { how: 1, title: "The surroundings lose entropy", dur: 4,
+      text: "Losing 6010 J at 263 K costs the surroundings $6010/263 = 22.85$ J/K of entropy.",
+      draw(g, p) { scene(g, 263, { heat: 1, sur: g.seg(p, 0.1, 0.5) }); } },
+    { how: 2, title: "The water molecules gain freedom", dur: 4,
+      text: "Liquid water is more disordered than ice: the chemicals gain $\\Delta S = +22.0$ J/K per mole.",
+      draw(g, p) { scene(g, 263, { heat: 1, sur: 1, sys: g.seg(p, 0.1, 0.5) }); } },
+    { how: 3, title: "Add up: ice stays ice", dur: 4.5,
+      text: "Total: $22.0 - 22.85 = -0.85$ J/K. The total entropy would fall, so at 263 K the ice does not melt: $\\Delta G = +224$ J/mol.",
+      draw(g, p) { scene(g, 263, { heat: 1, sur: 1, sys: 1, tot: g.seg(p, 0.05, 0.4), dg: g.seg(p, 0.4, 0.7) > 0 }); } },
+    { how: 4, title: "Warmer: now it melts", dur: 5,
+      text: "At 283 K (+10 °C) the same heat costs the surroundings only 21.24 J/K: total +0.76 J/K, $\\Delta G = -216$ J/mol, the ice melts. The switch is at $6010/22.0 = 273.2$ K.",
+      draw(g, p) { scene(g, 283, { heat: 1, sur: 1, sys: 1, tot: g.seg(p, 0.1, 0.4), dg: p > 0.4, melt: p > 0.6 }); } },
+  ];
+  L.flow({ title: "Watch the entropy bookkeeping decide", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

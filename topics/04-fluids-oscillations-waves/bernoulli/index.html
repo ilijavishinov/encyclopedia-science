@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fluid flow and Bernoulli's equation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="bernoulli">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture a crowd leaving a stadium through a narrow gate. Nobody can vanish or pile up forever, so to get the same number of people through each second, the people in the gate must walk faster. Water in a pipe does the same: where the pipe narrows, it speeds up. But speeding up needs a push. Each bit of water entering the narrow part must be pushed from behind harder than it is held back from in front, so the pressure must drop along the way in. Where the flow is fast, the pressure is low. Bernoulli's equation is the bookkeeping: pressure, motion and height are three kinds of energy that the flowing water trades among themselves.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Water hardly compresses, so the same volume per second, $Q = Av$, passes every cross-section: a narrower pipe means faster flow.</li>
+    <li>To speed up, each bit of water must be pushed harder from behind than from in front: the pressure falls where the flow speeds up.</li>
+    <li>Per cubic metre, pressure $p$, motion energy $\tfrac12\rho v^2$ and height energy $\rho g z$ trade off, but (without friction) their sum stays the same all along the flow.</li>
+    <li>Where the pipe widens, the water slows and the pressure comes back; where it climbs, it pays for the height with pressure, about 9.8 kPa per metre.</li>
+    <li>Real water is slightly sticky: friction loses a little energy on the way, and above a Reynolds number of about 2300 pipe flow turns turbulent.</li>
+  </ol>
+</div>
+<h2>Bernoulli, Euler and the venturi</h2>
+<p>Daniel Bernoulli, a Swiss physician and mathematician, published <i>Hydrodynamica</i> in 1738. Using the conservation of what was then called "living force" (kinetic energy), he showed that the pressure on the wall of a pipe drops where the water flows faster, and he measured it by poking a thin tube into a pipe and watching the water rise in it. His father Johann wrote a rival <i>Hydraulica</i> about the same problem (printed in 1743, but dated 1732). The equation in its modern form came from Leonhard Euler, who in 1752–1757 wrote down the general equations of motion of a fluid from Newton's laws; Bernoulli's equation is what they give along a streamline in steady flow. Its gravity term contains an older result, Torricelli's law of 1643: water leaves a hole at depth $h$ below the surface with the speed $\sqrt{2gh}$ of a body falling from that height.</p>
+<p>In 1797 Giovanni Battista Venturi studied flow through pipes that narrow and widen again, and in 1887 the American engineer Clemens Herschel turned this into the venturi meter, which measures the flow in water mains from the pressure drop in a throat. Henri Pitot's tube (1732) measures the speed of water or air from the pressure where the flow is brought to rest, and every airliner uses one for its airspeed. Carburettors, paint sprayers, laboratory water aspirators and the flow meters of chemical plants all use the same pressure drop. The equation builds on <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a> and on <a href="../../04-fluids-oscillations-waves/pressure-depth/index.html">pressure in a fluid at rest</a>, which is its special case with no flow.</p>
+<h2>Continuity and Bernoulli's equation</h2>
+$$ Q = A_1 v_1 = A_2 v_2 $$
+<span class="fx"><b>In words:</b> the continuity equation. In one second, a slice of water of length $v$ and cross-section $A$ passes a point, so $Av$ is the volume per second. Because water neither disappears nor piles up in a full pipe, it is the same everywhere. Halve the diameter and the area falls to a quarter, so the speed must become four times as large.<span class="sym">$Q$ — volume flow rate (m³/s; 1 L/s = 0.001 m³/s); $A$ — cross-section of the pipe (m²), $\pi D^2/4$ for diameter $D$; $v$ — mean flow speed (m/s)</span></span>
+$$ p_1 + \tfrac12\rho v_1^2 + \rho g z_1 \;=\; p_2 + \tfrac12\rho v_2^2 + \rho g z_2 $$
+<span class="fx"><b>In words:</b> Bernoulli's equation. Each term is an energy per cubic metre of water (a joule per cubic metre is a pascal): $p$ is the work the pressure can do, $\frac12\rho v^2$ the kinetic energy, $\rho g z$ the potential energy at height $z$. Along the flow the three can change into each other, but their sum stays constant. It holds for steady flow of an incompressible fluid along a streamline when friction can be ignored. With $v = 0$ everywhere it becomes the pressure-with-depth rule $p_1 - p_2 = \rho g (z_2 - z_1)$.<span class="sym">$p$ — pressure (Pa); $\rho$ — density ($998\,\mathrm{kg/m^3}$ for water at 20 °C); $v$ — flow speed (m/s); $g$ — $9.81\,\mathrm{m/s^2}$; $z$ — height of the pipe's centre line (m)</span></span>
+$$ Q = A_2 \sqrt{\frac{2\,(p_1 - p_2)}{\rho\,\bigl(1 - (A_2/A_1)^2\bigr)}} $$
+<span class="fx"><b>In words:</b> the venturi meter, continuity and Bernoulli combined. Measure the pressure drop between the wide pipe and the throat and you know the flow, with no moving parts. A small pressure drop already means a fair flow, because the drop grows with the square of the flow rate: twice the flow, four times the drop.<span class="sym">$p_1 - p_2$ — pressure drop from the wide section to the throat (Pa); $A_1, A_2$ — wide and throat cross-sections (m²)</span></span>
+$$ \mathrm{Re} = \frac{\rho\, v\, D}{\mu} $$
+<span class="fx"><b>In words:</b> the Reynolds number compares how strongly the water's momentum carries it on (inertia) with how strongly its stickiness smooths the flow out (viscosity). Osborne Reynolds showed in 1883, with a thread of dye in a glass pipe, that flow in a pipe stays smooth and layered (laminar) below about 2300, and becomes a chaotic, swirling turbulent flow above about 4000. A 5 cm water pipe carrying 2 L/s has $\mathrm{Re} \approx 50\,000$: the water in household plumbing is almost always turbulent.<span class="sym">$\mathrm{Re}$ — Reynolds number (no unit); $D$ — pipe diameter (m); $\mu$ — viscosity, $1.0016\times10^{-3}\,\mathrm{Pa\,s}$ for water at 20 °C</span></span>
+<h2>Where Bernoulli's equation stops working</h2>
+<p>Friction between the water and the wall, and inside turbulent eddies, turns a little of the mechanical energy into heat, so in a long pipe the total slowly falls: engineers add a "head loss" term. Over a short, smooth contraction like the venturi in the lab the loss is small, a few per cent, which is why venturi meters work so well; in a long pipe or after a sudden widening it can be large. If the pressure in a throat falls below the vapour pressure of water (2.34 kPa at 20 °C), the water boils at room temperature into bubbles that collapse violently downstream: cavitation, which pits ship propellers and pump wheels. The equation also needs a nearly incompressible flow: for air it is fine below about a third of the speed of sound.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Squeezing a pipe raises the pressure in the narrow part."</b> The opposite: in the throat the water is faster and the pressure lower. Watch the middle column drop as you narrow the throat.</li>
+  <li><b>"The water is fast because the pressure is low."</b> Neither causes the other alone: the narrowing forces the speed up, and the pressure difference along the way in is the force that does the speeding up.</li>
+  <li><b>"Wings lift because the air over the top must arrive at the back at the same time as the air underneath."</b> There is no such rule; in wind tunnels the air over the top arrives well before. A wing turns the airflow downward, and the pressure differences that this needs (consistent with Bernoulli along each streamline) push the wing up.</li>
+  <li><b>"Bernoulli works anywhere in any fluid."</b> It compares points on one streamline of a steady, frictionless, incompressible flow. It does not apply across a pump or a turbine, which add or remove energy, nor straight through a long pipe without the friction losses.</li>
+</ul></div>
+<p><b>About the lab.</b> Water at 20 °C ($\rho = 998\,\mathrm{kg/m^3}$) flows steadily through a 5 cm pipe with an adjustable throat and an outlet section that can be raised. The flow is ideal: no friction losses, and a single speed $Q/A$ in each cross-section (real flow is slower near the walls). The pipe widths are drawn ten times larger than the height scale. The thin tubes standing on the pipe (piezometers) show the gauge pressure as a water column $p/(\rho g)$ above the pipe's centre line; the dashed energy line at $z + p/(\rho g) + v^2/(2g)$ is level because nothing is lost. The bars show the three energies per cubic metre at each section. The tracers move in slow motion, at a tenth of the real speed, with the local mean speed. The Reynolds numbers use $\mu = 1.0016\,\mathrm{mPa\,s}$ (IAPWS).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (2 L/s, throat 2.5 cm, outlet 1 m up, 30 kPa at the inlet): the water flows at 1.02 m/s in the pipe and 4.07 m/s in the throat, four times faster, and the throat pressure drops to 22.2 kPa. All three bars have the same total, 30.5 kPa.</li>
+  <li>Narrow the throat to 1.5 cm: the speed there jumps to 11.3 m/s and the throat pressure turns negative (−33.4 kPa gauge, below the air pressure): a hole there would suck air in, the principle of a water-jet aspirator.</li>
+  <li>Keep the throat at 1.5 cm and raise the flow to 3 L/s: the throat pressure falls below the vapour pressure of water and the lab warns of cavitation.</li>
+  <li>Lift the outlet from 0 to 3 m: the speed there does not change, but each metre costs 9.79 kPa of pressure.</li>
+  <li>Turn the flow down to 0.05 L/s: the Reynolds number in the pipe falls to about 1270, laminar flow; at the default 2 L/s it is about 50 800, fully turbulent.</li>
+</ul></div>
+<div class="refs">References: D. Bernoulli, "Hydrodynamica, sive de viribus et motibus fluidorum commentarii" (Strasbourg, 1738; English translation by T. Carmody and H. Kobus, Dover, 1968); L. Euler, "Principes généraux du mouvement des fluides", Mémoires de l'Académie des Sciences de Berlin 11, 274–315 (1757); O. Reynolds, "An experimental investigation of the circumstances which determine whether the motion of water shall be direct or sinuous", Philosophical Transactions of the Royal Society 174, 935–982 (1883); C. Herschel, "The Venturi water meter", Transactions of the American Society of Civil Engineers 17, 228–258 (1887); F. M. White, "Fluid Mechanics" (McGraw-Hill), chapters 3 and 6; IAPWS, "Release on the IAPWS Formulation 2008 for the Viscosity of Ordinary Water Substance" (2008); NASA Glenn Research Center, "Incorrect Lift Theory" (Beginner's Guide to Aeronautics); OpenStax, "University Physics Volume 1", sections 14.5–14.7 (2016).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 320, xlim: [0, 4], ylim: [-0.6, 5], pad: { l: 48, r: 12, t: 10, b: 30 } });
+const Q2 = new L.Plot("#c2", { height: 190, xlim: [0, 3], ylim: [0, 1], pad: { l: 56, r: 12, t: 10, b: 30 } });
+const RHO = 998, G = 9.81, MU = 1.0016e-3, PV = 2339, D1 = 0.05, WIDE = 10;   // pipe widths drawn ×10
+const ui = L.controls("#ctl", {
+  Q: { label: "flow rate Q", min: 0.05, max: 6, step: 0.05, value: 2, fmt: (v) => v.toFixed(2) + " L/s" },
+  D2: { label: "throat diameter", min: 1.5, max: 5, step: 0.1, value: 2.5, fmt: (v) => v.toFixed(1) + " cm" },
+  dz: { label: "outlet raised by", min: 0, max: 3, step: 0.1, value: 1, fmt: (v) => v.toFixed(1) + " m" },
+  p1: { label: "inlet gauge pressure p₁", min: 10, max: 60, step: 1, value: 30, fmt: (v) => v + " kPa" },
+  btns: { type: "buttons", items: [{ label: "▶ Flow", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+// centre line: x in metres along the drawing; sections: inlet [0, 0.9], throat [1.3, 1.9], outlet [2.9, 4]
+const KX = [0, 0.9, 1.3, 1.9, 2.3, 2.9, 4];
+let S, tr = [], tNow = 0;
+function geom(x) {   // pipe diameter D (m) and centre height z (m) at drawing position x
+  const d2 = ui.v.D2 / 100, dz = ui.v.dz, sm = (u) => u * u * (3 - 2 * u);
+  let D = D1, z = 0;
+  if (x > KX[1] && x < KX[2]) D = D1 + (d2 - D1) * sm((x - KX[1]) / (KX[2] - KX[1]));
+  else if (x >= KX[2] && x <= KX[3]) D = d2;
+  else if (x > KX[3] && x < KX[4]) D = d2 + (D1 - d2) * sm((x - KX[3]) / (KX[4] - KX[3]));
+  if (x > KX[4] && x < KX[5]) z = dz * sm((x - KX[4]) / (KX[5] - KX[4])); else if (x >= KX[5]) z = dz;
+  return { D, z };
+}
+function state(x) {   // continuity and Bernoulli at position x
+  const q = ui.v.Q / 1000, { D, z } = geom(x), A = Math.PI * D * D / 4, v = q / A, v1 = q / (Math.PI * D1 * D1 / 4);
+  const p = ui.v.p1 * 1000 + 0.5 * RHO * (v1 * v1 - v * v) - RHO * G * z;
+  return { D, z, A, v, p, Re: RHO * v * D / MU };
+}
+const XS = [0.45, 1.6, 3.45], NAMES = ["inlet", "throat", "outlet"];
+function init() {
+  S = XS.map(state);
+  const R = L.Random(7); tr = L.range(46).map(() => ({ x: R.u() * 4, r: R.u() * 2 - 1 }));
+  tNow = 0;
+}
+const flowKind = (Re) => Re < 2300 ? "laminar" : Re < 4000 ? "transitional" : "turbulent";
+function draw() {
+  const cW = L.col("s1"), cP = L.col("s2"), cE = L.col("s7"), H = S[0].z + S[0].p / (RHO * G) + S[0].v ** 2 / (2 * G);
+  const top = Math.max(H, ui.v.dz + 0.6) * 1.12 + 0.3, bot = Math.max(-6, Math.min(-0.5, ...S.map((s) => s.z + s.p / (RHO * G))) - 0.2);
+  P.setLimits([0, 4], [bot, top]);
+  P.clear().axes({ ylabel: "height above the inlet's centre line (m)", x: false });
+  // pipe walls and water
+  const xs = L.linspace(0, 4, 161), up = xs.map((x) => { const g = geom(x); return [x, g.z + g.D / 2 * WIDE]; }), dn = xs.map((x) => { const g = geom(x); return [x, g.z - g.D / 2 * WIDE]; });
+  const c = P.ctx; c.save(); c.beginPath(); up.forEach(([x, y], i) => i ? c.lineTo(P.X(x), P.Y(y)) : c.moveTo(P.X(x), P.Y(y)));
+  dn.slice().reverse().forEach(([x, y]) => c.lineTo(P.X(x), P.Y(y))); c.closePath(); c.fillStyle = L.rgba(cW, 0.3); c.fill(); c.restore();
+  P.polyline(up, { color: L.col("ink2"), width: 2 }); P.polyline(dn, { color: L.col("ink2"), width: 2 });
+  // tracers moving with the local speed
+  tr.forEach((t) => { const g = geom(t.x); P.dot(t.x, g.z + t.r * g.D / 2 * WIDE * 0.8, { r: 2.6, color: L.col("ink"), alpha: 0.75 }); });
+  // piezometer tubes at the three sections
+  S.forEach((s, i) => {
+    const x = XS[i], yt = s.z + s.D / 2 * WIDE, hp = s.z + s.p / (RHO * G), w = 0.07;
+    if (s.p > 0) { P.rect(x - w / 2, yt, x + w / 2, hp, { fill: cP, alpha: 0.5 }); P.line([x - w / 2, x - w / 2], [yt, Math.max(hp, yt) + 0.25], { color: L.col("ink2"), width: 1.2 }); P.line([x + w / 2, x + w / 2], [yt, Math.max(hp, yt) + 0.25], { color: L.col("ink2"), width: 1.2 }); }
+    P.line([x - 0.16, x + 0.16], [hp, hp], { color: cP, width: 2.5 });
+    P.text((s.p / 1000).toFixed(1) + " kPa", x + 0.18, hp, { size: 11.5, color: cP, align: "left", weight: "bold" });
+    P.text(NAMES[i] + ": " + s.v.toFixed(2) + " m/s", x, s.z - s.D / 2 * WIDE, { size: 11, color: L.col("ink2"), baseline: "top", dy: 4 });
+  });
+  P.line([0, 4], [H, H], { color: cE, width: 1.5, dash: [6, 4] });
+  P.text("energy line z + p/ρg + v²/2g", 2.55, H, { size: 11, color: cE, align: "center", baseline: "bottom", dy: -3 });
+  // energy per cubic metre at each section
+  const parts = S.map((s) => [s.p / 1000, 0.5 * RHO * s.v * s.v / 1000, RHO * G * s.z / 1000]), tot = parts[0].reduce((a, b) => a + b, 0);
+  const lo = Math.min(0, ...parts.map((q) => q[0])), hi = Math.max(tot, ...parts.map((q) => Math.max(0, q[0]) + q[1] + q[2])) * 1.12;
+  Q2.setLimits([0, 3], [lo * 1.1, hi]);
+  Q2.clear().axes({ ylabel: "energy per m³ (kPa = kJ/m³)", x: false });
+  Q2.hline(0, { color: L.col("ink2"), width: 1 });
+  const cols = [cP, L.col("s3"), L.col("s4")];
+  parts.forEach((q, i) => {
+    const x0 = i + 0.25, x1 = i + 0.75; let b = Math.min(0, q[0]);
+    if (q[0] < 0) { Q2.rect(x0, q[0], x1, 0, { fill: cols[0], alpha: 0.85 }); b = 0; }
+    q.forEach((val, k) => { if (k === 0 && val < 0) return; Q2.rect(x0, b, x1, b + val, { fill: cols[k], alpha: 0.85 }); b += val; });
+    Q2.text(NAMES[i] + ": " + (q[0] + q[1] + q[2]).toFixed(1), (x0 + x1) / 2, Math.max(b, 0), { size: 11.5, color: L.col("ink"), baseline: "bottom", dy: -3 });
+  });
+  const cav = S[1].p + 101325 < PV;
+  L.readout("#ro", { "speed: inlet / throat / outlet": S.map((s) => s.v.toFixed(2)).join(" / ") + " m/s",
+    "gauge pressure: inlet / throat / outlet": S.map((s) => (s.p / 1000).toFixed(1)).join(" / ") + " kPa",
+    "Q = A v (same everywhere)": S.map((s) => (s.A * s.v * 1000).toFixed(2)).join(" = ") + " L/s",
+    "Reynolds number, pipe": Math.round(S[0].Re).toLocaleString("en") + " (" + flowKind(S[0].Re) + ")",
+    "Reynolds number, throat": Math.round(S[1].Re).toLocaleString("en") + " (" + flowKind(S[1].Re) + ")",
+    "throat, absolute": ((S[1].p + 101325) / 1000).toFixed(1) + " kPa" + (cav ? " ⚠ below vapour pressure: cavitation, the model fails" : ""),
+    "tracers": "slow motion ×0.1" });
+}
+P.ondraw = draw; Q2.ondraw = draw;
+L.legend("#leg", [{ label: "water (widths ×10)", color: L.col("s1"), kind: "box" }, { label: "pressure column p/ρg", color: L.col("s2"), kind: "box" }, { label: "energy line (constant: no losses)", color: L.col("s7"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "pressure p", color: L.col("s2"), kind: "box" }, { label: "motion ½ρv²", color: L.col("s3"), kind: "box" }, { label: "height ρgz", color: L.col("s4"), kind: "box" }]);
+const loop = L.loop((dt) => {
+  tNow += dt;
+  tr.forEach((t) => { t.x += state(t.x).v * dt * 0.1; if (t.x > 4) t.x -= 4; });
+  draw();
+  if (tNow > 12) { tNow = 0; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Flow", "⏸ Pause"]);
+
+// mechanism flow: the default pipe, 2 L/s, a 2.5 cm throat, the outlet 1 m up
+(() => {
+  const q = 0.002, A1 = Math.PI * 0.05 ** 2 / 4, A2 = Math.PI * 0.025 ** 2 / 4, v1 = q / A1, v2 = q / A2, p1 = 30000;
+  const p2 = p1 + 0.5 * RHO * (v1 * v1 - v2 * v2), p3 = p1 - RHO * G * 1, k1 = 0.5 * RHO * v1 * v1, k2 = 0.5 * RHO * v2 * v2, tot = p1 + k1;
+  const pipe = (g, hl) => {   // a schematic pipe: wide, throat, wide, then a climb; returns helpers
+    const y = g.H * 0.6, x0 = 20, x1 = g.W - 20, X = (u) => x0 + (x1 - x0) * u, rW = 26, rT = 13;
+    const r = (u) => u < 0.25 ? rW : u < 0.33 ? rW + (rT - rW) * (u - 0.25) / 0.08 : u < 0.5 ? rT : u < 0.58 ? rT + (rW - rT) * (u - 0.5) / 0.08 : rW;
+    const zc = (u) => u < 0.68 ? 0 : u < 0.8 ? -44 * (u - 0.68) / 0.12 : -44;
+    const us = L.linspace(0, 1, 120);
+    g.line(us.map((u) => [X(u), y + zc(u) - r(u)]).concat(us.slice().reverse().map((u) => [X(u), y + zc(u) + r(u)])), { color: "ink2", lw: 2, fill: g.a("s1", 0.25), close: true });
+    return { X, y, r, zc };
+  };
+  const bars = (g, x, y, vals, labs) => { const sc = 3.4e-3 * Math.min(1, g.H / 330); let b = 0; vals.forEach((v, i) => { const h = Math.max(0, v) * sc; g.box(x - 4, y - b - h, 34, h, { tone: ["s2", "s3", "s4"][i] }); b += h; }); g.text(x + 13, y - b - 9, labs, { size: 10.5, color: "ink" }); };
+  const parcel = (g, pp, u, w) => { const yy = pp.y + pp.zc(u); g.box(pp.X(u) - w / 2, yy - pp.r(u) + 3, w, 2 * pp.r(u) - 6, { tone: "s1", glow: 1 }); };
+  const steps = [
+    { how: 0, title: "Same flow, narrower pipe", dur: 4.5,
+      text: "2 L/s through a 5 cm pipe (19.6 cm²) is 1.02 m/s. The 2.5 cm throat has a quarter of the area (4.9 cm²), so the same 2 L/s must flow four times faster: 4.07 m/s.",
+      draw(g, p) { const pp = pipe(g, 0), u = 0.05 + 0.4 * g.seg(p, 0, 1), w = u < 0.25 ? 16 : u < 0.33 ? 16 + 48 * (u - 0.25) / 0.08 : 64;
+        parcel(g, pp, u, w * 0.6);
+        g.chip(pp.X(0.12), pp.y - 50, "1.02 m/s", { tone: "s1" }); g.chip(pp.X(0.42), pp.y - 50, "4.07 m/s", { tone: "s1", alpha: g.seg(p, 0.5, 0.8) });
+        g.text(g.W / 2, 22, "the same volume, stretched out: same width × length → narrower × longer", { size: 11.5, color: "ink2" }); } },
+    { how: 1, title: "Pressure pushes it faster", dur: 4.5,
+      text: "To accelerate from 1.02 to 4.07 m/s, the water needs more push behind it than in front: the pressure falls from 30.0 kPa to 22.2 kPa on the way into the throat.",
+      draw(g, p) { const pp = pipe(g, 1), u = 0.29;
+        parcel(g, pp, u, 20);
+        g.arrow(pp.X(u) - 70, pp.y, pp.X(u) - 12, pp.y, { color: "s2", lw: 5, head: 12, p: g.seg(p, 0, 0.4) });
+        g.arrow(pp.X(u) + 60, pp.y, pp.X(u) + 12, pp.y, { color: "s2", lw: 2.5, head: 9, p: g.seg(p, 0.2, 0.5) });
+        g.chip(pp.X(0.12), pp.y - 50, "p = 30.0 kPa", { tone: "s2" }); g.chip(pp.X(0.42), pp.y - 50, "p = " + (p2 / 1000).toFixed(1) + " kPa", { tone: "s2", alpha: g.seg(p, 0.5, 0.8) });
+        g.text(pp.X(u), pp.y + 46, "net push forward", { size: 11.5, color: "s2", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "The energy budget", dur: 5,
+      text: "Per cubic metre: inlet 30.0 + 0.5 kPa, throat " + (p2 / 1000).toFixed(1) + " + " + (k2 / 1000).toFixed(1) + " kPa. Pressure energy has become motion energy; the total, 30.5 kJ/m³, is unchanged.",
+      draw(g, p) { const pp = pipe(g, 2), yb = pp.y - 40;
+        bars(g, pp.X(0.12) - 13, yb, [p1, k1, 0], "30.5");
+        if (p > 0.3) bars(g, pp.X(0.42) - 13, yb, [p2, k2 * g.seg(p, 0.3, 0.8), 0], (tot / 1000).toFixed(1));
+        g.text(g.W * 0.75, 30, "pressure  ·  motion ½ρv²  ·  height ρgz", { size: 11, color: "ink2" }); } },
+    { how: 3, title: "Slow down, climb up", dur: 5,
+      text: "After the throat the pipe widens: the water slows to 1.02 m/s and the pressure recovers to 30.0 kPa. Climbing 1 m costs $998 \\times 9.81 \\times 1 = 9.79$ kPa, leaving 20.2 kPa at the outlet.",
+      draw(g, p) { const pp = pipe(g, 3), yb = pp.y - 40;
+        bars(g, pp.X(0.42) - 13, yb, [p2, k2, 0], (tot / 1000).toFixed(1));
+        bars(g, pp.X(0.6) - 13, yb, [p1, k1, 0], (tot / 1000).toFixed(1));
+        if (p > 0.4) bars(g, pp.X(0.9) - 13, yb - 44, [p3, k1, RHO * G * g.seg(p, 0.4, 0.9)], (tot / 1000).toFixed(1)); } },
+    { how: 4, title: "Real water: friction and Re", dur: 4.5,
+      text: "In the 5 cm pipe Re = 998 × 1.02 × 0.05 / 0.0010 ≈ 50 800, far above 2300: the real flow is turbulent and friction slowly drains the total, which the ideal equation leaves out.",
+      draw(g, p) { const pp = pipe(g, 4), R = L.Random(3);
+        for (let k = 0; k < 40; k++) { const u = R.u(), yy = pp.y + pp.zc(u) + (R.u() * 2 - 1) * pp.r(u) * 0.8, a = R.u() * 6 + 6 * p; g.arrow(pp.X(u), yy, pp.X(u) + 10 * Math.cos(a), yy + 6 * Math.sin(a), { color: "s1", lw: 1.5, head: 4 }); }
+        g.chip(g.W / 2, 26, "Re ≈ 50 800: turbulent", { tone: "s7", alpha: g.seg(p, 0.3, 0.6) }); } },
+  ];
+  L.flow({ title: "Watch water squeeze through a venturi", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

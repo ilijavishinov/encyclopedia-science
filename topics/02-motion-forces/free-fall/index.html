@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free fall</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="free-fall">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Drop a hammer and a feather together and the hammer lands first. It is tempting to conclude that heavy things fall faster, and for two thousand years most people did. But the feather is not losing to gravity, it is losing to the air. Take the air away, as astronaut David Scott did on the Moon in 1971, and the two land at the same instant. Gravity pulls harder on the hammer, but the hammer is also harder to get moving by exactly the same factor, so the two effects cancel and every object speeds up at the same rate.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>At the moment you let go, the object is at rest and the only force on it (ignoring the air) is its weight, $mg$.</li>
+    <li>Weight grows in proportion to mass, and so does resistance to speeding up: the acceleration $a = mg/m = g$ is the same for every object.</li>
+    <li>The speed therefore grows steadily, by $9.81\,\mathrm{m/s}$ every second near the Earth: $v = gt$.</li>
+    <li>The distance fallen grows with the square of the time: in equal time steps the object covers distances in the ratio 1 : 3 : 5 : 7.</li>
+    <li>With air, a drag force grows with speed and works against the weight; light, broad objects soon reach a top speed, and only then does the mass matter.</li>
+  </ol>
+</div>
+<h2>From Aristotle's argument to a hammer on the Moon</h2>
+<p>Aristotle taught that a body falls at a speed proportional to its weight: a stone twice as heavy falls twice as fast. It sounds reasonable, because in everyday life a leaf drifts while a stone drops, and it was the standard view for almost two thousand years. Already in the 6th century John Philoponus noted that two weights dropped together land at almost the same time. In 1586 the Flemish engineer Simon Stevin and Jan Cornets de Groot dropped two lead balls, one ten times heavier than the other, about 30 feet (9 m) from a church tower in Delft and heard them hit a board below at the same moment.</p>
+<p>Galileo Galilei turned this into a law. Falling is too fast to time by eye, so he slowed it down by rolling balls down shallow ramps, timing them with a water clock, and found that the distance grows as the square of the time. He published the result, with a thought experiment against Aristotle, in his <i>Two New Sciences</i> (1638). The famous drop from the Leaning Tower of Pisa appears only in a biography written by his pupil Vincenzo Viviani and may never have happened. Newton's <a href="../../02-motion-forces/newtons-second-law/index.html">second law</a> and his <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">law of gravitation</a> later explained why: the pull of gravity on an object is proportional to its mass. On 2 August 1971, at the end of the last Apollo 15 moonwalk, David Scott dropped a 1.32 kg aluminium geological hammer and a falcon feather in the airless lunar vacuum, and they hit the ground together.</p>
+<h2>The rules of the fall</h2>
+$$ a = \frac{F}{m} = \frac{mg}{m} = g $$
+<span class="fx"><b>In words:</b> the force of gravity on an object (its weight) is its mass times $g$, and the acceleration is the force divided by the mass. The mass appears once on top and once underneath, so it cancels: a 7 kg bowling ball and a 57 g tennis ball get the same acceleration. That the "gravitational" mass (how hard gravity pulls) equals the "inertial" mass (how hard it is to speed up) is an experimental fact, the equivalence principle, tested by the MICROSCOPE satellite to about one part in $10^{15}$.<span class="sym">$a$ — acceleration (m/s²); $F$ — force (N); $m$ — mass (kg); $g$ — gravitational acceleration at the surface: $9.81\,\mathrm{m/s^2}$ on the Earth (standard value $9.80665\,\mathrm{m/s^2}$), $3.73\,\mathrm{m/s^2}$ on Mars, $1.62\,\mathrm{m/s^2}$ on the Moon</span></span>
+$$ v = g\,t, \qquad y = \tfrac12 g\,t^2 $$
+<span class="fx"><b>In words:</b> these are the <a href="../../02-motion-forces/constant-acceleration/index.html">constant-acceleration equations</a> with a start from rest. The speed grows in proportion to the time; the distance fallen grows with its square, because the object falls for longer and also faster. After 1 s an object has fallen 4.9 m, after 2 s 19.6 m, after 3 s 44.1 m. The distances covered in successive equal intervals go 1 : 3 : 5 : 7, Galileo's rule of odd numbers.<span class="sym">$v$ — downward speed (m/s); $t$ — time since release (s); $y$ — distance fallen (m)</span></span>
+$$ t_\text{fall} = \sqrt{\frac{2h}{g}}, \qquad v_\text{impact} = \sqrt{2gh} $$
+<span class="fx"><b>In words:</b> solving $h = \frac12 g t^2$ for the time gives the fall time from a height $h$, and multiplying by $g$ gives the speed at the bottom. Both grow only with the square root of the height: a fall from four times as high takes twice as long and ends twice as fast. From 10 m on the Earth: 1.43 s and 14.0 m/s (50 km/h). Mass is nowhere in these formulas.<span class="sym">$h$ — drop height (m); $t_\text{fall}$ — fall time (s); $v_\text{impact}$ — speed on hitting the ground (m/s)</span></span>
+<h2>Where the air comes in</h2>
+<p>In air, a falling object also feels drag, a force that pushes against its motion and grows roughly with the square of its speed. At first it is tiny, so everything starts falling at $g$. As the speed grows, the drag eats into the weight, the acceleration shrinks, and the object approaches a <b>terminal velocity</b> at which drag equals weight. A feather reaches its terminal speed, under 1 m/s, within a fraction of a second; a bowling ball's terminal speed is about 80 m/s, so over a few metres it falls almost exactly as in a vacuum. Heavier objects of the same shape and size do fall faster in air, because they need more drag, and so more speed, before the drag balances their weight. The details are on the page on <a href="../../02-motion-forces/drag-terminal-velocity/index.html">drag and terminal velocity</a>.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heavy things fall faster."</b> Not in a vacuum: there a hammer and a feather fall together. In air, the difference comes from drag, and it is tiny for compact heavy objects over short drops. Choose "hammer and feather" with air on and off to see both.</li>
+  <li><b>"A falling object falls at a steady speed."</b> Without air its speed grows by $g$ every second; the gaps between the strobe images grow. Only with drag does the speed level off.</li>
+  <li><b>"At the top of a throw, gravity stops for a moment."</b> The speed is zero at the top, but the acceleration is $g$ downward the whole time, on the way up, at the top and on the way down.</li>
+  <li><b>"There is no gravity in space, which is why astronauts float."</b> At the height of the space station gravity is still about 90 % as strong; the astronauts float because they and the station are in free fall together (see <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">universal gravitation</a>).</li>
+</ul></div>
+<p><b>About the lab.</b> The objects fall straight down from rest in a uniform field. With air on, the drag force is $\frac12\rho C_d A v^2$ with sea-level air ($\rho = 1.225\,\mathrm{kg/m^3}$, the standard atmosphere) or Martian air ($0.016\,\mathrm{kg/m^3}$, NASA fact sheet); the fall then follows the exact solution $v = v_t\tanh(gt/v_t)$. The balls use the real masses and diameters and a typical sphere drag coefficient (0.47 for the bowling and steel balls, 0.55 for the fuzzy tennis ball). The feather is a toy: 1 g with a drag area of $0.025\,\mathrm{m^2}$, chosen to give a terminal speed of 0.8 m/s; real feathers also flutter and tumble. The hammer's drag area ($0.01\,\mathrm{m^2}$) is a rough estimate. The strobe dots are drawn at equal time steps, one tenth of the airless fall time. Long falls are played faster (the readout shows how much).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose the Moon and set the height to 1.6 m, about where David Scott let go: hammer and feather land together after 1.41 s at 2.28 m/s.</li>
+  <li>Back on the Earth with air off and 10 m: both land after 1.43 s at 14.0 m/s. Look at the strobe dots: the gaps grow as 1 : 3 : 5 : 7 …</li>
+  <li>Now tick "air": the hammer lands only 0.01 s later, after 1.44 s, at 13.7 instead of 14.0 m/s, but the feather takes 12.55 s, drifting down at its terminal speed of 0.80 m/s.</li>
+  <li>Same air, on Mars: the thin air lets the feather reach 4.32 m/s and land after 3.11 s, while without air it would take 2.32 s.</li>
+  <li>Choose the bowling ball and the tennis ball, Earth, air on, 20 m: the bowling ball lands after 2.03 s, the tennis ball 0.13 s later, when it is still 2.1 m up. Then try the two steel balls: when the 10 kg ball lands, the 1 kg ball is only 6 cm behind.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Dialogues Concerning Two New Sciences" (1638; translated by H. Crew and A. de Salvio, 1914), Third Day; S. Stevin, "De Beghinselen der Weeghconst" (Leiden, 1586), appendix; NASA, "The Apollo 15 Hammer-Feather Drop" (NSSDCA, nssdc.gsfc.nasa.gov) and J. P. Allen in "Apollo 15 Preliminary Science Report" (NASA SP-289, 1972); NIST, CODATA standard acceleration of gravity, 9.80665 m/s² (exact); NASA Goddard, Moon and Mars Fact Sheets (surface gravity 1.62 and 3.73 m/s², Mars surface air density about 0.016 kg/m³); ISO 2533, "Standard Atmosphere" (sea-level air density 1.225 kg/m³); P. Touboul et al., "MICROSCOPE mission: final results of the test of the equivalence principle", Physical Review Letters 129, 121102 (2022); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 2 (Free-fall acceleration); S. Drake, "Galileo at Work" (University of Chicago Press, 1978).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 330, xlim: [0, 3], pad: { l: 48, r: 12, t: 26, b: 30 } });
+const Q = new L.Plot("#c2", { height: 200, pad: { l: 52, r: 12, t: 10, b: 34 } });
+const G = { earth: 9.81, moon: 1.62, mars: 3.73 }, RHO = { earth: 1.225, moon: 0, mars: 0.016 };
+const ball = (name, m, d, cd) => ({ name, m, cda: cd * Math.PI * d * d / 4 });
+const PAIRS = {
+  apollo: [{ name: "hammer", m: 1.32, cda: 0.01 }, { name: "feather", m: 0.001, cda: 0.025 }],
+  balls: [ball("bowling ball", 7.0, 0.218, 0.47), ball("tennis ball", 0.057, 0.067, 0.55)],
+  steel: [ball("10 kg steel ball", 10, 0.1345, 0.47), ball("1 kg steel ball", 1, 0.0624, 0.47)],
+};
+const ui = L.controls("#ctl", {
+  pair: { type: "select", label: "what to drop", options: { apollo: "hammer (1.32 kg) and feather (1 g)", balls: "bowling ball (7 kg) and tennis ball (57 g)", steel: "steel balls of 10 kg and 1 kg" }, value: "apollo" },
+  g: { type: "select", label: "where", options: { earth: "Earth, 9.81 m/s²", moon: "Moon, 1.62 m/s² (no air)", mars: "Mars, 3.73 m/s² (thin air)" }, value: "earth" },
+  air: { type: "check", label: "air (drag) on", value: false },
+  h: { label: "drop height h (m)", min: 0.5, max: 50, step: 0.1, value: 10, fmt: (v) => v.toFixed(1) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Drop", primary: true, id: "play" }] },
+}, () => { init(); draw(); });
+
+const lncosh = (x) => x + Math.log1p(Math.exp(-2 * x)) - Math.LN2;
+function faller(o, g, rho) {   // exact solution for a fall from rest with drag ½ρCdA v² (or none)
+  const vt = rho > 0 ? Math.sqrt(2 * o.m * g / (rho * o.cda)) : Infinity;
+  const fin = isFinite(vt);
+  return { o, vt,
+    s: (t) => fin ? vt * vt / g * lncosh(g * t / vt) : 0.5 * g * t * t,
+    v: (t) => fin ? vt * Math.tanh(g * t / vt) : g * t,
+    T: (h) => { if (!fin) return Math.sqrt(2 * h / g); const u = g * h / (vt * vt); return vt / g * (u + Math.log(1 + Math.sqrt(-Math.expm1(-2 * u)))); } };
+}
+let F = [], H = 10, Tv = 1, Tmax = 1, tNow = 0, gNow = 9.81;
+function init() {
+  gNow = G[ui.v.g]; H = ui.v.h;
+  const rho = ui.v.air ? RHO[ui.v.g] : 0;
+  F = PAIRS[ui.v.pair].map((o) => faller(o, gNow, rho));
+  Tv = Math.sqrt(2 * H / gNow);
+  F.forEach((f) => { f.Th = f.T(H); f.vi = f.v(f.Th); });
+  Tmax = Math.max(...F.map((f) => f.Th)); tNow = Tmax;
+  P.setLimits([0, 3], [-0.03 * H, 1.04 * H]);
+  Q.setLimits([0, Tmax * 1.04], [0, Math.sqrt(2 * gNow * H) * 1.12]);
+}
+const rate = () => Math.max(1, Tmax / 5);
+const f2 = (x) => x.toFixed(2);
+function draw() {
+  const cols = [L.col("s1"), L.col("s2")], airOn = ui.v.air && RHO[ui.v.g] > 0;
+  P.clear().axes({ ylabel: "height above the ground (m)", x: false });
+  P.hline(0, { color: L.col("ink2"), width: 1.5 });
+  const dts = Tv / 10;
+  F.forEach((f, i) => {
+    const x = 1 + i, c = cols[i], tEnd = Math.min(tNow, f.Th);
+    for (let k = 0; k <= 200 && k * dts <= tEnd + 1e-9; k++) P.dot(x, H - f.s(k * dts), { r: 3.2, color: c, alpha: 0.75 });
+    if (airOn) { const sv = Math.min(H, 0.5 * gNow * tNow * tNow); P.marker(x, H - sv, { r: 8, color: L.col("ink2") }); }
+    P.dot(x, Math.max(0, H - f.s(tEnd)), { r: i ? 6 : 8, color: c });
+    P.text(f.o.name, x, H, { size: 12, color: c, baseline: "bottom", dy: -10, weight: "bold" });
+  });
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "speed v (m/s)" });
+  Q.fn((t) => gNow * t, { from: 0, to: Math.min(Tv, Q.xlim[1]), color: L.col("ink2"), width: 1.5, dash: [5, 4] });
+  F.forEach((f, i) => {
+    Q.fn(f.v, { from: 0, to: f.Th, n: 200, color: L.rgba(cols[i], 0.35), width: 2 });
+    const te = Math.min(tNow, f.Th);
+    if (te > 0) Q.fn(f.v, { from: 0, to: te, n: 200, color: cols[i], width: 2.5 });
+    Q.dot(te, f.v(te), { r: 5, color: cols[i] });
+  });
+  Q.vline(tNow, { color: L.col("ink2"), width: 1, dash: [2, 3] });
+  const ro = {};
+  F.forEach((f) => { ro["fall time, " + f.o.name] = f2(f.Th) + " s"; });
+  F.forEach((f) => { ro["impact speed, " + f.o.name] = f2(f.vi) + " m/s"; });
+  ro["airless fall time √(2h/g)"] = f2(Tv) + " s";
+  if (airOn) ro["terminal speed, " + F[1].o.name] = f2(F[1].vt) + " m/s";
+  ro["time now"] = f2(tNow) + " s" + (rate() > 1.01 ? " (played ×" + rate().toFixed(1) + ")" : "");
+  L.readout("#ro", ro);
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "first object", color: L.col("s1"), kind: "dot" }, { label: "second object", color: L.col("s2"), kind: "dot" },
+  { label: "strobe: equal time steps", color: L.col("ink2"), kind: "dot" }, { label: "where it would be without air", color: L.col("ink2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "first object", color: L.col("s1"), kind: "line" }, { label: "second object", color: L.col("s2"), kind: "line" },
+  { label: "no air: v = g t", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => {
+  if (tNow >= Tmax - 1e-9) tNow = 0;
+  tNow = Math.min(Tmax, tNow + dt * rate()); draw();
+  if (tNow >= Tmax - 1e-9) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Drop", "⏸ Pause"]);
+
+// mechanism flow: a 20 m drop on the Earth, first without air, then the feather in air
+(() => {
+  const g = 9.81, ts = [0, 0.5, 1, 1.5, 2], s = (t) => 0.5 * g * t * t, Tl = Math.sqrt(40 / g);
+  const fe = faller(PAIRS.apollo[1], g, 1.225);
+  const col = (g2, x, hl) => {   // a 20 m drop column; returns metres-to-pixels for height
+    const y0 = g2.H - 28, y1 = 30, Y = (h) => y0 - (y0 - y1) * h / 20;
+    g2.line([[x - 60, y0], [x + 60, y0]], { color: "axis", lw: 2 });
+    [0, 5, 10, 15, 20].forEach((m) => g2.text(x - 70, Y(m), m + " m", { size: 10.5, color: "ink2", align: "right" }));
+    return Y;
+  };
+  const steps = [
+    { how: 0, title: "Let go", dur: 3.5,
+      text: "At the top of a 20 m drop the hammer (1.32 kg) is at rest. Without air the only force is its weight: $1.32 \\times 9.81 = 12.95$ N, straight down.",
+      draw(g2, p) { const x = g2.W * 0.45, Y = col(g2, x);
+        g2.dot(x, Y(20), 10, { tone: "s1" });
+        g2.arrow(x, Y(20) + 12, x, Y(20) + 12 + 90 * g2.seg(p, 0.2, 0.7), { color: "s8", lw: 3, head: 10 });
+        g2.chip(x + 70, Y(20) + 50, "weight mg = 12.95 N", { tone: "s8", alpha: g2.seg(p, 0.5, 0.8) });
+        g2.chip(x + 70, Y(20), "v = 0", { tone: "s1", alpha: g2.seg(p, 0, 0.3) }); } },
+    { how: 1, title: "Mass cancels", dur: 4.5,
+      text: "The feather (1 g) weighs only 0.00981 N, but it also has 1320 times less mass to speed up. Force ÷ mass gives 9.81 m/s² for both.",
+      draw(g2, p) { const w = Math.min(260, g2.W * 0.4), x1 = g2.W * 0.27 - w / 2, x2 = g2.W * 0.73 - w / 2, y = g2.H * 0.2;
+        g2.box(x1, y, w, 60, { tone: "s1", text: "hammer", sub: "12.95 N ÷ 1.32 kg" });
+        g2.box(x2, y, w, 60, { tone: "s2", text: "feather", sub: "0.00981 N ÷ 0.001 kg" });
+        const a = g2.seg(p, 0.3, 0.6);
+        g2.arrow(x1 + w / 2, y + 66, x1 + w / 2, y + 120, { p: a, color: "s1", lw: 2.5 });
+        g2.arrow(x2 + w / 2, y + 66, x2 + w / 2, y + 120, { p: a, color: "s2", lw: 2.5 });
+        g2.box(x1, y + 130, w, 48, { tone: "s1", text: "a = 9.81 m/s²", alpha: g2.seg(p, 0.6, 0.8) });
+        g2.box(x2, y + 130, w, 48, { tone: "s2", text: "a = 9.81 m/s²", alpha: g2.seg(p, 0.6, 0.8) });
+        g2.text(g2.W / 2, y + 200, "the same acceleration, so they fall side by side", { size: 12.5, color: "ink", alpha: g2.seg(p, 0.85, 1) }); } },
+    { how: 2, title: "Speed grows steadily", dur: 4.5,
+      text: "Every half second the speed grows by 4.9 m/s: 0, 4.9, 9.8, 14.7, 19.6 m/s. The arrows grow in equal steps.",
+      draw(g2, p) { const x = g2.W * 0.4, Y = col(g2, x);
+        ts.forEach((t, k) => { const al = g2.seg(p, k * 0.17, k * 0.17 + 0.12), py = Y(20 - s(t));
+          g2.dot(x, py, 6, { tone: "s1", alpha: al });
+          if (t > 0) g2.arrow(x + 14, py, x + 14 + 5.5 * g * t, py, { color: "s8", lw: 2.5, head: 8, alpha: al });
+          if (t > 0) g2.text(x + 24 + 5.5 * g * t, py, "t = " + t + " s: v = " + (g * t).toFixed(1) + " m/s", { size: 11, color: "s8", align: "left", alpha: al }); }); } },
+    { how: 3, title: "Distances 1 : 3 : 5 : 7", dur: 5,
+      text: "In the four half seconds the hammer falls 1.23, 3.68, 6.13 and 8.58 m, in the ratio 1 : 3 : 5 : 7. It lands after 2.02 s at 19.8 m/s.",
+      draw(g2, p) { const x = g2.W * 0.4, Y = col(g2, x);
+        ts.forEach((t, k) => { const al = g2.seg(p, k * 0.17, k * 0.17 + 0.12), py = Y(20 - s(t));
+          g2.dot(x, py, 6, { tone: "s1", alpha: al });
+          if (k) { const pa = Y(20 - s(ts[k - 1])); g2.line([[x + 16, pa], [x + 16, py]], { color: "s3", lw: 3, alpha: al });
+            g2.text(x + 26, (pa + py) / 2, (s(t) - s(ts[k - 1])).toFixed(2) + " m  (" + (2 * k - 1) + " × 1.23 m)", { size: 11, color: "s3", align: "left", alpha: al }); } });
+        g2.chip(x - 130, Y(0) - 16, "lands: " + Tl.toFixed(2) + " s", { tone: "s1", alpha: g2.seg(p, 0.85, 1) }); } },
+    { how: 4, title: "Add the air", dur: 5,
+      text: "In air the feather feels drag $\\tfrac12\\rho C_d A v^2$. It grows with the speed until it equals the weight at 0.80 m/s, after about 0.2 s: from then on the feather drifts down steadily.",
+      draw(g2, p) { const x = g2.W * 0.32, Y = col(g2, x), tt = 0.4 * g2.seg(p, 0, 0.8), v = fe.v(tt), w = 0.00981, d = w * (v / fe.vt) ** 2, sc = 9000;
+        const py = Y(15);
+        g2.dot(x, py, 7, { tone: "s2" });
+        g2.arrow(x, py + 9, x, py + 9 + w * sc, { color: "s8", lw: 3, head: 9 });
+        if (d * sc > 4) g2.arrow(x + 18, py + 9 + d * sc, x + 18, py + 9, { color: "s7", lw: 3, head: 9 });
+        g2.text(x + 34, py + 30, "weight 0.0098 N", { size: 11, color: "s8", align: "left" });
+        g2.text(x + 34, py + 48, "drag " + d.toFixed(4) + " N", { size: 11, color: "s7", align: "left" });
+        g2.text(x + 34, py + 66, "speed " + v.toFixed(2) + " m/s", { size: 11, color: "s2", align: "left" });
+        g2.chip(g2.W * 0.72, g2.H * 0.4, "terminal speed 0.80 m/s", { tone: "s2", alpha: g2.seg(p, 0.75, 0.95) });
+        g2.text(g2.W * 0.72, g2.H * 0.4 + 30, "time " + tt.toFixed(2) + " s after release", { size: 11, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch an object fall", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+init(); draw();
+</script>
+</body></html>

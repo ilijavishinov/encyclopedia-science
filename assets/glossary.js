@@ -46,7 +46,7 @@
   G("parabola", "The U-shaped curve of a quadratic function; the path of a projectile without air resistance.", "projectile-motion");
   G("range", "The horizontal distance from the launch point to where a projectile lands.", "projectile-motion");
   G("time of flight|flight time", "How long a projectile stays in the air, from launch until it lands.", "projectile-motion");
-  G("air resistance", "The force the air exerts against an object moving through it; it grows quickly with speed.", "projectile-motion");
+  G("air resistance", "The force the air exerts against an object moving through it; it grows quickly with speed.", "drag-terminal-velocity");
 
   G("force|forces", "A push or a pull on an object, with a size (in newtons) and a direction. A net force changes how the object moves.", "newtons-second-law");
   G("net force|resultant force", "The vector sum of all the forces acting on an object. It alone decides the acceleration: a = F/m.", "newtons-second-law");
@@ -84,7 +84,7 @@
   G("inverse-square law|inverse square law|inverse square", "A rule where an effect falls off with the square of the distance: twice as far gives a quarter, three times as far a ninth.", "universal-gravitation");
   G("gravitational acceleration|acceleration due to gravity", "The acceleration of a freely falling body, g = GM/R² at a planet's surface: 9.81 m/s² on Earth (9.82 mean, 9.78 at the equator, 9.83 at the poles).", "universal-gravitation");
   G("torsion balance", "An instrument that measures tiny forces by how much they twist a thin hanging wire; Cavendish used one to measure gravity between lead balls.", "universal-gravitation");
-  G("free fall", "Motion under gravity alone. Objects in free fall feel weightless, including astronauts orbiting the Earth.", "universal-gravitation");
+  G("free fall", "Motion under gravity alone. Objects in free fall feel weightless, including astronauts orbiting the Earth.", "free-fall");
   G("weightlessness|weightless", "The feeling of having no weight, felt in free fall: gravity still acts, but nothing pushes back on you.", "universal-gravitation");
 
   G("simple harmonic motion|SHM|harmonic oscillator", "Back-and-forth motion in which the acceleration is proportional to the displacement from the middle and points back towards it; the position follows a sine curve and the period does not depend on the amplitude.", "simple-harmonic-motion");
@@ -115,8 +115,8 @@
   G("S wave|secondary wave", "A slower, transverse seismic wave; it cannot travel through liquids such as the Earth's outer core.", "traveling-waves");
 
   G("kinetic theory|kinetic theory of gases", "The explanation of gas pressure and temperature by the motion of countless molecules that fly freely and bounce off each other and the walls.", "kinetic-theory");
-  G("pressure", "Force per unit area, measured in pascals (1 Pa = 1 N/m²); in a gas it comes from molecules hitting the walls.", "kinetic-theory");
-  G("pascal", "The SI unit of pressure: one newton per square metre (Pa). Air at sea level presses with about 101,325 Pa.", "kinetic-theory");
+  G("pressure", "Force per unit area, measured in pascals (1 Pa = 1 N/m²); in a liquid it grows with depth, in a gas it comes from molecules hitting the walls.", "pressure-depth");
+  G("pascal", "The SI unit of pressure: one newton per square metre (Pa). Air at sea level presses with about 101,325 Pa.", "pressure-depth");
   G("ideal gas law|ideal gas equation|equation of state of an ideal gas", "pV = NkT (or pV = nRT in moles): pressure times volume is proportional to the number of molecules and the absolute temperature.", "kinetic-theory");
   G("ideal gas|perfect gas", "A model gas whose molecules take up no room and do not attract each other; real gases behave like it at low density.", "kinetic-theory");
   G("Boltzmann constant", "The constant k = 1.380649 × 10⁻²³ J/K (exact in the SI) that converts a temperature into an energy per molecule.", "kinetic-theory");
@@ -141,7 +141,7 @@
   G("p–V diagram|pV diagram|pressure–volume diagram", "A graph of pressure against volume; the area under the path of a gas is the work it does.", "first-law-thermodynamics");
   G("perpetual motion machine", "A machine that would make energy from nothing (first kind) or turn heat completely into work in a cycle (second kind); both are impossible.", "first-law-thermodynamics");
   G("Mayer's relation", "For an ideal gas the molar heat capacities differ by the gas constant: C_p − C_V = R.", "first-law-thermodynamics");
-  G("standard atmosphere", "A reference pressure of exactly 101,325 Pa, close to the average air pressure at sea level.", "first-law-thermodynamics");
+  G("standard atmosphere", "A reference pressure of exactly 101,325 Pa, close to the average air pressure at sea level.", "pressure-depth");
 
   G("entropy", "A measure of how many microscopic arrangements (microstates) look the same from outside: S = k ln Ω. In heat terms, heat Q put in slowly at temperature T raises it by Q/T.", "entropy-second-law");
   G("second law of thermodynamics", "The entropy of an isolated system does not decrease; so heat flows by itself only from hot to cold, and no engine turns all its heat into work.", "entropy-second-law");
@@ -418,7 +418,7 @@
   G("hypothesis|hypotheses", "A proposed explanation or model that makes predictions which experiments can test.", "scientific-method");
   G("chi-squared|chi-squared test|χ² test", "The sum of the squared misses between measurements and a model, each in units of its error bar; for a correct model it comes out near the number of measurements.", "scientific-method");
   G("method of least squares|least squares|least-squares fit", "Choosing a model's unknown numbers so that the sum of the squared misses between model and measurements is as small as possible (Legendre 1805, Gauss 1809).", "scientific-method");
-  G("terminal velocity|terminal speed", "The top speed of a falling object, reached when air drag has grown to balance its weight: about 6.7 m/s for a badminton shuttlecock.", "scientific-method");
+  G("terminal velocity|terminal speed", "The top speed of a falling object, reached when air drag has grown to balance its weight: about 55 m/s for a belly-down skydiver, 6.5 m/s for a 2 mm raindrop, 6.7 m/s for a badminton shuttlecock.", "drag-terminal-velocity");
   G("error bar|error bars", "A line drawn through a measured point to show its uncertainty: how far the true value could plausibly be from the reading.", "measurement-uncertainty");
   G("random error|random errors", "The part of a measurement error that changes from reading to reading, partly cancelling when readings are averaged.", "measurement-uncertainty");
   G("systematic error|systematic errors|systematic offset", "The part of a measurement error that is the same in every reading, such as a wrong zero; averaging does not reduce it, only calibration finds it.", "measurement-uncertainty");
@@ -436,7 +436,7 @@
   G("Buckingham pi theorem|pi theorem", "Buckingham's 1914 rule: a law relating n quantities built from k base dimensions can be written as a relation between n − k dimensionless groups.", "dimensional-analysis");
   G("dimensional homogeneity|dimensionally consistent", "The rule that every term added or equated in a correct equation has the same dimensions.", "dimensional-analysis");
   G("conversion factor|conversion factors", "A fraction equal to one, such as 1609.344 m per mile, used to change the unit of a quantity without changing the quantity.", "dimensional-analysis");
-  G("Reynolds number", "The dimensionless ratio ρvL/μ that compares inertia with viscosity in a flow; scale models behave like the real thing when it matches.", "dimensional-analysis");
+  G("Reynolds number", "The dimensionless ratio ρvL/μ that compares inertia with viscosity in a flow: pipe flow is laminar below about 2300 and turbulent above about 4000, and scale models behave like the real thing when it matches.", "bernoulli");
 
   G("galvanic cell|galvanic cells|voltaic cell|voltaic cells|electrochemical cell", "A device that keeps the two halves of a redox reaction apart so that the electrons must flow through an outside wire: a battery cell.", "galvanic-cells");
   G("half-cell|half-cells", "One electrode dipping into its solution, such as zinc in zinc sulfate: one half of a galvanic cell, where one half-reaction happens.", "galvanic-cells");
@@ -448,9 +448,53 @@
   G("standard hydrogen electrode|hydrogen electrode", "The reference half-cell for electrode potentials: platinum in acid at 1 mol/L under hydrogen gas at 1 bar, given 0 V by convention.", "galvanic-cells");
   G("cell voltage|cell potential|standard cell potential|standard cell voltage", "The voltage between the two electrodes of a galvanic cell: the cathode's electrode potential minus the anode's.", "galvanic-cells");
   G("Nernst equation", "The rule for how an electrode potential or cell voltage changes with concentration: about 0.0592 V divided by the number of electrons for every factor of ten, at 25 °C.", "galvanic-cells");
-  G("Gibbs energy|Gibbs free energy|free energy change", "The energy of a reaction that is available to do useful work at constant temperature and pressure; it is negative for a reaction that runs by itself, and ΔG = −nFE for a cell.", "galvanic-cells");
+  G("Gibbs energy|Gibbs free energy|free energy change", "G = H − TS, the energy of a system that is available to do useful work at constant temperature and pressure; a reaction runs by itself when its change ΔG = ΔH − TΔS is negative, and ΔG = −nFE for a cell.", "gibbs-free-energy");
   G("concentration cell", "A galvanic cell with the same electrode on both sides but different ion concentrations; it runs until the concentrations are equal.", "galvanic-cells");
   G("electrolyte|electrolytes", "A substance that conducts electricity through moving ions, such as a salt solution or the paste inside a battery.", "galvanic-cells");
+
+  G("equivalence principle|weak equivalence principle|universality of free fall", "The experimental fact that gravitational mass (how hard gravity pulls) equals inertial mass (how hard a body is to speed up), so all bodies fall with the same acceleration; tested to about one part in 10¹⁵.", "free-fall");
+  G("standard gravity|standard acceleration of gravity|standard acceleration of free fall", "The agreed value of the acceleration of free fall at the Earth's surface, exactly 9.80665 m/s²; the real value varies from about 9.78 m/s² at the equator to 9.83 m/s² at the poles.", "free-fall");
+  G("rule of odd numbers|law of odd numbers|odd-number rule", "Galileo's finding that a body falling from rest covers distances in the ratio 1 : 3 : 5 : 7 … in successive equal time intervals, because the total distance grows as the square of the time.", "free-fall");
+
+  G("drag force|air drag|aerodynamic drag|fluid drag", "The force a fluid exerts against an object moving through it; for everyday objects in air it is ½ρC_dAv², growing with the square of the speed.", "drag-terminal-velocity");
+  G("drag coefficient|drag coefficients", "A unitless number that measures how much drag a shape makes for its frontal area: about 0.47 for a smooth sphere, 1.2 for a flat plate face-on, 0.04 for a streamlined airfoil.", "drag-terminal-velocity");
+  G("drag equation", "The formula F = ½ρC_dAv² for the drag on an object moving at speed v through a fluid of density ρ.", "drag-terminal-velocity");
+  G("Stokes' law|Stokes's law|Stokes drag", "Stokes's 1851 result that a small sphere moving slowly through a viscous fluid feels a drag 6πμrv, proportional to its speed; it holds for Reynolds numbers below about 1, such as fog droplets and dust.", "drag-terminal-velocity");
+  G("drag crisis", "The sudden drop of a sphere's drag coefficient, from about 0.47 to about 0.1, near a Reynolds number of 3 × 10⁵, when the thin layer of air around the ball turns turbulent; golf-ball dimples trigger it earlier.", "drag-terminal-velocity");
+  G("frontal area", "The area of an object's shadow seen from the direction it moves in; the area A in the drag equation.", "drag-terminal-velocity");
+  G("Magnus effect", "The sideways force on a spinning ball moving through air, which makes it swerve: the reason for curveballs, topspin and banana free kicks.", "drag-terminal-velocity");
+
+  G("density|mass density", "Mass per unit volume, in kg/m³: about 998 for water at 20 °C, 13 546 for mercury, 1.2 for air at sea level.", "pressure-depth");
+  G("gauge pressure", "Pressure measured above the surrounding air pressure, as a tyre gauge shows it; absolute pressure is gauge pressure plus atmospheric pressure.", "pressure-depth");
+  G("absolute pressure", "Pressure measured from a perfect vacuum: the gauge pressure plus the atmospheric pressure.", "pressure-depth");
+  G("hydrostatic pressure", "The pressure in a fluid at rest, p₀ + ρgh at depth h: it depends only on the depth, not on the shape of the container.", "pressure-depth");
+  G("Pascal's principle|Pascal's law", "A pressure change applied to an enclosed fluid is transmitted undiminished to every part of the fluid and the walls of its container (Pascal, about 1653).", "pressure-depth");
+  G("hydraulic press|hydraulic lift|hydraulic jack|hydraulics", "A machine of two connected liquid-filled cylinders: a small force on a small piston gives a large force on a large piston, which moves correspondingly less.", "pressure-depth");
+  G("hydrostatic paradox", "The surprising fact that the pressure at the bottom of a liquid depends only on its depth, not on how much liquid there is or what shape the vessel has.", "pressure-depth");
+  G("barometer|mercury barometer", "An instrument for measuring air pressure; Torricelli's 1643 version is a tube of mercury whose column the air holds up about 760 mm high.", "pressure-depth");
+  G("atmospheric pressure|air pressure", "The pressure of the air around us, caused by the weight of the atmosphere above: on average about 101.3 kPa at sea level, less at altitude.", "pressure-depth");
+
+  G("Bernoulli's equation|Bernoulli's principle|Bernoulli equation|Bernoulli's law", "For steady, frictionless, incompressible flow along a streamline, p + ½ρv² + ρgz stays constant: where the fluid flows faster, its pressure is lower.", "bernoulli");
+  G("continuity equation|equation of continuity", "In steady flow of an incompressible fluid the volume per second Q = Av is the same through every cross-section, so a narrower pipe means faster flow.", "bernoulli");
+  G("volume flow rate|flow rate", "The volume of fluid passing a cross-section per second, Q = Av, in m³/s or litres per second.", "bernoulli");
+  G("streamline|streamlines", "The path a small parcel of fluid follows in a steady flow; Bernoulli's equation compares points on the same streamline.", "bernoulli");
+  G("venturi meter|Venturi effect|venturi tube", "A pipe that narrows to a throat and widens again; the pressure drop in the throat measures the flow rate (Venturi 1797, Herschel's meter 1887).", "bernoulli");
+  G("Pitot tube", "A tube facing into a flow that measures the pressure where the fluid is brought to rest; compared with the static pressure it gives the flow speed, as in aircraft airspeed indicators (Pitot, 1732).", "bernoulli");
+  G("laminar flow|laminar", "Smooth flow in which the fluid moves in orderly layers that slide past each other; in a pipe it occurs below a Reynolds number of about 2300.", "bernoulli");
+  G("turbulent flow|turbulence", "Chaotic, swirling flow full of eddies of many sizes; in a pipe it sets in above a Reynolds number of about 4000, and it is the normal state of household plumbing, rivers and wind.", "bernoulli");
+  G("viscosity|viscous", "A fluid's resistance to flowing, its internal stickiness, in pascal-seconds: about 1.0 × 10⁻³ Pa s for water at 20 °C, 1.8 × 10⁻⁵ Pa s for air, about 1 Pa s for honey.", "bernoulli");
+  G("cavitation", "The formation of vapour bubbles in a liquid where its pressure falls below the vapour pressure, for example in a fast throat or at a propeller; the bubbles collapse violently and erode metal.", "bernoulli");
+  G("incompressible fluid|incompressible", "A fluid whose density stays the same under pressure: a very good model for liquids, and for air flowing well below the speed of sound.", "bernoulli");
+  G("Torricelli's law", "Water flows out of a hole at depth h below the surface with speed √(2gh), the speed of a body falling from that height (Torricelli, 1643).", "bernoulli");
+
+  G("standard Gibbs energy change|standard Gibbs energy|standard free energy change", "ΔG° of a reaction with every substance in its standard state (1 bar, or 1 mol/L in solution); it fixes the equilibrium constant through ΔG° = −RT ln K.", "gibbs-free-energy");
+  G("enthalpy|enthalpy change|reaction enthalpy|enthalpy of reaction", "H = U + pV; its change ΔH is the heat a reaction takes in at constant pressure (negative when heat is given out).", "gibbs-free-energy");
+  G("exothermic|exothermic reaction|exothermic reactions", "A reaction that gives out heat to its surroundings, ΔH < 0, such as burning or neutralisation.", "gibbs-free-energy");
+  G("endothermic|endothermic reaction|endothermic reactions", "A reaction that takes in heat from its surroundings, ΔH > 0, such as melting ice or dissolving ammonium nitrate.", "gibbs-free-energy");
+  G("spontaneous reaction|spontaneous process|spontaneous change", "A change that can happen by itself, without outside work, because it increases the total entropy (ΔG < 0 at constant T and p); it may still be very slow.", "gibbs-free-energy");
+  G("standard state|standard states", "The reference condition for thermodynamic tables: 1 bar for gases, 1 mol/L for solutes, the pure substance for liquids and solids, at a stated temperature, usually 25 °C.", "gibbs-free-energy");
+  G("Helmholtz energy|Helmholtz free energy", "A = U − TS, the energy available as work at constant temperature and volume (Helmholtz, 1882); the constant-volume partner of the Gibbs energy.", "gibbs-free-energy");
+  G("Thomsen–Berthelot principle|Berthelot's principle|Thomsen-Berthelot principle", "The 19th-century rule that only reactions which release heat run by themselves; disproved by endothermic spontaneous changes and replaced by the Gibbs energy.", "gibbs-free-energy");
 
   window.GLOSSARY = out;
 })();

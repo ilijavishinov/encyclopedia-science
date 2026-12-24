@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drag and terminal velocity</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="drag-terminal-velocity">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Hold your hand out of a car window: at walking pace you hardly feel the air, at motorway speed it pushes your hand back hard. Every object moving through air has to shove air out of its way, and the faster it goes, the more air it must shove each second and the harder it must shove it. A falling object therefore speeds up only until the push of the air, the drag, has grown as large as its weight. From then on the forces balance and it falls at a steady top speed, its terminal velocity: about 200 km/h for a skydiver, 6.5 m/s for a raindrop, under 7 m/s for a badminton shuttlecock.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Let go: at first the object is at rest, so there is no drag, and it falls with the full acceleration $g$.</li>
+    <li>As it speeds up, the air pushes back with a drag force that grows with the square of the speed, $F_d = \tfrac12\rho C_d A v^2$.</li>
+    <li>The net force, weight minus drag, shrinks, so the acceleration shrinks: the speed still rises, but ever more slowly.</li>
+    <li>At the terminal velocity drag equals weight: no net force, no more acceleration, a steady fall.</li>
+    <li>In a throw, drag also slows the forward motion and acts all along the path, so the ball lands short of the ideal parabola, comes down more steeply, and goes farthest at an angle below 45°.</li>
+  </ol>
+</div>
+<h2>From Newton's bladders to Stokes's fog droplets</h2>
+<p>Galileo knew that air resistance spoils the simple law of <a href="../../02-motion-forces/free-fall/index.html">free fall</a> and that it matters most for light objects. Isaac Newton made the first quantitative theory in Book II of the <i>Principia</i> (1687): an object moving through a fluid must push the fluid out of its way, and the resistance should grow with the fluid's density, the object's cross-section and the square of its speed. For the second edition (1713) he had glass globes and inflated hog's bladders dropped inside the dome of St Paul's Cathedral in London and timed their falls, which roughly agreed with his rule. In 1851 George Gabriel Stokes worked out the opposite limit, very small or very slow spheres in a sticky fluid, where the drag is proportional to the speed itself. Around 1912 Gustave Eiffel, in his wind tunnel in Paris, found the "drag crisis": above a certain speed the drag on a sphere suddenly drops, which Ludwig Prandtl explained in 1914 by the thin boundary layer of air around the ball turning turbulent.</p>
+<p>Drag sets the top speed of cars and cyclists, the range of a golf drive, the falling speed of rain, hail and parachutists, and the fuel bill of every aircraft. It builds on <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a>: the acceleration at any moment is the net force, weight minus drag, divided by the mass, and adding drag to <a href="../../02-motion-forces/projectile-motion/index.html">projectile motion</a> is what makes real trajectories lopsided.</p>
+<h2>The drag force and the terminal velocity</h2>
+$$ F_d = \tfrac12\,\rho\, C_d\, A\, v^2 $$
+<span class="fx"><b>In words:</b> in each second the object sweeps out a tube of air of cross-section $A$ and length $v$, a mass $\rho A v$, and gives it a speed of the order of $v$: force is momentum per second, so it scales as $\rho A v^2$. The drag coefficient $C_d$ is the number that measures how "slippery" the shape is: about 0.47 for a smooth sphere over a wide range of speeds, about 1.2 for a flat plate face-on, 0.04 for a streamlined airfoil. Double the speed and the drag is four times as large.<span class="sym">$F_d$ — drag force (N), pointing against the motion; $\rho$ — density of the air ($1.225\,\mathrm{kg/m^3}$ at sea level in the standard atmosphere); $C_d$ — drag coefficient (no unit); $A$ — frontal area, the area of the shadow seen from the direction of motion (m²); $v$ — speed through the air (m/s)</span></span>
+$$ mg = \tfrac12\,\rho\, C_d\, A\, v_t^2 \quad\Rightarrow\quad v_t = \sqrt{\frac{2mg}{\rho\, C_d\, A}} $$
+<span class="fx"><b>In words:</b> at the terminal velocity the drag is exactly as large as the weight. Solving for the speed shows what makes a fast faller: lots of mass for little area. That is why, for the same shape, heavier objects do fall faster in air: a 7 kg bowling ball reaches about 80 m/s, a tennis ball of similar size but 120 times lighter only about 22 m/s. Thin air raises $v_t$: in 2012 Felix Baumgartner jumped from 39 km, where the air is about a hundredth as dense, and reached 1357.6 km/h (377 m/s), faster than sound.<span class="sym">$v_t$ — terminal velocity (m/s); $m$ — mass (kg); $g$ — gravitational acceleration ($9.81\,\mathrm{m/s^2}$)</span></span>
+$$ v(t) = v_t \tanh\!\left(\frac{g t}{v_t}\right) $$
+<span class="fx"><b>In words:</b> the speed of an object dropped from rest. For short times $\tanh x \approx x$, so $v \approx g t$, ordinary free fall; for long times $\tanh x \to 1$ and the speed creeps up to $v_t$ without ever quite getting there. The natural time scale is $v_t/g$: after $1.83\, v_t/g$ the object has 95 % of its terminal speed. A skydiver with $v_t = 55\,\mathrm{m/s}$ gets there after about 10 s and 360 m of fall.<span class="sym">$t$ — time since release (s); $\tanh$ — the hyperbolic tangent, a smooth step from 0 to 1</span></span>
+$$ \mathrm{Re} = \frac{\rho\, v\, d}{\mu} $$
+<span class="fx"><b>In words:</b> the <a href="../../04-fluids-oscillations-waves/bernoulli/index.html">Reynolds number</a> compares the push needed to shove air aside (inertia) with the stickiness of the air (viscosity). For balls, people and raindrops it is in the thousands to hundreds of thousands, and the $v^2$ law with a nearly constant $C_d$ works. For tiny, slow things like fog droplets and dust it is below 1, the air behaves like syrup, and Stokes's law $F_d = 6\pi\mu r v$ takes over: a fog droplet 10 µm across falls at only about 3 mm/s, which is why fog hangs in the air. Near $\mathrm{Re} \approx 3\times10^5$ a smooth sphere's $C_d$ drops from about 0.47 to about 0.1 (the drag crisis); the dimples on a golf ball trigger it at lower speeds.<span class="sym">$\mathrm{Re}$ — Reynolds number (no unit); $d$ — diameter (m); $\mu$ — viscosity of air, about $1.8\times10^{-5}\,\mathrm{Pa\,s}$; $r$ — radius (m)</span></span>
+<h2>Drag on a throw</h2>
+<p>A thrown ball feels drag along its whole path, always pointing backwards along its velocity. It slows the sideways motion, which without air would be constant, and it makes the way down different from the way up: the ball climbs steeply, loses speed, and comes down along a steeper, shorter curve than the symmetric parabola. Because a flatter throw spends less time in the air and so loses less to drag, the best angle drops below 45°. For a shot put, heavy and slow, drag changes the range by well under 1 %; for a ping-pong ball it decides everything.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"At terminal velocity gravity has stopped acting."</b> The weight is just as large as before; it is balanced by an equally large drag, so the net force is zero and the speed stays constant (Newton's first law).</li>
+  <li><b>"Heavy things fall faster, so Aristotle was right after all."</b> Only in air and only through drag: in a vacuum all objects fall together. A heavy object needs more speed before the drag matches its weight.</li>
+  <li><b>"Drag is proportional to speed."</b> For everyday objects it is proportional to the square of the speed, which is why cycling at 40 km/h takes about four times the effort against the air of cycling at 20 km/h. Drag in proportion to speed is the special case of tiny or very slow objects (Stokes's law).</li>
+  <li><b>"When a skydiver opens the parachute, she shoots upwards."</b> She only slows down, from about 55 m/s to about 5 m/s; on film taken by a camera-flyer who keeps falling fast, she seems to rise.</li>
+</ul></div>
+<p><b>About the lab.</b> The drag force is $\frac12\rho C_d A v^2$ against the velocity, with sea-level air ($\rho = 1.225\,\mathrm{kg/m^3}$) of constant density and no wind. $C_d$ is held constant for each object, though in reality it changes with the Reynolds number and, for balls, with spin, which also makes them swerve (the Magnus effect, not modelled). The objects use real masses and sizes: baseball 145 g and 74 mm with $C_d = 0.35$ (a typical value at pitching speeds), ping-pong ball 2.7 g and 40 mm, men's shot 7.26 kg and 120 mm, shuttlecock 5.1 g and 68 mm, a 2 mm raindrop (4.2 mg); the skydiver is 80 kg with $C_d A = 0.42\,\mathrm{m^2}$, a belly-down estimate. For the shuttlecock and the raindrop, $C_d$ (0.50 and 0.51) is chosen to reproduce their measured terminal velocities, 6.7 m/s and 6.5 m/s (the lab gives 6.71 and 6.47 m/s). Throws are integrated with the fourth-order Runge–Kutta method (time step under 5 ms); drops use the exact $\tanh$ solution. The best angle is found by a golden-section search over the computed ranges.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Baseball, 40 m/s at 45°: in a vacuum it would fly 163 m, with drag it lands after 94.7 m, coming down at 58° instead of 45°. The best angle with drag is 40.9°.</li>
+  <li>Choose the shot put at 14 m/s: drag shortens the 19.98 m vacuum range by only 14 cm (0.7 %). Then the ping-pong ball at 15 m/s: 22.9 m without air but only 7.6 m with it.</li>
+  <li>Choose the skydiver: the terminal velocity is 55.2 m/s (199 km/h); after 10.3 s and 362 m she has 95 % of it. Set the mass ×2: the terminal velocity grows by √2, to 78.1 m/s.</li>
+  <li>Choose the raindrop: it reaches 95 % of its terminal speed of 6.47 m/s after 1.2 s, so rain arrives at a steady speed whatever the cloud height.</li>
+  <li>Shuttlecock, 40 m/s at 45°: it lands only 9.9 m away, falling at 80° to the horizontal at the end, and its best angle is just 28°.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687; 2nd edition 1713), Book II, sections I–VII; G. G. Stokes, "On the effect of the internal friction of fluids on the motion of pendulums", Transactions of the Cambridge Philosophical Society 9, 8–106 (1851); NASA Glenn Research Center, "The Drag Equation" and "Shape Effects on Drag" (Beginner's Guide to Aeronautics); F. M. White, "Fluid Mechanics" (McGraw-Hill), chapter 7 (drag of immersed bodies); R. Gunn and G. D. Kinzer, "The terminal velocity of fall for water droplets in stagnant air", Journal of Meteorology 6, 243–248 (1949); C. Cohen, B. Darbois Texier, D. Quéré and C. Clanet, "The physics of badminton", New Journal of Physics 17, 063001 (2015); R. K. Adair, "The Physics of Baseball" (Harper Perennial, 3rd edition 2002); ISO 2533, "Standard Atmosphere"; Fédération Aéronautique Internationale, record file of F. Baumgartner's 2012 free-fall (vertical speed 1357.6 km/h).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 300, xlim: [0, 1], ylim: [0, 1], pad: { l: 48, r: 12, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 1], ylim: [0, 1], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const G = 9.81, RHO = 1.225, MU = 1.81e-5;
+const OBJ = {
+  baseball: { name: "baseball", m: 0.145, d: 0.074, cd: 0.35, v0: 40, mode: "throw" },
+  pingpong: { name: "ping-pong ball", m: 0.0027, d: 0.040, cd: 0.50, v0: 15, mode: "throw" },
+  shot: { name: "shot put", m: 7.26, d: 0.120, cd: 0.47, v0: 14, mode: "throw" },
+  shuttle: { name: "shuttlecock", m: 0.0051, d: 0.068, cd: 0.50, v0: 40, mode: "throw" },
+  rain: { name: "raindrop, 2 mm", m: 1000 * Math.PI / 6 * 0.002 ** 3, d: 0.002, cd: 0.51, v0: 5, mode: "drop" },
+  diver: { name: "skydiver", m: 80, d: 0.5, A: 0.6, cd: 0.70, v0: 10, mode: "drop" },
+};
+let cur = OBJ.baseball;
+const fmtMass = (m) => m >= 1 ? m.toFixed(2) + " kg" : m >= 1e-3 ? (m * 1e3).toFixed(1) + " g" : (m * 1e6).toFixed(2) + " mg";
+const ui = L.controls("#ctl", {
+  obj: { type: "select", label: "object", options: { baseball: "baseball", pingpong: "ping-pong ball", shot: "shot put", shuttle: "badminton shuttlecock", rain: "raindrop (2 mm)", diver: "skydiver" }, value: "baseball" },
+  mode: { type: "select", label: "what it does", options: { throw: "thrown from the ground", drop: "dropped from rest, high up" }, value: "throw" },
+  mk: { label: "mass (× the real object's)", min: -3, max: 3, step: 1, value: 0, fmt: (v) => "×" + L.fmt(2 ** v, 3) + " = " + fmtMass(cur.m * 2 ** v) },
+  cd: { label: "drag coefficient C<sub>d</sub>", min: 0.05, max: 1.5, step: 0.01, value: 0.35, fmt: (v) => v.toFixed(2) },
+  v0: { label: "launch speed v₀ (m/s)", min: 1, max: 60, step: 1, value: 40, fmt: (v) => v + " m/s" },
+  th: { label: "launch angle θ", min: 5, max: 85, step: 1, value: 45, fmt: (v) => v + "°" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }] },
+}, (key) => {
+  if (key === "obj") { cur = OBJ[ui.v.obj]; ui.set("cd", cur.cd, false); ui.set("v0", cur.v0, false); ui.set("mode", cur.mode, false); ui.set("mk", 0, false); }
+  init(); draw();
+});
+
+const body = () => { const o = cur, A = o.A || Math.PI * o.d * o.d / 4, m = o.m * 2 ** ui.v.mk; return { m, A, cd: ui.v.cd, d: o.d, k: 0.5 * RHO * ui.v.cd * A / m }; };
+const vTerm = (b) => Math.sqrt(G / b.k);
+function fly(k, v0, deg, keep) {   // RK4 flight with drag acceleration -k|v|v; k = 0 for vacuum
+  const th = deg * Math.PI / 180, Tv = 2 * v0 * Math.sin(th) / G, dt = L.clamp(Tv / 2000, 2e-4, 0.005);
+  let s = [0, 0, v0 * Math.cos(th), v0 * Math.sin(th)], t = 0, H = 0;
+  const f = (s) => { const sp = Math.hypot(s[2], s[3]); return [s[2], s[3], -k * sp * s[2], -G - k * sp * s[3]]; };
+  const pts = keep ? [[0, 0, 0, v0]] : null;
+  for (let n = 0; n < 400000; n++) {
+    const a = f(s), b = f(s.map((x, i) => x + 0.5 * dt * a[i])), c = f(s.map((x, i) => x + 0.5 * dt * b[i])), d = f(s.map((x, i) => x + dt * c[i]));
+    const ns = s.map((x, i) => x + dt / 6 * (a[i] + 2 * b[i] + 2 * c[i] + d[i]));
+    if (ns[1] < 0) {   // landed inside this step: interpolate linearly to y = 0
+      const u = s[1] / (s[1] - ns[1]), e = s.map((x, i) => x + u * (ns[i] - x)); t += u * dt;
+      if (keep) pts.push([t, e[0], 0, Math.hypot(e[2], e[3])]);
+      return { pts, R: e[0], T: t, H, vImp: Math.hypot(e[2], e[3]), ang: Math.atan2(-e[3], e[2]) * 180 / Math.PI };
+    }
+    s = ns; t += dt; H = Math.max(H, s[1]);
+    if (keep) pts.push([t, s[0], s[1], Math.hypot(s[2], s[3])]);
+  }
+  return { pts, R: s[0], T: t, H, vImp: 0, ang: 0 };
+}
+function bestAngle(k, v0) {   // golden-section search for the angle of longest range
+  let a = 1, b = 89; const r = (Math.sqrt(5) - 1) / 2;
+  let c = b - r * (b - a), d = a + r * (b - a), fc = fly(k, v0, c).R, fd = fly(k, v0, d).R;
+  for (let i = 0; i < 28; i++) {
+    if (fc > fd) { b = d; d = c; fd = fc; c = b - r * (b - a); fc = fly(k, v0, c).R; }
+    else { a = c; c = d; fc = fd; d = a + r * (b - a); fd = fly(k, v0, d).R; }
+  }
+  const th = (a + b) / 2; return { th, R: fly(k, v0, th).R };
+}
+const sci = (x) => { const e = Math.floor(Math.log10(x)), m = x / 10 ** e, sup = String(e).split("").map((c) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""); return e < 3 ? x.toFixed(0) : m.toFixed(1) + " × 10" + sup; };
+const lncosh = (x) => x + Math.log1p(Math.exp(-2 * x)) - Math.LN2;
+let B, vt, FL, VAC, BEST, Tend = 1, tNow = 0;
+function init() {
+  B = body(); vt = vTerm(B);
+  if (ui.v.mode === "throw") {
+    FL = fly(B.k, ui.v.v0, ui.v.th, true); VAC = fly(0, ui.v.v0, ui.v.th, true); BEST = bestAngle(B.k, ui.v.v0);
+    BEST.path = fly(B.k, ui.v.v0, BEST.th, true); Tend = FL.T;
+  } else { Tend = Math.max(1, 3 * vt / G); }
+  tNow = Tend;
+}
+const at = (F, t) => { const p = F.pts; let i = 0, j = p.length - 1; if (t >= p[j][0]) return p[j]; while (j - i > 1) { const h = (i + j) >> 1; if (p[h][0] <= t) i = h; else j = h; } return p[i]; };
+const dropV = (t) => vt * Math.tanh(G * t / vt), dropS = (t) => vt * vt / G * lncosh(G * t / vt);
+function draw() {
+  const cD = L.col("s1"), cV = L.col("ink2"), cB = L.col("s7"), ro = {};
+  if (ui.v.mode === "throw") {
+    const R = Math.max(VAC.R, FL.R) * 1.04, Hm = Math.max(VAC.H, FL.H, BEST.path.H) * 1.12;
+    const pw = P.W - P.o.pad.l - P.o.pad.r, ph = P.H - P.o.pad.t - P.o.pad.b;
+    let xs = R, ys = Hm; if (xs / pw < ys / ph) xs = ys * pw / ph; else ys = xs * ph / pw;
+    P.setLimits([-0.02 * xs, xs * 0.98], [0, ys]);
+    P.clear().axes({ xlabel: "horizontal distance x (m)", ylabel: "height y (m)" });
+    P.hline(0, { color: L.col("ink2"), width: 1.5 });
+    P.polyline(VAC.pts.map((p) => [p[1], p[2]]), { color: cV, width: 1.5, dash: [5, 4] });
+    P.polyline(BEST.path.pts.map((p) => [p[1], p[2]]), { color: cB, width: 1.5, dash: [2, 3] });
+    P.polyline(FL.pts.map((p) => [p[1], p[2]]), { color: L.rgba(cD, 0.3), width: 2 });
+    P.polyline(FL.pts.filter((p) => p[0] <= tNow).map((p) => [p[1], p[2]]), { color: cD, width: 2.5 });
+    const n = at(FL, tNow), nv = at(VAC, Math.min(tNow, VAC.T));
+    P.marker(nv[1], nv[2], { r: 6, color: cV }); P.dot(n[1], n[2], { r: 6, color: cD });
+    Q.setLimits([0, Math.max(FL.T, VAC.T) * 1.03], [0, Math.max(ui.v.v0, Math.min(vt, 3 * ui.v.v0)) * 1.1]);
+    Q.clear().axes({ xlabel: "time t (s)", ylabel: "speed (m/s)" });
+    if (vt < Q.ylim[1]) Q.hline(vt, { color: L.col("s2"), width: 1.5, dash: [6, 4] });
+    Q.polyline(VAC.pts.map((p) => [p[0], p[3]]), { color: cV, width: 1.5, dash: [5, 4] });
+    Q.polyline(FL.pts.filter((p) => p[0] <= tNow).map((p) => [p[0], p[3]]), { color: cD, width: 2.5 });
+    Q.dot(n[0], n[3], { r: 5, color: cD });
+    Object.assign(ro, { "range with drag": FL.R.toFixed(2) + " m", "range without air": VAC.R.toFixed(2) + " m", "flight time": FL.T.toFixed(2) + " s",
+      "highest point": FL.H.toFixed(2) + " m", "best angle with drag": BEST.th.toFixed(1) + "° → " + BEST.R.toFixed(2) + " m",
+      "landing speed, angle": FL.vImp.toFixed(1) + " m/s, " + FL.ang.toFixed(0) + "° down", "drag ÷ weight at launch": L.fmt((ui.v.v0 / vt) ** 2, 2) });
+  } else {
+    P.setLimits([0, Tend], [0, Math.max(dropS(Tend) * 1.6, 1)]);
+    P.clear().axes({ xlabel: "time t (s)", ylabel: "distance fallen (m)" });
+    P.fn((t) => 0.5 * G * t * t, { from: 0, to: Math.min(Tend, Math.sqrt(2 * P.ylim[1] / G)), color: cV, width: 1.5, dash: [5, 4] });
+    P.fn(dropS, { from: 0, to: Tend, color: L.rgba(cD, 0.3), width: 2 });
+    if (tNow > 0) P.fn(dropS, { from: 0, to: tNow, color: cD, width: 2.5 });
+    P.dot(tNow, dropS(tNow), { r: 6, color: cD });
+    Q.setLimits([0, Tend], [0, vt * 1.3]);
+    Q.clear().axes({ xlabel: "time t (s)", ylabel: "speed (m/s)" });
+    Q.hline(vt, { color: L.col("s2"), width: 1.5, dash: [6, 4] });
+    Q.fn((t) => G * t, { from: 0, to: vt * 1.3 / G, color: cV, width: 1.5, dash: [5, 4] });
+    if (tNow > 0) Q.fn(dropV, { from: 0, to: tNow, color: cD, width: 2.5 });
+    Q.dot(tNow, dropV(tNow), { r: 5, color: cD });
+    const t95 = vt / G * Math.atanh(0.95);
+    Object.assign(ro, { "speed now": dropV(tNow).toFixed(2) + " m/s", "drag ÷ weight now": L.pct((dropV(tNow) / vt) ** 2, 0),
+      "95 % of v<sub>t</sub> after": t95.toFixed(2) + " s, " + dropS(t95).toPrecision(3) + " m" });
+  }
+  ro["terminal velocity v<sub>t</sub>"] = vt.toFixed(2) + " m/s (" + (vt * 3.6).toFixed(0) + " km/h)";
+  ro["Reynolds number at " + (ui.v.mode === "throw" ? "launch" : "v<sub>t</sub>")] = sci(RHO * (ui.v.mode === "throw" ? ui.v.v0 : vt) * B.d / MU);
+  ro["time now"] = tNow.toFixed(2) + " s";
+  L.readout("#ro", ro);
+  L.legend("#leg", ui.v.mode === "throw"
+    ? [{ label: "with drag", color: cD, kind: "line" }, { label: "no air (parabola)", color: cV, kind: "dash" }, { label: "best angle with drag", color: cB, kind: "dash" }]
+    : [{ label: "with drag", color: cD, kind: "line" }, { label: "no air: ½ g t²", color: cV, kind: "dash" }]);
+  L.legend("#leg2", [{ label: "speed with drag", color: cD, kind: "line" }, { label: ui.v.mode === "throw" ? "speed without air" : "no air: v = g t", color: cV, kind: "dash" }, { label: "terminal velocity", color: L.col("s2"), kind: "dash" }]);
+}
+P.ondraw = draw; Q.ondraw = draw;
+const loop = L.loop((dt) => {
+  if (tNow >= Tend - 1e-9) tNow = 0;
+  tNow = Math.min(Tend, tNow + dt * Math.max(1, Tend / 5)); draw();
+  if (tNow >= Tend - 1e-9) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: a skydiver of 80 kg (C_d A = 0.42 m²) dropped from rest, then a baseball thrown at 40 m/s
+(() => {
+  const m = 80, W = m * G, kd = 0.5 * RHO * 0.42 / m, vT = Math.sqrt(G / kd);
+  const V = (t) => vT * Math.tanh(G * t / vT);
+  const kb = 0.5 * RHO * 0.35 * Math.PI * 0.074 ** 2 / 4 / 0.145, Fb = fly(kb, 40, 45, true), Fv = fly(0, 40, 45, true);
+  const diver = (g2, t, hl) => {   // skydiver dot with weight and drag arrows, and a speed gauge
+    const x = g2.W * 0.3, y = g2.H * 0.42, v = V(t), D = W * (v / vT) ** 2, sc = 0.16;
+    g2.dot(x, y, 12, { tone: "s1" });
+    g2.arrow(x - 10, y + 14, x - 10, y + 14 + W * sc, { color: "s8", lw: 3.5, head: 10 });
+    if (D * sc > 3) g2.arrow(x + 10, y + 14 + D * sc, x + 10, y + 14, { color: "s7", lw: 3.5, head: 10 });
+    g2.text(x - 20, y + 14 + W * sc / 2, "weight " + W.toFixed(0) + " N", { size: 11.5, color: "s8", align: "right" });
+    g2.text(x + 22, y + 14 + Math.max(D * sc, 20) / 2, "drag " + D.toFixed(0) + " N", { size: 11.5, color: "s7", align: "left" });
+    const gx = g2.W * 0.55, gw = g2.W * 0.38, gy = g2.H * 0.2;
+    g2.text(gx, gy - 16, "t = " + t.toFixed(1) + " s", { size: 12.5, color: "ink", align: "left", bold: true });
+    [["speed", v, vT * 1.05, " m/s", "s1"], ["net force", W - D, W, " N", "s3"], ["acceleration", G * (1 - (v / vT) ** 2), G, " m/s²", "s2"]].forEach(([lab, val, mx, u, tone], i) => {
+      const yy = gy + 14 + i * 46;
+      g2.text(gx, yy, lab, { size: 11.5, color: "ink2", align: "left" });
+      g2.box(gx, yy + 9, gw, 16, { stroke: "grid" });
+      g2.box(gx, yy + 9, Math.max(1, gw * val / mx), 16, { tone, glow: hl === i ? 1 : 0 });
+      g2.text(gx + gw, yy, (u === " m/s²" ? val.toFixed(2) : val.toFixed(u === " N" ? 0 : 1)) + u, { size: 11.5, color: tone, align: "right", bold: true });
+    });
+  };
+  const steps = [
+    { how: 0, title: "Let go", dur: 3.5,
+      text: "An 80 kg skydiver leaves the plane. At first the speed is zero, so there is no drag: the whole weight of 785 N accelerates her at 9.81 m/s².",
+      draw(g2, p) { diver(g2, 0, 2); } },
+    { how: 1, title: "Drag grows with v²", dur: 4.5,
+      text: "After 3 s she falls at 26.9 m/s and the air pushes back with 187 N; after 6 s, at 43.5 m/s, with 487 N. Twice the speed, four times the drag.",
+      draw(g2, p) { diver(g2, 6 * g2.seg(p, 0, 0.9), 1); } },
+    { how: 2, title: "Acceleration fades", dur: 4,
+      text: "Weight minus drag is ever smaller, so the speed rises ever more slowly: at 12 s she gains only 0.54 m/s per second, at 53.7 m/s.",
+      draw(g2, p) { diver(g2, 6 + 6 * g2.seg(p, 0, 0.9), 2); } },
+    { how: 3, title: "Terminal velocity", dur: 4,
+      text: "Drag has grown to the full 785 N: no net force, a steady 55.2 m/s (199 km/h). She covered 362 m before reaching 95 % of it.",
+      draw(g2, p) { diver(g2, 12 + 18 * g2.seg(p, 0, 0.8), 0); g2.chip(g2.W * 0.74, g2.H * 0.86, "v_t = √(2mg / ρC_dA) = 55.2 m/s", { tone: "s1", alpha: g2.seg(p, 0.6, 0.9) }); } },
+    { how: 4, title: "A throw lands short", dur: 5,
+      text: "A baseball thrown at 40 m/s and 45° would fly 163 m in a vacuum; drag at every point of the path brings it down after 95 m, on a steeper way down.",
+      draw(g2, p) { const R = Fv.R * 1.04, sx = (g2.W - 60) / R, sy = Math.min(sx, (g2.H - 60) / (Fv.H * 1.1)), M = (x, y) => [36 + x * sx, g2.H - 28 - y * sy];
+        g2.line([M(0, 0), M(R, 0)], { color: "axis", lw: 2 });
+        const u = g2.seg(p, 0, 0.75);
+        g2.line(Fv.pts.filter((q) => q[0] <= Fv.T * u).map((q) => M(q[1], q[2])), { color: "ink2", lw: 2, dash: [5, 4] });
+        g2.line(Fb.pts.filter((q) => q[0] <= Fb.T * u).map((q) => M(q[1], q[2])), { color: "s1", lw: 3 });
+        g2.chip(...M(Fv.R, Fv.H * 0.12), "no air: " + Fv.R.toFixed(0) + " m", { tone: "ink2", alpha: g2.seg(p, 0.75, 0.9), align: "right" });
+        g2.chip(...M(Fb.R, Fv.H * 0.2), "with drag: " + Fb.R.toFixed(0) + " m", { tone: "s1", alpha: g2.seg(p, 0.8, 1) }); } },
+  ];
+  L.flow({ title: "Watch drag catch up with the weight", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>
