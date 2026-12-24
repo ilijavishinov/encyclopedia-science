@@ -190,13 +190,13 @@ Concentration, molarity and dilution | concentration measures how much solute si
 Colligative properties and osmosis | dissolved particles lower freezing points, raise boiling points and drive water through membranes, regardless of their type
 
 ## Energy, rates and equilibrium in reactions
-Exothermic and endothermic reactions | reactions release or absorb heat depending on whether the bonds formed are stronger than the bonds broken
-Enthalpy, calorimetry and Hess's law | heat of reaction is measured with calorimeters, and because enthalpy is a state function, reaction steps add up
+Exothermic and endothermic reactions | reactions release or absorb heat depending on whether the bonds formed are stronger than the bonds broken | exo-endothermic
+Enthalpy, calorimetry and Hess's law | heat of reaction is measured with calorimeters, and because enthalpy is a state function, reaction steps add up | hess-law
 Bond enthalpies and enthalpies of formation | tables of average bond energies and formation enthalpies predict reaction heats
 Entropy and Gibbs free energy | spontaneity depends on ΔG = ΔH − TΔS, so temperature can flip which way a reaction runs | gibbs-free-energy
 Reaction rates and collision theory | reactions happen when particles collide hard enough and in the right orientation, so concentration, temperature and surface area speed them up | collision-theory
-Rate laws and reaction order | the rate depends on concentrations raised to powers found by experiment, and the integrated law tells how concentration decays
-Activation energy and the Arrhenius equation | the rate constant grows exponentially with temperature because more collisions clear the energy barrier
+Rate laws and reaction order | the rate depends on concentrations raised to powers found by experiment, and the integrated law tells how concentration decays | rate-laws
+Activation energy and the Arrhenius equation | the rate constant grows exponentially with temperature because more collisions clear the energy barrier | arrhenius
 Reaction mechanisms and the rate-determining step | most reactions run as a chain of elementary steps, and the slowest step controls the overall rate
 Catalysis | catalysts open a lower-energy pathway, speeding both directions without being used up
 Dynamic equilibrium and the equilibrium constant | forward and reverse reactions continue at equal rates, fixing a ratio of products to reactants, K | chemical-equilibrium
@@ -213,7 +213,7 @@ Titration curves and indicators | adding base to acid drop by drop traces an S-s
 Solubility equilibria and precipitation | sparingly soluble salts dissolve until the ion product reaches Ksp, and a common ion pushes it lower
 Oxidation states and redox reactions | in redox reactions electrons move from the substance oxidised to the substance reduced, tracked by oxidation numbers | redox
 Galvanic cells and electrode potentials | separating the two halves of a redox reaction forces electrons through a wire, with a voltage set by the electrode pair | galvanic-cells
-The Nernst equation | cell voltage changes with concentrations and falls to zero as the reaction reaches equilibrium
+The Nernst equation | cell voltage changes with concentrations and falls to zero as the reaction reaches equilibrium | nernst-equation
 Batteries and fuel cells | practical cells package redox reactions for portable power, and rechargeable ones run them backwards
 Electrolysis | an outside voltage drives non-spontaneous redox reactions, and the charge passed fixes the amount of product (Faraday)
 Corrosion | rusting is an electrochemical cell on the metal surface, which paint, galvanising and sacrificial anodes interrupt

@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rate laws and reaction order</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>.row3{display:flex;gap:6px}.row3>div{flex:1;min-width:0}</style>
+</head>
+<body data-topic="rate-laws">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Watch a reaction and the reactant disappears, but in what pattern? It depends on what each molecule needs in order to react. If every molecule simply has the same small chance per second to fall apart, like a radioactive nucleus, the more there are the more react: the amount halves in a fixed time, again and again. If two molecules must meet, the rate falls much faster as they thin out, because each one has fewer partners to find. And if the reaction needs a place on a busy catalyst surface, it runs at a fixed speed whatever the concentration, like a queue at a single checkout. The rate law, rate $= k[A]^n$, captures these patterns with one number, the order $n$. It cannot be read off the balanced equation; it is found by measuring, and the trick is to plot the data so that the right pattern shows up as a straight line.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Follow the concentration of a reactant $A$ over time, for example by its colour, the pressure of a gas or by titrating samples.</li>
+    <li>The rate is how fast $[A]$ falls, the steepness of that curve. Experiments show it follows a rate law, rate $= k[A]^n$, with an order $n$ that must be measured, not read from the equation.</li>
+    <li>Order 0: the rate is the same at any concentration, so $[A]$ falls in a straight line. This happens when a crowded catalyst surface sets the pace, as for ammonia on hot tungsten.</li>
+    <li>Order 1: every molecule has the same chance per second to react, so the rate is proportional to $[A]$ and the amount halves in a fixed half-life, as hydrogen peroxide does: 6.0 hours at 40 °C.</li>
+    <li>Order 2: two molecules must meet, so the rate goes as $[A]^2$ and slows down sharply; each half-life is twice as long as the one before.</li>
+    <li>Plot $[A]$, $\ln[A]$ and $1/[A]$ against time: only one of the three is a straight line, which gives the order, and its slope gives $k$.</li>
+  </ol>
+</div>
+<h2>Counting how fast (1850 → today)</h2>
+<p>The first rate law was measured in 1850 by Ludwig Wilhelmy in Heidelberg. He followed acid splitting cane sugar into glucose and fructose with a polarimeter, which measures how the sugar solution rotates polarised light, and found that the amount of sugar reacting per moment is proportional to the amount still there: a first-order law. In the 1860s Augustus Harcourt and William Esson in Oxford measured reactions of permanganate and of hydrogen peroxide in the same careful way, and Cato Guldberg and Peter Waage proposed the law of mass action (1864). In 1884 Jacobus van 't Hoff's "Études de dynamique chimique" sorted reactions by their order and showed how to find it from data, the method still taught today.</p>
+<p>Rate laws matter wherever timing matters: how long a drug stays in the blood (often first order, with a half-life), how fast ozone is destroyed in the stratosphere, how long a battery or a food lasts on the shelf. The order also tells chemists what happens at the molecular level, the subject of <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">collision theory</a>; how $k$ grows with temperature is the subject of <a href="../../13-thermochem-kinetics-equilibrium/arrhenius/index.html">the Arrhenius equation</a>. The <a href="../../09-atoms-nuclei-cosmos/half-life/index.html">half-life of radioactive nuclei</a> is the purest first-order process of all.</p>
+$$ \text{rate} = -\frac{d[A]}{dt} = k\,[A]^n $$
+<span class="fx"><b>In words:</b> $d[A]/dt$ is the slope of the concentration–time curve at one moment, how many mol/L disappear per second right now; the minus sign makes the rate positive because $[A]$ falls. The rate law says this slope is a constant $k$ times the concentration raised to the order $n$. Doubling $[A]$ leaves the rate unchanged for $n = 0$, doubles it for $n = 1$ and quadruples it for $n = 2$. (For a reaction $\mathrm{2A \rightarrow}$ products some books put a factor $\tfrac12$ in front; here $k$ is defined by how fast $[A]$ itself falls.)<span class="sym">$[A]$ — concentration of the reactant (mol/L); $t$ — time (s); $k$ — rate constant, in mol L⁻¹ s⁻¹ for $n = 0$, s⁻¹ for $n = 1$, L mol⁻¹ s⁻¹ for $n = 2$; $n$ — order of the reaction in $A$ (no unit)</span></span>
+$$ [A] = [A]_0 - kt, \qquad \ln[A] = \ln[A]_0 - kt, \qquad \frac{1}{[A]} = \frac{1}{[A]_0} + kt $$
+<span class="fx"><b>In words:</b> the integrated rate laws for orders 0, 1 and 2, found by adding up the tiny drops in $[A]$ over time. Each is a straight line in disguise: for order 0 the concentration itself falls in a line; for order 1 its logarithm does; for order 2 its reciprocal rises in a line. Plotting the measurements in all three ways and seeing which is straight is the classic way to find the order, and the slope is $\mp k$.<span class="sym">$[A]_0$ — starting concentration (mol/L); $\ln$ — natural logarithm</span></span>
+$$ t_{1/2} = \frac{[A]_0}{2k} \;(n = 0), \qquad t_{1/2} = \frac{\ln 2}{k} \;(n = 1), \qquad t_{1/2} = \frac{1}{k[A]_0} \;(n = 2) $$
+<span class="fx"><b>In words:</b> the half-life is the time for half of the reactant to go. Only for first order is it independent of how much you start with, which makes it a property of the substance, as for radioactive isotopes and many drugs. For zero order a fuller start takes longer to halve; for second order a fuller start halves faster, and as the reaction proceeds each half-life doubles.<span class="sym">$t_{1/2}$ — half-life (s); $\ln 2 = 0.693$</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The order is the coefficient in the balanced equation."</b> Only for a single elementary step. The decomposition $\mathrm{2N_2O_5 \rightarrow 4NO_2 + O_2}$ is first order in $\mathrm{N_2O_5}$, not second, because its slowest step involves one molecule.</li>
+  <li><b>"Every reaction has a fixed half-life."</b> Only first-order reactions do. A second-order reaction takes longer and longer for each halving.</li>
+  <li><b>"The rate constant is the rate."</b> The rate falls as the reactant is used up; $k$ stays the same during the run. It changes with temperature, and with a catalyst.</li>
+  <li><b>"Zero order means it doesn't react."</b> It means the rate does not depend on the concentration, until the reactant runs out.</li>
+</ul></div>
+<p><b>About the model.</b> The concentration follows the exact integrated rate law of the chosen order. The thirteen "measurements" are taken at equal intervals until 90 % of $A$ has reacted, and each has a relative error drawn from a fixed list of pseudo-random numbers times the noise setting, so the same settings always give the same data. Each panel fits a straight line by least squares and reports $R^2$, the share of the variation the line explains (1 = perfectly straight). Presets use the worked examples of OpenStax "Chemistry 2e", section 12.4: ammonia on hot tungsten ($k = 1.3 \times 10^{-6}\,\mathrm{mol\,L^{-1}\,s^{-1}}$, 0.0028 mol/L), hydrogen peroxide at 40 °C ($3.21 \times 10^{-5}\,\mathrm{s^{-1}}$, 1.000 mol/L), cyclobutane at 500 °C ($9.2 \times 10^{-3}\,\mathrm{s^{-1}}$) and the dimerisation of butadiene ($0.0576\,\mathrm{L\,mol^{-1}\,min^{-1}}$, 0.200 mol/L). Real reactions can change order as conditions change; ammonia on tungsten is zero order only while the surface stays covered.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default is hydrogen peroxide, first order: only the $\ln[A]$ panel is straight ($R^2$ = 0.9999, the other two about 0.91), and its slope gives $k = 3.21 \times 10^{-5}\,\mathrm{s^{-1}}$, the true value to three digits. The half-life is 6.0 h: 1.00, 0.50, 0.25 mol/L at 0, 6 and 12 hours.</li>
+  <li>Change the starting concentration: for first order the half-life stays at 6.0 h. Choose butadiene (second order): the half-life is 86.8 min at 0.200 mol/L, and 173.6 min at 0.100 mol/L. Only the $1/[A]$ panel is straight.</li>
+  <li>Choose ammonia on tungsten: $[A]$ itself falls in a straight line and the half-life is 17.9 min. Here $\ln[A]$ and $1/[A]$ bend.</li>
+  <li>Raise the noise to 5 %: with the default first-order data the $R^2$ of the straight panel drops to 0.997 and the fitted $k$ becomes $3.23 \times 10^{-5}\,\mathrm{s^{-1}}$, while the bent panels stay near 0.91. Following a reaction over several half-lives is what makes the curvature, and the order, clear.</li>
+</ul></div>
+<div class="refs">References: L. Wilhelmy, "Über das Gesetz, nach welchem die Einwirkung der Säuren auf den Rohrzucker stattfindet", Annalen der Physik und Chemie 81, 413–433 and 499–526 (1850); A. V. Harcourt and W. Esson, "On the laws of connexion between the conditions of a chemical change and its amount", Philosophical Transactions of the Royal Society 156, 193–221 (1866); J. H. van 't Hoff, "Études de dynamique chimique" (Frederik Muller, Amsterdam, 1884); OpenStax, "Chemistry 2e" (2019), sections 12.3 (rate laws) and 12.4 (integrated rate laws); K. J. Laidler, "Chemical Kinetics", 3rd edition (Harper and Row, 1987); IUPAC, "Compendium of Chemical Terminology" (Gold Book): order of reaction, rate constant, half-life.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="row3"><div class="viz"><canvas id="c1"></canvas></div><div class="viz"><canvas id="c2"></canvas></div><div class="viz"><canvas id="c3"></canvas></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const EPS = [0.50, -1.14, 0.65, 1.52, -0.23, -0.23, 1.58, 0.77, -0.47, 0.54, -0.46, -0.47, 0.24];   // fixed pseudo-random errors
+const PRE = {   // OpenStax Chemistry 2e, section 12.4 worked examples; k in mol/L and seconds
+  nh3: { name: "NH₃ on hot tungsten (zero order)", n: 0, k: 1.3e-6, a0: 0.0028 },
+  h2o2: { name: "H₂O₂ decomposing at 40 °C (first order)", n: 1, k: 3.21e-5, a0: 1.0 },
+  c4h8: { name: "cyclobutane → 2 ethylene at 500 °C (first order)", n: 1, k: 9.2e-3, a0: 0.1 },
+  c4h6: { name: "butadiene dimerising (second order)", n: 2, k: 0.0576 / 60, a0: 0.2 },
+};
+const KU = ["mol L⁻¹ s⁻¹", "s⁻¹", "L mol⁻¹ s⁻¹"];
+let curN = 1;   // order shown in the k slider's unit
+const P = new L.Plot("#c", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 58, r: 12, t: 12, b: 34 } });
+const PS = ["#c1", "#c2", "#c3"].map((s) => new L.Plot(s, { height: 170, xlim: [0, 1], ylim: [0, 1], pad: { l: 40, r: 6, t: 24, b: 26 } }));
+const sci = (x, d = 2) => { if (x === 0) return "0"; const e = Math.floor(Math.log10(Math.abs(x))); if (e >= -2 && e < 4) return x.toPrecision(d + 1);
+  const m = x / 10 ** e, sup = String(e).split("").map((c) => c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""); return m.toFixed(d) + " × 10" + sup; };
+const ui = L.controls("#ctl", {
+  pre: { type: "select", label: "reaction", options: Object.fromEntries(Object.entries(PRE).map(([k, v]) => [k, v.name]).concat([["custom", "custom (set order, k and [A]₀)"]])), value: "h2o2" },
+  n: { type: "select", label: "order n", options: { 0: "0 (zero order)", 1: "1 (first order)", 2: "2 (second order)" }, value: "1" },
+  lk: { label: "rate constant k (log scale)", min: -8, max: 0, step: 0.01, value: Math.log10(3.21e-5), fmt: (v) => sci(10 ** v) + " " + KU[curN] },
+  la: { label: "starting concentration [A]₀ (log scale)", min: -3, max: 0.3, step: 0.01, value: 0, fmt: (v) => sci(10 ** v) + " mol/L" },
+  noise: { label: "measurement noise", min: 0, max: 5, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " %" },
+  btns: { type: "buttons", items: [{ label: "▶ Take the measurements", primary: true, id: "play" }] },
+}, (key) => {
+  if (key === "pre" && PRE[ui.v.pre]) { const p = PRE[ui.v.pre]; ui.set("n", String(p.n), false); ui.set("lk", Math.log10(p.k), false); ui.set("la", Math.log10(p.a0), false); }
+  else if (key === "n" || key === "lk" || key === "la") ui.set("pre", "custom", false);
+  if (+ui.v.n !== curN) { curN = +ui.v.n; ui.set("lk", ui.v.lk, false); }
+  shown = 13; draw();
+});
+let shown = 13;   // number of measurements visible
+function model() {
+  const n = +ui.v.n, k = 10 ** ui.v.lk, a0 = 10 ** ui.v.la;
+  const conc = (t) => n === 0 ? Math.max(0, a0 - k * t) : n === 1 ? a0 * Math.exp(-k * t) : a0 / (1 + k * a0 * t);
+  const th = n === 0 ? a0 / (2 * k) : n === 1 ? Math.LN2 / k : 1 / (k * a0);
+  const tmax = n === 0 ? 1.8 * th : n === 1 ? Math.log2(10) * th : 9 * th;   // until 90 % has reacted
+  const data = EPS.map((e, i) => { const t = tmax * i / 12; return [t, conc(t) * (1 + ui.v.noise / 100 * e)]; });
+  return { n, k, a0, conc, th, tmax, data };
+}
+function fit(xs, ys) {
+  const mx = L.mean(xs), my = L.mean(ys); let sxy = 0, sxx = 0, syy = 0;
+  xs.forEach((x, i) => { sxy += (x - mx) * (ys[i] - my); sxx += (x - mx) ** 2; syy += (ys[i] - my) ** 2; });
+  const b = sxy / sxx, a = my - b * mx; let ss = 0; xs.forEach((x, i) => { ss += (ys[i] - a - b * x) ** 2; });
+  return { a, b, r2: 1 - ss / syy };
+}
+function tfmt(t) { const [u, n] = unit(t); return L.fmt(t / u, 1) + " " + n; }
+function unit(tmax) { return tmax > 3 * 3600 ? [3600, "h"] : tmax > 180 ? [60, "min"] : [1, "s"]; }
+function analyse(m) {
+  const xs = m.data.map((d) => d[0]), tr = [(c) => c, (c) => Math.log(c), (c) => 1 / c];
+  return tr.map((f, j) => { const ys = m.data.map((d) => f(d[1])), r = fit(xs, ys); return { ys, ...r, k: j === 2 ? r.b : -r.b }; });
+}
+function draw() {
+  const m = model(), [us, un] = unit(m.tmax), fits = analyse(m), best = fits.reduce((bi, f, j) => f.r2 > fits[bi].r2 ? j : bi, 0);
+  P.setLimits([0, m.tmax / us * 1.02], [0, m.a0 * 1.12]);
+  P.clear().axes({ xlabel: "time (" + un + ")", ylabel: "[A] (mol/L)" });
+  P.fn((t) => m.conc(t * us), { from: 0, to: m.tmax / us * 1.02, color: L.col("s1"), width: 2 });
+  for (let h = 1; h <= 3; h++) {   // successive half-lives
+    let t = 0; if (m.n === 0) t = m.a0 * (1 - 0.5 ** h) / m.k; else if (m.n === 1) t = h * m.th; else t = (2 ** h - 1) / (m.k * m.a0);
+    if (t > m.tmax * 1.02) break;
+    P.line([t / us, t / us, 0], [0, m.a0 * 0.5 ** h, m.a0 * 0.5 ** h], { color: L.col("ink2"), width: 1, dash: [2, 3] });
+    P.text("t½ #" + h + ": " + L.fmt(t / us, 1) + " " + un, t / us, m.a0 * 0.5 ** h, { size: 10.5, color: L.col("ink2"), align: "left", dx: 4, dy: -8 });
+  }
+  P.points(m.data.slice(0, shown).map((d) => [d[0] / us, d[1]]), { r: 4, color: L.col("s2") });
+  const ttl = ["[A]: straight if n = 0", "ln[A]: straight if n = 1", "1/[A]: straight if n = 2"];
+  PS.forEach((Q, j) => {
+    const f = fits[j], ys = f.ys, lo = Math.min(...ys), hi = Math.max(...ys), pd = (hi - lo) * 0.1 || 1;
+    Q.setLimits([0, m.tmax / us * 1.02], [lo - pd, hi + pd]);
+    Q.clear().axes({ xfmt: (v) => L.fmt(v, 1), yfmt: (v) => L.fmt(v, Math.abs(hi) < 1 ? 3 : 1) });
+    if (shown >= 13) Q.fn((t) => f.a + f.b * t * us, { from: 0, to: m.tmax / us * 1.02, color: j === best ? L.col("s3") : L.col("s8"), width: 1.8, dash: j === best ? null : [5, 3] });
+    Q.points(m.data.slice(0, shown).map((d, i) => [d[0] / us, ys[i]]), { r: 3, color: L.col("s2") });
+    Q.text(ttl[j], Q.pl + 2, 2, { px: true, size: 11, weight: j === best && shown >= 13 ? "bold" : null, color: L.col("ink"), align: "left", baseline: "top" });
+    if (shown >= 13) Q.text("R² = " + f.r2.toFixed(4), Q.pr - 4, f.b > 0 ? Q.pb - 4 : Q.pt + 4, { px: true, size: 11, color: j === best ? L.col("s3") : L.col("s8"), align: "right", baseline: f.b > 0 ? "bottom" : "top" });
+  });
+  L.readout("#ro", { "rate law": "rate = k[A]" + (m.n === 0 ? "⁰ = k" : m.n === 1 ? "" : "²"), "true k": sci(m.k) + " " + KU[m.n], "first half-life t½": tfmt(m.th),
+    "straightest plot": ["[A]", "ln[A]", "1/[A]"][best] + " → order " + best, ["k from its slope"]: sci(fits[best].k) + " " + KU[best],
+    "R² of [A], ln[A], 1/[A]": fits.map((f) => f.r2.toFixed(4)).join(", ") });
+}
+P.ondraw = draw; PS.forEach((Q) => { Q.ondraw = draw; });
+L.legend("#leg", [{ label: "true concentration", color: L.col("s1"), kind: "line" }, { label: "measurements", color: L.col("s2"), kind: "dot" },
+  { label: "best straight line (green) / poor fits (red, dashed)", color: L.col("s3"), kind: "line" }]);
+let acc = 0;
+const loop = L.loop((dt) => { acc += dt; if (acc > 0.35) { acc = 0; shown = Math.min(13, shown + 1); draw(); } if (shown >= 13) { draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Take the measurements", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (shown >= 13) { shown = 0; acc = 0; draw(); } }, true);
+function init() { shown = 13; }
+
+// mechanism flow: what the three orders mean for molecules
+(() => {
+  const R = L.Random(7), pos = L.range(64).map(() => [R.u(), R.u()]), order = R.shuffle(L.range(64));
+  const flask = (g, x, y, w, h, alive, tone) => {   // alive: number of A molecules still present
+    g.box(x, y, w, h, { fill: g.a("s1", 0.05), stroke: "ink2" });
+    pos.forEach((p, i) => { if (order.indexOf(i) < alive) g.dot(x + 8 + p[0] * (w - 16), y + 8 + p[1] * (h - 16), 4.5, { tone: tone || "s1" }); });
+  };
+  const bars = (g, x, y, w, h, n) => {   // rate at [A] = 1, 0.5, 0.25 for order n
+    const vals = [1, 0.5, 0.25].map((c) => c ** n); y += 26; h -= 26;
+    vals.forEach((v, i) => { const bw = (w - 20) / 3, bx = x + i * (bw + 10); g.box(bx, y + h * (1 - v), bw, h * v, { tone: "s2" });
+      g.text(bx + bw / 2, y + h + 12, "[A] = " + [1, 0.5, 0.25][i], { size: 10.5, color: "ink2" }); g.text(bx + bw / 2, y + h * (1 - v) - 9, "rate " + v, { size: 10.5, color: "ink" }); });
+    g.text(x + w * 0.42, y - 30, "order " + n, { size: 12, bold: true, color: "ink" });
+  };
+  const tl = (g, x, y, w, marks, lab) => {   // a time line with half-life ticks
+    g.line([[x, y], [x + w, y]], { color: "axis", lw: 1.5 });
+    marks.forEach(([t, s]) => { g.line([[x + t * w, y - 5], [x + t * w, y + 5]], { color: "ink2", lw: 1.5 }); g.text(x + t * w, y + 16, s, { size: 10.5, color: "ink2" }); });
+    g.text(x + w, y - 12, lab, { size: 10.5, color: "ink2", align: "right" });
+  };
+  const steps = [
+    { how: 0, title: "Follow the reactant", dur: 3.5,
+      text: "A flask with 64 molecules of A (1.00 mol/L). We watch how many are left as time passes.",
+      draw(g, p) { flask(g, g.W * 0.08, 30, g.W * 0.38, g.H - 70, 64); g.chip(g.W * 0.72, g.H * 0.45, "[A] = 1.00 mol/L at t = 0", { tone: "s1", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 1, title: "Rate = k [A]ⁿ", dur: 4.5,
+      text: "Halve the concentration and the rate stays the same ($n = 0$), halves ($n = 1$) or drops to a quarter ($n = 2$). The order is measured, not read from the equation.",
+      draw(g, p) { const w = (g.W - 100) / 3; [0, 1, 2].forEach((n, i) => { if (g.seg(p, i * 0.25, i * 0.25 + 0.2) > 0) bars(g, 20 + i * (w + 30), 40, w, g.H - 90, n); }); } },
+    { how: 2, title: "Order 0: a fixed pace", dur: 4.5,
+      text: "Only 8 sites on a catalyst surface, all busy: 8 molecules react per tick whatever is left. 64 → 56 → 48 … a straight line, gone after 8 ticks.",
+      draw(g, p) { const tick = Math.floor(g.seg(p, 0.05, 0.95) * 4), left = 64 - 8 * tick; flask(g, g.W * 0.08, 30, g.W * 0.38, g.H - 90, left);
+        for (let s = 0; s < 8; s++) g.box(g.W * 0.08 + s * (g.W * 0.38 / 8) + 2, g.H - 52, g.W * 0.38 / 8 - 4, 14, { tone: "s4" });
+        g.text(g.W * 0.27, g.H - 26, "catalyst surface: 8 sites", { size: 10.5, color: "ink2" });
+        g.chip(g.W * 0.72, g.H * 0.4, left + " left after " + tick + " ticks", { tone: "s2" }); tl(g, g.W * 0.55, g.H * 0.65, g.W * 0.38, [[0, "0"], [0.5, "4"], [1, "8"]], "ticks"); } },
+    { how: 3, title: "Order 1: a fixed chance each", dur: 5,
+      text: "Each molecule has the same chance per second to react, so half go in every half-life: 64 → 32 → 16. For H₂O₂ at 40 °C the half-life is $\\ln 2/k = 6.0$ h each time.",
+      draw(g, p) { const h = Math.floor(g.seg(p, 0.05, 0.95) * 2.999), left = 64 / 2 ** h; flask(g, g.W * 0.08, 30, g.W * 0.38, g.H - 70, left);
+        g.chip(g.W * 0.72, g.H * 0.4, left + " left after " + h + " half-lives (" + 6 * h + " h)", { tone: "s2" }); tl(g, g.W * 0.55, g.H * 0.65, g.W * 0.38, [[0, "0"], [0.5, "6 h"], [1, "12 h"]], "equal half-lives"); } },
+    { how: 4, title: "Order 2: partners get scarce", dur: 5,
+      text: "Two molecules must meet. With half as many, each finds a partner half as often, so the rate drops to a quarter: 64 → 32 takes 1 unit, 32 → 16 two more, 16 → 8 four more.",
+      draw(g, p) { const h = Math.floor(g.seg(p, 0.05, 0.95) * 3.999), left = 64 / 2 ** h; flask(g, g.W * 0.08, 30, g.W * 0.38, g.H - 70, left, "s7");
+        g.chip(g.W * 0.72, g.H * 0.4, left + " left at t = " + (2 ** h - 1), { tone: "s7" }); tl(g, g.W * 0.55, g.H * 0.65, g.W * 0.38, [[0, "0"], [1 / 7, "1"], [3 / 7, "3"], [1, "7"]], "each half-life doubles"); } },
+    { how: 5, title: "Find the straight plot", dur: 5,
+      text: "For first-order data, $[A]$ and $1/[A]$ bend but $\\ln[A]$ falls in a straight line; its slope is $-k$. That identifies the order.",
+      draw(g, p) { const w = (g.W - 100) / 3, h = g.H - 100, ts = L.linspace(0, 3.32, 13), cs = ts.map((t) => Math.exp(-Math.LN2 * t));
+        [[(c) => c, "[A]"], [(c) => Math.log(c), "ln[A]"], [(c) => 1 / c, "1/[A]"]].forEach(([f, lab], j) => {
+          const x0 = 20 + j * (w + 30), y0 = 40, ys = cs.map(f), lo = Math.min(...ys), hi = Math.max(...ys), on = g.seg(p, j * 0.25, j * 0.25 + 0.2);
+          if (on <= 0) return; g.line([[x0, y0], [x0, y0 + h], [x0 + w, y0 + h]], { color: "axis", lw: 1 });
+          ts.forEach((t, i) => g.dot(x0 + t / 3.32 * w, y0 + h - (ys[i] - lo) / (hi - lo) * h, 3.5, { tone: "s2", alpha: on }));
+          g.text(x0 + w / 2, y0 - 12, lab + (j === 1 ? ": straight" : ": curved"), { size: 11.5, bold: j === 1, color: j === 1 ? "s3" : "ink2" }); }); } },
+  ];
+  L.flow({ title: "Watch the three orders run", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

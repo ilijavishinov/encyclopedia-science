@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Nernst equation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="nernst-equation">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A battery's voltage measures how eager its reaction is to keep going. A fresh cell, full of reactants and with little product, pushes hard. As it runs, reactants are used up and products pile up, so the push weakens. When the mixture reaches chemical equilibrium there is no push at all: zero volts, a flat battery, even though every atom and ion is still there. The Nernst equation says how strongly the voltage depends on the mixture: not in proportion, but with the logarithm of the ratio of products to reactants. Every factor of ten in that ratio costs the same small step of voltage, 59 millivolts at room temperature for each electron the reaction moves. That is why a cell's voltage stays almost flat for most of its life.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A cell's voltage is the Gibbs energy of its reaction per charge moved: $E = -\Delta G/(nF)$. For the Daniell cell, $\mathrm{Zn + Cu^{2+} \rightarrow Zn^{2+} + Cu}$, two electrons move per zinc atom.</li>
+    <li>The Gibbs energy depends on the mixture through the reaction quotient $Q$, products over reactants: $\Delta G = \Delta G^\circ + RT\ln Q$, with $Q = [\mathrm{Zn^{2+}}]/[\mathrm{Cu^{2+}}]$ here.</li>
+    <li>Dividing by $-nF$ gives the Nernst equation, $E = E^\circ - (RT/nF)\ln Q$: at 25 °C the voltage drops by $0.0592/n$ V, 29.6 mV for the Daniell cell, every time $Q$ grows tenfold.</li>
+    <li>As the cell delivers current, zinc ions are made and copper ions used up, so $Q$ rises and the voltage falls along the Nernst line.</li>
+    <li>When $Q$ reaches the equilibrium constant $K$, $E = 0$ and the current stops. So $E^\circ = (RT/nF)\ln K$: the standard voltage is a measure of $K$, $10^{37}$ for the Daniell cell.</li>
+  </ol>
+</div>
+<h2>Nernst (1889): the voltage of ions</h2>
+<p>By the 1880s the standard voltages of many cells were known (see <a href="../../14-acids-redox/galvanic-cells/index.html">galvanic cells</a>), and it was clear that they shifted a little with the concentrations of the solutions. Josiah Willard Gibbs and Hermann von Helmholtz had shown that a cell's voltage measures the free energy of its reaction. In 1889 the 25-year-old Walther Nernst, working in Wilhelm Ostwald's laboratory in Leipzig, combined this with the new theory of ions in solution of Svante Arrhenius and the osmotic ideas of Jacobus van 't Hoff. He pictured each metal as having a "solution pressure" pushing its ions into the water, opposed by the ions already there, and derived the logarithmic law, which he confirmed with concentration cells. Nernst went on to state the third law of thermodynamics and received the Nobel Prize in Chemistry in 1920.</p>
+<p>The equation is everywhere. A pH meter is a cell whose voltage changes by 59.16 mV for every pH unit at 25 °C, read through the <a href="../../14-acids-redox/ph-scale/index.html">pH scale</a>; ion-selective electrodes measure fluoride in drinking water and potassium in blood the same way. Every nerve cell keeps more potassium inside than outside, and the Nernst equation gives the voltage across its membrane at which potassium stops leaking out, about −90 mV. And it explains why a battery's state of charge is hard to read from its voltage: the logarithm hides most of the change.</p>
+$$ \Delta G = \Delta G^\circ + RT\ln Q $$
+<span class="fx"><b>In words:</b> the Gibbs energy change of a reaction in an actual mixture is its standard value plus a correction for how far the mixture is from standard (1 mol/L for each dissolved species). Much product and little reactant ($Q$ large) makes $\Delta G$ less negative: the reaction is less eager. This is the same rule that drives a mixture towards <a href="../../13-thermochem-kinetics-equilibrium/chemical-equilibrium/index.html">chemical equilibrium</a>.<span class="sym">$\Delta G$ — Gibbs energy change per mole of reaction (J/mol); $\Delta G^\circ$ — standard value (J/mol); $R$ — molar gas constant, $8.314\,462\,618\,\mathrm{J/(mol\,K)}$; $T$ — temperature (K); $Q$ — reaction quotient (no unit), products over reactants, each concentration in mol/L raised to its coefficient (solids left out)</span></span>
+$$ E = E^\circ - \frac{RT}{nF}\ln Q = E^\circ - \frac{0.05916\,\mathrm{V}}{n}\,\log_{10} Q \quad (25\,{}^\circ\mathrm{C}) $$
+<span class="fx"><b>In words:</b> the Nernst equation. The cell voltage is the standard voltage minus a small term that grows with the logarithm of $Q$. At $Q = 1$, $E = E^\circ$. Each factor of ten in $Q$ shifts the voltage by 59.16 mV divided by the number of electrons per reaction. The factor $RT/F$ is 25.69 mV at 25 °C and grows in proportion to the absolute temperature.<span class="sym">$E$ — cell voltage (V); $E^\circ$ — standard cell voltage, cathode minus anode standard potentials (V); $n$ — electrons transferred per reaction; $F$ — Faraday constant, $96\,485.332\,12\,\mathrm{C/mol}$ (CODATA 2022, exact); $RT\ln 10/F = 0.059\,16\,\mathrm{V}$ at 298.15 K</span></span>
+$$ E^\circ = \frac{RT}{nF}\ln K \qquad\Longleftrightarrow\qquad K = 10^{\,nE^\circ/0.05916\,\mathrm{V}} \;\;(25\,{}^\circ\mathrm{C}) $$
+<span class="fx"><b>In words:</b> at equilibrium the voltage is zero, so setting $E = 0$ and $Q = K$ in the Nernst equation links the standard voltage to the equilibrium constant. Large voltages mean astronomically large $K$: the Daniell cell's 1.099 V gives $K = 1.4 \times 10^{37}$, so the copper ions run out long before equilibrium. A cell of only 11 mV, tin against lead, has $K = 2.4$ and reaches equilibrium with plenty of both ions left.<span class="sym">$K$ — equilibrium constant of the cell reaction (no unit)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A flat battery has run out of charge."</b> Its charges are all still there and it is still electrically neutral. Its reaction has reached equilibrium, or one reactant is used up, so there is no Gibbs energy left to push electrons.</li>
+  <li><b>"The voltage is proportional to the concentration."</b> It depends on the logarithm: diluting the copper sulfate of a Daniell cell a hundredfold lowers its voltage by only 59 mV, about 5 %.</li>
+  <li><b>"E° is the voltage of the cell."</b> It is the voltage only when every dissolved species is at 1 mol/L (more exactly, unit activity). Real cells are rarely at standard conditions.</li>
+  <li><b>"A reaction with positive E° always runs forward."</b> If the mixture already holds more product than at equilibrium ($Q &gt; K$), $E$ is negative and the reaction runs backwards.</li>
+</ul></div>
+<p><b>About the model.</b> Standard potentials from OpenStax "Chemistry 2e", appendix L (Zn −0.7618 V, Cu +0.337 V, Sn −0.1375 V, Pb −0.1262 V). Concentrations are used in place of activities, which is only approximate above about 0.01 mol/L, and $E^\circ$ is kept at its 25 °C value when the temperature changes: only the factor $RT/nF$ changes, which is the main effect for a concentration cell. The voltmeter is ideal (draws no current). For <b>▶ Let the cell run</b>, each half-cell holds 100 mL and the cell drives a 1 Ω resistor; the cell's own resistance and the slow supply of ions to the electrodes are ignored, so a real cell's voltage falls sooner. The run is stepped with a fourth-order Runge–Kutta method and stops when the voltage is below 0.1 mV, the cathode's ions are used up, or after 2000 hours.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default Daniell cell with both solutions at 1 mol/L reads $E = E^\circ = 1.099$ V. Set the copper ions to 0.01 mol/L: $Q = 100$ and the voltage drops by only $2 \times 29.6$ mV, to 1.040 V.</li>
+  <li>Back at 1 mol/L, press <b>▶ Let the cell run</b>. The voltage stays above 1.04 V for almost five hours, then drops quickly in the last minutes as the last copper ions are used up. The run stops when only a millionth of them is left, at $Q \approx 2 \times 10^{6}$ and still 0.91 V on paper: $Q$ never gets near $K = 1.4 \times 10^{37}$.</li>
+  <li>Choose tin against lead, both at 1 mol/L: only 11.3 mV. Let it run: over hundreds of hours the voltage sinks towards zero as $Q$ approaches $K = 2.4$, with 1.41 mol/L of tin ions and 0.59 mol/L of lead ions left. Now set the lead ions to 0.1 mol/L: $Q = 10 &gt; K$ and $E = -18$ mV, so the reaction runs backwards and lead dissolves.</li>
+  <li>Choose the copper concentration cell (0.01 against 1 mol/L): 59.2 mV at 25 °C. Warm it to 100 °C: 74.0 mV, larger in proportion to the absolute temperature.</li>
+</ul></div>
+<div class="refs">References: W. Nernst, "Die elektromotorische Wirksamkeit der Ionen", Zeitschrift für physikalische Chemie 4, 129–181 (1889); J. W. Gibbs, "On the Equilibrium of Heterogeneous Substances", Transactions of the Connecticut Academy of Arts and Sciences 3 (1876–1878); OpenStax, "Chemistry 2e" (2019), section 17.4 (potential, free energy and equilibrium) and appendix L (standard electrode potentials); A. J. Bard and L. R. Faulkner, "Electrochemical Methods", 2nd edition (Wiley, 2001), chapter 2; P. Atkins and J. de Paula, "Physical Chemistry" (Oxford University Press), chapter on electrochemistry; E. R. Kandel et al., "Principles of Neural Science" (McGraw-Hill), chapter on membrane potential; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022" (Faraday constant, molar gas constant).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c0"></canvas></div>
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const F = 96485.33212, RG = 8.314462618, VOL = 0.1, RLOAD = 1, LN10 = Math.log(10);   // C/mol, J/(mol K), L, ohm
+const CELL = {   // left electrode = anode as written, right = cathode; both ions 2+, so n = 2 and Q = c_left / c_right
+  dan: { name: "Daniell: Zn | Zn²⁺ ‖ Cu²⁺ | Cu", L: "Zn", R: "Cu", li: "Zn²⁺", ri: "Cu²⁺", E0: 0.337 - (-0.7618), cl: 1, cr: 1 },
+  snpb: { name: "tin against lead: Sn | Sn²⁺ ‖ Pb²⁺ | Pb", L: "Sn", R: "Pb", li: "Sn²⁺", ri: "Pb²⁺", E0: -0.1262 - (-0.1375), cl: 1, cr: 1 },
+  conc: { name: "concentration cell: Cu | Cu²⁺ ‖ Cu²⁺ | Cu", L: "Cu", R: "Cu", li: "Cu²⁺", ri: "Cu²⁺", E0: 0, cl: 0.01, cr: 1 },
+};
+const N = 2;
+let curCell = "dan";   // the cell whose ion names the sliders show
+const P0 = new L.Plot("#c0", { height: 170, xlim: [0, 10], ylim: [0, 4], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const P = new L.Plot("#c", { height: 270, xlim: [-4, 4], ylim: [0, 1], pad: { l: 56, r: 12, t: 12, b: 34 } });
+const P2 = new L.Plot("#c2", { height: 190, xlim: [0, 1], ylim: [0, 1], pad: { l: 56, r: 12, t: 10, b: 34 } });
+const lg = (v) => Math.log10(v);
+const ui = L.controls("#ctl", {
+  cell: { type: "select", label: "cell", options: Object.fromEntries(Object.entries(CELL).map(([k, v]) => [k, v.name])), value: "dan" },
+  cl: { label: "left ions (anode side), log scale", min: -3, max: 0.3, step: 0.01, value: 0, fmt: (v) => ion(0) + " " + cfmt(10 ** v) + " mol/L" },
+  cr: { label: "right ions (cathode side), log scale", min: -3, max: 0.3, step: 0.01, value: 0, fmt: (v) => ion(1) + " " + cfmt(10 ** v) + " mol/L" },
+  T: { label: "temperature", min: 0, max: 100, step: 1, value: 25, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Let the cell run", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, (key) => {
+  if (key === "cell") { curCell = ui.v.cell; const c = CELL[ui.v.cell]; ui.set("cl", lg(c.cl), false); ui.set("cr", lg(c.cr), false); }
+  init(); draw();
+});
+function ion(i) { const c = CELL[curCell]; return i ? c.ri : c.li; }
+function cfmt(c) { return c >= 0.1 ? c.toFixed(2) : c >= 0.001 ? c.toPrecision(2) : c.toExponential(1); }
+const sci = (x) => { if (!isFinite(x)) return "∞"; const e = Math.floor(Math.log10(x)); if (e >= -2 && e < 4) return x.toPrecision(3);
+  const m = x / 10 ** e, sup = String(e).split("").map((c) => c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""); return m.toFixed(1) + " × 10" + sup; };
+const TK = () => ui.v.T + 273.15, slope = () => RG * TK() * LN10 / (N * F);   // volts per decade of Q
+const Ecell = (cl, cr) => CELL[ui.v.cell].E0 - slope() * lg(cl / cr);
+const logK = () => CELL[ui.v.cell].E0 / slope();
+let run = null, tshow = 0;   // precomputed discharge and the time shown (s)
+function simulate() {   // x = mol/L of reaction run (negative = backwards); dx/dt = I/(nFV), I = E/R_load
+  const c = CELL[ui.v.cell], cl0 = 10 ** ui.v.cl, cr0 = 10 ** ui.v.cr, K = 10 ** logK();
+  const xeq = (K * cr0 - cl0) / (1 + K);   // where Q = K
+  const rate = (x) => Ecell(cl0 + x, cr0 - x) / (RLOAD * N * F * VOL);
+  const out = [{ t: 0, x: 0, E: Ecell(cl0, cr0) }];
+  let x = 0, t = 0;
+  for (let i = 0; i < 4000; i++) {
+    const r0 = rate(x); if (Math.abs(out[out.length - 1].E) < 1e-4) break;
+    const gap = Math.abs(xeq - x), dt = Math.min(1800, 0.02 * gap / Math.abs(r0));
+    const k1 = r0, k2 = rate(x + dt / 2 * k1), k3 = rate(x + dt / 2 * k2), k4 = rate(x + dt * k3);
+    x += dt / 6 * (k1 + 2 * k2 + 2 * k3 + k4); t += dt;
+    const cl = cl0 + x, cr = cr0 - x;
+    out.push({ t, x, E: Ecell(cl, cr) });
+    if (cr < 1e-6 * cr0 || cl < 1e-6 * cl0 || t > 2000 * 3600) break;
+  }
+  return { pts: out, cl0, cr0, tEnd: t };
+}
+function nowState() {   // interpolate the run at tshow
+  const pts = run.pts; let i = 0; while (i < pts.length - 1 && pts[i + 1].t <= tshow) i++;
+  const a = pts[i], b = pts[Math.min(i + 1, pts.length - 1)], u = b.t > a.t ? L.clamp((tshow - a.t) / (b.t - a.t), 0, 1) : 0;
+  const x = a.x + (b.x - a.x) * u; return { x, cl: run.cl0 + x, cr: run.cr0 - x, i };
+}
+function drawCell(s, E) {
+  const c = CELL[ui.v.cell], ctx = P0.ctx; P0.clear();
+  const W = P0.W, H = P0.H, bw = W * 0.26, bh = H * 0.5, y0 = H * 0.38, xl = W * 0.12, xr = W - xl - bw;
+  const tint = (conc, tone) => L.rgba(L.col(tone), L.clamp(0.08 + 0.35 * (lg(conc) + 3) / 3.3, 0.05, 0.5));
+  [[xl, s.cl, c.L, c.li], [xr, s.cr, c.R, c.ri]].forEach(([x, conc, metal, ionName], i) => {
+    ctx.fillStyle = tint(conc, ionName === "Cu²⁺" ? "s1" : "s3"); ctx.fillRect(x, y0, bw, bh);
+    ctx.strokeStyle = L.col("ink2"); ctx.lineWidth = 1.5; ctx.strokeRect(x, y0, bw, bh);
+    ctx.fillStyle = L.col("ink2"); ctx.fillRect(x + bw / 2 - 6, y0 - 28, 12, bh * 0.55 + 28);
+    P0.text(metal + " electrode", x + bw / 2 + (i ? -12 : 12), y0 - 14, { px: true, size: 12, weight: "bold", color: L.col("ink"), align: i ? "right" : "left" });
+    P0.text(ionName + " " + cfmt(conc) + " mol/L", x + bw / 2, y0 + bh - 12, { px: true, size: 11.5, color: L.col("ink") });
+    P0.text(i === 0 ? (E >= 0 ? "anode (−)" : "cathode (+)") : (E >= 0 ? "cathode (+)" : "anode (−)"), x + bw / 2, y0 + bh + 12, { px: true, size: 11, color: L.col("ink2") });
+  });
+  ctx.strokeStyle = L.col("ink2"); ctx.lineWidth = 2; ctx.beginPath();
+  ctx.moveTo(xl + bw / 2, y0 - 28); ctx.lineTo(xl + bw / 2, 18); ctx.lineTo(xr + bw / 2, 18); ctx.lineTo(xr + bw / 2, y0 - 28); ctx.stroke();
+  ctx.strokeStyle = L.col("s7"); ctx.lineWidth = 6; ctx.beginPath(); ctx.moveTo(xl + bw, y0 + 14); ctx.quadraticCurveTo(W / 2, y0 - 30, xr, y0 + 14); ctx.stroke();
+  P0.text("salt bridge", W / 2, y0 + 2, { px: true, size: 10.5, color: L.col("ink2") });
+  const mx = W / 2; ctx.fillStyle = L.col("surface"); ctx.strokeStyle = L.col("ink"); ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.roundRect(mx - 58, 6, 116, 26, 6); ctx.fill(); ctx.stroke();
+  P0.text((E * 1000).toFixed(1) + " mV", mx, 19, { px: true, size: 13, weight: "bold", color: L.col("ink") });
+  if (Math.abs(E) > 1e-4) { const dir = E > 0 ? 1 : -1, ax = mx + dir * 100;
+    ctx.strokeStyle = L.col("s1"); ctx.fillStyle = L.col("s1"); ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(ax - dir * 22, 18); ctx.lineTo(ax, 18); ctx.stroke();
+    ctx.beginPath(); ctx.moveTo(ax + dir * 6, 18); ctx.lineTo(ax - dir * 2, 13); ctx.lineTo(ax - dir * 2, 23); ctx.fill();
+    P0.text("e⁻", ax - dir * 11, 31, { px: true, size: 11, color: L.col("s1") }); }
+}
+function draw() {
+  const c = CELL[ui.v.cell], s = nowState(), E = Ecell(s.cl, s.cr), sl = slope(), lK = logK(), lQ = lg(s.cl / s.cr);
+  drawCell(s, E);
+  // Nernst line: E against log10 Q
+  const qlo = Math.min(-4, Math.floor(lg(run.cl0 / run.cr0)) - 1), qhi = Math.max(4, Math.ceil(lQ) + 1, Math.min(8, Math.ceil(lK) + 1));
+  const ys = [c.E0 - sl * qlo, c.E0 - sl * qhi, 0], ylo = Math.min(...ys), yhi = Math.max(...ys), pad = (yhi - ylo) * 0.12 + 0.002;
+  P.setLimits([qlo, qhi], [ylo - pad, yhi + pad]);
+  P.clear().axes({ xlabel: "log₁₀ Q   (Q = [" + c.li + "] left / [" + c.ri + "] right)", ylabel: "cell voltage E (V)" });
+  P.hline(0, { color: L.col("ink2"), width: 1.2 });
+  P.fn((q) => c.E0 - sl * q, { from: qlo, to: qhi, color: L.col("s1"), width: 2.5 });
+  P.marker(0, c.E0, { r: 5, color: L.col("ink2") });
+  P.text("E° = " + (c.E0 * 1000).toFixed(1) + " mV at Q = 1", 0, c.E0, { size: 11, color: L.col("ink2"), align: "right", dx: -8, dy: -10 });
+  if (lK >= qlo && lK <= qhi) { P.vline(lK, { color: L.col("s3"), dash: [4, 3] }); P.text("Q = K: E = 0", lK, 0, { size: 11.5, color: L.col("s3"), align: "left", dx: 6, dy: 12 }); }
+  else P.text("Q = K = " + sci(10 ** lK) + " is off the chart →", qhi, 0, { size: 11, color: L.col("s3"), align: "right", dy: -10 });
+  if (s.i > 0 || tshow > 0) P.line(run.pts.slice(0, s.i + 1).map((p) => lg((run.cl0 + p.x) / (run.cr0 - p.x))).concat([lQ]), run.pts.slice(0, s.i + 1).map((p) => p.E).concat([E]), { color: L.col("s2"), width: 4, alpha: 0.5 });
+  P.dot(lQ, E, { r: 6, color: L.col("s2") });
+  // voltage against time
+  const th = Math.max(run.tEnd / 3600, 1e-3), Es = run.pts.map((p) => p.E); let e0 = Math.min(...Es), e1 = Math.max(...Es);
+  if (e0 > 0 && e0 < 0.25 * e1) e0 = 0; if (e1 < 0 && e1 > 0.25 * e0) e1 = 0; const pd = (e1 - e0) * 0.12 + 0.001;
+  P2.setLimits([0, th * 1.02], [e0 - pd, e1 + pd]);
+  P2.clear().axes({ xlabel: "time (hours) with a 1 Ω load", ylabel: "E (V)" });
+  P2.hline(0, { color: L.col("ink2"), width: 1 });
+  P2.line(run.pts.map((p) => p.t / 3600), Es, { color: L.col("ink2"), width: 1, dash: [3, 3] });
+  const done = run.pts.filter((p) => p.t <= tshow);
+  P2.line(done.map((p) => p.t / 3600).concat([tshow / 3600]), done.map((p) => p.E).concat([E]), { color: L.col("s2"), width: 2.5 });
+  P2.dot(tshow / 3600, E, { r: 5, color: L.col("s2") });
+  const dG = -N * F * E / 1000, q = Math.abs(s.x) * VOL * N * F;
+  L.readout("#ro", { "cell voltage E": (E * 1000).toFixed(1) + " mV", "standard voltage E°": (c.E0 * 1000).toFixed(1) + " mV", "reaction quotient Q": sci(10 ** lQ),
+    "equilibrium constant K": sci(10 ** lK), "slope 0.0592/n at this T": (sl * 1000).toFixed(2) + " mV per decade", "ΔG = −nFE": (dG < 0 ? "−" : dG > 0 ? "+" : "") + Math.abs(dG).toFixed(2) + " kJ/mol",
+    "direction": Math.abs(E) < 1e-4 ? "equilibrium: no current" : E > 0 ? "forward: " + c.L + " dissolves" : "backwards: " + c.R + " dissolves",
+    "time, charge delivered": (tshow / 3600).toFixed(2) + " h, " + (q / 3.6).toFixed(0) + " mAh" });
+}
+P.ondraw = draw; P2.ondraw = draw; P0.ondraw = draw;
+L.legend("#leg", [{ label: "Nernst line E = E° − (0.0592/n) log Q", color: L.col("s1"), kind: "line" }, { label: "the cell now (and its path)", color: L.col("s2"), kind: "dot" }, { label: "Q = K", color: L.col("s3"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "voltage during the run", color: L.col("s2"), kind: "line" }, { label: "the whole run", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { tshow = Math.min(run.tEnd, tshow + run.tEnd / 7 * dt); draw(); if (tshow >= run.tEnd) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let the cell run", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (tshow >= run.tEnd) tshow = 0; }, true);
+function init() { run = simulate(); tshow = 0; }
+
+// mechanism flow: the Daniell cell from fresh to flat
+(() => {
+  const E0 = 0.337 + 0.7618, sl = RG * 298.15 * LN10 / (2 * F);
+  const E = (q) => E0 - sl * Math.log10(q);
+  const ladder = (g, hl, lQ, extra) => {   // the Nernst line as a mini chart, with the point at log Q
+    const x0 = g.W * 0.52, x1 = g.W - 24, y0 = 40, y1 = g.H - 46, qa = -2, qb = 7;
+    const X = (q) => x0 + (q - qa) / (qb - qa) * (x1 - x0), Y = (e) => y1 - (e - 0.85) / (1.2 - 0.85) * (y1 - y0);
+    g.line([[x0, y0], [x0, y1], [x1, y1]], { color: "axis", lw: 1 });
+    g.text(x0 + (x1 - x0) / 2, y1 + 16, "log₁₀ Q from −2 to 7", { size: 10.5, color: "ink2" });
+    g.text(x0 - 6, Y(1.2), "1.2 V", { size: 10.5, color: "ink2", align: "right" }); g.text(x0 - 6, Y(0.85), "0.85 V", { size: 10.5, color: "ink2", align: "right" });
+    g.line([[X(qa), Y(E(10 ** qa))], [X(qb), Y(E(10 ** qb))]], { color: "s1", lw: hl ? 3 : 1.5, alpha: hl ? 1 : 0.5 });
+    if (lQ !== null) { g.dot(X(lQ), Y(E(10 ** lQ)), 7, { tone: "s2" }); g.chip(X(lQ), Y(E(10 ** lQ)) - 22, (E(10 ** lQ)).toFixed(3) + " V", { tone: "s2" }); }
+    if (extra) extra(X, Y);
+  };
+  const beakers = (g, zn, cu) => {
+    const bw = g.W * 0.16, y = g.H * 0.4, h = g.H * 0.36, xa = g.W * 0.05, xb = g.W * 0.27;
+    g.box(xa, y, bw, h, { fill: g.a("s3", 0.1 + 0.3 * Math.min(1, zn / 2)), stroke: "ink2", text: "Zn²⁺", sub: zn.toFixed(zn < 0.01 ? 4 : 2) + " M" });
+    g.box(xb, y, bw, h, { fill: g.a("s1", 0.05 + 0.4 * Math.min(1, cu)), stroke: "ink2", text: "Cu²⁺", sub: cu < 0.001 ? cu.toExponential(0) + " M" : cu < 0.1 ? cu.toPrecision(2) + " M" : cu.toFixed(2) + " M" });
+    g.text(xa + bw / 2, y - 12, "Zn (anode)", { size: 11, color: "ink" }); g.text(xb + bw / 2, y - 12, "Cu (cathode)", { size: 11, color: "ink" });
+  };
+  const steps = [
+    { how: 0, title: "Voltage is Gibbs energy per charge", dur: 4,
+      text: "Fresh Daniell cell, both solutions at 1 mol/L: $E = E^\\circ = 1.099$ V. Two electrons per zinc atom carry $\\Delta G = -2 \\times 96\\,485 \\times 1.099 = -212$ kJ/mol.",
+      draw(g, p) { beakers(g, 1, 1); ladder(g, false, null); g.chip(g.W * 0.24, g.H * 0.2, "−nFE = −212 kJ/mol", { tone: "s3", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "The mixture enters through Q", dur: 4,
+      text: "$Q = [\\mathrm{Zn^{2+}}]/[\\mathrm{Cu^{2+}}] = 1/1 = 1$, so $RT\\ln Q = 0$ and $\\Delta G = \\Delta G^\\circ$. Products over reactants; the solid metals are left out.",
+      draw(g, p) { beakers(g, 1, 1); ladder(g, false, 0); g.chip(g.W * 0.24, g.H * 0.2, "Q = 1.0 / 1.0 = 1", { tone: "s2", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 2, title: "29.6 mV per factor of ten", dur: 4.5,
+      text: "Dilute the copper to 0.01 mol/L: $Q = 100$, two factors of ten, so $E = 1.099 - 2 \\times 0.0296 = 1.040$ V. A hundredfold change, a 5 % drop.",
+      draw(g, p) { const lq = 2 * g.seg(p, 0.1, 0.7); beakers(g, 1, 10 ** -lq); ladder(g, true, lq); } },
+    { how: 3, title: "Running pushes Q up the line", dur: 5,
+      text: "Back to 1 mol/L and let it run: each reaction makes a zinc ion and removes a copper ion. With only 0.001 mol/L of copper left, $Q = 1.999/0.001 \\approx 2000$, and the voltage is still 1.001 V.",
+      draw(g, p) { const f = 1 - 10 ** (-3 * g.seg(p, 0, 0.85)), zn = 1 + f, cu = Math.max(1 - f, 1e-3), lq = Math.log10(zn / cu);
+        beakers(g, zn, cu); ladder(g, true, lq); } },
+    { how: 4, title: "At Q = K the voltage is zero", dur: 5,
+      text: "$E = 0$ needs $Q = K = 10^{2 \\times 1.099/0.0592} = 1.4 \\times 10^{37}$: far beyond the last copper ion, so this cell stops because a reactant runs out. A tin–lead cell, $K = 2.4$, really reaches $E = 0$.",
+      draw(g, p) { beakers(g, 2, 1e-6); ladder(g, true, Math.log10(2 / 1e-6), (X, Y) => {
+        g.text(g.W - 28, Y(1.2) + 10, "E = 0 only at log Q = 37 →", { size: 11, color: "s3", align: "right", alpha: g.seg(p, 0.3, 0.6) }); }); } },
+  ];
+  L.flow({ title: "Watch a Daniell cell run down the Nernst line", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -171,6 +171,21 @@ window.TOPICS = [
   { slug: "gibbs-free-energy", cat: "kinetics", year: 1876, title: "Entropy and Gibbs free energy",
     who: "J. Willard Gibbs (1876), Hermann von Helmholtz (1882)", paper: "On the Equilibrium of Heterogeneous Substances (1876–1878)",
     blurb: "Whether a reaction runs by itself depends on two things, the heat it gives off and the disorder it creates, combined in ΔG = ΔH − TΔS; temperature decides which one wins." },
+  { slug: "exo-endothermic", cat: "kinetics", year: null, title: "Exothermic and endothermic reactions",
+    who: "", paper: "",
+    blurb: "A reaction gives out heat when the bonds it makes are stronger than the bonds it breaks, and takes heat in when they are weaker." },
+  { slug: "hess-law", cat: "kinetics", year: 1840, title: "Enthalpy, calorimetry and Hess's law",
+    who: "Germain Henri Hess (1840)", paper: "Recherches thermochimiques (1840)",
+    blurb: "Measure the heat of a reaction in an insulated cup, then add up reaction steps: because enthalpy is a state function, every path gives the same total." },
+  { slug: "nernst-equation", cat: "acidredox", year: 1889, title: "The Nernst equation",
+    who: "Walther Nernst (1889)", paper: "Die elektromotorische Wirksamkeit der Ionen (1889)",
+    blurb: "A cell's voltage falls as its products pile up, by 59 millivolts divided by the electrons transferred for every factor of ten, and reaches zero when the reaction is at equilibrium." },
+  { slug: "rate-laws", cat: "kinetics", year: 1850, title: "Rate laws and reaction order",
+    who: "Ludwig Wilhelmy (1850); Jacobus van 't Hoff (1884)", paper: "Über das Gesetz, nach welchem die Einwirkung der Säuren auf den Rohrzucker stattfindet (1850)",
+    blurb: "How fast a reaction runs depends on concentrations raised to a power found by experiment, and the right graph of the measurements is a straight line." },
+  { slug: "arrhenius", cat: "kinetics", year: 1889, title: "Activation energy and the Arrhenius equation",
+    who: "Svante Arrhenius (1889)", paper: "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren (1889)",
+    blurb: "A rate constant grows exponentially with temperature, k = A e^(−Ea/RT), because only the rare energetic collisions clear the barrier; a straight Arrhenius plot measures that barrier." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

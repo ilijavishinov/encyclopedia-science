@@ -250,7 +250,7 @@
   G("ionisation energy|ionization energy", "The energy needed to remove an electron completely from an atom: 13.6 eV from hydrogen's ground state.", "bohr-hydrogen");
   G("principal quantum number", "The number n = 1, 2, 3, … that labels the energy levels of hydrogen.", "bohr-hydrogen");
 
-  G("half-life|half-lives", "The time in which half of the nuclei of a radioactive sample decay; it is the same whatever the size or age of the sample.", "half-life");
+  G("half-life|half-lives", "The time in which half of a sample is used up: half of the nuclei of a radioactive sample decay, or half of a reactant reacts. For radioactive decay and other first-order processes it is the same whatever the size or age of the sample.", "half-life");
   G("exponential decay", "A fall in which the amount shrinks in proportion to itself, so it is multiplied by the same factor in equal times.", "half-life");
   G("decay constant", "The probability per unit time that one unstable nucleus decays; the half-life is ln 2 divided by it.", "half-life");
   G("radioactivity|radioactive|radioactive decay", "The spontaneous change of an unstable atomic nucleus into another, giving out radiation (alpha or beta particles, gamma rays).", "half-life");
@@ -320,9 +320,9 @@
   G("collision theory", "The model of reaction rates in which molecules react only when they collide with enough energy and in a suitable orientation.", "collision-theory");
   G("activation energy|activation energies", "The energy barrier a collision must overcome for a reaction to happen, usually given in kJ/mol.", "collision-theory");
   G("reaction rate|rate of reaction|reaction rates", "How fast reactants are used up or products made, for example in moles per litre per second.", "collision-theory");
-  G("rate constant|rate constants", "The factor k in a rate law that sets how fast a reaction runs at given concentrations; it depends strongly on temperature.", "collision-theory");
-  G("Arrhenius equation|Arrhenius law", "The rule k = A e^(−Ea/RT): a rate constant grows exponentially as the temperature rises, set by the activation energy Ea.", "collision-theory");
-  G("pre-exponential factor|frequency factor", "The prefactor A in the Arrhenius equation: how often molecules meet in a reacting orientation.", "collision-theory");
+  G("rate constant|rate constants", "The factor k in a rate law that sets how fast a reaction runs at given concentrations; it depends strongly on temperature.", "rate-laws");
+  G("Arrhenius equation|Arrhenius law", "The rule k = A e^(−Ea/RT): a rate constant grows exponentially as the temperature rises, set by the activation energy Ea.", "arrhenius");
+  G("pre-exponential factor|frequency factor", "The prefactor A in the Arrhenius equation: how often molecules meet in a reacting orientation.", "arrhenius");
   G("steric factor|orientation factor", "The fraction p of sufficiently energetic collisions in which the molecules hit each other the right way round to react.", "collision-theory");
   G("catalyst|catalysts", "A substance that speeds up a reaction by offering a path with a lower activation energy, without being used up.", "collision-theory");
   G("collision frequency|collision rate", "The number of collisions per second, for one molecule or between two kinds of molecules in a given volume.", "collision-theory");
@@ -447,7 +447,7 @@
   G("Daniell cell", "J. F. Daniell's 1836 battery cell: zinc in zinc sulfate and copper in copper sulfate, kept apart by a porous barrier; about 1.1 V.", "galvanic-cells");
   G("standard hydrogen electrode|hydrogen electrode", "The reference half-cell for electrode potentials: platinum in acid at 1 mol/L under hydrogen gas at 1 bar, given 0 V by convention.", "galvanic-cells");
   G("cell voltage|cell potential|standard cell potential|standard cell voltage", "The voltage between the two electrodes of a galvanic cell: the cathode's electrode potential minus the anode's.", "galvanic-cells");
-  G("Nernst equation", "The rule for how an electrode potential or cell voltage changes with concentration: about 0.0592 V divided by the number of electrons for every factor of ten, at 25 °C.", "galvanic-cells");
+  G("Nernst equation", "The rule for how an electrode potential or cell voltage changes with concentration: about 0.0592 V divided by the number of electrons for every factor of ten, at 25 °C.", "nernst-equation");
   G("Gibbs energy|Gibbs free energy|free energy change", "G = H − TS, the energy of a system that is available to do useful work at constant temperature and pressure; a reaction runs by itself when its change ΔG = ΔH − TΔS is negative, and ΔG = −nFE for a cell.", "gibbs-free-energy");
   G("concentration cell", "A galvanic cell with the same electrode on both sides but different ion concentrations; it runs until the concentrations are equal.", "galvanic-cells");
   G("electrolyte|electrolytes", "A substance that conducts electricity through moving ions, such as a salt solution or the paste inside a battery.", "galvanic-cells");
@@ -488,13 +488,41 @@
   G("Torricelli's law", "Water flows out of a hole at depth h below the surface with speed √(2gh), the speed of a body falling from that height (Torricelli, 1643).", "bernoulli");
 
   G("standard Gibbs energy change|standard Gibbs energy|standard free energy change", "ΔG° of a reaction with every substance in its standard state (1 bar, or 1 mol/L in solution); it fixes the equilibrium constant through ΔG° = −RT ln K.", "gibbs-free-energy");
-  G("enthalpy|enthalpy change|reaction enthalpy|enthalpy of reaction", "H = U + pV; its change ΔH is the heat a reaction takes in at constant pressure (negative when heat is given out).", "gibbs-free-energy");
-  G("exothermic|exothermic reaction|exothermic reactions", "A reaction that gives out heat to its surroundings, ΔH < 0, such as burning or neutralisation.", "gibbs-free-energy");
-  G("endothermic|endothermic reaction|endothermic reactions", "A reaction that takes in heat from its surroundings, ΔH > 0, such as melting ice or dissolving ammonium nitrate.", "gibbs-free-energy");
+  G("enthalpy|enthalpy change|reaction enthalpy|enthalpy of reaction", "H = U + pV; its change ΔH is the heat a reaction takes in at constant pressure (negative when heat is given out).", "hess-law");
+  G("exothermic|exothermic reaction|exothermic reactions", "A reaction that gives out heat to its surroundings, ΔH < 0, such as burning or neutralisation.", "exo-endothermic");
+  G("endothermic|endothermic reaction|endothermic reactions", "A reaction that takes in heat from its surroundings, ΔH > 0, such as melting ice or dissolving ammonium nitrate.", "exo-endothermic");
   G("spontaneous reaction|spontaneous process|spontaneous change", "A change that can happen by itself, without outside work, because it increases the total entropy (ΔG < 0 at constant T and p); it may still be very slow.", "gibbs-free-energy");
   G("standard state|standard states", "The reference condition for thermodynamic tables: 1 bar for gases, 1 mol/L for solutes, the pure substance for liquids and solids, at a stated temperature, usually 25 °C.", "gibbs-free-energy");
   G("Helmholtz energy|Helmholtz free energy", "A = U − TS, the energy available as work at constant temperature and volume (Helmholtz, 1882); the constant-volume partner of the Gibbs energy.", "gibbs-free-energy");
   G("Thomsen–Berthelot principle|Berthelot's principle|Thomsen-Berthelot principle", "The 19th-century rule that only reactions which release heat run by themselves; disproved by endothermic spontaneous changes and replaced by the Gibbs energy.", "gibbs-free-energy");
+
+  G("average bond energy|average bond energies|mean bond energy", "The energy needed to break one mole of a kind of bond (such as C–H), averaged over many different molecules; good for estimating reaction heats to within some tens of kJ.", "exo-endothermic");
+  G("thermochemistry", "The study of the heat given out or taken in by chemical reactions and changes of state.", "exo-endothermic");
+  G("Hess's law|law of constant heat summation", "The enthalpy change of a reaction is the same whether it happens in one step or several, so the enthalpy changes of steps that add up to a reaction add up to its enthalpy change (G. H. Hess, 1840).", "hess-law");
+  G("calorimeter|calorimeters|calorimetry", "An insulated vessel in which a reaction or process changes the temperature of a known mass of water or solution, so that its heat can be worked out; calorimetry is the measurement itself.", "hess-law");
+  G("coffee-cup calorimeter", "A simple calorimeter of nested polystyrene cups with a lid, thermometer and stirrer; it works at constant pressure and so measures enthalpy changes.", "hess-law");
+  G("bomb calorimeter", "A sealed steel vessel filled with oxygen, standing in a water bath, in which a sample is burnt to measure its heat of combustion (at constant volume).", "hess-law");
+  G("state function|state functions", "A property that depends only on the present state of a system, not on how it got there, such as enthalpy, internal energy, entropy or altitude.", "hess-law");
+  G("standard enthalpy of formation|standard enthalpies of formation|enthalpy of formation|enthalpies of formation|heat of formation", "The enthalpy change when one mole of a compound is made from its elements in their standard states; zero for the elements themselves.", "hess-law");
+  G("enthalpy of solution|enthalpies of solution|heat of solution", "The heat taken in (positive) or given out (negative) when one mole of a substance dissolves in a solvent.", "hess-law");
+  G("enthalpy of neutralisation|enthalpy of neutralization|heat of neutralisation|heat of neutralization", "The heat given out when an acid and a base react to form one mole of water; about −55.8 kJ/mol for a strong acid with a strong base.", "hess-law");
+  G("specific heat capacity|specific heat", "The heat needed to warm one gram (or one kilogram) of a substance by one kelvin; 4.18 J/(g·K) for liquid water.", "hess-law");
+  G("Newton's law of cooling", "The rule that a warm object loses heat at a rate proportional to its temperature difference from its surroundings, so the difference decays exponentially.", "hess-law");
+
+  G("Nernst potential|equilibrium potential|reversal potential", "The voltage across a membrane at which one kind of ion stops flowing in either direction, given by the Nernst equation from its concentrations inside and outside; about −90 mV for potassium in a nerve cell.", "nernst-equation");
+  G("ion-selective electrode|ion-selective electrodes", "An electrode whose voltage responds mainly to one kind of ion, by about 59 mV divided by its charge for every factor of ten in concentration at 25 °C; the glass pH electrode is the best-known example.", "nernst-equation");
+
+  G("rate law|rate laws|rate equation|rate equations", "The rule rate = k[A]^n (times further concentrations for more reactants) that tells how a reaction's rate depends on concentrations; the powers are found by experiment.", "rate-laws");
+  G("order of reaction|reaction order|order of a reaction|overall order", "The power to which a concentration is raised in a rate law: 0, 1 and 2 are common, and it must be measured rather than read from the balanced equation.", "rate-laws");
+  G("zero-order reaction|zero-order reactions|zero-order", "A reaction whose rate does not depend on the reactant's concentration, so the concentration falls in a straight line; typical when a crowded catalyst surface sets the pace.", "rate-laws");
+  G("first-order reaction|first-order reactions|first-order kinetics", "A reaction whose rate is proportional to one concentration, so the amount falls exponentially with a constant half-life, ln 2 / k.", "rate-laws");
+  G("second-order reaction|second-order reactions", "A reaction whose rate grows as the square of a concentration (or the product of two), typical when two molecules must meet; each half-life is longer than the one before.", "rate-laws");
+  G("integrated rate law|integrated rate laws", "The formula for concentration against time that follows from a rate law, such as ln[A] = ln[A]₀ − kt for first order.", "rate-laws");
+  G("polarimeter", "An instrument that measures how much a solution turns the plane of polarised light, used to follow the concentration of sugars and other chiral substances.", "rate-laws");
+
+  G("Arrhenius plot|Arrhenius plots", "A graph of ln k against 1/T; for most reactions it is a straight line whose slope is −Ea/R, which is how activation energies are measured.", "arrhenius");
+  G("transition state|transition states|activated complex", "The short-lived, highest-energy arrangement of atoms on the way from reactants to products, at the top of the activation-energy barrier.", "arrhenius");
+  G("transition-state theory|transition state theory", "The 1935 theory of Eyring, Evans and Polanyi that calculates rate constants by treating the transition state as being in equilibrium with the reactants.", "arrhenius");
 
   window.GLOSSARY = out;
 })();

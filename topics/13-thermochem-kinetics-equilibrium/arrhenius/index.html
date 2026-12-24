@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Activation energy and the Arrhenius equation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="arrhenius">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture the reactants in a valley and the products in another valley beyond a mountain pass. To get across, molecules must climb to the pass, and the height of the pass, the activation energy, is usually far more than the energy an average molecule has. Only the few molecules that happen to be shoved hard enough by their neighbours make it. Warm the mixture a little and the average energy rises only slightly, but the number of molecules with enough energy for the pass rises a lot, because they sit on the far tail of the energy distribution, where small changes matter. That is why food spoils several times faster on a warm day and why a fever speeds up the body's chemistry. Svante Arrhenius put it into one formula, and turned it around: by measuring how fast a reaction runs at a few temperatures, you can work out how high its pass is.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>On the way from reactants to products the molecules must pass through a high-energy arrangement, the transition state. The climb to it is the activation energy $E_a$, often 50–200 kJ/mol.</li>
+    <li>At temperature $T$ only a fraction $e^{-E_a/RT}$ of the collisions carries that much energy: at 53 kJ/mol and 25 °C about 5 in ten billion.</li>
+    <li>The rate constant is the number of attempts times that fraction: $k = A\,e^{-E_a/RT}$, with the pre-exponential factor $A$ setting how often molecules try.</li>
+    <li>Warm by 10 K and the fraction, and so $k$, roughly doubles at $E_a = 53$ kJ/mol; higher barriers are even more sensitive.</li>
+    <li>Measure $k$ at several temperatures and plot $\ln k$ against $1/T$: the points fall on a straight line of slope $-E_a/R$, which gives the activation energy. For hydrogen iodide splitting, $E_a = 185$ kJ/mol.</li>
+    <li>A catalyst offers a lower pass: the same $A$ but a smaller $E_a$, so $k$ grows by $e^{\Delta E_a/RT}$, in both directions.</li>
+  </ol>
+</div>
+<h2>Arrhenius (1889) and the activated molecules</h2>
+<p>Chemists knew that heat speeds reactions up, and by surprisingly much. Several empirical formulas had been proposed when Jacobus van 't Hoff, in his "Études de dynamique chimique" of 1884, argued from the temperature dependence of equilibrium constants that the logarithm of a rate constant should change with temperature as $E/RT^2$. In 1889 Svante Arrhenius, then working in Wilhelm Ostwald's laboratory in Leipzig on how acids split cane sugar, explained why. Only "active" molecules react, he proposed, and they are in equilibrium with ordinary ones, their share falling as $e^{-E_a/RT}$. His equation fitted the measurements so well that it displaced the other formulas, and the activation energy became a basic quantity of chemistry.</p>
+<p>The deeper reason came later. <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">Collision theory</a> (1916–18) counted the energetic collisions in a gas, and transition-state theory, developed in 1935 by Henry Eyring and independently by Meredith Evans and Michael Polanyi, pictured the pass itself as a short-lived arrangement of atoms. Today the Arrhenius equation predicts the shelf life of medicines and food from fast tests at high temperature, sets the temperatures of chemical reactors and car catalytic converters, and explains why cold-blooded animals slow down in the cold. It describes how the rate constant of a <a href="../../13-thermochem-kinetics-equilibrium/rate-laws/index.html">rate law</a> depends on temperature.</p>
+$$ k = A\,e^{-E_a/RT} $$
+<span class="fx"><b>In words:</b> the rate constant is a prefactor $A$, how often molecules attempt the reaction, times the fraction of attempts with enough energy. Because $E_a$ is usually 20–80 times larger than $RT$ (2.48 kJ/mol at 25 °C), the exponential is a tiny number that changes fast with temperature, while $A$ changes little.<span class="sym">$k$ — rate constant (unit depends on the order: s⁻¹ for first order); $A$ — pre-exponential factor (same unit as $k$); $E_a$ — activation energy (J/mol); $R$ — molar gas constant, $8.314\,462\,618\,\mathrm{J/(mol\,K)}$ (exact); $T$ — absolute temperature (K)</span></span>
+$$ \ln k = \ln A - \frac{E_a}{R}\cdot\frac{1}{T} $$
+<span class="fx"><b>In words:</b> taking the logarithm turns the equation into a straight line, $y = b + m x$, with $y = \ln k$ and $x = 1/T$. Hotter is to the left on such a plot. The slope $m = -E_a/R$ gives the activation energy and the intercept at $1/T = 0$ gives $\ln A$. This Arrhenius plot is how activation energies are measured.<span class="sym">$\ln$ — natural logarithm; $1/T$ — reciprocal temperature (1/K)</span></span>
+$$ \ln\frac{k_2}{k_1} = \frac{E_a}{R}\left(\frac{1}{T_1} - \frac{1}{T_2}\right) $$
+<span class="fx"><b>In words:</b> the two-point form: compare the rate constants at two temperatures and the prefactor cancels. Going from 25 °C to 35 °C, $1/T_1 - 1/T_2 = 1.09 \times 10^{-4}\,\mathrm{K^{-1}}$, so $k$ doubles when $E_a = R \ln 2 / (1.09 \times 10^{-4}) = 53$ kJ/mol: the origin of the "double for every 10 °C" rule, which is only as good as that $E_a$.<span class="sym">$k_1, k_2$ — rate constants at temperatures $T_1, T_2$ (K)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Every reaction doubles in speed for each 10 °C."</b> That holds only for activation energies near 53 kJ/mol around room temperature. A 100 kJ/mol reaction speeds up 3.7 times; a 20 kJ/mol one only 1.3 times.</li>
+  <li><b>"A catalyst makes the reaction release more energy, or shifts the equilibrium."</b> It lowers the pass, not the valleys: $\Delta H$ and the equilibrium constant are unchanged, and the reverse reaction is sped up by the same factor.</li>
+  <li><b>"A faster reaction is a more favourable one."</b> The rate constant says how fast, the <a href="../../13-thermochem-kinetics-equilibrium/gibbs-free-energy/index.html">Gibbs energy</a> says how far. Diamond turning into graphite is favourable and immeasurably slow.</li>
+  <li><b>"Ea is the energy the reaction gives out."</b> The energy given out is $\Delta H$, the drop from one valley to the other (see <a href="../../13-thermochem-kinetics-equilibrium/exo-endothermic/index.html">exothermic and endothermic reactions</a>); $E_a$ is the climb first. The reverse reaction has to climb $E_a - \Delta H$.</li>
+</ul></div>
+<p><b>About the model.</b> $A$ and $E_a$ are taken as constants (in reality $A$ grows slowly with temperature, and some reactions, such as those of enzymes that fall apart when hot, give curved Arrhenius plots). The energy profile is a smooth sketch: only the heights of the reactants, the pass and the products are set by the knobs. The fraction plot shows $e^{-E/RT}$, the share of collisions whose energy along the line of centres is at least $E$, as on the <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">collision theory</a> page; it is drawn on a logarithmic scale, where it becomes a straight line. The simulated measurements are taken at six temperatures from 50 K below to 50 K above the temperature knob, each with a relative error from a fixed list of pseudo-random numbers times the noise setting. The measured data set is the decomposition $\mathrm{2HI \rightarrow H_2 + I_2}$ from OpenStax "Chemistry 2e", example 12.13 (second order, $k$ in L mol⁻¹ s⁻¹).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default barrier is 53 kJ/mol at 298 K: $k$ goes up by a factor of 2.00 for 10 K more. Raise $E_a$ to 100 kJ/mol: the factor becomes 3.71. In the fraction plot the 308 K line is flatter, and the gap between the two lines at $E_a$ grows with $E_a$.</li>
+  <li>Press <b>▶ Measure k at six temperatures</b> (5 % noise): the Arrhenius plot is straight and the fit returns $E_a = 53.0$ kJ/mol and $\log_{10} A = 13.01$, against the true 53 and 13. Raise the noise to 20 %: the points scatter visibly around the line, yet the fit still gives 53.1 kJ/mol, because six points spread over 100 K pin the slope down well.</li>
+  <li>Choose the measured data, hydrogen iodide splitting between 555 and 781 K: the five points lie on a line whose slope gives $E_a = 185$ kJ/mol and $A = 8.8 \times 10^{10}\,\mathrm{L\,mol^{-1}\,s^{-1}}$ (OpenStax rounds its graphical estimate to 180 kJ/mol).</li>
+  <li>Back to the model at 298 K, set $E_a$ to 100 kJ/mol: $k = 3.0 \times 10^{-5}\,\mathrm{s^{-1}}$, a first-order half-life of 6.5 h. Add a catalyst that lowers the barrier by 20 kJ/mol: the reaction runs 3200 times faster, the half-life drops to 7.3 s, and the products' level, $\Delta H$, does not move.</li>
+</ul></div>
+<div class="refs">References: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Zeitschrift für physikalische Chemie 4, 226–248 (1889); J. H. van 't Hoff, "Études de dynamique chimique" (Frederik Muller, Amsterdam, 1884); K. J. Laidler, "The development of the Arrhenius equation", Journal of Chemical Education 61, 494–498 (1984); H. Eyring, "The activated complex in chemical reactions", Journal of Chemical Physics 3, 107–115 (1935); M. G. Evans and M. Polanyi, "Some applications of the transition state method to the calculation of reaction velocities", Transactions of the Faraday Society 31, 875–894 (1935); OpenStax, "Chemistry 2e" (2019), section 12.5 (collision theory, example 12.13); IUPAC, "Compendium of Chemical Terminology" (Gold Book): Arrhenius equation, activation energy; NIST, CODATA 2022 value of the molar gas constant.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RG = 8.314462618;   // J/(mol K)
+const EPS = [0.50, -1.14, 0.65, 1.52, -0.23, -0.23];   // fixed pseudo-random errors of the six simulated measurements
+const HI = { T: [555, 575, 645, 700, 781], k: [3.52e-7, 1.22e-6, 8.59e-5, 1.16e-3, 3.95e-2] };   // 2HI -> H2 + I2, OpenStax example 12.13
+const P = new L.Plot("#c", { height: 220, xlim: [0, 10], ylim: [-1, 1], pad: { l: 56, r: 10, t: 12, b: 26 } });
+const P2 = new L.Plot("#c2", { height: 210, xlim: [0, 1], ylim: [-1, 0], pad: { l: 56, r: 12, t: 12, b: 34 } });
+const P3 = new L.Plot("#c3", { height: 230, xlim: [0, 1], ylim: [0, 1], pad: { l: 56, r: 12, t: 12, b: 34 } });
+const ui = L.controls("#ctl", {
+  data: { type: "select", label: "measurements", options: { model: "simulated from the knobs", hi: "measured: 2HI → H₂ + I₂ (555–781 K)" }, value: "model" },
+  Ea: { label: "activation energy Ea", min: 10, max: 250, step: 1, value: 53, fmt: (v) => v + " kJ/mol" },
+  T: { label: "temperature T", min: 250, max: 1000, step: 1, value: 298, fmt: (v) => v + " K (" + (v - 273.15).toFixed(0) + " °C)" },
+  lgA: { label: "pre-exponential factor A (log scale)", min: 6, max: 16, step: 0.1, value: 13, fmt: (v) => "10^" + (+v).toFixed(1) },
+  dH: { label: "ΔH of the reaction (for the profile)", min: -150, max: 150, step: 1, value: -40, fmt: (v) => v + " kJ/mol" },
+  cat: { label: "catalyst lowers Ea by", min: 0, max: 60, step: 1, value: 0, fmt: (v) => v + " kJ/mol" },
+  noise: { label: "noise of the simulated measurements", min: 0, max: 20, step: 1, value: 5, fmt: (v) => v + " %" },
+  btns: { type: "buttons", items: [{ label: "▶ Measure k at six temperatures", primary: true, id: "play" }] },
+}, (key) => {
+  if (key === "data" && ui.v.data === "hi") { const f = fitHI(); ui.set("Ea", Math.round(f.Ea), false); ui.set("lgA", Math.round(f.lgA * 10) / 10, false); ui.set("T", 650, false); }
+  shown = 6; draw();
+});
+let shown = 6;
+const kOf = (Ea, lgA, T) => 10 ** lgA * Math.exp(-Ea * 1000 / (RG * T));
+function linfit(xs, ys) { const mx = L.mean(xs), my = L.mean(ys); let sxy = 0, sxx = 0; xs.forEach((x, i) => { sxy += (x - mx) * (ys[i] - my); sxx += (x - mx) ** 2; }); const b = sxy / sxx; return { b, a: my - b * mx }; }
+function fitHI() { const f = linfit(HI.T.map((t) => 1 / t), HI.k.map(Math.log)); return { Ea: -f.b * RG / 1000, lgA: f.a / Math.LN10 }; }
+function dataset() {
+  if (ui.v.data === "hi") return { T: HI.T, k: HI.k, unit: "L mol⁻¹ s⁻¹" };
+  const Ts = [-50, -30, -10, 10, 30, 50].map((d) => ui.v.T + d);
+  return { T: Ts, k: Ts.map((t, i) => kOf(ui.v.Ea, ui.v.lgA, t) * (1 + ui.v.noise / 100 * EPS[i])), unit: "s⁻¹" };
+}
+const sci = (x, d = 2) => { if (!isFinite(x)) return "∞"; if (x === 0) return "0"; const e = Math.floor(Math.log10(Math.abs(x))); if (e >= -2 && e < 4) return x.toPrecision(d + 1);
+  const m = x / 10 ** e, sup = String(e).split("").map((c) => c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""); return m.toFixed(d) + " × 10" + sup; };
+const tfmt = (s) => s < 120 ? s.toPrecision(2) + " s" : s < 7200 ? (s / 60).toPrecision(2) + " min" : s < 172800 ? (s / 3600).toPrecision(2) + " h" : s < 3.2e8 ? (s / 86400).toPrecision(2) + " days" : sci(s / 3.156e7) + " years";
+function profile(Ea, dH) {   // smooth sketch: valleys at 0 and dH, pass of height Ea at x = 5
+  return (x) => x <= 1.5 ? 0 : x <= 5 ? Ea * (1 - Math.cos(Math.PI * (x - 1.5) / 3.5)) / 2 : x <= 8.5 ? dH + (Ea - dH) * (1 + Math.cos(Math.PI * (x - 5) / 3.5)) / 2 : dH;
+}
+function draw() {
+  const T = ui.v.T, dH = ui.v.dH, Ea = Math.max(ui.v.Ea, dH + 1), Ec = Math.max(Ea - ui.v.cat, Math.max(0, dH) + 1), lgA = ui.v.lgA;
+  // 1: energy profile
+  const lo = Math.min(0, dH), hi = Ea, pd = (hi - lo) * 0.18;
+  P.setLimits([0, 10], [lo - pd, hi + pd]);
+  P.clear().axes({ x: false, ylabel: "energy (kJ/mol)" });
+  P.text("reaction progress →", P.pr - 4, P.pb + 13, { px: true, size: 11, color: L.col("ink2"), align: "right" });
+  P.fn(profile(Ea, dH), { from: 0, to: 10, color: L.col("s1"), width: 3, n: 200 });
+  if (ui.v.cat > 0) P.fn(profile(Ec, dH), { from: 0, to: 10, color: L.col("s3"), width: 2, dash: [6, 4], n: 200 });
+  P.line([0.3, 5], [Ea, Ea], { color: L.col("ink2"), width: 1, dash: [2, 3] });
+  P.arrow(1.0, 0, 1.0, Ea, { color: L.col("s8"), width: 2, head: 8 });
+  P.text("Ea = " + Ea + " kJ/mol", 1.15, Ea * 0.55, { size: 11.5, weight: "bold", color: L.col("s8"), align: "left" });
+  P.line([5, 9.7], [Ea, Ea], { color: L.col("ink2"), width: 1, dash: [2, 3] });
+  P.arrow(9.2, dH, 9.2, Ea, { color: L.col("s7"), width: 1.5, head: 7 });
+  P.text("reverse: " + (Ea - dH) + " kJ/mol", 9.05, (Ea + dH) / 2, { size: 11, color: L.col("s7"), align: "right" });
+  P.text("reactants", 0.6, 0, { size: 11, color: L.col("ink"), baseline: "top", dy: 5 });
+  P.text("products, ΔH = " + (dH < 0 ? "−" + (-dH) : dH), 9.4, dH, { size: 11, color: L.col("ink"), baseline: dH >= 0 ? "bottom" : "top", dy: dH >= 0 ? -5 : 5, align: "right" });
+  P.text("transition state", 5, Ea, { size: 11, color: L.col("ink2"), baseline: "bottom", dy: -5 });
+  // 2: fraction of collisions with at least energy E, log scale
+  const Emax = Math.max(60, Ea * 1.3), f = (E, t) => -E * 1000 / (RG * t) / Math.LN10;   // log10 fraction
+  const ymin = Math.min(-1, f(Emax, T)), yt = L.niceTicks(ymin, 0, 5);
+  P2.setLimits([0, Emax], [ymin * 1.02, 0.3]);
+  P2.clear().axes({ xlabel: "collision energy E (kJ/mol)", ylabel: "share with energy ≥ E", yfmt: (v) => v === 0 ? "1" : "10" + String(Math.round(v)).split("").map((c) => c === "-" ? "⁻" : "⁰¹²³⁴⁵⁶⁷⁸⁹"[+c]).join(""), yticks: yt.filter((v) => Math.abs(v - Math.round(v)) < 1e-9) });
+  P2.fn((E) => f(E, T), { from: 0, to: Emax, color: L.col("s1"), width: 2.5 });
+  P2.fn((E) => f(E, T + 10), { from: 0, to: Emax, color: L.col("s2"), width: 2, dash: [6, 4] });
+  P2.vline(Ea, { color: L.col("s8"), width: 1.5 });
+  P2.dot(Ea, f(Ea, T), { r: 5, color: L.col("s1") }); P2.dot(Ea, f(Ea, T + 10), { r: 5, color: L.col("s2") });
+  if (ui.v.cat > 0) { P2.vline(Ec, { color: L.col("s3"), dash: [4, 3] }); P2.dot(Ec, f(Ec, T), { r: 5, color: L.col("s3") }); }
+  P2.text("Ea", Ea, 0.3, { size: 11, color: L.col("s8"), baseline: "top", dx: 10, dy: 2 });
+  // 3: Arrhenius plot
+  const D = dataset(), xs = D.T.map((t) => 1000 / t), ys = D.k.map(Math.log), fit = linfit(xs.map((x) => x / 1000), ys);
+  const EaFit = -fit.b * RG / 1000, lgAfit = fit.a / Math.LN10;
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), dx = (x1 - x0) * 0.12, y0 = Math.min(...ys), y1 = Math.max(...ys), dy = (y1 - y0) * 0.15 + 0.2;
+  P3.setLimits([x0 - dx, x1 + dx], [y0 - dy, y1 + dy]);
+  P3.clear().axes({ xlabel: "1000 / T  (1/K)   ← hotter", ylabel: "ln k", xfmt: (v) => L.fmt(v, 2), yfmt: (v) => L.fmt(v, 1) });
+  if (ui.v.data === "model") P3.fn((x) => Math.log(kOf(ui.v.Ea, lgA, 1000 / x)), { from: x0 - dx, to: x1 + dx, color: L.col("ink2"), width: 1, dash: [3, 3] });
+  if (shown >= D.T.length) P3.fn((x) => fit.a + fit.b * x / 1000, { from: x0 - dx, to: x1 + dx, color: L.col("s3"), width: 2 });
+  P3.points(xs.slice(0, shown).map((x, i) => [x, ys[i]]), { r: 4.5, color: L.col("s2") });
+  if (shown >= D.T.length) P3.text("slope = −Ea/R → Ea = " + EaFit.toFixed(1) + " kJ/mol", P3.pr - 6, P3.pt + 4, { px: true, size: 11.5, weight: "bold", color: L.col("s3"), align: "right", baseline: "top" });
+  const k = kOf(Ea, lgA, T), kc = kOf(Ec, lgA, T);
+  const ku = ui.v.data === "hi" ? " L mol⁻¹ s⁻¹" : " s⁻¹";
+  L.readout("#ro", { ["k at " + T + " K"]: sci(k) + ku, "k(T + 10 K) / k(T)": (kOf(Ea, lgA, T + 10) / k).toFixed(2), "share of collisions ≥ Ea": sci(Math.exp(-Ea * 1000 / (RG * T))),
+    "first-order half-life ln 2 / k": ui.v.data === "hi" ? "– (second order)" : tfmt(Math.LN2 / k), "catalyst speed-up": ui.v.cat > 0 ? sci(kc / k) + " ×" + (ui.v.data === "hi" ? "" : " (half-life " + tfmt(Math.LN2 / kc) + ")") : "no catalyst",
+    "reverse barrier Ea − ΔH": (Ea - dH) + " kJ/mol", "fit: Ea": (shown >= D.T.length ? EaFit.toFixed(1) + " kJ/mol" : "measuring…"), "fit: A": shown >= D.T.length ? sci(10 ** lgAfit) + " " + D.unit + " (log₁₀ A = " + lgAfit.toFixed(2) + ")" : "–" });
+}
+P.ondraw = draw; P2.ondraw = draw; P3.ondraw = draw;
+L.legend("#leg", [{ label: "energy along the reaction", color: L.col("s1"), kind: "line" }, { label: "with the catalyst", color: L.col("s3"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "at T", color: L.col("s1"), kind: "line" }, { label: "at T + 10 K", color: L.col("s2"), kind: "dash" }, { label: "barrier Ea", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg3", [{ label: "measured k", color: L.col("s2"), kind: "dot" }, { label: "straight-line fit", color: L.col("s3"), kind: "line" }, { label: "true line (model)", color: L.col("ink2"), kind: "dash" }]);
+let acc = 0;
+const loop = L.loop((dt) => { acc += dt; const n = dataset().T.length; if (acc > 0.45) { acc = 0; shown = Math.min(n, shown + 1); draw(); } if (shown >= n) { draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Measure k at six temperatures", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (shown >= dataset().T.length) { shown = 0; acc = 0; draw(); } }, true);
+function init() { shown = 6; }
+
+// mechanism flow: one barrier, the tail, the plot, the catalyst
+(() => {
+  const Ea = 53, T = 298.15, frac = Math.exp(-Ea * 1000 / (RG * T)), ratio = Math.exp(Ea * 1000 / RG * (1 / T - 1 / (T + 10)));
+  const prof = (g, E, hl, extra) => {   // energy profile in pixel coordinates
+    const x0 = 40, x1 = g.W * 0.55, yb = g.H - 60, top = 30, sc = (yb - top) / 78, pf = profile(E, -20);
+    const pts = L.linspace(0, 10, 80).map((u) => [x0 + u / 10 * (x1 - x0), yb - (pf(u) + 20) * sc]);
+    g.line(pts, { color: "s1", lw: hl ? 3 : 2 }); if (extra) extra(x0, x1, yb, sc, pts);
+    g.text(x0 + 20, yb - 20 * sc + 14, "reactants", { size: 10.5, color: "ink2" }); g.text(x1 - 20, yb + 14, "products", { size: 10.5, color: "ink2" });
+    return pts;
+  };
+  const tail = (g, x0, y0, w, h, Ts, show) => {   // log share against E, one line per temperature
+    g.line([[x0, y0], [x0, y0 + h], [x0 + w, y0 + h]], { color: "axis", lw: 1 });
+    const Y = (lf) => y0 + h * (-lf / 13), X = (E) => x0 + E / 70 * w;
+    Ts.forEach(([t, tone]) => g.line([[X(0), Y(0)], [X(70), Y(-70000 / (RG * t) / Math.LN10)]], { color: tone, lw: 2 }));
+    g.line([[X(Ea), y0], [X(Ea), y0 + h]], { color: "s8", lw: 1.5 });
+    g.text(X(Ea) + 4, y0 + 8, "Ea", { size: 11, color: "s8", align: "left" });
+    g.text(x0 + w / 2, y0 + h + 14, "energy E (0–70 kJ/mol)", { size: 10.5, color: "ink2" }); g.text(x0 - 4, y0 + 4, "1", { size: 10.5, color: "ink2", align: "right" });
+    g.text(x0 - 4, y0 + h, "10⁻¹³", { size: 10.5, color: "ink2", align: "right" });
+    if (show) show(X, Y);
+  };
+  const hiF = fitHI();
+  const steps = [
+    { how: 0, title: "A pass between two valleys", dur: 4,
+      text: "Reactants must climb to the transition state before they can fall to the products. Here the climb is $E_a = 53$ kJ/mol.",
+      draw(g, p) { const pts = prof(g, Ea, true, (x0, x1, yb, sc) => { g.arrow(x0 + 8, yb - 20 * sc, x0 + 8, yb - (53 + 20) * sc, { color: "s8", p: g.seg(p, 0.2, 0.6), lw: 2 }); });
+        const b = g.along(pts.slice(0, 41), g.seg(p, 0.1, 0.9)); g.dot(b[0], b[1] - 7, 7, { tone: "s2" });
+        g.chip(g.W * 0.78, g.H * 0.35, "Ea = 53 kJ/mol", { tone: "s8", alpha: g.seg(p, 0.5, 0.8) }); g.chip(g.W * 0.78, g.H * 0.5, "RT = 2.48 kJ/mol at 25 °C", { tone: "s1", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 1, title: "Only the tail gets over", dur: 4.5,
+      text: "The share of collisions with energy above $E$ falls as $e^{-E/RT}$, a straight line on a log scale. At 53 kJ/mol and 298 K: $" + (frac * 1e10).toFixed(1) + " \\times 10^{-10}$.",
+      draw(g, p) { tail(g, 70, 40, g.W * 0.55, g.H - 100, [[T, "s1"]], (X, Y) => { const y = Y(-Ea * 1000 / (RG * T) / Math.LN10); g.dot(X(Ea), y, 6, { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); });
+        g.chip(g.W * 0.82, g.H * 0.45, "5 in 10 billion", { tone: "s1", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "k = attempts × share", dur: 4,
+      text: "With $A = 10^{13}\\,\\mathrm{s^{-1}}$ attempts, $k = 10^{13} \\times " + (frac * 1e10).toFixed(1) + " \\times 10^{-10} = " + (1e13 * frac).toFixed(0) + "\\,\\mathrm{s^{-1}}$ for a first-order reaction.",
+      draw(g, p) { const w = g.W; g.box(w * 0.06, g.H * 0.35, w * 0.24, 60, { tone: "s7", text: "A = 10¹³ s⁻¹", sub: "attempts per second" });
+        g.text(w * 0.345, g.H * 0.35 + 30, "×", { size: 22, color: "ink" });
+        g.box(w * 0.39, g.H * 0.35, w * 0.24, 60, { tone: "s1", text: (frac * 1e10).toFixed(1) + " × 10⁻¹⁰", sub: "share with E ≥ Ea", alpha: g.seg(p, 0.2, 0.5) });
+        g.text(w * 0.675, g.H * 0.35 + 30, "=", { size: 22, color: "ink", alpha: g.seg(p, 0.5, 0.7) });
+        g.box(w * 0.72, g.H * 0.35, w * 0.22, 60, { tone: "s3", text: "k = " + (1e13 * frac).toFixed(0) + " s⁻¹", sub: "rate constant", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 3, title: "10 K warmer: twice as fast", dur: 4.5,
+      text: "At 308 K the line is flatter and the share at $E_a$ is " + ratio.toFixed(2) + " times larger, though the average energy rose by only 3 %. So $k$ doubles.",
+      draw(g, p) { tail(g, 70, 40, g.W * 0.55, g.H - 100, [[T, "s1"], [T + 10, "s2"]], (X, Y) => { g.dot(X(Ea), Y(-Ea * 1000 / (RG * T) / Math.LN10), 6, { tone: "s1" });
+          g.dot(X(Ea), Y(-Ea * 1000 / (RG * (T + 10)) / Math.LN10), 6, { tone: "s2", alpha: g.seg(p, 0.2, 0.5) }); });
+        g.chip(g.W * 0.82, g.H * 0.45, "× " + ratio.toFixed(2), { tone: "s2", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 4, title: "The Arrhenius plot measures Ea", dur: 5,
+      text: "Hydrogen iodide, $\\mathrm{2HI \\rightarrow H_2 + I_2}$, measured from 555 to 781 K: $\\ln k$ against $1/T$ is a straight line of slope $-E_a/R$, so $E_a = " + hiF.Ea.toFixed(0) + "$ kJ/mol.",
+      draw(g, p) { const x0 = 70, y0 = 36, w = g.W - 120, h = g.H - 96, xs = HI.T.map((t) => 1000 / t), ys = HI.k.map(Math.log);
+        const xa = 1.2, xb = 1.85, ya = -16, yb = -2, X = (x) => x0 + (x - xa) / (xb - xa) * w, Y = (y) => y0 + h - (y - ya) / (yb - ya) * h;
+        g.line([[x0, y0], [x0, y0 + h], [x0 + w, y0 + h]], { color: "axis", lw: 1 });
+        g.text(x0 + w / 2, y0 + h + 16, "1000 / T from 1.2 to 1.85 per K (hotter to the left)", { size: 10.5, color: "ink2" }); g.text(x0 - 6, y0 + 4, "ln k", { size: 10.5, color: "ink2", align: "right" });
+        xs.forEach((x, i) => g.dot(X(x), Y(ys[i]), 6, { tone: "s2", alpha: g.seg(p, i * 0.1, i * 0.1 + 0.1) }));
+        const f = linfit(xs, ys), u = g.seg(p, 0.55, 0.85);
+        g.line([[X(xa), Y(f.a + f.b * xa)], [X(xa + (xb - xa) * u), Y(f.a + f.b * (xa + (xb - xa) * u))]], { color: "s3", lw: 2 });
+        g.chip(X(1.62), Y(-5), "Ea = " + hiF.Ea.toFixed(0) + " kJ/mol", { tone: "s3", alpha: g.seg(p, 0.8, 1) }); } },
+    { how: 5, title: "A catalyst lowers the pass", dur: 5,
+      text: "Lower $E_a$ by 20 kJ/mol to 33 kJ/mol at 298 K and $k$ grows by $e^{20\\,000/RT} = 3190$ times. The valleys, and so $\\Delta H$ and the equilibrium, stay where they were.",
+      draw(g, p) { prof(g, Ea, false, (x0, x1, yb, sc) => { const pf = profile(Ea - 20 * g.seg(p, 0.1, 0.6), -20);
+          g.line(L.linspace(0, 10, 80).map((u) => [x0 + u / 10 * (x1 - x0), yb - (pf(u) + 20) * sc]), { color: "s3", lw: 3, dash: [6, 4] }); });
+        g.chip(g.W * 0.78, g.H * 0.4, "k × 3190", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch the barrier set the rate", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

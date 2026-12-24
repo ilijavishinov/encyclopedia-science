@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exothermic and endothermic reactions</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="exo-endothermic">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A chemical bond is like a spring that holds two atoms together, and pulling the atoms apart always costs energy. A reaction is a rearrangement: the bonds of the reactants come apart and new bonds form between the atoms. Breaking costs energy, forming pays it back. If the new bonds are stronger than the old ones, the reaction pays back more than it borrowed, and the surplus warms everything around it: the reaction is <b>exothermic</b>, like a burning flame or a hand warmer. If the new bonds are weaker, the reaction must borrow the difference from its surroundings, which get colder: it is <b>endothermic</b>, like a cold pack or a plant building sugar from sunlight. The thermometer never measures the reaction's own "heat content"; it measures the heat flowing into or out of the water around it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A molecule is atoms held together by bonds, and breaking a bond always costs energy, its bond energy: 436 kJ to break one mole of H–H bonds.</li>
+    <li>For the reaction to happen the reactants' bonds must come apart: for $\mathrm{H_2 + Cl_2 \rightarrow 2HCl}$ that takes $436 + 243 = 679$ kJ per mole.</li>
+    <li>The free atoms then form the products' bonds, and each new bond gives back its bond energy: $2 \times 432 = 864$ kJ.</li>
+    <li>The balance is the enthalpy change, $\Delta H = 679 - 864 = -185$ kJ. Negative means the products sit lower than the reactants: the surplus leaves as heat and the surroundings warm up. Exothermic.</li>
+    <li>When the bonds broken are stronger than the bonds formed, $\Delta H$ is positive: the reaction takes the difference in from its surroundings, which cool down. Endothermic.</li>
+  </ol>
+</div>
+<h2>Heat in, heat out: from the ice calorimeter to bond energies</h2>
+<p>In the winter of 1782–83 Antoine Lavoisier and Pierre-Simon Laplace packed a chamber in ice and measured the heat of burning charcoal, and of a guinea pig breathing, by weighing the water that melted. They found that the heat needed to break a compound apart equals the heat it gives out when it forms. In the 1860s Marcellin Berthelot, who measured the heat of hundreds of reactions, named the two kinds <i>exothermic</i> (Greek <i>exo</i>, outside, and <i>thermos</i>, heat) and <i>endothermic</i> (<i>endo</i>, inside). In the 1930s Linus Pauling and others collected tables of bond energies, which let chemists estimate the heat of a reaction from the bonds alone, before anyone has measured it.</p>
+<p>Chemists split the world in two: the <b>system</b> (the reacting chemicals) and the <b>surroundings</b> (the flask, the water, the air). At constant pressure, the heat the system takes in is its change in enthalpy, $\Delta H$, a quantity introduced on the page on <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">the first law of thermodynamics</a>. The sign is the system's point of view: negative means the system lost heat to the surroundings. Today this bookkeeping sizes everything from rocket fuels and hand warmers (iron rusting inside a pouch) to cold packs (ammonium nitrate dissolving in water takes in about 26 kJ per mole) and photosynthesis, which stores about 2800 kJ in every mole of glucose, the same energy we get back when we burn the sugar. The <a href="../../11-bonding-shape/chemical-bonds/index.html">chemical bonds</a> page explains where bond energies come from.</p>
+$$ \Delta H = H_\text{products} - H_\text{reactants} $$
+<span class="fx"><b>In words:</b> the enthalpy change is where the products end up minus where the reactants started, measured with both at the same temperature and pressure. If the products sit lower ($\Delta H &lt; 0$), the difference has left the system as heat: exothermic. If they sit higher ($\Delta H &gt; 0$), the difference came in from outside: endothermic. Written next to an equation it is per "mole of reaction", the amounts in the balanced equation.<span class="sym">$\Delta H$ — enthalpy change of the reaction (kJ per mole of reaction); $H$ — enthalpy, the energy stored in the chemicals plus the work of making room for them (kJ)</span></span>
+$$ \Delta H \approx \sum D(\text{bonds broken}) - \sum D(\text{bonds formed}) $$
+<span class="fx"><b>In words:</b> add up the energies of every bond you must break in the reactants, subtract the energies of every bond made in the products. Energy in minus energy out. Because tables give average bond energies (a C–H bond in methane is not quite the same as one in ethanol), this is an estimate, often good to 10–20 kJ, sometimes much worse; measured values come from <a href="../../13-thermochem-kinetics-equilibrium/hess-law/index.html">calorimetry and Hess's law</a>. It also holds only for gases: melting or dissolving involves forces between molecules that are not on the list.<span class="sym">$D$ — average bond energy, the energy to break one mole of that bond in the gas phase (kJ/mol); each bond is counted as often as it occurs in the balanced equation</span></span>
+$$ \Delta T_\text{water} = \frac{-\,n\,\Delta H}{m\,c} $$
+<span class="fx"><b>In words:</b> the heat given out, $-n\Delta H$, ends up in the water around the reaction and warms it by the heat divided by how much heat the water needs per degree. An exothermic reaction ($\Delta H &lt; 0$) makes $\Delta T$ positive, an endothermic one makes the water colder. This is the thermometer of the lab.<span class="sym">$n$ — moles of reaction as written (mol); $m$ — mass of water (g); $c$ — specific heat capacity of water, 4.18 J/(g·K) at 25 °C; $\Delta T$ — temperature change of the water (K, the same size as °C); $\Delta H$ in J/mol here</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Breaking bonds releases energy."</b> It never does: breaking always costs energy. Fuels and foods release energy because the bonds formed in the products (in CO<sub>2</sub> and water) are stronger than the bonds broken. Talk of "high-energy bonds" in ATP means the whole reaction releases energy, not the breaking itself.</li>
+  <li><b>"Exothermic reactions start by themselves."</b> Methane and oxygen sit together in a kitchen without reacting until a spark arrives: the bonds must start to break before new ones can form, an energy hill called the <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">activation energy</a>. $\Delta H$ says how much heat comes out, not whether or how fast it starts.</li>
+  <li><b>"Endothermic reactions cannot happen on their own."</b> Ammonium nitrate dissolves by itself and chills the water. Whether a change runs by itself depends also on entropy, through the <a href="../../13-thermochem-kinetics-equilibrium/gibbs-free-energy/index.html">Gibbs energy</a>.</li>
+  <li><b>"A cold pack gives out cold."</b> There is no "cold" that flows. The pack takes heat from your skin, the surroundings, so your skin cools.</li>
+</ul></div>
+<p><b>About the model.</b> Bond energies are the average values of OpenStax "Chemistry 2e", table 7.2 (H–H 436, Cl–Cl 243, H–Cl 432, O=O 498, O–H 464, N≡N 946, N–H 390, C–H 415, C=O 741, C≡O 1080 kJ/mol). The "measured" $\Delta H$ is computed from standard enthalpies of formation at 25 °C (OpenStax appendix G), with water as a gas. The thermometer is a thought experiment: 0.05 mol of reaction (by default) happens in a closed vessel inside 500 g of water starting at 20 °C, and the products end up back at the starting temperature, so all of $-n\Delta H$ goes into the water; the water's heat capacity is taken as constant and heat losses to the air are ignored. Some of these reactions need a flame or a catalyst to start, and steam reforming really runs at about 800 °C. The route through "separate atoms" is bookkeeping, not the path the molecules take: real reactions break and make bonds together, in steps. For a preset reaction the bond sliders show its sums; moving them switches to a custom reaction.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default, hydrogen and chlorine: breaking costs 679 kJ, forming gives 864 kJ, so $\Delta H \approx -185$ kJ, almost exactly the measured −184.6 kJ. Press <b>▶ Run the reaction</b>: the water warms from 20.0 °C to 24.4 °C.</li>
+  <li>Choose methane burning: the bond estimate is −682 kJ but the measured value is −802.5 kJ. The table's average C=O bond (741 kJ/mol) is weaker than the two C=O bonds in CO<sub>2</sub> really are, a reminder that bond energies are averages. The water warms by 19.2 K.</li>
+  <li>Choose steam reforming (methane and steam to carbon monoxide and hydrogen): 2588 kJ in, 2388 kJ out, $\Delta H \approx +200$ kJ (measured +205.9). The products level sits above the reactants, and the water cools to 15.1 °C.</li>
+  <li>Choose a custom reaction and slide "bonds formed" to equal "bonds broken": $\Delta H = 0$ and the thermometer does not move. Push "bonds formed" higher and the reaction turns exothermic.</li>
+</ul></div>
+<div class="refs">References: A. L. Lavoisier and P. S. de Laplace, "Mémoire sur la chaleur", Mémoires de l'Académie royale des sciences (1780, published 1784); M. Berthelot, "Essai de mécanique chimique fondée sur la thermochimie" (Dunod, Paris, 1879); L. Pauling, "The Nature of the Chemical Bond" (Cornell University Press, 1939); OpenStax, "Chemistry 2e" (2019), sections 5.1–5.3 (energy basics, calorimetry, enthalpy), 7.5 with table 7.2 (bond energies) and appendix G (standard thermodynamic properties); P. Atkins and J. de Paula, "Physical Chemistry" (Oxford University Press), chapter on thermochemistry; IUPAC, "Compendium of Chemical Terminology" (Gold Book): exothermic, endothermic, bond dissociation energy.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="eqbox" id="eq"></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const D = { "H–H": 436, "Cl–Cl": 243, "H–Cl": 432, "O=O": 498, "O–H": 464, "N≡N": 946, "N–H": 390, "C–H": 415, "C=O": 741, "C≡O": 1080 };   // kJ/mol, OpenStax table 7.2
+const PRE = {   // bonds broken and formed per mole of reaction; measured ΔH from formation enthalpies at 25 °C (OpenStax appendix G)
+  h2cl2: { name: "H₂ + Cl₂ → 2HCl", re: "H₂ + Cl₂", pr: "2 HCl", at: "2 H + 2 Cl", br: [["H–H", 1], ["Cl–Cl", 1]], fo: [["H–Cl", 2]], meas: -184.61 },
+  h2o2: { name: "2H₂ + O₂ → 2H₂O (steam)", re: "2 H₂ + O₂", pr: "2 H₂O", at: "4 H + 2 O", br: [["H–H", 2], ["O=O", 1]], fo: [["O–H", 4]], meas: -483.64 },
+  nh3: { name: "N₂ + 3H₂ → 2NH₃ (ammonia)", re: "N₂ + 3 H₂", pr: "2 NH₃", at: "2 N + 6 H", br: [["N≡N", 1], ["H–H", 3]], fo: [["N–H", 6]], meas: -91.8 },
+  ch4: { name: "CH₄ + 2O₂ → CO₂ + 2H₂O (methane burning)", re: "CH₄ + 2 O₂", pr: "CO₂ + 2 H₂O", at: "C + 4 H + 4 O", br: [["C–H", 4], ["O=O", 2]], fo: [["C=O", 2], ["O–H", 4]], meas: -802.55 },
+  reform: { name: "CH₄ + H₂O → CO + 3H₂ (steam reforming)", re: "CH₄ + H₂O", pr: "CO + 3 H₂", at: "C + 6 H + O", br: [["C–H", 4], ["O–H", 2]], fo: [["C≡O", 1], ["H–H", 3]], meas: 205.90 },
+  split: { name: "2H₂O → 2H₂ + O₂ (splitting steam)", re: "2 H₂O", pr: "2 H₂ + O₂", at: "4 H + 2 O", br: [["O–H", 4]], fo: [["H–H", 2], ["O=O", 1]], meas: 483.64 },
+};
+const sumB = (list) => list.reduce((s, [b, k]) => s + k * D[b], 0);
+const MW = 500, CW = 4.18, T0 = 20;   // g of water, J/(g K), °C
+const P = new L.Plot("#c", { height: 340, xlim: [0, 12], ylim: [-1, 1], pad: { l: 58, r: 8, t: 16, b: 12 } });
+const ui = L.controls("#ctl", {
+  pre: { type: "select", label: "reaction", options: Object.fromEntries(Object.entries(PRE).map(([k, v]) => [k, v.name]).concat([["custom", "custom (set the bond sums)"]])), value: "h2cl2" },
+  br: { label: "bonds broken, energy in (kJ)", min: 0, max: 4000, step: 1, value: 679, fmt: (v) => v + " kJ" },
+  fo: { label: "bonds formed, energy out (kJ)", min: 0, max: 4000, step: 1, value: 864, fmt: (v) => v + " kJ" },
+  n: { label: "amount reacting, moles of reaction n", min: 0.01, max: 0.1, step: 0.01, value: 0.05, fmt: (v) => (+v).toFixed(2) + " mol" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the reaction", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, (key) => {
+  if (key === "pre" && PRE[ui.v.pre]) { const p = PRE[ui.v.pre]; ui.set("br", sumB(p.br), false); ui.set("fo", sumB(p.fo), false); }
+  else if (key === "br" || key === "fo") ui.set("pre", "custom", false);
+  if (key !== "n") xi = 1;
+  draw();
+});
+let xi = 1;   // extent of reaction shown by the thermometer (1 = finished)
+function state() {
+  const p = PRE[ui.v.pre], b = ui.v.br, f = ui.v.fo, est = b - f;
+  const dH = p ? p.meas : est;   // the thermometer uses the measured value when there is one
+  const dT = -ui.v.n * dH * 1000 / (MW * CW);
+  return { p, b, f, est, dH, dT, Tend: T0 + dT };
+}
+const sgn = (v, d = 0) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+function thermo(Tnow, Tend) {   // page-local helper: a thermometer in pixel coordinates at the right of the plot
+  const c = P.ctx, x = P.X(10.75), top = P.pt + 34, bot = P.pb - 46, lo = -10, hi = 70;
+  const yT = (t) => bot - (L.clamp(t, lo, hi) - lo) / (hi - lo) * (bot - top);
+  c.save();
+  c.fillStyle = L.rgba(L.col("s1"), 0.10); c.strokeStyle = L.col("ink2"); c.lineWidth = 1;
+  c.beginPath(); c.roundRect(x - 9, top - 6, 18, bot - top + 12, 9); c.fill(); c.stroke();
+  c.beginPath(); c.arc(x, bot + 18, 14, 0, 2 * Math.PI); c.fillStyle = L.col("s8"); c.fill(); c.stroke();
+  c.fillStyle = L.col("s8"); c.fillRect(x - 4, yT(Tnow), 8, bot + 6 - yT(Tnow));
+  c.font = "10.5px sans-serif"; c.textAlign = "right"; c.textBaseline = "middle"; c.fillStyle = L.col("ink2");
+  for (let t = lo; t <= hi; t += 10) { c.fillRect(x - 13, yT(t), 4, 1); c.fillText(t + "", x - 15, yT(t)); }
+  c.strokeStyle = L.col("ink"); c.setLineDash([3, 3]); c.beginPath(); c.moveTo(x - 10, yT(Tend)); c.lineTo(x + 14, yT(Tend)); c.stroke();
+  c.restore();
+  P.text("water, 500 g", x - 6, top - 20, { px: true, size: 11, color: L.col("ink2") });
+  P.text(Tnow.toFixed(1) + " °C", x, bot + 42, { px: true, size: 12.5, weight: "bold", color: L.col("ink") });
+}
+function draw() {
+  const s = state(), { p, b, f, est, dH } = s;
+  const lo = Math.min(0, est, dH), span = Math.max(b - lo, 50), pad = span * 0.16;
+  P.setLimits([0, 12], [lo - pad, b + pad]);
+  P.clear().axes({ x: false, ylabel: "enthalpy relative to the reactants (kJ)", grid: true });
+  const cIn = L.col("s2"), cOut = L.col("s1"), cP = est < 0 ? L.col("s3") : L.col("s8");
+  // levels
+  P.line([0.3, 9.1], [0, 0], { color: L.col("ink2"), width: 1, dash: [2, 4] });
+  P.line([0.3, 2.3], [0, 0], { color: L.col("s7"), width: 4 });
+  P.line([3.0, 5.0], [b, b], { color: L.col("ink2"), width: 3 });
+  P.line([5.7, 7.7], [est, est], { color: cP, width: 4 });
+  P.line([7.7, 9.1], [est, est], { color: cP, width: 1, dash: [2, 4] });
+  P.text(p ? p.re : "reactants", 1.3, 0, { size: 12, weight: "bold", color: L.col("ink"), baseline: "bottom", dy: -5 });
+  P.text("separate atoms" + (p ? ": " + p.at : ""), 4.0, b, { size: 11.5, color: L.col("ink"), baseline: "bottom", dy: -5 });
+  const up = p ? p.meas <= est : est > 0;   // products label on the side away from the measured line
+  P.text(p ? p.pr : "products", 6.7, est, { size: 12, weight: "bold", color: L.col("ink"), baseline: up ? "bottom" : "top", dy: up ? -5 : 6 });
+  if (p) { P.line([5.7, 7.7], [p.meas, p.meas], { color: L.col("ink"), width: 1.5, dash: [5, 3] });
+    P.text("measured " + sgn(p.meas, 1), 6.7, p.meas, { size: 10.5, color: L.col("ink2"), baseline: up ? "top" : "bottom", dy: up ? 4 : -3 }); }
+  // arrows: in (break), out (form), net ΔH
+  if (b > 0) P.arrow(2.65, 0, 2.65, b, { color: cIn, width: 2.5, head: 10 });
+  P.text("+" + b + " kJ in", 2.5, b / 2, { size: 12, weight: "bold", color: cIn, align: "right" });
+  P.text("bonds broken", 2.5, b / 2, { size: 10.5, color: L.col("ink2"), align: "right", dy: 14 });
+  if (f > 0) P.arrow(5.35, b, 5.35, est, { color: cOut, width: 2.5, head: 10 });
+  P.text("−" + f + " kJ out", 5.5, (b + est) / 2, { size: 12, weight: "bold", color: cOut, align: "left" });
+  P.text("bonds formed", 5.5, (b + est) / 2, { size: 10.5, color: L.col("ink2"), align: "left", dy: 14 });
+  if (Math.abs(est) > 0.5) P.arrow(8.5, 0, 8.5, est, { color: cP, width: 3, head: 9 });
+  P.text("ΔH ≈ " + sgn(est) + " kJ", 8.5, est, { size: 12, weight: "bold", color: cP, baseline: est > 0 ? "bottom" : "top", dy: est > 0 ? -5 : 6 });
+  // marker on the bookkeeping route while running
+  if (xi < 1) { const path = [[1.3, 0], [2.65, 0], [2.65, b], [4, b], [5.35, b], [5.35, est], [6.7, est]];
+    const seg = path.slice(1).map((q, i) => Math.hypot(P.X(q[0]) - P.X(path[i][0]), P.Y(q[1]) - P.Y(path[i][1])));
+    let d = xi * L.sum(seg), i = 0; while (i < seg.length - 1 && d > seg[i]) { d -= seg[i]; i++; }
+    const u = seg[i] ? d / seg[i] : 0, a = path[i], z = path[i + 1];
+    P.dot(a[0] + (z[0] - a[0]) * u, a[1] + (z[1] - a[1]) * u, { r: 7, color: L.col("s4") }); }
+  const Tnow = T0 + xi * s.dT;
+  thermo(Tnow, s.Tend);
+  const brTxt = p ? p.br.map(([bd, k]) => k + " " + bd + (k > 1 ? " (" + k + " × " + D[bd] + ")" : " (" + D[bd] + ")")).join(" + ") + " = " + b + " kJ" : b + " kJ";
+  const foTxt = p ? p.fo.map(([bd, k]) => k + " " + bd + (k > 1 ? " (" + k + " × " + D[bd] + ")" : " (" + D[bd] + ")")).join(" + ") + " = " + f + " kJ" : f + " kJ";
+  document.getElementById("eq").innerHTML = "<b>Broken:</b> " + brTxt + "<br><b>Formed:</b> " + foTxt + "<br><b>ΔH ≈ " + b + " − " + f + " = " + sgn(est) + " kJ</b>" + (p ? " (measured " + sgn(p.meas, 1) + " kJ)" : "");
+  L.readout("#ro", { "energy in (bonds broken)": "+" + b + " kJ", "energy out (bonds formed)": "−" + f + " kJ", "ΔH from bond energies": sgn(est) + " kJ/mol",
+    "ΔH measured": p ? sgn(p.meas, 1) + " kJ/mol" : "–", "kind": s.dH < 0 ? "exothermic: heat out" : s.dH > 0 ? "endothermic: heat in" : "thermoneutral",
+    "heat into the water −nΔH": sgn(-ui.v.n * s.dH, 2) + " kJ", "water temperature": Tnow.toFixed(1) + " °C (" + (xi >= 1 ? "final" : Math.round(xi * 100) + " % reacted") + ")" });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "bonds broken: energy in", color: L.col("s2"), kind: "line" }, { label: "bonds formed: energy out", color: L.col("s1"), kind: "line" },
+  { label: "products: green exothermic, red endothermic", color: L.col("s3"), kind: "box" }, { label: "measured ΔH", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => { xi = Math.min(1, xi + dt / 3.5); draw(); if (xi >= 1) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run the reaction", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (xi >= 1) xi = 0; }, true);
+function init() { xi = 1; }
+
+// mechanism flow: H2 + Cl2 -> 2HCl, then splitting steam
+(() => {
+  const ladder = (g, levels, now, hlTone) => {   // energy ladder on the right: levels = [[label, kJ, tone]]
+    const x0 = g.W * 0.62, x1 = g.W - 20, top = 50, bot = g.H - 40;
+    const vals = levels.map((l) => l[1]), lo = Math.min(0, ...vals), hi = Math.max(...vals);
+    const y = (v) => bot - (v - lo) / (hi - lo || 1) * (bot - top);
+    g.line([[x0, y(0)], [x1, y(0)]], { color: "grid", lw: 1, dash: [3, 3] });
+    levels.forEach(([lab, v, tone], i) => { const on = i <= now; g.line([[x0 + 10, y(v)], [x1 - 70, y(v)]], { color: on ? tone : "grid", lw: on ? 4 : 2 });
+      g.text(x1 - 64, y(v), lab, { size: 11, color: on ? "ink" : "ink2", align: "left", alpha: on ? 1 : 0.5 }); });
+    return y;
+  };
+  const atom = (g, x, y, el, tone) => g.dot(x, y, el === "Cl" ? 15 : el === "O" ? 13 : 9, { tone, label: el });
+  const bond = (g, a, b, alpha) => g.line([a, b], { color: "ink", lw: 3, alpha });
+  const lev1 = [["H₂ + Cl₂: 0", 0, "s7"], ["atoms: +679", 679, "ink2"], ["2 HCl: −185", -185, "s3"]];
+  const steps = [
+    { how: 0, title: "Bonds hold the atoms", dur: 3.5,
+      text: "One mole of $\\mathrm{H_2}$ and one of $\\mathrm{Cl_2}$. Pulling the H–H bond apart costs 436 kJ per mole, the Cl–Cl bond 243 kJ.",
+      draw(g, p) { const cx = g.W * 0.28, cy = g.H * 0.5;
+        bond(g, [cx - 70, cy - 50], [cx - 30, cy - 50], 1); atom(g, cx - 70, cy - 50, "H", "s1"); atom(g, cx - 30, cy - 50, "H", "s1");
+        bond(g, [cx + 20, cy + 40], [cx + 80, cy + 40], 1); atom(g, cx + 20, cy + 40, "Cl", "s3"); atom(g, cx + 80, cy + 40, "Cl", "s3");
+        g.chip(cx - 50, cy - 90, "H–H 436 kJ/mol", { tone: "s1", alpha: g.seg(p, 0.2, 0.5) }); g.chip(cx + 50, cy + 88, "Cl–Cl 243 kJ/mol", { tone: "s3", alpha: g.seg(p, 0.4, 0.7) });
+        ladder(g, lev1, 0); } },
+    { how: 1, title: "Break the old bonds: 679 kJ in", dur: 4,
+      text: "To rearrange, both bonds must come apart: $436 + 243 = 679$ kJ flows in. The atoms now sit 679 kJ higher.",
+      draw(g, p) { const cx = g.W * 0.28, cy = g.H * 0.5, s = g.seg(p, 0, 0.6) * 30;
+        bond(g, [cx - 70, cy - 50], [cx - 30, cy - 50], 1 - g.seg(p, 0, 0.5)); atom(g, cx - 70 - s, cy - 50, "H", "s1"); atom(g, cx - 30 + s, cy - 50, "H", "s1");
+        bond(g, [cx + 20, cy + 40], [cx + 80, cy + 40], 1 - g.seg(p, 0, 0.5)); atom(g, cx + 20 - s, cy + 40, "Cl", "s3"); atom(g, cx + 80 + s, cy + 40, "Cl", "s3");
+        const y = ladder(g, lev1, p > 0.5 ? 1 : 0); g.arrow(g.W * 0.62 + 30, y(0), g.W * 0.62 + 30, y(679), { p: g.seg(p, 0.2, 0.8), color: "s2", lw: 3 });
+        g.chip(cx, cy - 4, "+679 kJ in", { tone: "s2", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "Form the new bonds: 864 kJ out", dur: 4,
+      text: "The atoms pair up as two H–Cl bonds, and each gives back 432 kJ: $2 \\times 432 = 864$ kJ flows out.",
+      draw(g, p) { const cx = g.W * 0.28, cy = g.H * 0.5, u = g.seg(p, 0, 0.6);
+        bond(g, [cx - 80, cy - 10], [cx - 40, cy - 10], g.seg(p, 0.5, 0.8)); bond(g, [cx + 30, cy - 10], [cx + 70, cy - 10], g.seg(p, 0.5, 0.8));
+        const H1 = [g.lerp(cx - 100, cx - 80, u), g.lerp(cy - 50, cy - 10, u)], C1 = [g.lerp(cx - 10, cx - 40, u), g.lerp(cy + 40, cy - 10, u)];
+        const H2 = [g.lerp(cx, cx + 30, u), g.lerp(cy - 50, cy - 10, u)], C2 = [g.lerp(cx + 110, cx + 70, u), g.lerp(cy + 40, cy - 10, u)];
+        atom(g, H1[0], H1[1], "H", "s1"); atom(g, C1[0], C1[1], "Cl", "s3"); atom(g, H2[0], H2[1], "H", "s1"); atom(g, C2[0], C2[1], "Cl", "s3");
+        const y = ladder(g, lev1, p > 0.5 ? 2 : 1); g.arrow(g.W * 0.62 + 30, y(0), g.W * 0.62 + 30, y(679), { color: "s2", lw: 3 });
+        g.arrow(g.W * 0.62 + 60, y(679), g.W * 0.62 + 60, y(-185), { p: g.seg(p, 0.2, 0.8), color: "s1", lw: 3 });
+        g.chip(cx - 5, cy + 44, "−864 kJ out", { tone: "s1", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 3, title: "The balance warms the water", dur: 4.5,
+      text: "$\\Delta H = 679 - 864 = -185$ kJ: the products sit 185 kJ lower (measured −184.6). For 0.05 mol, 9.2 kJ flows into 500 g of water: +4.4 K. Exothermic.",
+      draw(g, p) { const cx = g.W * 0.28, cy = g.H * 0.45;
+        [[cx - 80, cx - 40], [cx + 30, cx + 70]].forEach(([a, b]) => { bond(g, [a, cy], [b, cy], 1); atom(g, a, cy, "H", "s1"); atom(g, b, cy, "Cl", "s3"); });
+        for (let k = 0; k < 6; k++) { const ang = (k + 0.5) / 6 * 2 * Math.PI, r0 = 75, r1 = 75 + 45 * g.seg(p, 0.1, 0.7);
+          g.arrow(cx - 5 + r0 * Math.cos(ang), cy + r0 * Math.sin(ang), cx - 5 + r1 * Math.cos(ang), cy + r1 * Math.sin(ang), { color: "s8", lw: 2, alpha: g.seg(p, 0.05, 0.3) }); }
+        g.chip(cx - 5, g.H - 40, "water: 20.0 → " + (20 + 4.42 * g.seg(p, 0.3, 0.9)).toFixed(1) + " °C", { tone: "s8" });
+        const y = ladder(g, lev1, 2); g.arrow(g.W * 0.62 + 30, y(0), g.W * 0.62 + 30, y(-185), { p: g.seg(p, 0, 0.5), color: "s3", lw: 4 }); } },
+    { how: 4, title: "Reversed balance: splitting steam", dur: 5,
+      text: "$\\mathrm{2H_2O \\rightarrow 2H_2 + O_2}$: breaking 4 O–H costs 1856 kJ, forming 2 H–H and 1 O=O gives back only 1370 kJ. $\\Delta H = +486$ kJ (measured +483.6): for 0.05 mol the water cools by 11.6 K. Endothermic.",
+      draw(g, p) { const cx = g.W * 0.28, cy = g.H * 0.45;
+        const lev = [["2 H₂O: 0", 0, "s7"], ["atoms: +1856", 1856, "ink2"], ["2 H₂ + O₂: +486", 486, "s8"]];
+        const y = ladder(g, lev, p < 0.3 ? 1 : 2); g.arrow(g.W * 0.62 + 30, y(0), g.W * 0.62 + 30, y(1856), { color: "s2", lw: 3 });
+        g.arrow(g.W * 0.62 + 60, y(1856), g.W * 0.62 + 60, y(486), { p: g.seg(p, 0.1, 0.4), color: "s1", lw: 3 });
+        g.arrow(g.W * 0.62 + 90, y(0), g.W * 0.62 + 90, y(486), { p: g.seg(p, 0.4, 0.6), color: "s8", lw: 4 });
+        for (let k = 0; k < 6; k++) { const ang = (k + 0.5) / 6 * 2 * Math.PI, r1 = 78, r0 = 78 + 45 * (1 - g.seg(p, 0.4, 0.9));
+          if (p > 0.4) g.arrow(cx + 125 * Math.cos(ang), cy + 125 * Math.sin(ang), cx + r0 * Math.cos(ang), cy + r0 * Math.sin(ang), { color: "s1", lw: 2 }); }
+        [[-50, -26], [26, 50]].forEach(([a, b]) => { bond(g, [cx + a, cy - 28], [cx + b, cy - 28], 1); atom(g, cx + a, cy - 28, "H", "s1"); atom(g, cx + b, cy - 28, "H", "s1"); });
+        bond(g, [cx - 16, cy + 26], [cx + 16, cy + 26], 1); atom(g, cx - 16, cy + 26, "O", "s8"); atom(g, cx + 16, cy + 26, "O", "s8");
+        g.chip(cx, g.H - 40, "water: 20.0 → " + (20 - 11.57 * g.seg(p, 0.5, 0.95)).toFixed(1) + " °C", { tone: "s1" }); } },
+  ];
+  L.flow({ title: "Watch the bond bookkeeping", steps, height: (w) => Math.max(290, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

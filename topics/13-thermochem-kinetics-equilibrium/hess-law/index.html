@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enthalpy, calorimetry and Hess's law</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="hess-law">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>To find out how much heat a reaction gives out, let it happen inside a well-insulated cup of water and watch the thermometer. The heat cannot escape quickly, so it warms the solution, and from the temperature rise, the mass and the heat capacity of water you can work out the heat. Divided by the amount that reacted, it is the reaction's enthalpy change. The second idea is a shortcut. Enthalpy behaves like altitude: the height difference between a valley and a summit is the same whichever path you climb. A reaction can be done in one go or in several steps, really or only on paper, and the heats of the steps always add up to the same total. This is Hess's law, and it lets chemists find the heat of reactions nobody can measure directly.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Mix known amounts in an insulated cup, a calorimeter: 50 mL of 1.0 mol/L hydrochloric acid and 50 mL of 1.0 mol/L sodium hydroxide, both at 22.0 °C. The heat of the reaction stays in the 100 g of solution.</li>
+    <li>Record the temperature every few seconds. It jumps, then slowly falls as heat leaks out; extending the slow cooling line back to the moment of mixing gives the temperature rise $\Delta T$ the solution would have had without leaks.</li>
+    <li>The heat is $q = m\,c\,\Delta T$, and divided by the moles that reacted it gives $\Delta H = -q/n$: about −55.8 kJ per mole of water formed. Negative, because the solution gained what the reaction lost.</li>
+    <li>Enthalpy is a state function: it depends only on the start and end states, not on the route, just as the height difference between two places does not depend on the path between them.</li>
+    <li>So the steps of any route add up. Dissolving solid NaOH (−44.5 kJ/mol) and then neutralising it (−55.8 kJ/mol) gives the same −100.3 kJ/mol as adding the solid to the acid in one go, and heats that cannot be measured, such as carbon burning only to CO, follow from ones that can.</li>
+  </ol>
+</div>
+<h2>Hess's law of constant heat summation (1840)</h2>
+<p>Germain Henri Hess, a Swiss-born chemist working in St Petersburg, measured the heat given out when sulfuric acid was diluted or neutralised in different numbers of steps. In 1840 he reported that the total heat is always the same, however the process is divided, and called it the law of constant heat summation. This came two years before Julius Robert Mayer and several years before James Joule and Hermann von Helmholtz stated the conservation of energy; today Hess's law is seen as a consequence of it, applied to the enthalpy introduced on the page on <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">the first law of thermodynamics</a>. Measurement itself goes back to Lavoisier and Laplace's ice calorimeter of the 1780s.</p>
+<p>School laboratories use a "coffee-cup" calorimeter: two nested polystyrene cups with a lid, a thermometer and a stirrer, at the constant pressure of the room, so the heat measured is the enthalpy change. Heats of combustion are measured in a bomb calorimeter, a sealed steel vessel under oxygen inside a water bath, which gives the energy change at constant volume and needs a small correction. From such measurements, and Hess's law, chemists have built tables of standard enthalpies of formation for thousands of substances (the National Bureau of Standards tables of 1982 are still a main source). With them, the heat of any reaction can be computed without doing it, which is how engineers size burners, batteries and chemical plants. The page on <a href="../../13-thermochem-kinetics-equilibrium/exo-endothermic/index.html">exothermic and endothermic reactions</a> explains the sign of $\Delta H$.</p>
+$$ q = m\,c\,\Delta T $$
+<span class="fx"><b>In words:</b> the heat taken up by the solution is its mass times the heat each gram needs per degree times the temperature rise. A dilute water solution needs almost exactly what water needs, 4.18 J per gram per kelvin, so 100 g warming by 6.68 K has taken up 2.79 kJ. A real cup and thermometer also absorb a little heat; careful work adds their heat capacity to $m c$.<span class="sym">$q$ — heat taken up by the solution (J); $m$ — mass of the solution (g); $c$ — specific heat capacity, 4.18 J/(g·K) for water at 25 °C; $\Delta T$ — temperature rise (K, the same step as °C)</span></span>
+$$ \Delta H = -\frac{q}{n} $$
+<span class="fx"><b>In words:</b> the reaction lost what the solution gained, so its enthalpy change has the opposite sign, and dividing by the amount that reacted gives a value per mole. 2.79 kJ from 0.0500 mol of water formed is −55.8 kJ/mol. If the solution cools, $q$ is negative and $\Delta H$ positive: an endothermic process, such as ammonium nitrate dissolving.<span class="sym">$\Delta H$ — enthalpy change per mole of reaction (J/mol, usually quoted in kJ/mol); $n$ — moles of reaction as written (mol)</span></span>
+$$ \Delta H_\text{direct} = \Delta H_1 + \Delta H_2 + \dots $$
+<span class="fx"><b>In words:</b> Hess's law. If a set of reaction equations adds up to the overall equation, their enthalpy changes add up to its enthalpy change. Two rules make the algebra work: reversing an equation flips the sign of its $\Delta H$, and multiplying an equation by a number multiplies $\Delta H$ by the same number.<span class="sym">$\Delta H_1, \Delta H_2, \dots$ — enthalpy changes of the steps (kJ/mol)</span></span>
+$$ \Delta_r H^\circ = \sum \nu\,\Delta_f H^\circ(\text{products}) - \sum \nu\,\Delta_f H^\circ(\text{reactants}) $$
+<span class="fx"><b>In words:</b> the standard enthalpy of formation of a compound is the heat of making one mole of it from its elements in their standard states (for elements it is zero). Every reaction can be imagined as taking the reactants apart into elements and building the products from them: a two-step Hess path. For methane burning, $(-393.51) + 2(-285.83) - (-74.6) = -890.6$ kJ/mol.<span class="sym">$\Delta_r H^\circ$ — standard reaction enthalpy (kJ/mol); $\Delta_f H^\circ$ — standard enthalpy of formation (kJ/mol), at 1 bar and usually 25 °C; $\nu$ — coefficient in the balanced equation</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The solution got hotter, so ΔH is positive."</b> The thermometer is in the surroundings. A warmer solution means the reaction gave heat away: $\Delta H$ is negative.</li>
+  <li><b>"The highest reading is the temperature rise."</b> Heat leaks out while the reaction is still going, so the peak is too low, the more so for slow processes such as a solid dissolving. Extrapolating the cooling line back to the mixing time corrects most of it.</li>
+  <li><b>"Hess's law needs the steps to happen for real."</b> The steps can be paper reactions: carbon cannot be burnt cleanly to carbon monoxide alone, yet its heat of formation follows from two measurable combustions.</li>
+  <li><b>"Doubling the equation leaves ΔH unchanged."</b> Enthalpy changes scale with the amounts: two moles release twice the heat. (Cell voltages are the quantity that does not scale; see <a href="../../14-acids-redox/galvanic-cells/index.html">galvanic cells</a>.)</li>
+</ul></div>
+<p><b>About the model.</b> The solution is treated as water ($c = 4.18\,\mathrm{J/(g\,K)}$) and the cup's own heat capacity is ignored. The heat is released smoothly with a time constant of 8 s for mixing two solutions and 25 s for a dissolving solid. Heat leaks to the room (22.0 °C) in proportion to the temperature difference, at the rate set by the "heat leak" knob (Newton's law of cooling); the equation is stepped with RK4 every 0.5 s. The thermometer is read every 10 s and rounded to 0.1 °C, like a school digital thermometer. The cooling line is fitted to the readings from 2 minutes after mixing to the end and extended back to the mixing time at 1 minute. The table values are $-55.8$ kJ/mol for $\mathrm{H^+ + OH^- \rightarrow H_2O}$ (from enthalpies of formation, OpenStax appendix G), and the CRC Handbook's enthalpies of solution at infinite dilution: NaOH −44.5, NH<sub>4</sub>NO<sub>3</sub> +25.7, CaCl<sub>2</sub> −81.3 kJ/mol. At the concentrations of a real cup the values differ by a few per cent.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The default is 0.050 mol of acid and base in 100 g of solution, with a small heat leak of 2 % per minute. The readings peak at 28.6 °C, the extrapolated rise is 6.73 K (the ideal rise without any leak is 6.68 K), and the measured $\Delta H$ comes out as −56.3 kJ/mol against the table's −55.8. The difference comes from the thermometer: readings to 0.1 °C leave about 1 % uncertainty on a 7 K rise.</li>
+  <li>Choose "dissolve NaOH(s)" and set the heat leak to 0.05 per minute. The solid dissolves slowly, so heat leaks out before the peak: the peak rise is only 4.9 K and would give −41.0 kJ/mol, while the extrapolated rise of 5.30 K gives −44.3 kJ/mol, close to −44.5. At 0.20 per minute even the extrapolation fails (−36.2 kJ/mol): the cooling curve bends too much for a straight line.</li>
+  <li>Choose "dissolve NH₄NO₃(s)": the solution cools by 3.1 K, $q$ is negative and $\Delta H$ comes out positive, +25.9 kJ/mol. Double the solution mass to 200 g: $\Delta T$ halves to 1.56 K but $\Delta H$ stays about the same (+26.1).</li>
+  <li>In the lower panel, pick the NaOH cycle and compare the two routes: −44.5 + (−55.8) = −100.3 kJ/mol, the same as the direct route. Then pick carbon: the CO step, −110.5 kJ/mol, is the difference of two measurable combustions, −393.5 and −283.0.</li>
+</ul></div>
+<div class="refs">References: G. H. Hess, "Recherches thermochimiques", Bulletin scientifique publié par l'Académie impériale des sciences de Saint-Pétersbourg 8, 257–272 (1840); OpenStax, "Chemistry 2e" (2019), sections 5.2 (calorimetry) and 5.3 (enthalpy, Hess's law) and appendix G; D. D. Wagman et al., "The NBS tables of chemical thermodynamic properties", Journal of Physical and Chemical Reference Data 11, supplement 2 (1982); W. M. Haynes (ed.), "CRC Handbook of Chemistry and Physics", section 5, "Enthalpy of solution of electrolytes" (CRC Press); P. Atkins and J. de Paula, "Physical Chemistry" (Oxford University Press), chapter on thermochemistry; IUPAC, "Quantities, Units and Symbols in Physical Chemistry" (Green Book, 3rd edition, 2007).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const CS = 4.18, TROOM = 22.0, T0MIX = 60, TEND = 600, DT = 0.5;   // J/(g K), °C, s
+const PROC = {   // table ΔH in kJ per mole; tau = time constant of the heat release (s)
+  neut: { name: "HCl(aq) + NaOH(aq) → NaCl(aq) + H₂O", dH: -55.8, tau: 8 },
+  naoh: { name: "dissolve NaOH(s) → Na⁺(aq) + OH⁻(aq)", dH: -44.5, tau: 25 },
+  direct: { name: "NaOH(s) + HCl(aq) → NaCl(aq) + H₂O", dH: -100.3, tau: 25 },
+  nh4: { name: "dissolve NH₄NO₃(s) (cold pack)", dH: 25.7, tau: 25 },
+  cacl2: { name: "dissolve CaCl₂(s) (hot pack)", dH: -81.3, tau: 25 },
+};
+const CYC = {   // Hess cycles: levels (kJ), direct route, two-step route
+  naoh: { lv: [["NaOH(s) + HCl(aq)", 0], ["Na⁺ + OH⁻ + HCl (aq)", -44.5], ["NaCl(aq) + H₂O(l)", -100.3]], s1: "dissolve", s2: "neutralise" },
+  carbon: { lv: [["C(graphite) + O₂", 0], ["CO + ½O₂", -110.5], ["CO₂", -393.5]], s1: "C + ½O₂ → CO", s2: "CO + ½O₂ → CO₂" },
+  methane: { lv: [["CH₄ + 2O₂", 0], ["elements: C + 2H₂ + 2O₂", 74.6], ["CO₂ + 2H₂O(l)", -890.6]], s1: "un-form CH₄", s2: "form the products" },
+};
+const P = new L.Plot("#c", { height: 270, xlim: [0, 10], ylim: [15, 35], pad: { l: 50, r: 12, t: 12, b: 34 } });
+const Q = new L.Plot("#c2", { height: 250, xlim: [0, 10], ylim: [-1, 1], pad: { l: 56, r: 8, t: 14, b: 10 } });
+const ui = L.controls("#ctl", {
+  proc: { type: "select", label: "process in the cup", options: Object.fromEntries(Object.entries(PROC).map(([k, v]) => [k, v.name])), value: "neut" },
+  n: { label: "amount reacting n", min: 0.005, max: 0.1, step: 0.005, value: 0.05, fmt: (v) => (+v).toFixed(3) + " mol" },
+  m: { label: "mass of solution m", min: 50, max: 250, step: 10, value: 100, fmt: (v) => v + " g" },
+  k: { label: "heat leak of the cup", min: 0, max: 0.2, step: 0.01, value: 0.02, fmt: (v) => (+v).toFixed(2) + " per minute" },
+  cyc: { type: "select", label: "Hess cycle (lower panel)", options: { naoh: "NaOH: dissolve, then neutralise", carbon: "carbon → CO → CO₂", methane: "methane burning via the elements" }, value: "naoh" },
+  btns: { type: "buttons", items: [{ label: "▶ Run the measurement", primary: true, id: "play" }] },
+}, () => { run = simulate(); tshow = TEND; draw(); });
+function simulate() {   // RK4 for dT/dt = (dq/dt)/C − k (T − Troom), q(t) = Q (1 − e^(−(t − t0)/tau))
+  const pr = PROC[ui.v.proc], C = ui.v.m * CS, Qtot = -ui.v.n * pr.dH * 1000, kk = ui.v.k / 60, tau = pr.tau;
+  const f = (t, T) => (t < T0MIX ? 0 : Qtot / tau * Math.exp(-(t - T0MIX) / tau) / C) - kk * (T - TROOM);
+  const ts = [0], Ts = [TROOM]; let T = TROOM;
+  for (let t = 0; t < TEND - 1e-9; t += DT) {
+    const a = f(t, T), b = f(t + DT / 2, T + DT / 2 * a), c = f(t + DT / 2, T + DT / 2 * b), d = f(t + DT, T + DT * c);
+    T += DT / 6 * (a + 2 * b + 2 * c + d); ts.push(t + DT); Ts.push(T);
+  }
+  const rd = []; for (let t = 0; t <= TEND; t += 10) rd.push([t, Math.round(Ts[Math.round(t / DT)] * 10) / 10]);
+  const pre = rd.filter((r) => r[0] < T0MIX), Tstart = L.mean(pre.map((r) => r[1]));
+  const late = rd.filter((r) => r[0] >= T0MIX + 120), xs = late.map((r) => r[0]), ys = late.map((r) => r[1]);
+  const mx = L.mean(xs), my = L.mean(ys); let sxy = 0, sxx = 0; xs.forEach((x, i) => { sxy += (x - mx) * (ys[i] - my); sxx += (x - mx) ** 2; });
+  const slope = sxy / sxx, icpt = my - slope * mx, Text = icpt + slope * T0MIX;
+  const post = rd.filter((r) => r[0] > T0MIX).map((r) => r[1]), peak = Qtot >= 0 ? Math.max(...post) : Math.min(...post);
+  const dTx = Text - Tstart, dTpk = peak - Tstart, dTid = Qtot / C;
+  return { ts, Ts, rd, Tstart, slope, icpt, Text, peak, dTx, dTpk, dTid, C, Qtot,
+    dHx: -C * dTx / ui.v.n / 1000, dHpk: -C * dTpk / ui.v.n / 1000, dH: pr.dH };
+}
+let run = null, tshow = TEND;
+const sgn = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(d);
+function draw() {
+  const r = run, n = Math.round(tshow / DT);
+  const all = r.Ts.concat([r.Text]), lo = Math.min(...all), hi = Math.max(...all), pad = Math.max(0.6, (hi - lo) * 0.15);
+  P.setLimits([0, 10], [lo - pad, hi + pad]);
+  P.clear().axes({ xlabel: "time (minutes)", ylabel: "temperature (°C)" });
+  P.vline(T0MIX / 60, { color: L.col("ink2"), dash: [2, 3] });
+  P.text("mix", T0MIX / 60, P.ylim[1], { size: 11, color: L.col("ink2"), baseline: "top", dx: 14, dy: 3 });
+  P.line(r.ts.slice(0, n + 1).map((t) => t / 60), r.Ts.slice(0, n + 1), { color: L.col("s1"), width: 2 });
+  const shown = r.rd.filter((q) => q[0] <= tshow);
+  P.points(shown.map((q) => [q[0] / 60, q[1]]), { r: 3, color: L.col("s2") });
+  if (tshow >= TEND) {
+    P.line([T0MIX / 60, 10], [r.Text, r.icpt + r.slope * TEND], { color: L.col("s3"), width: 1.8, dash: [6, 4] });
+    P.hline(r.Tstart, { color: L.col("ink2"), dash: [2, 4] });
+    P.arrow(T0MIX / 60 - 0.25, r.Tstart, T0MIX / 60 - 0.25, r.Text, { color: L.col("s3"), width: 2, head: 8 });
+    P.text("ΔT = " + sgn(r.dTx, 2) + " K", T0MIX / 60 - 0.3, (r.Tstart + r.Text) / 2, { size: 12, weight: "bold", color: L.col("s3"), align: "right" });
+    P.marker(T0MIX / 60, r.Text, { r: 5, color: L.col("s3") });
+  }
+  drawCycle();
+  L.readout("#ro", { "ideal rise (no leak) q/C": sgn(r.dTid, 2) + " K", "peak reading − start": sgn(r.dTpk, 1) + " K", "extrapolated rise ΔT": sgn(r.dTx, 2) + " K",
+    "heat q = m c ΔT": sgn(r.C * r.dTx / 1000, 3) + " kJ", "ΔH measured = −q/n": sgn(r.dHx, 1) + " kJ/mol", "ΔH from the peak": sgn(r.dHpk, 1) + " kJ/mol",
+    "ΔH table value": sgn(r.dH, 1) + " kJ/mol" });
+}
+function drawCycle() {
+  const c = CYC[ui.v.cyc], v = c.lv.map((l) => l[1]), lo = Math.min(...v), hi = Math.max(...v), pad = (hi - lo) * 0.2;
+  Q.setLimits([0, 10], [lo - pad * 0.9, hi + pad * 0.8]);
+  Q.clear().axes({ x: false, ylabel: "enthalpy (kJ/mol)" });
+  const [a, b, z] = c.lv, d1 = b[1] - a[1], d2 = z[1] - b[1], dd = z[1] - a[1];
+  Q.line([0.4, 3.2], [a[1], a[1]], { color: L.col("s7"), width: 4 }); Q.text(a[0], 1.8, a[1], { size: 11.5, weight: "bold", color: L.col("ink"), baseline: "bottom", dy: -4 });
+  Q.line([5.2, 7.2], [b[1], b[1]], { color: L.col("ink2"), width: 3 }); Q.text(b[0], 6.2, b[1], { size: 11, color: L.col("ink"), baseline: "bottom", dy: -4 });
+  Q.line([0.4, 8.6], [z[1], z[1]], { color: L.col("s3"), width: 4 }); Q.text(z[0], 3.6, z[1], { size: 11.5, weight: "bold", color: L.col("ink"), baseline: "top", dy: 5 });
+  Q.arrow(2.0, a[1], 2.0, z[1], { color: L.col("s1"), width: 3, head: 10 });
+  Q.text("direct: " + sgn(dd) + " kJ", 2.15, (a[1] + z[1]) / 2, { size: 12, weight: "bold", color: L.col("s1"), align: "left" });
+  Q.line([3.2, 4.6], [a[1], a[1]], { color: L.col("s7"), width: 1, dash: [3, 3] }); Q.line([4.0, 5.2], [b[1], b[1]], { color: L.col("ink2"), width: 1, dash: [3, 3] });
+  Q.arrow(4.3, a[1], 4.3, b[1], { color: L.col("s2"), width: 3, head: 10 });
+  Q.arrow(6.8, b[1], 6.8, z[1], { color: L.col("s2"), width: 3, head: 10 });
+  Q.text("① " + c.s1 + ": " + sgn(d1), 4.45, (a[1] + b[1]) / 2, { size: 11, color: L.col("s2"), align: "left" });
+  Q.text("② " + c.s2 + ": " + sgn(d2), 6.95, (b[1] + z[1]) / 2, { size: 11, color: L.col("s2"), align: "left" });
+  Q.text("① + ② = " + sgn(d1) + " " + (d2 < 0 ? "−" : "+") + " " + Math.abs(d2).toFixed(1) + " = " + sgn(d1 + d2) + " kJ", 9.9, Q.ylim[0], { size: 12, weight: "bold", color: L.col("ink"), align: "right", baseline: "bottom", dy: -3 });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "solution temperature", color: L.col("s1"), kind: "line" }, { label: "thermometer readings", color: L.col("s2"), kind: "dot" }, { label: "cooling line extended to the mixing time", color: L.col("s3"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "direct route", color: L.col("s1"), kind: "line" }, { label: "two-step route", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop((dt) => { tshow = Math.min(TEND, tshow + 100 * dt); draw(); if (tshow >= TEND) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run the measurement", "⏸ Pause"]);
+ui.els.play.addEventListener("click", () => { if (tshow >= TEND) tshow = 0; }, true);
+function init() { run = simulate(); tshow = TEND; }
+
+// mechanism flow: the default neutralisation measured, then the NaOH Hess cycle
+(() => {
+  const r = simulate(), cup = (g, x, y, T, hot) => {
+    g.box(x - 45, y - 60, 90, 110, { fill: g.a(hot ? "s8" : "s1", hot ? 0.18 : 0.12), stroke: "ink2" });
+    g.line([[x - 50, y - 60], [x + 50, y - 60]], { color: "ink2", lw: 3 });
+    g.line([[x + 25, y - 85], [x + 25, y + 30]], { color: "ink", lw: 2 }); g.dot(x + 25, y + 34, 5, { tone: "s8" });
+    g.chip(x, y + 72, T.toFixed(1) + " °C", { tone: hot ? "s8" : "s1" });
+  };
+  const graph = (g, x0, y0, w, h, upto, ext) => {   // mini copy of the lab's temperature-time curve
+    const lo = r.Tstart - 0.5, hi = r.Tstart + r.dTid + 0.8, X = (t) => x0 + t / TEND * w, Y = (T) => y0 + h - (T - lo) / (hi - lo) * h;
+    g.line([[x0, y0], [x0, y0 + h], [x0 + w, y0 + h]], { color: "axis", lw: 1 });
+    g.text(x0 + w / 2, y0 + h + 14, "time (0 to 10 min)", { size: 10.5, color: "ink2" });
+    const pts = []; for (let i = 0; i < r.ts.length && r.ts[i] <= upto; i += 4) pts.push([X(r.ts[i]), Y(r.Ts[i])]);
+    if (pts.length > 1) g.line(pts, { color: "s1", lw: 2 });
+    if (ext) { g.line([[X(T0MIX), Y(r.Text)], [X(TEND), Y(r.icpt + r.slope * TEND)]], { color: "s3", lw: 2, dash: [6, 4], alpha: ext });
+      g.arrow(X(T0MIX) - 8, Y(r.Tstart), X(T0MIX) - 8, Y(r.Text), { color: "s3", lw: 2, p: ext });
+      g.text(X(T0MIX) + 6, (Y(r.Tstart) + Y(r.Text)) / 2 + 12, "ΔT = " + r.dTx.toFixed(2) + " K", { size: 11.5, color: "s3", bold: true, align: "left", alpha: ext }); }
+  };
+  const q = r.C * r.dTx;
+  const steps = [
+    { how: 0, title: "Mix in the insulated cup", dur: 3.5,
+      text: "50 mL of 1.0 mol/L HCl and 50 mL of 1.0 mol/L NaOH, both at 22.0 °C: 0.050 mol of $\\mathrm{H^+ + OH^- \\rightarrow H_2O}$ in 100 g of solution.",
+      draw(g, p) { const x = g.W * 0.3, y = g.H * 0.5;
+        g.box(x - 150, y - 40, 70, 60, { tone: "s1", text: "HCl", sub: "50 mL", alpha: 1 - g.seg(p, 0.4, 0.8) });
+        g.box(x + 80, y - 40, 70, 60, { tone: "s7", text: "NaOH", sub: "50 mL", alpha: 1 - g.seg(p, 0.4, 0.8) });
+        g.arrow(x - 80, y - 10, x - 50, y - 10, { color: "s1", p: g.seg(p, 0.1, 0.4) }); g.arrow(x + 80, y - 10, x + 50, y - 10, { color: "s7", p: g.seg(p, 0.1, 0.4) });
+        cup(g, x, y, 22.0, false); graph(g, g.W * 0.58, 40, g.W * 0.38, g.H - 110, 60, 0); } },
+    { how: 1, title: "Read the thermometer, correct for the leak", dur: 5,
+      text: "The temperature jumps to " + r.peak.toFixed(1) + " °C and slowly falls as heat leaks out. The cooling line, extended back to the mixing time, gives $\\Delta T = " + r.dTx.toFixed(2) + "$ K.",
+      draw(g, p) { const x = g.W * 0.3, y = g.H * 0.5, up = 60 + g.seg(p, 0, 0.6) * (TEND - 60);
+        const T = r.Ts[Math.round(up / DT)]; cup(g, x, y, T, true); graph(g, g.W * 0.58, 40, g.W * 0.38, g.H - 110, up, g.seg(p, 0.65, 0.95)); } },
+    { how: 2, title: "Heat, then enthalpy per mole", dur: 4.5,
+      text: "$q = m c \\Delta T = 100 \\times 4.18 \\times " + r.dTx.toFixed(2) + " = " + (q / 1000).toFixed(2) + "$ kJ taken up by the solution, so the reaction released it: $\\Delta H = -" + (q / 1000).toFixed(2) + "/0.050 = " + r.dHx.toFixed(1) + "$ kJ/mol.",
+      draw(g, p) { const x = g.W * 0.3, y = g.H * 0.5; cup(g, x, y, r.Text, true);
+        g.chip(g.W * 0.72, g.H * 0.35, "q = +" + (q / 1000).toFixed(2) + " kJ into the solution", { tone: "s8", alpha: g.seg(p, 0.1, 0.4) });
+        g.arrow(g.W * 0.72, g.H * 0.42, g.W * 0.72, g.H * 0.55, { color: "ink2", p: g.seg(p, 0.4, 0.6) });
+        g.chip(g.W * 0.72, g.H * 0.62, "ΔH = " + r.dHx.toFixed(1) + " kJ/mol", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 3, title: "Enthalpy is like altitude", dur: 4,
+      text: "Two hikers go from the same valley to the same summit, one straight up, one over a ridge: both climb the same height. Enthalpy depends only on the start and end states.",
+      draw(g, p) { const y0 = g.H - 50, x0 = 40, x1 = g.W - 40, top = 60;
+        g.line([[x0, y0], [x0 + (x1 - x0) * 0.35, top + 90], [x0 + (x1 - x0) * 0.55, top + 130], [x1, top]], { color: "ink2", lw: 2 });
+        g.line([[x0, y0], [x1, top]], { color: "s1", lw: 2, dash: [5, 4] });
+        const A = [[x0, y0], [x1, top]], B = [[x0, y0], [x0 + (x1 - x0) * 0.35, top + 90], [x0 + (x1 - x0) * 0.55, top + 130], [x1, top]];
+        const a = g.along(A, g.seg(p, 0, 0.8)), b = g.along(B, g.seg(p, 0, 0.8)); g.dot(a[0], a[1], 7, { tone: "s1" }); g.dot(b[0], b[1], 7, { tone: "s2" });
+        g.chip(x1 - 50, top + 30, "same height gained", { tone: "s3", alpha: g.seg(p, 0.8, 1) }); } },
+    { how: 4, title: "Steps add up: the NaOH cycle", dur: 5,
+      text: "Dissolving solid NaOH ($-44.5$ kJ/mol) and then neutralising the solution ($-55.8$) gives $-100.3$ kJ/mol, exactly what adding the solid to the acid in one go releases.",
+      draw(g, p) { const lv = CYC.naoh.lv, top = 50, bot = g.H - 40, Y = (v) => top + (0 - v) / 100.3 * (bot - top), xa = g.W * 0.12, xb = g.W * 0.9;
+        g.line([[xa, Y(0)], [g.W * 0.42, Y(0)]], { color: "s7", lw: 4 }); g.text(xa, Y(0) - 12, lv[0][0], { size: 11.5, align: "left", color: "ink" });
+        g.line([[g.W * 0.55, Y(-44.5)], [xb, Y(-44.5)]], { color: "ink2", lw: 3 }); g.text(xb, Y(-44.5) - 12, lv[1][0], { size: 11, align: "right", color: "ink" });
+        g.line([[xa, Y(-100.3)], [xb, Y(-100.3)]], { color: "s3", lw: 4 }); g.text(g.W * 0.5, Y(-100.3) + 14, lv[2][0], { size: 11.5, color: "ink" });
+        g.arrow(g.W * 0.25, Y(0), g.W * 0.25, Y(-100.3), { color: "s1", lw: 3, p: g.seg(p, 0, 0.35) });
+        g.text(g.W * 0.25 + 8, Y(-50), "−100.3", { size: 12, color: "s1", bold: true, align: "left", alpha: g.seg(p, 0.2, 0.4) });
+        g.arrow(g.W * 0.5, Y(0), g.W * 0.5, Y(-44.5), { color: "s2", lw: 3, p: g.seg(p, 0.35, 0.6) });
+        g.text(g.W * 0.5 + 8, Y(-22), "−44.5", { size: 12, color: "s2", bold: true, align: "left", alpha: g.seg(p, 0.45, 0.6) });
+        g.arrow(g.W * 0.75, Y(-44.5), g.W * 0.75, Y(-100.3), { color: "s2", lw: 3, p: g.seg(p, 0.6, 0.85) });
+        g.text(g.W * 0.75 + 8, Y(-72), "−55.8", { size: 12, color: "s2", bold: true, align: "left", alpha: g.seg(p, 0.7, 0.85) }); } },
+  ];
+  L.flow({ title: "Watch a calorimeter measurement and a Hess cycle", steps, height: (w) => Math.max(290, Math.min(350, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>
