@@ -25,7 +25,7 @@ For each page it writes topics/<area folder>/<slug>/index.html (overwriting), re
 assets/topics.js (unless the slug exists), tags checklist items, checks the lesson structure (prints PROBLEMS:),
 releases a claim made with `tools/site.py next --claim`, and finally rebuilds checklist.html.
 Links to other topics: write href="slug.html"; they are turned into the right relative path."""
-import importlib.util as _u, json, os, re, subprocess, sys
+import importlib.util as _u, glob, json, os, re, subprocess, sys
 _s = _u.spec_from_file_location("sitekit", os.path.join(os.path.dirname(os.path.abspath(__file__)), "site.py"))
 site = _u.module_from_spec(_s); _s.loader.exec_module(site)
 ROOT = site.ROOT
@@ -172,6 +172,17 @@ def check(p, cfg):
 TEX_WORDS = set('frac times cdot sqrt sum int alpha beta gamma delta Delta theta lambda mu sigma omega Omega pi rho tau phi varphi epsilon varepsilon partial nabla mathrm text left right approx le ge leq geq infty propto vec hat bar dot ddot overline mathbf boldsymbol quad qquad to rightarrow pm circ log ln exp sin cos tan operatorname displaystyle tfrac dfrac eta kappa chi psi Psi Phi Sigma Lambda Gamma Theta xi zeta nu ell hbar neq sim equiv'.split())
 
 
+def relink(slugs):
+    """Repair links that older pages wrote to these slugs before the pages existed (href="slug.html")."""
+    pat = re.compile(r'href="(%s)\.html"' % "|".join(map(re.escape, slugs)))
+    for path in glob.glob(os.path.join(ROOT, "topics", "*", "*", "index.html")):
+        html = open(path, encoding="utf-8").read()
+        new, n = pat.subn(lambda m: f'href="{site.link(m.group(1))}"', html)
+        if n:
+            open(path + ".new", "w", encoding="utf-8").write(new); os.replace(path + ".new", path)
+            print(f"  relinked {n} waiting link(s) in {os.path.basename(os.path.dirname(path))}")
+
+
 def main():
     text = "".join(open(f, encoding="utf-8").read() for f in sys.argv[1:]) if sys.argv[1:] else sys.stdin.read()
     cfg = site.settings()
@@ -190,6 +201,8 @@ def main():
             probs, notes = check(p, cfg)
             print(f"{p['slug']}: written{', registered' if new else ''}{'; PROBLEMS: ' + '; '.join(probs) if probs else ''}"
                   f"{'; NOTE: ' + '; '.join(notes) if notes else ''}")
+        built = [p["slug"] for p in parse(text) if p["slug"] in site.topics()]
+        if built: relink(built)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "build_checklist.py")], check=True)
     for p in parse(text):
         if p["slug"] in site._claims(): site.release(p["slug"])
