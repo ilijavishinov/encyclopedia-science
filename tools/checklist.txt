@@ -22,13 +22,13 @@ Projectile motion | horizontal and vertical motions are independent: constant ve
 Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull
 Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change
 Newton's second law: F = ma | net force causes acceleration in proportion to force and inversely to mass | newtons-second-law
-Newton's third law and interaction pairs | forces come in equal and opposite pairs acting on different objects
-Weight, normal force and tension | the everyday forces of gravity, surfaces pushing back and ropes pulling, drawn on free-body diagrams
-Friction | static friction holds up to a limit, kinetic friction is roughly constant, both proportional to normal force
+Newton's third law and interaction pairs | forces come in equal and opposite pairs acting on different objects | newtons-third-law
+Weight, normal force and tension | the everyday forces of gravity, surfaces pushing back and ropes pulling, drawn on free-body diagrams | free-body-diagrams
+Friction | static friction holds up to a limit, kinetic friction is roughly constant, both proportional to normal force | friction
 Drag and terminal velocity | air resistance grows with speed until it balances weight, giving a top falling speed, and it bends real trajectories short of the ideal parabola | drag-terminal-velocity
 
 ## Energy, momentum, rotation and gravity
-Work | a force does work when it moves something along its direction, W = F d cos theta
+Work | a force does work when it moves something along its direction, W = F d cos theta | work
 Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv²
 Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant | energy-conservation
 Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring
@@ -65,7 +65,7 @@ Doppler effect and shock waves | a moving source bunches waves ahead and stretch
 
 ## Heat, thermodynamics and statistical physics
 Temperature and thermal equilibrium | temperature measures the average jiggling energy of particles, and objects in contact drift to the same temperature
-Heat, specific heat and calorimetry | heat is energy flowing because of a temperature difference, and different materials need different amounts to warm up
+Heat, specific heat and calorimetry | heat is energy flowing because of a temperature difference, and different materials need different amounts to warm up | specific-heat
 Phase changes and latent heat | melting and boiling absorb energy without changing temperature, creating flat steps on a heating curve
 Heat transfer: conduction, convection and radiation | heat moves through contact, through moving fluid, and as light
 Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting walls, and temperature sets their average kinetic energy | kinetic-theory

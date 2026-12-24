@@ -54,8 +54,8 @@
   G("inertia", "The tendency of an object to keep its velocity, moving or at rest, unless a net force acts. Mass measures it.", "newtons-second-law");
   G("Newton's second law|second law of motion", "The net force on an object equals its mass times its acceleration, F = ma, and the acceleration points along the net force.", "newtons-second-law");
   G("Newton's first law|first law of motion|law of inertia", "With no net force, an object stays at rest or keeps moving in a straight line at constant speed.", "newtons-second-law");
-  G("weight", "The pull of gravity on an object: its mass times g, in newtons. About 9.81 N per kilogram at Earth's surface.", "newtons-second-law");
-  G("free-body diagram", "A sketch of one object with every force acting on it drawn as an arrow, used to find the net force.", "newtons-second-law");
+  G("weight", "The pull of gravity on an object: its mass times g, in newtons. About 9.81 N per kilogram at Earth's surface.", "free-body-diagrams");
+  G("free-body diagram", "A sketch of one object with every force acting on it drawn as an arrow, used to find the net force.", "free-body-diagrams");
   G("inertial frame|inertial frame of reference", "A viewpoint that is not itself accelerating; Newton's laws hold in their simple form only there.", "newtons-second-law");
 
   G("energy", "The capacity to make things move or change, in joules. It comes in many forms (motion, height, heat, chemical, electrical) and its total never changes.", "energy-conservation");
@@ -65,8 +65,8 @@
   G("conservation of energy|energy conservation|law of conservation of energy", "Energy can change from one form to another but is never created or destroyed: in a closed system the total stays the same.", "energy-conservation");
   G("vis viva|living force", "Leibniz's name (1686) for mass times speed squared, the forerunner of kinetic energy (which is half of it).", "energy-conservation");
   G("mechanical equivalent of heat", "How much mechanical work produces a given amount of heat; Joule measured it in the 1840s. Today 1 calorie = 4.184 J.", "energy-conservation");
-  G("friction", "A force between touching surfaces that opposes their sliding; it turns kinetic energy into thermal energy.", "energy-conservation");
-  G("normal force", "The push of a surface on an object, at right angles to the surface. On a curved track it also supplies the force that bends the path.", "energy-conservation");
+  G("friction", "A force between touching surfaces that opposes their sliding; it turns kinetic energy into thermal energy.", "friction");
+  G("normal force", "The push of a surface on an object, at right angles to the surface. On a curved track it also supplies the force that bends the path.", "free-body-diagrams");
   G("Runge–Kutta method|RK4|Runge-Kutta", "A standard way to step a motion forward in time: it samples the rates of change four times per step and combines them, very accurate for its effort.", "energy-conservation");
 
   G("momentum|linear momentum", "Mass times velocity, in kg m/s. It has a direction, and in a closed system its total never changes.", "momentum-collisions");
@@ -77,7 +77,7 @@
   G("coefficient of restitution", "Speed of separation divided by speed of approach in a collision: 1 for perfectly elastic, 0 when the bodies stick together.", "momentum-collisions");
   G("isolated system", "A group of bodies on which no outside force (or no net outside force) acts, so that their total momentum is conserved.", "momentum-collisions");
   G("centre of mass|center of mass", "The mass-weighted average position of a group of bodies; with no outside force it moves at a constant velocity, even through collisions.", "momentum-collisions");
-  G("Newton's third law|third law of motion", "When one body pushes on another, the other pushes back with a force of the same size in the opposite direction.", "momentum-collisions");
+  G("Newton's third law|third law of motion", "When one body pushes on another, the other pushes back with a force of the same size in the opposite direction.", "newtons-third-law");
 
   G("gravitational constant|Newtonian constant of gravitation", "The constant G in Newton's law of gravitation, 6.67430 × 10⁻¹¹ m³ kg⁻¹ s⁻² (CODATA 2022); first measured through Cavendish's experiment of 1798.", "universal-gravitation");
   G("law of universal gravitation|Newton's law of gravitation|universal gravitation", "Every two masses attract each other with a force G m₁ m₂ / r², proportional to both masses and inversely proportional to the square of their distance.", "universal-gravitation");
@@ -105,7 +105,7 @@
   G("wave speed", "How fast the pattern of a wave moves along; on a rope it is set by the tension and the mass per metre, not by the hand.", "traveling-waves");
   G("transverse wave|transverse", "A wave in which the material moves across the direction the wave travels, like a shaken rope or light.", "traveling-waves");
   G("longitudinal wave|longitudinal", "A wave in which the material moves back and forth along the direction the wave travels, like sound or a pushed spring.", "traveling-waves");
-  G("tension", "The pulling force along a stretched rope, string or cable, in newtons.", "traveling-waves");
+  G("tension", "The pulling force along a stretched rope, string or cable, in newtons.", "free-body-diagrams");
   G("mass per unit length|linear density", "The mass of one metre of a rope or string, in kilograms per metre (symbol μ).", "traveling-waves");
   G("crest|wave crest", "A highest point of a wave.", "traveling-waves");
   G("trough", "A lowest point of a wave.", "traveling-waves");
@@ -499,14 +499,14 @@
   G("average bond energy|average bond energies|mean bond energy", "The energy needed to break one mole of a kind of bond (such as C–H), averaged over many different molecules; good for estimating reaction heats to within some tens of kJ.", "exo-endothermic");
   G("thermochemistry", "The study of the heat given out or taken in by chemical reactions and changes of state.", "exo-endothermic");
   G("Hess's law|law of constant heat summation", "The enthalpy change of a reaction is the same whether it happens in one step or several, so the enthalpy changes of steps that add up to a reaction add up to its enthalpy change (G. H. Hess, 1840).", "hess-law");
-  G("calorimeter|calorimeters|calorimetry", "An insulated vessel in which a reaction or process changes the temperature of a known mass of water or solution, so that its heat can be worked out; calorimetry is the measurement itself.", "hess-law");
+  G("calorimeter|calorimeters|calorimetry", "An insulated vessel in which a reaction or process changes the temperature of a known mass of water or solution, so that its heat can be worked out; calorimetry is the measurement itself.", "specific-heat");
   G("coffee-cup calorimeter", "A simple calorimeter of nested polystyrene cups with a lid, thermometer and stirrer; it works at constant pressure and so measures enthalpy changes.", "hess-law");
   G("bomb calorimeter", "A sealed steel vessel filled with oxygen, standing in a water bath, in which a sample is burnt to measure its heat of combustion (at constant volume).", "hess-law");
   G("state function|state functions", "A property that depends only on the present state of a system, not on how it got there, such as enthalpy, internal energy, entropy or altitude.", "hess-law");
   G("standard enthalpy of formation|standard enthalpies of formation|enthalpy of formation|enthalpies of formation|heat of formation", "The enthalpy change when one mole of a compound is made from its elements in their standard states; zero for the elements themselves.", "hess-law");
   G("enthalpy of solution|enthalpies of solution|heat of solution", "The heat taken in (positive) or given out (negative) when one mole of a substance dissolves in a solvent.", "hess-law");
   G("enthalpy of neutralisation|enthalpy of neutralization|heat of neutralisation|heat of neutralization", "The heat given out when an acid and a base react to form one mole of water; about −55.8 kJ/mol for a strong acid with a strong base.", "hess-law");
-  G("specific heat capacity|specific heat", "The heat needed to warm one gram (or one kilogram) of a substance by one kelvin; 4.18 J/(g·K) for liquid water.", "hess-law");
+  G("specific heat capacity|specific heat", "The heat needed to warm one gram (or one kilogram) of a substance by one kelvin; 4.18 J/(g·K) for liquid water.", "specific-heat");
   G("Newton's law of cooling", "The rule that a warm object loses heat at a rate proportional to its temperature difference from its surroundings, so the difference decays exponentially.", "hess-law");
 
   G("Nernst potential|equilibrium potential|reversal potential", "The voltage across a membrane at which one kind of ion stops flowing in either direction, given by the Nernst equation from its concentrations inside and outside; about −90 mV for potassium in a nerve cell.", "nernst-equation");
@@ -523,6 +523,20 @@
   G("Arrhenius plot|Arrhenius plots", "A graph of ln k against 1/T; for most reactions it is a straight line whose slope is −Ea/R, which is how activation energies are measured.", "arrhenius");
   G("transition state|transition states|activated complex", "The short-lived, highest-energy arrangement of atoms on the way from reactants to products, at the top of the activation-energy barrier.", "arrhenius");
   G("transition-state theory|transition state theory", "The 1935 theory of Eyring, Evans and Polanyi that calculates rate constants by treating the transition state as being in equilibrium with the reactants.", "arrhenius");
+
+  G("interaction pair|action–reaction pair|action-reaction pair|action and reaction", "The two forces of one interaction between two bodies: equal in size, opposite in direction, of the same kind, and acting on different bodies, so they never cancel each other.", "newtons-third-law");
+  G("apparent weight", "What a bathroom scale reads: the normal force supporting you. It differs from your true weight when you accelerate up or down, as in a lift, and is zero in free fall.", "free-body-diagrams");
+  G("static friction", "Friction between surfaces that are not sliding: it matches the applied force exactly, in the opposite direction, up to a maximum of the static coefficient times the normal force.", "friction");
+  G("kinetic friction|sliding friction", "Friction between surfaces that slide over each other: roughly the kinetic coefficient times the normal force, nearly independent of speed and of the area of contact.", "friction");
+  G("coefficient of friction|coefficients of friction|coefficient of static friction|coefficient of kinetic friction|friction coefficient", "A measured number with no unit (μ) giving friction as a fraction of the normal force; it depends on both materials and their state (dry, wet, oily).", "friction");
+  G("Coulomb friction", "The textbook model of dry friction: static friction up to μs N, then a constant kinetic friction μk N that does not depend on speed.", "friction");
+  G("stick–slip|stick-slip", "Jerky motion in which surfaces alternately stick and slip, because static friction is larger than kinetic friction; it makes doors creak and violin strings sing.", "friction");
+  G("work done|mechanical work", "Energy given to an object by a force acting along its motion: force times distance times the cosine of the angle between them, in joules. Negative when the force opposes the motion.", "work");
+  G("dot product|scalar product", "A way of multiplying two vectors that gives a plain number: the sum of the products of their components, or their sizes times the cosine of the angle between them.", "work");
+  G("thermal equilibrium", "The state two bodies in contact reach when they have the same temperature: heat no longer flows between them.", "specific-heat");
+  G("calorie|calories|kilocalorie|thermochemical calorie", "An old unit of heat, about the energy that warms one gram of water by one degree; the thermochemical calorie is exactly 4.184 J, and a food Calorie is a kilocalorie.", "specific-heat");
+  G("Dulong–Petit law|Dulong-Petit law|law of Dulong and Petit", "The rule (1819) that most solid elements need about 25 J per mole to warm by one kelvin (three times the gas constant), so specific heat times molar mass is nearly constant.", "specific-heat");
+  G("method of mixtures", "Measuring a specific heat by mixing a sample at one temperature with water at another in an insulated cup and reading the final temperature.", "specific-heat");
 
   window.GLOSSARY = out;
 })();

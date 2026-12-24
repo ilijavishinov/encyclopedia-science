@@ -186,6 +186,21 @@ window.TOPICS = [
   { slug: "arrhenius", cat: "kinetics", year: 1889, title: "Activation energy and the Arrhenius equation",
     who: "Svante Arrhenius (1889)", paper: "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren (1889)",
     blurb: "A rate constant grows exponentially with temperature, k = A e^(−Ea/RT), because only the rare energetic collisions clear the barrier; a straight Arrhenius plot measures that barrier." },
+  { slug: "newtons-third-law", cat: "motion", year: 1687, title: "Newton's third law and interaction pairs",
+    who: "Isaac Newton (1687)", paper: "Philosophiae Naturalis Principia Mathematica (1687), Law III",
+    blurb: "Forces come in pairs: when A pushes B, B pushes A just as hard the other way, and the two forces act on different bodies." },
+  { slug: "free-body-diagrams", cat: "motion", year: null, title: "Weight, normal force and tension: free-body diagrams",
+    who: "", paper: "",
+    blurb: "Gravity pulls down, surfaces push back at right angles, ropes pull along themselves: draw them on one object at a time and Newton's second law does the rest." },
+  { slug: "friction", cat: "motion", year: 1699, title: "Friction: static and kinetic",
+    who: "Guillaume Amontons (1699), Charles-Augustin de Coulomb (1781)", paper: "G. Amontons, \"De la résistance causée dans les machines\" (Mémoires de l'Académie royale des sciences, 1699)",
+    blurb: "Static friction holds a crate up to a limit, then the crate slips and a smaller, nearly constant kinetic friction takes over; both grow in proportion to how hard the surfaces are pressed together." },
+  { slug: "work", cat: "mech", year: 1829, title: "Work: force times distance",
+    who: "Gaspard-Gustave Coriolis (1829)", paper: "Du calcul de l'effet des machines (1829)",
+    blurb: "A force does work when it moves something along its own direction: W = F d cos θ, in joules. A push across the motion does none." },
+  { slug: "specific-heat", cat: "thermo", year: 1760, title: "Heat, specific heat and calorimetry",
+    who: "Joseph Black (1760), Johan Carl Wilcke (1781)", paper: "J. Black, \"Lectures on the Elements of Chemistry\" (published 1803)",
+    blurb: "Heat is energy flowing because of a temperature difference; the same heat warms water far less than metal, and mixing them shows by how much." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friction: static and kinetic</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="friction" data-noterms="slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Try to push a heavy wardrobe across the floor. At first nothing happens: however hard you push, the floor pushes back just as hard. Then, suddenly, it gives way and slides, and keeping it moving is easier than getting it started. That is friction in two acts. While nothing slides, static friction matches your push exactly, up to a ceiling. Once the surfaces slip, kinetic friction takes over: smaller, and roughly the same whatever the speed. Both depend on how hard the surfaces are pressed together, not on how big the contact looks.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Even polished surfaces are rough at the microscopic scale: they touch only at the tips of tiny bumps. Press them together harder and more and bigger contacts form.</li>
+    <li>Pull gently: static friction grows to match your pull exactly, in the opposite direction, and the crate stays put.</li>
+    <li>Static friction has a ceiling, $\mu_s N$. When the pull exceeds it, the contacts shear: the crate slips.</li>
+    <li>While sliding, kinetic friction $\mu_k N$ is smaller and roughly constant; the rest of the pull speeds the crate up.</li>
+    <li>The work done against friction turns into heat at the contacts: rubbed hands, hot brakes.</li>
+  </ol>
+</div>
+<h2>Two laws older than Newton's</h2>
+<p>Leonardo da Vinci sketched friction experiments in his notebooks in the 1490s, dragging blocks with weights over a pulley, but his notes were not studied until centuries later. The rules are named after the French physicist Guillaume Amontons, who in 1699 told the Paris Academy of Sciences that friction is proportional to the load pressing the surfaces together and does not depend on the apparent area of contact; he found it to be roughly a third of the load for the materials he tried. Charles-Augustin de Coulomb, in a prize memoir of 1781 on simple machines, separated the force needed to start sliding from the force needed to keep sliding and found that kinetic friction hardly depends on the speed.</p>
+<p>Why the area does not matter was explained in the 20th century, most clearly by Frank Bowden and David Tabor in Cambridge ("The Friction and Lubrication of Solids", 1950). The real contact is a tiny fraction of the apparent area: a few microscopic junctions. Doubling the load squashes the bumps and roughly doubles the real contact area; spreading the same load over a bigger block gives more bumps, each pressed less, and the same real area. Friction is the force needed to shear those junctions. Friction is why you can walk, why nails hold, why tyres grip and why brakes stop a car, and engineers spend a great deal of effort either increasing it (tyre treads, climbing shoes) or reducing it (oil, ball bearings, Teflon).</p>
+$$ f_s \le \mu_s N $$
+<span class="fx"><b>In words:</b> static friction is not a fixed number. It is whatever force is needed to keep the surfaces from sliding, pointing against the way they would slide, but it cannot exceed the coefficient of static friction times the normal force. Pull a 20 kg crate on wood with 40 N and the friction is 40 N; with 90 N it is 90 N; past 98.1 N it cannot keep up.<span class="sym">$f_s$ — static friction force (N); $\mu_s$ — coefficient of static friction (no unit); $N$ — <a href="../../02-motion-forces/free-body-diagrams/index.html">normal force</a> pressing the surfaces together (N)</span></span>
+$$ f_k = \mu_k N, \qquad \mu_k &lt; \mu_s \text{ (usually)} $$
+<span class="fx"><b>In words:</b> once the surfaces slide, the friction force is the coefficient of kinetic friction times the normal force, pointing against the sliding. It is nearly independent of the speed and of the area of contact. Because $\mu_k$ is usually smaller than $\mu_s$, the friction drops at the moment of slipping: the jerk you feel when a heavy box finally moves.<span class="sym">$f_k$ — kinetic (sliding) friction force (N); $\mu_k$ — coefficient of kinetic friction (no unit)</span></span>
+<p>The coefficients are measured, not calculated: they depend on both materials and on the state of the surfaces (dry, wet, oily, dusty). Typical textbook values: rubber on dry concrete $\mu_s = 1.0$, $\mu_k = 0.7$; wood on wood 0.5 and 0.3; dry steel on steel 0.6 and 0.3; oiled steel 0.05 and 0.03; shoes on ice 0.1 and 0.05; Teflon on steel 0.04 for both. Treat them as rough guides, good to perhaps ±20 %.</p>
+$$ \tan\theta_{\text{slip}} = \mu_s, \qquad a = g\,(\sin\theta - \mu_k\cos\theta) $$
+<span class="fx"><b>In words:</b> on a ramp the down-slope pull is $mg\sin\theta$ and the normal force is $mg\cos\theta$. Tilt the ramp slowly: the block starts to slide when the pull reaches $\mu_s\,mg\cos\theta$, that is when $\tan\theta = \mu_s$ (for wood on wood, $\mu_s = 0.5$ gives 26.6°). Once sliding, its acceleration is $g(\sin\theta - \mu_k\cos\theta)$. The mass cancels: a heavy and a light block of the same material slide down together.<span class="sym">$\theta$ — ramp angle; $\theta_{\text{slip}}$ — angle at which sliding starts; $a$ — acceleration down the slope ($\mathrm{m/s^2}$); $g = 9.81\,\mathrm{m/s^2}$</span></span>
+$$ d = \frac{v^2}{2\,\mu\,g} $$
+<span class="fx"><b>In words:</b> a car braking on a level road is slowed by friction $\mu m g$, so its deceleration is $\mu g$ and, by the <a href="../../02-motion-forces/constant-acceleration/index.html">constant-acceleration</a> formula $v^2 = 2ad$, it stops after this distance. At 20 m/s (72 km/h) with skidding tyres on dry concrete ($\mu_k = 0.7$) that is 29.1 m; if the tyres keep rolling at the edge of grip, which is what anti-lock brakes aim for, the higher static coefficient ($\mu_s = 1.0$) would give 20.4 m. On ice ($\mu \approx 0.1$) it is about 200 m. This ignores the driver's reaction time and air resistance.<span class="sym">$d$ — stopping distance (m); $v$ — starting speed (m/s); $\mu$ — friction coefficient of the tyres on the road</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Static friction is always $\mu_s N$."</b> That is only its maximum. A crate nobody pushes feels no friction at all; in the lab the friction follows the pull exactly until the slip.</li>
+  <li><b>"A wider tyre or a bigger box has more friction because more surface touches."</b> For dry, hard surfaces the friction hardly depends on the apparent area. (Racing tyres are wide for other reasons: soft rubber, heat and wear.)</li>
+  <li><b>"Friction always opposes motion."</b> It opposes <i>sliding</i> between the two surfaces. When you walk, static friction pushes your foot forwards, and it is the force that accelerates you, and a car, forwards.</li>
+  <li><b>"Heavy things slide down a ramp faster."</b> Friction and the down-slope pull both grow with the mass, so the mass cancels.</li>
+</ul></div>
+<p><b>About the lab.</b> A crate on a level floor is pulled by a horizontal rope whose force grows steadily from zero. The model is the textbook one, called Coulomb friction: static friction up to $\mu_s N$, then a constant $\mu_k N$ that does not depend on the speed ($\mu_k$ is capped at $\mu_s$). Real surfaces show a softer transition, a slight dependence on speed and sometimes stick–slip juddering (a squeaking door, a bowed violin string). The motion after slipping is computed exactly from $a = (F - \mu_k N)/m$. $g = 9.81\,\mathrm{m/s^2}$. The coefficients in the menu are the approximate values of the OpenStax table cited below.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (wood on wood, 20 kg, pull growing by 20 N/s): the normal force is 196.20 N, so friction can hold up to 98.10 N. It follows the pull until 4.91 s, then drops to 58.86 N, and the crate jumps to an acceleration of 1.96 m/s². At the end of the run (pull 147.15 N) it moves at 7.82 m/s.</li>
+  <li>Double the mass to 40 kg: the maximum static friction doubles to 196.20 N and the slip comes twice as late, at 9.81 s.</li>
+  <li>Choose "shoes on ice": the crate slips at only 19.62 N.</li>
+  <li>Choose Teflon on steel ($\mu_s = \mu_k = 0.04$): there is no drop at the slip, and the acceleration starts from zero.</li>
+</ul></div>
+<div class="refs">References: G. Amontons, "De la résistance causée dans les machines", Mémoires de l'Académie royale des sciences (Paris, 1699); C.-A. de Coulomb, "Théorie des machines simples" (prize memoir of the Paris Academy, 1781); F. P. Bowden and D. Tabor, "The Friction and Lubrication of Solids" (Oxford, Clarendon Press, 1950); I. M. Hutchings, "Leonardo da Vinci's studies of friction", Wear 360–361 (2016); OpenStax, "University Physics Volume 1", section 6.2 Friction, table 6.1 (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 6 (Force and motion II).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="viz"><canvas id="c3"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81;
+const PAIRS = { wood: ["wood on wood", 0.5, 0.3], rubber: ["rubber on dry concrete", 1.0, 0.7], steel: ["steel on steel, dry", 0.6, 0.3],
+  oiled: ["steel on steel, oiled", 0.05, 0.03], ice: ["shoes on ice", 0.1, 0.05], teflon: ["Teflon on steel", 0.04, 0.04] };
+const opts = {}; for (const k in PAIRS) opts[k] = PAIRS[k][0] + " (" + PAIRS[k][1] + " / " + PAIRS[k][2] + ")"; opts.custom = "custom (use the sliders)";
+const P = new L.Plot("#c", { height: 170, xlim: [0, 10], ylim: [-0.85, 2.0], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 240, xlim: [0, 150], ylim: [0, 120], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const R3 = new L.Plot("#c3", { height: 170, xlim: [0, 8], ylim: [0, 8], pad: { l: 56, r: 14, t: 10, b: 38 } });
+const ui = L.controls("#ctl", {
+  pair: { type: "select", label: "surfaces (μs / μk)", options: opts, value: "wood" },
+  mus: { label: "static coefficient μs", min: 0.02, max: 1.2, step: 0.01, value: 0.5, fmt: (v) => v.toFixed(2) },
+  muk: { label: "kinetic coefficient μk (at most μs)", min: 0.01, max: 1.2, step: 0.01, value: 0.3, fmt: (v) => v.toFixed(2) },
+  m: { label: "mass of the crate", min: 5, max: 100, step: 5, value: 20, fmt: (v) => v + " kg" },
+  rate: { label: "the pull grows by", min: 5, max: 100, step: 5, value: 20, fmt: (v) => v + " N/s" },
+  btns: { type: "buttons", items: [{ label: "▶ Pull", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, (key) => {
+  if (key === "pair" && ui.v.pair !== "custom") { ui.set("mus", PAIRS[ui.v.pair][1], false); ui.set("muk", PAIRS[ui.v.pair][2], false); }
+  else if ((key === "mus" || key === "muk") && ui.v.pair !== "custom") ui.set("pair", "custom", false);
+  init(); draw();
+});
+
+let S = null, tNow = 0;
+function init(full) {
+  const mus = ui.v.mus, muk = Math.min(ui.v.muk, mus), m = ui.v.m, rate = ui.v.rate, N = m * G;
+  const Fs = mus * N, Fk = muk * N, ts = Fs / rate, tEnd = 1.5 * Fs / rate;
+  S = { mus, muk, m, rate, N, Fs, Fk, ts, tEnd };
+  tNow = full === false ? 0 : tEnd;
+  Q.setLimits([0, 1.5 * Fs * 1.02], [0, Fs * 1.25]);
+  const vEnd = vel(tEnd); R3.setLimits([0, tEnd], [0, Math.max(0.5, vEnd * 1.15)]);
+}
+// Coulomb friction with a steadily growing pull F = rate * t: stuck until F exceeds mu_s N, then exact sliding motion
+const pull = (t) => S.rate * t;
+const sliding = (t) => t > S.ts;
+const fric = (t) => (sliding(t) ? S.Fk : pull(t));
+const acc = (t) => (sliding(t) ? (pull(t) - S.Fk) / S.m : 0);
+const vel = (t) => { if (!sliding(t)) return 0; const d = t - S.ts; return (S.rate / 2 * (t * t - S.ts * S.ts) - S.Fk * d) / S.m; };
+const pos = (t) => { if (!sliding(t)) return 0; const d = t - S.ts; return (S.rate / 6 * (t ** 3 - S.ts ** 3) - S.rate * S.ts * S.ts / 2 * d - S.Fk / 2 * d * d) / S.m; };
+function drawScene() {
+  const t = tNow, F = pull(t), f = fric(t), x = pos(t), c = P.ctx;
+  P.clear();
+  P.line([0, 10], [0, 0], { color: L.col("ink2"), width: 2.5 });
+  const off = (x * 1.0) % 1;   // the floor's marks scroll past: the crate stays in view
+  for (let k = -1; k <= 11; k++) { const xx = k - off; if (xx < 0 || xx > 10) continue; P.line([xx, xx - 0.25], [0, -0.3], { color: L.col("ink2"), width: 1.2 }); }
+  const cx0 = 3.6, w = 1.6, h = 1.2;
+  P.rect(cx0, 0, cx0 + w, h, { color: L.col("s4"), alpha: 0.8, stroke: L.col("ink"), width: 1.5 });
+  P.text(S.m + " kg", cx0 + w / 2, h / 2, { size: 12, weight: 700, align: "center", color: L.col("ink"), halo: false });
+  const kF = 3.6 / Math.max(1.5 * S.Fs, 1);   // metres of arrow per newton (same for both arrows)
+  P.line([cx0 + w, cx0 + w + 0.4], [h / 2, h / 2], { color: L.col("ink"), width: 2 });
+  if (F > 1e-6) { P.arrow(cx0 + w + 0.4, h / 2, cx0 + w + 0.4 + F * kF, h / 2, { color: L.col("s1"), width: 3.5, head: 11 });
+    P.text("pull " + F.toFixed(1) + " N", cx0 + w + 0.45, h / 2, { size: 11.5, weight: 700, color: L.col("s1"), dy: -14 }); }
+  if (f > 1e-6) { P.arrow(cx0 + w / 2, 0.02, cx0 + w / 2 - f * kF, 0.02, { color: L.col("s8"), width: 3.5, head: 11 });
+    P.text("friction " + f.toFixed(1) + " N", cx0 + w / 2, -0.62, { size: 11.5, weight: 700, color: L.col("s8"), align: "center" }); }
+  P.text(sliding(t) ? "sliding: kinetic friction" : "stuck: static friction", 0.1, 1.8, { size: 12, weight: 700, color: sliding(t) ? L.col("s8") : L.col("s3") });
+  P.text("t = " + t.toFixed(2) + " s", 9.9, 1.8, { size: 11.5, align: "right", color: L.col("ink2") });
+}
+function draw() {
+  drawScene();
+  const t = tNow, F = pull(t), Fmax = 1.5 * S.Fs;
+  Q.clear().axes({ xlabel: "applied pull F (N)", ylabel: "friction force (N)" });
+  Q.clip(true); Q.line([0, Fmax], [0, Fmax], { color: L.col("ink2"), width: 1, dash: [3, 4] }); Q.clip(false);
+  Q.hline(S.Fs, { color: L.col("s3"), dash: [6, 4] }); Q.hline(S.Fk, { color: L.col("s8"), dash: [6, 4] });
+  Q.text("μs N = " + S.Fs.toFixed(2) + " N", Q.xlim[1], S.Fs, { size: 11.5, align: "right", dy: -10, color: L.col("s3") });
+  Q.text("μk N = " + S.Fk.toFixed(2) + " N", Q.xlim[1], S.Fk, { size: 11.5, align: "right", dy: 12, color: L.col("s8") });
+  const n = 200, ts = L.linspace(0, t, n);
+  Q.line(ts.map(pull), ts.map(fric), { color: L.col("ink"), width: 2.8 });
+  if (t > S.ts) Q.line([S.Fs, S.Fs], [S.Fs, S.Fk], { color: L.col("ink"), width: 2.8 });
+  Q.dot(F, fric(t), { r: 6, color: L.col("s2") });
+  R3.clear().axes({ xlabel: "time t (s)", ylabel: "speed (m/s)" });
+  R3.vline(S.ts, { color: L.col("ink2"), dash: [4, 4] });
+  R3.text("slip", S.ts, R3.ylim[1], { size: 11, dx: 4, dy: 10, color: L.col("ink2") });
+  R3.line(ts, ts.map(vel), { color: L.col("s1"), width: 2.5 });
+  R3.dot(t, vel(t), { r: 5, color: L.col("s1") });
+  L.readout("#ro", { "normal force N = mg": S.N.toFixed(2) + " N", "max static friction μs N": S.Fs.toFixed(2) + " N", "kinetic friction μk N": S.Fk.toFixed(2) + " N",
+    "pull now": F.toFixed(2) + " N", "friction now": fric(t).toFixed(2) + " N", "acceleration": acc(t).toFixed(2) + " m/s²", "speed": vel(t).toFixed(2) + " m/s",
+    "slips at": S.ts.toFixed(2) + " s (pull " + S.Fs.toFixed(2) + " N)" });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+L.legend("#leg", [{ label: "applied pull", color: L.col("s1"), kind: "line" }, { label: "friction on the crate", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "friction against pull", color: L.col("ink"), kind: "line" }, { label: "static limit μs N", color: L.col("s3"), kind: "dash" },
+  { label: "kinetic μk N", color: L.col("s8"), kind: "dash" }, { label: "now", color: L.col("s2"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (tNow >= S.tEnd - 1e-9) tNow = 0; tNow = Math.min(S.tEnd, tNow + dt * S.tEnd / 6); draw(); if (tNow >= S.tEnd - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Pull", "⏸ Pause"]);
+
+// mechanism flow: a 20 kg crate on wood (mu_s 0.5, mu_k 0.3)
+(() => {
+  const m = 20, N = m * G, Fs = 0.5 * N, Fk = 0.3 * N, f2 = (v) => v.toFixed(2);
+  const bumps = (g, x0, x1, y, up, amp, seed) => { const pts = []; for (let i = 0; i <= 60; i++) { const x = g.lerp(x0, x1, i / 60);
+    const h = amp * (0.5 + 0.5 * Math.sin(i * 1.7 + seed) * Math.cos(i * 0.63 + seed * 2)); pts.push([x, y + (up ? -h : h)]); } return pts; };
+  const crate = (g, x, y, lbl) => { g.box(x - 50, y - 60, 100, 60, { tone: "s4", fill: "s4", text: lbl, r: 3 }); };
+  const floor = (g, y) => g.line([[30, y], [g.W - 30, y]], { color: "ink2", lw: 2.5 });
+  const steps = [
+    { how: 0, title: "Bumps touching bumps", dur: 4,
+      text: "Under a microscope both surfaces are rough. They touch only at a few high points. Press harder (larger normal force) and the bumps flatten into more, larger contacts.",
+      draw(g, p) { const y = g.H * 0.5, squeeze = 5 * g.seg(p, 0.3, 0.8), x0 = g.W * 0.12, x1 = g.W * 0.88;
+        const top = bumps(g, x0, x1, y - 15 + squeeze, false, 14, 1.3), bot = bumps(g, x0, x1, y + 15 - squeeze, true, 14, 0.2);
+        g.line([[x0, y - 70], ...top, [x1, y - 70]], { color: "s4", lw: 1.5, fill: g.a("s4", 0.45), close: true });
+        g.line([[x0, y + 70], ...bot, [x1, y + 70]], { color: "ink2", lw: 1.5, fill: g.a("ink2", 0.3), close: true });
+        for (let i = 0; i <= 60; i++) if (top[i][1] >= bot[i][1] - 1.5) g.dot(top[i][0], (top[i][1] + bot[i][1]) / 2, 3.5, { tone: "s8" });
+        g.arrow(g.W / 2, y - 110, g.W / 2, y - 76, { color: "s7", lw: 3, head: 10 }); g.text(g.W / 2 + 10, y - 98, "pressing force N", { size: 12, align: "left", color: "s7", bold: true });
+        g.chip(g.W / 2, g.H * 0.9, "red dots: real contacts (a tiny fraction of the area)", { tone: "s8", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 1, title: "A gentle pull is matched", dur: 3.5,
+      text: "Pull the 20 kg crate with 40 N: static friction answers with exactly 40 N backwards. Net force zero, so the crate stays put.",
+      draw(g, p) { const y = g.H * 0.66, x = g.W * 0.42; floor(g, y); crate(g, x, y, "20 kg");
+        const s = Math.min(1.6, g.W / 260), F = 40 * g.seg(p, 0, 0.6);
+        g.arrow(x + 50, y - 30, x + 50 + F * s, y - 30, { color: "s1", lw: 3.5, head: 11 }); g.text(x + 54, y - 46, "pull " + F.toFixed(0) + " N", { size: 12, bold: true, color: "s1", align: "left" });
+        g.arrow(x, y - 2, x - F * s, y - 2, { color: "s8", lw: 3.5, head: 11 }); g.text(x - 8, y + 16, "friction " + F.toFixed(0) + " N", { size: 12, bold: true, color: "s8", align: "right" });
+        g.chip(g.W / 2, g.H * 0.15, "static friction = the pull, up to its limit", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 2, title: "The ceiling: μs N", dur: 4,
+      text: "Static friction can reach at most $\\mu_s N = 0.5 \\times 196.2 = 98.1$ N. As the pull passes 98.1 N, the contacts shear and the crate slips.",
+      draw(g, p) { const x0 = g.W * 0.2, w = g.W * 0.6, y = g.H * 0.3, h = 30, sc = w / 150, F = 98.1 * g.seg(p, 0, 0.7);
+        g.box(x0, y, w, h, { stroke: "axis" }); g.box(x0, y, Math.max(1, F * sc), h, { tone: "s8", fill: "s8", r: 4 });
+        g.line([[x0 + 98.1 * sc, y - 12], [x0 + 98.1 * sc, y + h + 12]], { color: "s3", lw: 2.5, dash: [5, 4] });
+        g.text(x0 + 98.1 * sc, y - 22, "limit 98.1 N", { size: 12, bold: true, color: "s3" });
+        g.text(x0, y + h + 22, "static friction " + F.toFixed(1) + " N", { size: 12, align: "left", color: "ink" });
+        const yy = g.H * 0.85, xc = g.W * 0.45 + 30 * g.seg(p, 0.75, 1); floor(g, yy); crate(g, xc, yy, g.seg(p, 0.75, 1) > 0 ? "slips!" : "20 kg"); } },
+    { how: 3, title: "Sliding: smaller, steady friction", dur: 4,
+      text: "Sliding, the friction drops to $\\mu_k N = 0.3 \\times 196.2 = 58.86$ N. Of the 98.1 N pull, 39.24 N is left over: $a = 39.24/20 = 1.96\\,\\mathrm{m/s^2}$.",
+      draw(g, p) { const y = g.H * 0.66, x = g.W * 0.36 + g.W * 0.12 * g.seg(p, 0.2, 1) ** 2; floor(g, y); crate(g, x, y, "20 kg");
+        const s = Math.min(1.3, g.W / 330);
+        g.arrow(x + 50, y - 30, x + 50 + 98.1 * s, y - 30, { color: "s1", lw: 3.5, head: 11 }); g.text(x + 54, y - 46, "pull 98.1 N", { size: 12, bold: true, color: "s1", align: "left" });
+        const f = g.lerp(98.1, 58.86, g.seg(p, 0, 0.3));
+        g.arrow(x, y - 2, x - f * s, y - 2, { color: "s8", lw: 3.5, head: 11 }); g.text(x - 8, y + 16, "friction " + f.toFixed(2) + " N", { size: 12, bold: true, color: "s8", align: "right" });
+        g.chip(g.W / 2, g.H * 0.15, "net 39.24 N → a = 1.96 m/s²", { tone: "s3", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 4, title: "Work against friction becomes heat", dur: 3.5,
+      text: "For every metre the crate slides, friction takes $58.86\\,\\mathrm{N} \\times 1\\,\\mathrm{m} = 58.86$ J from the motion and leaves it as heat in the two surfaces.",
+      draw(g, p) { const y = g.H * 0.66, x = g.W * 0.25 + g.W * 0.4 * g.seg(p, 0, 1); floor(g, y);
+        g.line([[g.W * 0.25 - 50, y + 1], [x - 50, y + 1]], { color: "s8", lw: 5, alpha: 0.6 });
+        crate(g, x, y, "20 kg");
+        for (let k = 0; k < 4; k++) { const al = 0.5 + 0.5 * Math.sin(p * 12 + k); g.dot(x - 40 + k * 26, y + 8, 4, { tone: "s2", alpha: al }); }
+        const d = g.seg(p, 0, 1); g.chip(g.W / 2, g.H * 0.2, "slid " + d.toFixed(2) + " m · heat " + (58.86 * d).toFixed(1) + " J", { tone: "s2" }); } },
+  ];
+  L.flow({ title: "Watch friction hold, then give way", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

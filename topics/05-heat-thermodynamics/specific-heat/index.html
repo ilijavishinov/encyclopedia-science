@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat, specific heat and calorimetry</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="specific-heat" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Temperature and heat are not the same thing. Temperature says how hot something is; heat is energy that flows from a hotter body to a colder one, only because their temperatures differ. Drop a hot copper block into a glass of cool water and energy flows out of the copper into the water until both read the same temperature. The joules the copper loses are exactly the joules the water gains, yet the copper's temperature falls a long way and the water's rises only a little. Water simply needs far more energy per degree than copper does: it has a larger specific heat capacity.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A hot block (100 °C) and cold water (20 °C) start at different temperatures.</li>
+    <li>Put them in contact: energy flows as heat from the hotter to the colder, driven only by the temperature difference.</li>
+    <li>Each joule changes a body's temperature by $1/(mc)$ kelvin: a body with a large heat capacity $mc$, like the water, barely warms.</li>
+    <li>As the gap shrinks the flow slows, and it stops when both reach the same final temperature: thermal equilibrium.</li>
+    <li>The books balance: heat lost by the block equals heat gained by the water, which fixes the final temperature.</li>
+  </ol>
+</div>
+<h2>Black's discovery: heat is not temperature</h2>
+<p>Thermometers existed long before anyone knew what they measured. In about 1760 the Scottish chemist Joseph Black, teaching in Glasgow, took up a puzzle reported by Daniel Fahrenheit in Herman Boerhaave's chemistry textbook: mixing water and mercury at different temperatures does not give the temperature halfway between. Black concluded that equal masses of different substances need different "quantities of heat" to warm by the same number of degrees, and that the quantity of heat and the degree of heat (the temperature) are different things. A year later he found that melting ice absorbs heat without getting warmer at all, the start of the idea of <i>latent heat</i>. Black did not publish; his lectures came out after his death (1803). In Sweden Johan Carl Wilcke reached the same ideas independently and in 1781 introduced the name "specific heat", by analogy with "specific gravity".</p>
+<p>Black and his contemporaries pictured heat as an invisible fluid, <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">caloric</a>, and their mixing rules work just as well in that picture. The fluid was abandoned in the 1840s, when James Joule showed that stirring water with falling weights warms it by an amount fixed by the work done (see <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a>): heat is energy on the move, and today it is measured in joules. The method of mixtures is still how specific heats are measured, and calorimetry, in more refined forms, measures the energy of foods, fuels and reactions (<a href="../../13-thermochem-kinetics-equilibrium/hess-law/index.html">Hess's law</a>).</p>
+$$ Q = m\,c\,\Delta T $$
+<span class="fx"><b>In words:</b> the heat needed to warm a body is its mass, times its specific heat capacity, times the rise in temperature. The specific heat capacity is a property of the material: the joules needed to warm one kilogram by one kelvin. Water takes 4186 J/(kg·K), copper only 387, lead 128. A temperature difference of one kelvin is the same as one degree Celsius, so $\Delta T$ can be read on either scale. The product $mc$ is the body's heat capacity, in joules per kelvin.<span class="sym">$Q$ — heat (J); $m$ — mass (kg); $c$ — specific heat capacity (J/(kg·K)); $\Delta T$ — temperature change (K, or °C)</span></span>
+$$ m_{\text m} c_{\text m}\,(T_{\text m} - T_{\text f}) = m_{\text w} c_{\text w}\,(T_{\text f} - T_{\text w}) \quad\Longrightarrow\quad T_{\text f} = \frac{m_{\text m} c_{\text m} T_{\text m} + m_{\text w} c_{\text w} T_{\text w}}{m_{\text m} c_{\text m} + m_{\text w} c_{\text w}} $$
+<span class="fx"><b>In words:</b> in an insulated cup no energy enters or leaves, so the heat lost by the metal equals the heat gained by the water. Solving for the final temperature gives an average of the two starting temperatures, each weighted by its body's heat capacity. The body with the larger heat capacity pulls the final temperature towards its own. For 200 g of copper at 100 °C in 200 g of water at 20 °C: $(77.4 \times 100 + 837.2 \times 20)/914.6 = 26.77\,°\mathrm{C}$. Measure $T_{\text f}$ and the same equation gives an unknown $c_{\text m}$: that is calorimetry.<span class="sym">$m_{\text m}, c_{\text m}, T_{\text m}$ — mass, specific heat and starting temperature of the metal; $m_{\text w}, c_{\text w}, T_{\text w}$ — the same for the water; $T_{\text f}$ — common final temperature</span></span>
+$$ c\,M \approx 3R \approx 25\,\mathrm{J/(mol\,K)} $$
+<span class="fx"><b>In words:</b> in 1819 Pierre Louis Dulong and Alexis Thérèse Petit noticed that the specific heat of many solid elements times their molar mass is nearly the same number. Per <a href="../../12-reactions-mole-solutions/mole/index.html">mole</a>, that is per fixed number of atoms, most solids at room temperature need about 25 J to warm by one kelvin. Lead feels "easy to heat" per kilogram only because a kilogram of lead holds few, heavy atoms. Kinetic theory later explained the value: each atom jiggles in three directions, and each direction stores $R$ per mole per kelvin (half as motion, half as spring energy). Light, stiff solids such as diamond fall well below the rule at room temperature, a puzzle solved by quantum physics.<span class="sym">$M$ — molar mass (kg/mol); $R = 8.314\,\mathrm{J/(mol\,K)}$ — molar gas constant (CODATA 2018, exact); $c$ — specific heat (J/(kg·K))</span></span>
+<div class="callout"><b>Water's big appetite for heat</b>Water's specific heat is one of the largest of all common substances, about ten times copper's and five times aluminium's per kilogram. That is why coastal climates are mild (the sea warms and cools slowly), why car engines and power stations are cooled with water, and why a hot-water bottle stays warm for hours. The old unit, the calorie, is the heat that warms one gram of water by one degree; the thermochemical calorie is defined as exactly 4.184 J, and the food "Calorie" is a kilocalorie, 4184 J.</div>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heat and temperature are the same."</b> In the lab both bodies exchange the same number of joules, yet their temperatures change by very different amounts. A bathtub of lukewarm water holds far more thermal energy than a red-hot pin.</li>
+  <li><b>"Objects contain heat."</b> They contain internal energy; heat is the part that flows because of a temperature difference. Once both reach the final temperature, the flow stops, although both are still warm.</li>
+  <li><b>"Cold flows into the warm body."</b> Only energy flows, always from hotter to colder. The cold body gets warmer because it receives energy, not because it loses "cold".</li>
+  <li><b>"The final temperature is halfway between."</b> Only if the two heat capacities are equal. Equal <i>masses</i> of copper and water end up much closer to the water's temperature.</li>
+</ul></div>
+<p><b>About the lab.</b> An ideal calorimeter: an insulated cup that itself takes up no heat and loses none to the room, with no evaporation or boiling (the water stays below 100 °C). The heat capacities are taken as constant over the range of temperatures. The specific heats are the values of the OpenStax table (water at 15 °C: 4186 J/(kg·K)); molar masses are IUPAC standard atomic weights. How fast the heat flows depends on the contact and the stirring, which the lab does not model: it assumes a flow proportional to the temperature difference ($4\,\mathrm{W/K}$, in the spirit of Newton's law of cooling), so the gap shrinks exponentially. Only the timing depends on that guess; the final temperature and the energy totals do not.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (200 g of copper at 100 °C, 200 g of water at 20 °C): the final temperature is 26.77 °C. The copper cools by 73.23 K, the water warms by only 6.77 K, and both bars show the same 5.67 kJ.</li>
+  <li>Switch to aluminium: the same mass now brings 11.85 kJ and the water ends at 34.16 °C. With lead it ends at only 22.37 °C.</li>
+  <li>Compare the molar heat capacities: copper 24.6, aluminium 24.3, lead 26.5 J/(mol·K), all close to $3R = 24.9$, although their specific heats differ by a factor of seven.</li>
+  <li>Put 1000 g of copper into just 50 g of water: now the copper has the larger heat capacity (387 J/K against 209 J/K), and the final temperature, 71.92 °C, lies closer to the copper's.</li>
+</ul></div>
+<div class="refs">References: J. Black, "Lectures on the Elements of Chemistry", ed. J. Robison (Edinburgh, 1803); J. C. Wilcke, "Rön om eldens specifica myckenhet uti fasta kroppar", Kungliga Svenska Vetenskapsakademiens Handlingar (1781); P. L. Dulong and A. T. Petit, "Recherches sur quelques points importans de la théorie de la chaleur", Annales de chimie et de physique 10 (1819); OpenStax, "University Physics Volume 2", section 1.4 Heat transfer, specific heat, and calorimetry, table 1.3 (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 18 (Temperature, heat, and the first law of thermodynamics); NIST, CODATA 2018 recommended values (molar gas constant R = 8.314462618 J/(mol·K)); IUPAC Commission on Isotopic Abundances and Atomic Weights, standard atomic weights; NIST, "Guide for the Use of the International System of Units" (SP 811), conversion factors (thermochemical calorie = 4.184 J).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const CW = 4186, K = 4, R = 8.314462618;   // water J/(kg K) (OpenStax, 15 °C); heat flow per kelvin of difference (W/K, toy value); CODATA R
+const METALS = { cu: ["copper", 387, 63.546], al: ["aluminium", 900, 26.982], fe: ["iron (steel)", 452, 55.845], pb: ["lead", 128, 207.2], ag: ["silver", 235, 107.87], au: ["gold", 129, 196.97] };
+const opts = {}; for (const k in METALS) opts[k] = METALS[k][0] + " (" + METALS[k][1] + " J/(kg·K))";
+const P = new L.Plot("#c", { height: 220, xlim: [0, 10], ylim: [0, 5], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 100], ylim: [0, 100], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  metal: { type: "select", label: "metal block", options: opts, value: "cu" },
+  mm: { label: "mass of the metal", min: 20, max: 1000, step: 10, value: 200, fmt: (v) => v + " g" },
+  Tm: { label: "metal starts at", min: 0, max: 100, step: 1, value: 100, fmt: (v) => v + " °C" },
+  mw: { label: "mass of the water", min: 50, max: 1000, step: 10, value: 200, fmt: (v) => v + " g" },
+  Tw: { label: "water starts at", min: 0, max: 90, step: 1, value: 20, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Drop it in", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(false); draw(); } }] },
+}, () => { init(); draw(); });
+
+let S = null, tNow = 0;
+function init(full) {
+  const [name, c, M] = METALS[ui.v.metal], Cm = ui.v.mm / 1000 * c, Cw = ui.v.mw / 1000 * CW;
+  const Tf = (Cm * ui.v.Tm + Cw * ui.v.Tw) / (Cm + Cw), tau = 1 / (K * (1 / Cm + 1 / Cw));
+  S = { name, c, M, Cm, Cw, Tf, tau, Tm0: ui.v.Tm, Tw0: ui.v.Tw, tEnd: 8 * tau, Qtot: Cw * (Tf - ui.v.Tw) };
+  tNow = full === false ? 0 : S.tEnd;
+  Q.setLimits([0, S.tEnd], [0, 105]);
+}
+// exact solution of dQ/dt = K (Tm - Tw): the gap decays as exp(-t/tau) while both approach Tf
+const Tm = (t) => S.Tf + (S.Tm0 - S.Tf) * Math.exp(-t / S.tau);
+const Tw = (t) => S.Tf + (S.Tw0 - S.Tf) * Math.exp(-t / S.tau);
+const heat = (t) => S.Cw * (Tw(t) - S.Tw0);   // J gained by the water (negative: water gives heat to the metal)
+function thermo(x, T, label, col) {
+  const y0 = 0.7, y1 = 4.5, yT = y0 + (y1 - y0) * L.clamp(T / 100, 0, 1);
+  P.rect(x - 0.12, y0, x + 0.12, y1, { color: L.col("neutral"), alpha: 0.6, stroke: L.col("ink2") });
+  P.rect(x - 0.12, y0, x + 0.12, yT, { color: col, alpha: 0.9 });
+  P.dot(x, y0 - 0.1, { r: 8, color: col });
+  [0, 50, 100].forEach((v) => P.text(v + "°", x + 0.2, y0 + (y1 - y0) * v / 100, { size: 10.5, color: L.col("ink2") }));
+  P.text(label, x, y1 + 0.28, { size: 11.5, weight: 700, align: "center", color: col });
+  P.text(T.toFixed(2) + " °C", x, 0.1, { size: 12, weight: 700, align: "center", color: L.col("ink") });
+}
+function draw() {
+  const t = tNow, tm = Tm(t), tw = Tw(t), q = heat(t);
+  P.clear();
+  // the cup with water, coloured by its temperature, and the block in it
+  const wc = L.rgbStr(L.div(L.clamp((tw - 50) / 50, -1, 1))), mc = L.rgbStr(L.div(L.clamp((tm - 50) / 50, -1, 1)));
+  P.rect(0.6, 0.5, 4.4, 3.3, { color: wc, alpha: 0.55 });
+  P.line([0.5, 0.5, 4.5, 4.5], [4.2, 0.4, 0.4, 4.2], { color: L.col("ink"), width: 2.5 });
+  P.line([0.25, 0.25, 4.75, 4.75], [4.2, 0.15, 0.15, 4.2], { color: L.col("ink2"), width: 1.5, dash: [4, 3] });
+  P.text("insulated cup", 2.5, 4.5, { size: 11, align: "center", color: L.col("ink2") });
+  const s = Math.cbrt(ui.v.mm / 1000) * 1.9, bx = 2.5 - s / 2, by = 0.5, sh = s * 1.3;
+  P.rect(bx, by, bx + s, by + sh, { color: mc, alpha: 0.95, stroke: L.col("ink"), width: 1.5 });
+  P.text(S.name + ", " + ui.v.mm + " g", 2.5, by + sh, { size: 11, weight: 700, align: "center", dy: -10, color: L.col("ink") });
+  const gap = Math.abs(tm - tw), dir = tm > tw ? 1 : -1;
+  if (gap > 0.3) for (let k = 0; k < 6; k++) { const a = k / 6 * Math.PI * 2, r0 = s * 0.7, r1 = r0 + 0.2 + 0.35 * Math.min(1, gap / 40);
+    const cx = 2.5, cy = by + sh / 2, p0 = dir > 0 ? r0 : r1, p1 = dir > 0 ? r1 : r0;
+    if (Math.sin(a) < -0.2) continue;
+    P.arrow(cx + p0 * Math.cos(a), cy + p0 * Math.sin(a) * 1.3, cx + p1 * Math.cos(a), cy + p1 * Math.sin(a) * 1.3, { color: L.col("s2"), width: 2, head: 7 }); }
+  thermo(5.6, tm, S.name, L.col("s2")); thermo(6.9, tw, "water", L.col("s1"));
+  const Qmax = Math.max(Math.abs(S.Qtot), 1), hq = 3.2 * Math.abs(q) / Qmax;   // energy bars: heat lost by one body = heat gained by the other
+  P.rect(8.0, 0.7, 8.7, 0.7 + hq, { color: L.col("s2"), alpha: 0.85 }); P.rect(9.0, 0.7, 9.7, 0.7 + hq, { color: L.col("s1"), alpha: 0.85 });
+  P.line([7.85, 9.85], [0.7, 0.7], { color: L.col("ink2"), width: 1.5 });
+  P.text(S.Qtot >= 0 ? "lost" : "gained", 8.35, 0.45, { size: 10.5, align: "center", color: L.col("ink2") }); P.text(S.Qtot >= 0 ? "gained" : "lost", 9.35, 0.45, { size: 10.5, align: "center", color: L.col("ink2") });
+  P.text((Math.abs(q) / 1000).toFixed(2) + " kJ each", 8.85, 0.7 + hq, { size: 11.5, weight: 700, align: "center", dy: -10, color: L.col("ink") });
+  P.text("heat", 8.85, 4.85, { size: 11.5, weight: 700, align: "center", color: L.col("ink2") });
+  // temperatures against time
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "temperature (°C)" });
+  Q.hline(S.Tf, { color: L.col("ink2"), dash: [6, 4] });
+  Q.text("final " + S.Tf.toFixed(2) + " °C", S.tEnd, S.Tf, { size: 11.5, align: "right", dy: S.Tf > 90 ? 12 : -10, color: L.col("ink2") });
+  const ts = L.linspace(0, t, 160);
+  Q.line(ts, ts.map(Tm), { color: L.col("s2"), width: 2.5 }); Q.line(ts, ts.map(Tw), { color: L.col("s1"), width: 2.5 });
+  Q.dot(t, tm, { r: 5, color: L.col("s2") }); Q.dot(t, tw, { r: 5, color: L.col("s1") });
+  Q.text("heat: " + (q >= 0 ? "metal → water " : "water → metal ") + (Math.abs(q) / 1000).toFixed(2) + " kJ", S.tEnd * 0.05, 100, { size: 11.5, weight: 700, color: L.col("ink") });
+  const sg = (v) => (v >= 0 ? "+" : "") + v.toFixed(2);
+  L.readout("#ro", { "final temperature": S.Tf.toFixed(2) + " °C", "heat exchanged in total": (Math.abs(S.Qtot) / 1000).toFixed(2) + " kJ (so far " + (Math.abs(q) / 1000).toFixed(2) + ")",
+    ["total change of the " + S.name]: sg(S.Tf - S.Tm0) + " K", "total change of the water": sg(S.Tf - S.Tw0) + " K",
+    ["heat capacity of the " + S.name]: S.Cm.toFixed(1) + " J/K", "heat capacity of the water": S.Cw.toFixed(1) + " J/K",
+    "molar heat capacity c·M": (S.c * S.M / 1000).toFixed(1) + " J/(mol·K) (3R = " + (3 * R).toFixed(1) + ")", "time": t.toFixed(1) + " s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "heat flow", color: L.col("s2"), kind: "line" }, { label: "heat bar: metal", color: L.col("s2"), kind: "box" }, { label: "heat bar: water", color: L.col("s1"), kind: "box" }, { label: "fill colour: cold (blue) to hot (red)", color: L.rgbStr(L.div(0.8)), kind: "box" }]);
+L.legend("#leg2", [{ label: "metal", color: L.col("s2"), kind: "line" }, { label: "water", color: L.col("s1"), kind: "line" }, { label: "final temperature", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (tNow >= S.tEnd - 1e-9) tNow = 0; tNow = Math.min(S.tEnd, tNow + dt * S.tEnd / 6); draw(); if (tNow >= S.tEnd - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Drop it in", "⏸ Pause"]);
+
+// mechanism flow: 200 g of copper at 100 °C into 200 g of water at 20 °C
+(() => {
+  const Cm = 0.2 * 387, Cw = 0.2 * CW, Tf = (Cm * 100 + Cw * 20) / (Cm + Cw), Qt = Cw * (Tf - 20), tau = 1 / (K * (1 / Cm + 1 / Cw));
+  const tm = (t) => Tf + (100 - Tf) * Math.exp(-t / tau), tw = (t) => Tf + (20 - Tf) * Math.exp(-t / tau);
+  const f2 = (v) => v.toFixed(2);
+  const colT = (T) => L.rgbStr(L.div(L.clamp((T - 50) / 50, -1, 1)));
+  const therm = (g, x, T, name, tone) => { const y0 = g.H * 0.82, y1 = g.H * 0.18, yT = y0 - (y0 - y1) * T / 100;
+    g.box(x - 7, y1, 14, y0 - y1, { stroke: "axis", r: 7 }); g.box(x - 7, yT, 14, y0 - yT, { fill: tone, tone, r: 6 }); g.dot(x, y0 + 6, 10, { tone });
+    g.text(x, y1 - 12, name, { size: 12, bold: true, color: tone }); g.text(x + 16, yT, f2(T) + " °C", { size: 12, bold: true, color: "ink", align: "left" }); };
+  const cup = (g, Tm_, Tw_, flow) => { const x = g.W * 0.08, w = g.W * 0.42, y = g.H * 0.3, h = g.H * 0.55, c = g.ctx;
+    c.save(); c.globalAlpha = 0.55; c.fillStyle = colT(Tw_); c.fillRect(x + 4, y + 14, w - 8, h - 18); c.restore();
+    g.line([[x, y], [x, y + h], [x + w, y + h], [x + w, y]], { color: "ink", lw: 2.5 });
+    const bs = Math.min(70, w * 0.35); c.save(); c.fillStyle = colT(Tm_); c.fillRect(x + w / 2 - bs / 2, y + h - bs - 4, bs, bs); c.restore();
+    c.save(); c.strokeStyle = g.c("ink"); c.lineWidth = 1.5; c.strokeRect(x + w / 2 - bs / 2, y + h - bs - 4, bs, bs); c.restore();
+    g.text(x + w / 2, y + h - bs / 2 - 4, "Cu", { size: 13, bold: true, color: "ink" });
+    if (flow > 0) for (let k = 0; k < 5; k++) { const a = Math.PI * (0.1 + 0.2 * k), cx = x + w / 2, cy = y + h - bs / 2 - 4, r0 = bs * 0.6, r1 = r0 + 30 * flow;
+      g.arrow(cx + r0 * Math.cos(a), cy - r0 * Math.sin(a), cx + r1 * Math.cos(a), cy - r1 * Math.sin(a), { color: "s2", lw: 2.5, head: 8 }); } };
+  const steps = [
+    { how: 0, title: "Two temperatures", dur: 3,
+      text: "200 g of copper at 100 °C beside 200 g of water at 20 °C. Heat capacities: copper $0.2 \\times 387 = 77.4$ J/K, water $0.2 \\times 4186 = 837.2$ J/K.",
+      draw(g, p) { therm(g, g.W * 0.68, 100, "copper", "s2"); therm(g, g.W * 0.86, 20, "water", "s1");
+        g.chip(g.W * 0.29, g.H * 0.14, "copper 77.4 J/K · water 837.2 J/K", { tone: "ink2", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "In it goes: heat flows", dur: 3.5,
+      text: "In contact, energy flows from the hot copper into the cooler water, because of the 80 K temperature difference and only because of it.",
+      draw(g, p) { const t = 2 * g.seg(p, 0.2, 1); cup(g, tm(t), tw(t), 1); therm(g, g.W * 0.68, tm(t), "copper", "s2"); therm(g, g.W * 0.86, tw(t), "water", "s1"); } },
+    { how: 2, title: "Same joules, different degrees", dur: 4.5,
+      text: "1000 J out of the copper lowers it by $1000/77.4 = 12.9$ K; the same 1000 J into the water raises it by only $1000/837.2 = 1.19$ K.",
+      draw(g, p) { const x0 = g.W * 0.12, w = g.W * 0.5, sc = w / 14, y1 = g.H * 0.3, y2 = g.H * 0.55, u = g.seg(p, 0.1, 0.8);
+        g.text(x0, y1 - 14, "copper: −" + f2(12.92 * u) + " K", { size: 12.5, bold: true, color: "s2", align: "left" });
+        g.box(x0, y1, Math.max(1, 12.92 * u * sc), 24, { tone: "s2", fill: "s2", r: 4 });
+        g.text(x0, y2 - 14, "water: +" + f2(1.19 * u) + " K", { size: 12.5, bold: true, color: "s1", align: "left" });
+        g.box(x0, y2, Math.max(1, 1.19 * u * sc), 24, { tone: "s1", fill: "s1", r: 4 });
+        g.chip(g.W * 0.37, g.H * 0.82, "heat passed: " + (1000 * u).toFixed(0) + " J", { tone: "s2" }); } },
+    { how: 3, title: "The flow slows, then stops", dur: 4.5,
+      text: "The flow is proportional to the gap, so it slows as the temperatures approach each other. Both settle at 26.77 °C: thermal equilibrium, no more heat flows.",
+      draw(g, p) { const t = 6 * tau * g.seg(p, 0, 0.9), gap = tm(t) - tw(t); cup(g, tm(t), tw(t), Math.min(1, gap / 40)); therm(g, g.W * 0.68, tm(t), "copper", "s2"); therm(g, g.W * 0.86, tw(t), "water", "s1");
+        g.chip(g.W * 0.29, g.H * 0.14, "gap " + gap.toFixed(1) + " K", { tone: "ink2" }); } },
+    { how: 4, title: "The books balance", dur: 4,
+      text: "Copper lost $77.4 \\times 73.23 = 5668$ J; water gained $837.2 \\times 6.77 = 5668$ J. Equal heat, unequal temperature changes: $T_f = (77.4 \\times 100 + 837.2 \\times 20)/914.6 = 26.77$ °C.",
+      draw(g, p) { const x0 = g.W * 0.2, w = g.W * 0.25, h = g.H * 0.55 * g.seg(p, 0, 0.6), yb = g.H * 0.8;
+        g.box(x0, yb - h, w * 0.8, h, { tone: "s2", fill: "s2", r: 4 }); g.box(x0 + w * 1.2, yb - h, w * 0.8, h, { tone: "s1", fill: "s1", r: 4 });
+        g.text(x0 + w * 0.4, yb + 16, "lost by copper", { size: 12, color: "ink" }); g.text(x0 + w * 1.6, yb + 16, "gained by water", { size: 12, color: "ink" });
+        g.text(x0 + w * 0.4, yb - h - 12, f2(Qt / 1000) + " kJ", { size: 12.5, bold: true, color: "ink", alpha: g.seg(p, 0.5, 0.7) });
+        g.text(x0 + w * 1.6, yb - h - 12, f2(Qt / 1000) + " kJ", { size: 12.5, bold: true, color: "ink", alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(g.W * 0.78, g.H * 0.3, "−73.23 K", { tone: "s2", alpha: g.seg(p, 0.6, 0.8) }); g.chip(g.W * 0.78, g.H * 0.45, "+6.77 K", { tone: "s1", alpha: g.seg(p, 0.7, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch heat flow until the temperatures meet", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work: force times distance</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="work">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>In physics "work" has a narrow meaning: a force does work when the thing it acts on moves in the direction of the force. Drag a suitcase on a strap: only the forward part of your pull helps it along; the upward part just lightens the load on the wheels. Hold a heavy bag still and you get tired, but you do no work on the bag, because it does not move. Work is the way a force hands energy to an object (or takes it away), and it is measured in the same unit as energy, the joule: one newton pushing through one metre.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A force of size $F$ pulls the box at an angle $\theta$ to the direction in which the box moves.</li>
+    <li>Split the force into a part along the motion, $F\cos\theta$, and a part across it, $F\sin\theta$.</li>
+    <li>Only the part along the motion does work. The part across it neither speeds the box up nor slows it down; it only lifts, presses or steers.</li>
+    <li>Work is the part along the motion times the distance: $W = F d \cos\theta$, in joules. A force pointing against the motion does negative work.</li>
+    <li>Every force on the box does its own work. Their sum, the net work, is what changes the box's kinetic energy.</li>
+  </ol>
+</div>
+<h2>From the engineers' "effect" to work</h2>
+<p>Long before the word existed, engineers rated machines by how much weight they could raise through how much height: James Watt's steam engines were compared by the pounds of water they lifted one foot for each bushel of coal burned. The French engineer Gaspard-Gustave Coriolis gave the idea its name in "Du calcul de l'effet des machines" (1829). He called the product of a force and the distance through which its point of application moves, along the force, "travail" (work), and in the same book defined the energy of motion as $\tfrac12 mv^2$, with the factor one half, so that the work done on a body equals the change in that quantity. Jean-Victor Poncelet, who taught applied mechanics in the same years, adopted the term and spread it.</p>
+<p>The idea became the backbone of energy accounting. Every form of energy on these pages can be traced back to work done by some force: lifting a mass stores <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">potential energy</a>, a piston pushing gas does work on it (the <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">first law of thermodynamics</a>), a battery does work moving charges round a circuit. The SI unit is named after James Prescott Joule, whose experiments showed that a given amount of work always produces the same amount of heat (see <a href="../../01-foundations/si-units/index.html">SI units</a>).</p>
+$$ W = F\,d\,\cos\theta $$
+<span class="fx"><b>In words:</b> the work done by a constant force is its size, times the distance moved, times the cosine of the angle between the force and the motion. The cosine picks out the share of the force that points along the motion: all of it at 0° ($\cos 0° = 1$), 87 % at 30°, half at 60°, nothing at 90°. Past 90° the cosine is negative: the force points partly backwards and takes energy away from the object.<span class="sym">$W$ — work (J, joules: $1\,\mathrm{J} = 1\,\mathrm{N\,m}$); $F$ — size of the force (N); $d$ — distance moved (m); $\theta$ — angle between the force and the displacement</span></span>
+$$ W = \vec F \cdot \vec d = F_x\,d_x + F_y\,d_y $$
+<span class="fx"><b>In words:</b> the same thing written with <a href="../../01-foundations/vectors/index.html">components</a>: multiply the sideways parts of the force and the displacement, multiply the up-and-down parts, and add. This combination is called the dot product, or scalar product, of the two vectors; it gives a plain number, not a vector. Work has a sign but no direction.<span class="sym">$F_x, F_y$ — components of the force (N); $d_x, d_y$ — components of the displacement (m)</span></span>
+$$ W_{\text{lift}} = m g h $$
+<span class="fx"><b>In words:</b> to lift something slowly you push up with a force equal to its weight, $mg$, through the height $h$, so the work is the weight times the height. Lifting a 10 kg box onto a 1.5 m shelf takes $10 \times 9.81 \times 1.5 = 147\,\mathrm{J}$, whatever path you take: along a ramp, the push is smaller but the distance longer by exactly the same factor. Gravity meanwhile does $-mgh$ on the box: it points down while the box goes up.<span class="sym">$m$ — mass (kg); $g = 9.81\,\mathrm{m/s^2}$; $h$ — height gained (m)</span></span>
+$$ W = \int_{x_1}^{x_2} F_x(x)\,dx \;=\; \text{area under the } F\text{–}x \text{ graph} $$
+<span class="fx"><b>In words:</b> when the force changes along the way, cut the path into many short pieces, take force times distance for each, and add them up. On a graph of the force along the path against position, each piece is a thin rectangle, and the total is the area under the curve. For a constant force the area is a single rectangle, $F\cos\theta \times d$: the lab draws it. The integral sign is just the name for "add up infinitely many thin slices".<span class="sym">$F_x(x)$ — part of the force along the path at position $x$ (N); $x_1, x_2$ — start and end of the path (m)</span></span>
+<h2>Friction takes work back</h2>
+<p>On a rough floor the floor's <a href="../../02-motion-forces/friction/index.html">friction</a> points backwards, against the motion, so its work is negative: $W_f = -\mu_k N d$. Pulling at an angle has a subtle benefit here. The upward part of the pull, $F\sin\theta$, lifts some of the box's weight off the floor, so the <a href="../../02-motion-forces/free-body-diagrams/index.html">normal force</a>, $N = mg - F\sin\theta$, and with it the friction, gets smaller. The net work is largest not at 0° but at the angle where $\tan\theta = \mu_k$: about 17° for $\mu_k = 0.3$. Gravity and the normal force do no work at all on a box sliding along a level floor: both are at right angles to the motion.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Holding a heavy bag still is hard work."</b> It is tiring, but the bag does not move, so no work is done on it. Your muscles use chemical energy anyway, because their fibres keep contracting and relaxing to hold the force; that energy ends up as heat in you, not in the bag.</li>
+  <li><b>"Carrying a bag across a level room does work on it."</b> At a steady speed your upward force on the bag is at right angles to its motion: zero work. (Speeding it up and slowing it down take tiny amounts of work that cancel.)</li>
+  <li><b>"Work is always positive."</b> Friction, brakes and air resistance do negative work: they take kinetic energy away. So does any force pointing against the motion; try angles above 90° in the lab.</li>
+  <li><b>"Every force on a moving object does work."</b> A force at right angles to the motion does none. The pull that keeps a ball on a string moving in a circle changes its direction but never its speed.</li>
+</ul></div>
+<p><b>About the lab.</b> A box is dragged a chosen distance to the right along a level floor by a rope pulling with a constant force at a chosen angle. The work done by a force depends only on the force and the displacement, not on how fast the box moves or what else acts on it, so the lab simply moves the box steadily through the distance and adds up the work of each force on the way. On the rough floor the friction coefficient is $\mu_k = 0.3$ and the normal force is $mg - F\sin\theta$ (if the pull would lift the box off the floor, the lab says so). $g = 9.81\,\mathrm{m/s^2}$. The net work is the energy given to the box's motion: on a smooth floor it all becomes kinetic energy, as the next pages on energy show.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (50 N at 30°, 4 m, smooth floor): the part along the motion is 43.30 N, the part across 25.00 N, and the work is 173.21 J. The shaded rectangle on the force–distance graph has exactly this area.</li>
+  <li>Set the angle to 60°: the work halves compared with a straight pull, to 100.00 J. At 90° it is 0 J, however hard you pull.</li>
+  <li>Set 120°: the force now points partly backwards and its work is −100.00 J.</li>
+  <li>Choose the rough floor at 30°: friction does −87.72 J and the net work is 85.49 J. At 0° the net work is only 82.28 J; at 17° it is the largest, 91.08 J.</li>
+</ul></div>
+<div class="refs">References: G.-G. Coriolis, "Du calcul de l'effet des machines" (Paris, Carilian-Goeury, 1829); J.-V. Poncelet, "Cours de mécanique appliquée aux machines" (Metz, 1826–1836); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 7 (Kinetic energy and work); OpenStax, "University Physics Volume 1", section 7.1 Work (2016); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), table of derived units (joule).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+  <div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, MU = 0.3;
+const P = new L.Plot("#c", { height: 210, xlim: [-1.2, 11.4], ylim: [-0.6, 3.8], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 8], ylim: [-60, 110], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const R3 = new L.Plot("#c3", { height: 190, xlim: [0, 180], ylim: [-850, 850], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  F: { label: "pull F", min: 0, max: 100, step: 1, value: 50, fmt: (v) => v + " N" },
+  th: { label: "angle θ above the direction of motion", min: 0, max: 180, step: 1, value: 30, fmt: (v) => v + "°" },
+  d: { label: "distance moved d", min: 1, max: 8, step: 0.5, value: 4, fmt: (v) => v + " m" },
+  m: { label: "mass of the box", min: 2, max: 40, step: 1, value: 10, fmt: (v) => v + " kg" },
+  floor: { type: "select", label: "floor", options: { smooth: "smooth (no friction)", rough: "rough (μk = 0.3)" }, value: "smooth" },
+  btns: { type: "buttons", items: [{ label: "▶ Drag", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+let S = null, xNow = 0;
+function works(F, thDeg, d, m, rough) {
+  const th = thDeg * Math.PI / 180, Fpar = F * Math.cos(th), Fperp = F * Math.sin(th);
+  const Nraw = m * G - Fperp, lifts = Nraw < 0, N = Math.max(0, Nraw);
+  const f = rough ? MU * N : 0;
+  const Wp = Fpar * d, Wf = -f * d;
+  return { th, Fpar, Fperp, N, lifts, f, Wp, Wf, Wnet: Wp + Wf };
+}
+function init(full) {
+  S = works(ui.v.F, ui.v.th, ui.v.d, ui.v.m, ui.v.floor === "rough");
+  S.d = ui.v.d; xNow = full === false ? 0 : S.d;
+  const top = Math.max(10, ui.v.F) * 1.15;
+  Q.setLimits([0, 8], [-top, top]);
+  const wm = Math.max(50, ui.v.F * S.d + (ui.v.floor === "rough" ? MU * ui.v.m * G * S.d : 0)) * 1.15;
+  R3.setLimits([0, 180], [-wm, wm]);
+}
+const clean = (v) => (Math.abs(v) < 5e-9 ? 0 : v);
+function drawScene() {
+  const x = xNow, bw = 1.2, bh = 0.9, cx = x + bw / 2, cy = bh / 2;
+  P.clear();
+  P.line([-1.2, 11.4], [0, 0], { color: L.col("ink2"), width: 2.5 });
+  if (ui.v.floor === "rough") for (let k = -1; k <= 10; k += 0.5) P.line([k, k - 0.2], [0, -0.25], { color: L.col("ink2"), width: 1 });
+  P.line([0, 0], [0, -0.45], { color: L.col("ink2"), width: 1.5, dash: [3, 3] }); P.line([S.d, S.d], [0, -0.45], { color: L.col("ink2"), width: 1.5, dash: [3, 3] });
+  P.arrow(0, -0.4, S.d, -0.4, { color: L.col("ink2"), width: 1.5, head: 8 });
+  P.text("d = " + S.d + " m", S.d / 2, -0.4, { size: 11, align: "center", dy: -9, color: L.col("ink2") });
+  P.rect(x, 0, x + bw, bh, { color: L.col("s4"), alpha: 0.8, stroke: L.col("ink"), width: 1.5 });
+  P.text(ui.v.m + " kg", cx, cy, { size: 11.5, weight: 700, align: "center", color: L.col("ink"), halo: false });
+  const kx = 3.0 / 100, ky = kx * P.sx(1) / P.sy(1), ax = S.Fpar < -1e-9 ? x : x + bw;   // arrows: 3 m per 100 N, same pixels vertically; rope tied to the side it pulls towards
+  if (ui.v.F > 0) {
+    const ex = ax + ui.v.F * Math.cos(S.th) * kx, ey = cy + ui.v.F * Math.sin(S.th) * ky;
+    P.arrow(ax, cy, ax + S.Fpar * kx, cy, { color: L.col("s3"), width: 4, head: 11 });
+    P.arrow(ax + S.Fpar * kx, cy, ex, ey, { color: L.col("s5"), width: 2, dash: [5, 4], head: 9 });
+    P.arrow(ax, cy, ex, ey, { color: L.col("s1"), width: 3, head: 12 });
+    P.text("F = " + ui.v.F + " N", ex, ey, { size: 11.5, weight: 700, color: L.col("s1"), dx: 6, dy: -8, align: S.Fpar < 0 ? "right" : "left" });
+  }
+  if (S.f > 0) P.arrow(cx, 0.06, cx - S.f * kx, 0.06, { color: L.col("s8"), width: 3, head: 10 });
+  if (S.lifts) P.text("the upward part of the pull exceeds the weight: the box would lift off", 5.1, 3.55, { size: 11.5, align: "center", color: L.col("s8"), weight: 700 });
+}
+function draw() {
+  drawScene();
+  const x = xNow;
+  Q.clear().axes({ xlabel: "position x (m)", ylabel: "force along the path (N)" });
+  Q.hline(0, { color: L.col("ink2"), width: 1 });
+  Q.rect(0, 0, x, S.Fpar, { color: L.col("s3"), alpha: 0.3 });
+  Q.line([0, S.d], [S.Fpar, S.Fpar], { color: L.col("s3"), width: 2.5 });
+  if (S.f > 0) { Q.rect(0, 0, x, -S.f, { color: L.col("s8"), alpha: 0.3 }); Q.line([0, S.d], [-S.f, -S.f], { color: L.col("s8"), width: 2.5 }); }
+  Q.vline(S.d, { color: L.col("ink2"), dash: [3, 3] });
+  if (Math.abs(S.Fpar) * x > 1e-6) Q.text("area = " + (S.Fpar * x).toFixed(2) + " J", Math.max(x / 2, 0.9), S.Fpar / 2, { size: 11.5, weight: 700, align: "center", color: L.col("ink") });
+  R3.clear().axes({ xlabel: "angle θ (degrees)", ylabel: "work over d (J)", xticks: [0, 30, 60, 90, 120, 150, 180] });
+  R3.hline(0, { color: L.col("ink2"), width: 1 });
+  R3.fn((a) => works(ui.v.F, a, S.d, ui.v.m, false).Wp, { from: 0, to: 180, color: L.col("s3"), width: 2.5 });
+  R3.clip(true); if (ui.v.floor === "rough") R3.fn((a) => works(ui.v.F, a, S.d, ui.v.m, true).Wnet, { from: 0, to: 180, color: L.col("s7"), width: 2, dash: [6, 4] }); R3.clip(false);
+  R3.dot(ui.v.th, S.Wp, { r: 6, color: L.col("s3") });
+  if (ui.v.floor === "rough") R3.dot(ui.v.th, S.Wnet, { r: 5, color: L.col("s7") });
+  const fr = x / S.d;
+  L.readout("#ro", { "part along the motion F cos θ": clean(S.Fpar).toFixed(2) + " N", "part across F sin θ": clean(S.Fperp).toFixed(2) + " N",
+    "work by the pull": clean(S.Wp * fr).toFixed(2) + " J", "work by friction": (S.f > 0 ? (S.Wf * fr).toFixed(2) : "0.00") + " J",
+    "work by gravity and the normal force": "0.00 J", "net work": clean(S.Wnet * fr).toFixed(2) + " J",
+    "normal force": S.N.toFixed(2) + " N", "moved": x.toFixed(2) + " of " + S.d + " m" });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+L.legend("#leg", [{ label: "pull F", color: L.col("s1"), kind: "line" }, { label: "part along the motion (does work)", color: L.col("s3"), kind: "line" },
+  { label: "part across (no work)", color: L.col("s5"), kind: "dash" }, { label: "friction (rough floor)", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "pull's part along the path: area = its work", color: L.col("s3"), kind: "box" }, { label: "friction: negative work", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg3", [{ label: "work by the pull, W = F d cos θ", color: L.col("s3"), kind: "line" }, { label: "net work on the rough floor", color: L.col("s7"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (xNow >= S.d - 1e-9) xNow = 0; xNow = Math.min(S.d, xNow + dt * 1.6); draw(); if (xNow >= S.d - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Drag", "⏸ Pause"]);
+
+// mechanism flow: 50 N at 30 degrees over 4 m; then the rough floor (10 kg, mu_k 0.3)
+(() => {
+  const F = 50, th = Math.PI / 6, d = 4, Fp = F * Math.cos(th), Fq = F * Math.sin(th), W = Fp * d, N = 10 * G - Fq, f = MU * N, Wf = -f * d;
+  const f2 = (v) => v.toFixed(2);
+  const scene = (g, x, s, show) => { const y = g.H * 0.72; g.line([[30, y], [g.W - 30, y]], { color: "ink2", lw: 2.5 });
+    g.box(x - 34, y - 52, 68, 52, { tone: "s4", fill: "s4", text: "10 kg", r: 3 });
+    const cx = x + 34, cy = y - 26, ex = cx + F * Math.cos(th) * s, ey = cy - F * Math.sin(th) * s;
+    if (show.split) { g.arrow(cx, cy, cx + Fp * s, cy, { color: "s3", lw: 4.5, head: 12, p: show.split });
+      g.arrow(cx + Fp * s, cy, ex, ey, { color: "s5", lw: 2.2, head: 9, dash: [5, 4], p: show.split });
+      g.text(cx + Fp * s / 2, cy + 16, "along: " + f2(Fp) + " N", { size: 12, bold: true, color: "s3", alpha: show.split });
+      g.text(ex + 8, (cy + ey) / 2, "across: " + f2(Fq) + " N", { size: 12, bold: true, color: "s5", align: "left", alpha: show.split }); }
+    g.arrow(cx, cy, ex, ey, { color: "s1", lw: 3.2, head: 12, p: show.F === undefined ? 1 : show.F });
+    g.text(ex + 6, ey - 10, "F = 50 N at 30°", { size: 12, bold: true, color: "s1", align: "left", alpha: show.F === undefined ? 1 : show.F });
+    return y; };
+  const s0 = (g) => Math.min(2.4, g.W / 260);
+  const steps = [
+    { how: 0, title: "A force at an angle", dur: 3,
+      text: "A rope pulls a 10 kg box with 50 N, 30° above the floor. The box will move 4 m to the right along the floor.",
+      draw(g, p) { scene(g, g.W * 0.25, s0(g), { F: g.seg(p, 0, 0.6) }); } },
+    { how: 1, title: "Split it along and across", dur: 3.5,
+      text: "Along the motion: $50\\cos 30° = 43.30$ N. Across it: $50\\sin 30° = 25.00$ N.",
+      draw(g, p) { scene(g, g.W * 0.25, s0(g), { split: g.seg(p, 0.1, 0.7) }); } },
+    { how: 2, title: "Only the along part does work", dur: 4.5,
+      text: "As the box moves, the 43.30 N part pushes it along and does work. The 25.00 N part only lightens the load on the floor: over the whole trip it does 0 J.",
+      draw(g, p) { const u = g.seg(p, 0.05, 0.9), px = g.W * 0.2 + u * g.W * 0.4; scene(g, px, s0(g), { split: 1 });
+        g.chip(g.W * 0.3, g.H * 0.12, "along part: " + f2(Fp * d * u) + " J", { tone: "s3" }); g.chip(g.W * 0.72, g.H * 0.12, "across part: 0 J", { tone: "s5" }); } },
+    { how: 3, title: "W = F d cos θ", dur: 4,
+      text: "$W = 43.30 \\times 4 = 173.21$ J. The same 50 N straight along would give 200 J; at 90° nothing; at 120° it points partly backwards: −100 J.",
+      draw(g, p) { const vals = [0, 30, 60, 90, 120, 180].map((a) => F * d * Math.cos(a * Math.PI / 180)), x0 = g.W * 0.12, w = g.W * 0.76, mid = g.H * 0.5, sc = g.H * 0.36 / 200, bw = w / vals.length;
+        g.line([[x0, mid], [x0 + w, mid]], { color: "axis", lw: 1.5 });
+        vals.forEach((v, i) => { const al = g.seg(p, i * 0.12, i * 0.12 + 0.2), h = v * sc * al, x = x0 + i * bw + bw * 0.2, cl = Math.abs(v) < 1e-6 ? 0 : v;
+          if (Math.abs(h) > 0.5) g.box(x, h > 0 ? mid - h : mid, bw * 0.6, Math.abs(h), { tone: i === 1 ? "s3" : v < 0 ? "s8" : "s1", fill: i === 1 ? "s3" : v < 0 ? "s8" : "s1", r: 3 });
+          g.text(x + bw * 0.3, mid + (v >= 0 ? 16 : -16), [0, 30, 60, 90, 120, 180][i] + "°", { size: 12, color: "ink2", alpha: al });
+          g.text(x + bw * 0.3, v >= 0 ? mid - h - 12 : mid - h + 12, f2(cl) + " J", { size: 11.5, bold: true, color: "ink", alpha: al }); }); } },
+    { how: 4, title: "Add the work of every force", dur: 4.5,
+      text: "On a rough floor ($\\mu_k = 0.3$) the normal force is $98.1 - 25.0 = 73.1$ N and friction 21.93 N does −87.72 J. Gravity and the normal force do 0 J. Net work: 85.49 J.",
+      draw(g, p) { const items = [["pull", W, "s3"], ["friction", Wf, "s8"], ["gravity", 0, "ink2"], ["normal force", 0, "ink2"], ["net", W + Wf, "s7"]];
+        const x0 = g.W * 0.3, w = g.W * 0.4, sc = w / 2 / 200, cx = x0 + w / 2, rh = Math.min(30, g.H / 9);
+        g.line([[cx, g.H * 0.12], [cx, g.H * 0.12 + items.length * rh * 1.25]], { color: "axis", lw: 1.5 });
+        items.forEach(([nm, v, t], i) => { const y = g.H * 0.12 + i * rh * 1.25, al = g.seg(p, i * 0.15, i * 0.15 + 0.2), len = v * sc * al;
+          g.text(x0 - 12, y + rh / 2, nm, { size: 12.5, align: "right", bold: i === 4, color: "ink", alpha: al });
+          if (Math.abs(len) > 0.5) g.box(len > 0 ? cx : cx + len, y, Math.abs(len), rh, { tone: t, fill: t, r: 3 });
+          g.text(cx + (v >= 0 ? Math.max(len, 0) + 8 : 8), y + rh / 2, (v > 0 ? "+" : "") + f2(v) + " J", { size: 12, align: "left", bold: true, color: "ink", alpha: al }); }); } },
+  ];
+  L.flow({ title: "Watch a force do work", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

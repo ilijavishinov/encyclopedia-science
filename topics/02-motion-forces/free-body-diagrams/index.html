@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weight, normal force and tension: free-body diagrams</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="free-body-diagrams" data-noterms="slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Most everyday problems in mechanics involve only three kinds of force. The Earth pulls every object down: its weight. Every surface an object touches pushes back on it, at right angles to the surface, exactly as hard as needed to stop the object sinking in: the normal force. Every rope, string or cable pulls along its own length, away from the object: the tension. The trick that makes problems easy is to draw one object at a time, alone, with only the arrows that act on it: a free-body diagram. Add the arrows and <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> tells you how the object moves.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pick one object and draw it on its own, cut free from everything it touches.</li>
+    <li>Draw its weight, $W = mg$, straight down from its centre: always there, whatever else happens.</li>
+    <li>Wherever a surface touches it, draw a normal force at right angles to that surface. It is as large as needed to stop the object sinking in.</li>
+    <li>Wherever a rope pulls, draw the tension along the rope, away from the object. A light rope over a smooth pulley pulls equally hard at both ends.</li>
+    <li>Add the arrows along convenient directions (along and across the ramp): the net force in each direction equals mass times acceleration.</li>
+  </ol>
+</div>
+<h2>Three forces you meet everywhere</h2>
+<p>Newton's laws (1687) say what a net force does, but not where forces come from. In practice almost every problem in mechanics, from a lamp hanging on a cord to a lift, a crane or a bridge, uses the same few: gravity, the push of surfaces, the pull of ropes, and <a href="../../02-motion-forces/friction/index.html">friction</a>, which gets its own page. Engineers and physicists sketch a free-body diagram for each part of a machine before writing a single equation; it is the step where most mistakes are caught.</p>
+<p>The forces have simple microscopic origins. Weight is gravity acting on every bit of the object, which adds up to one force at the centre of gravity. The normal force and tension are electric forces between atoms: a table top squashes very slightly under a book, like a stiff mattress, and its atoms push back; a rope stretches very slightly, and its molecules pull back towards each other. Because the table and the rope are so stiff, the squash and the stretch are too small to see, and the force adjusts itself to whatever the situation needs.</p>
+$$ W = m g $$
+<span class="fx"><b>In words:</b> the weight is the mass times the gravitational acceleration. It always points straight down, towards the centre of the Earth, and does not depend on what the object is doing. Near the ground $g$ is about $9.81\,\mathrm{m/s^2}$ (the standard value is $9.80665\,\mathrm{m/s^2}$), so a 4 kg block weighs $39.24\,\mathrm{N}$.<span class="sym">$W$ — weight (N); $m$ — mass (kg); $g$ — gravitational acceleration ($\mathrm{m/s^2}$)</span></span>
+<h2>On a ramp: tilt your axes</h2>
+<p>On a ramp the weight still points straight down, but the motion is along the ramp. The clean way is to split the weight into a part along the ramp and a part across it (its <a href="../../01-foundations/vectors/index.html">components</a>). The normal force only has to balance the part across the ramp.</p>
+$$ W_{\parallel} = m g \sin\theta, \qquad W_{\perp} = m g \cos\theta, \qquad N = m g \cos\theta $$
+<span class="fx"><b>In words:</b> on a ramp tilted by $\theta$, the share of the weight that drags the block down the slope grows with the sine of the angle; the share that presses it into the ramp shrinks with the cosine. The block does not sink into the ramp or fly off it, so the normal force cancels the pressing part exactly. On a flat floor ($\theta = 0$) the normal force equals the weight; on a 30° ramp it is only 87 % of it.<span class="sym">$\theta$ — angle of the ramp from the horizontal; $W_{\parallel}$ — part of the weight along the ramp (N); $W_{\perp}$ — part pressing into the ramp (N); $N$ — normal force (N)</span></span>
+<h2>A rope over a pulley</h2>
+<p>In the lab a block of mass $m_1$ on a smooth ramp is tied by a rope, over a pulley at the top, to a block of mass $m_2$ hanging freely. Each block gets its own free-body diagram. Along the ramp block 1 feels the tension $T$ up the slope and $m_1 g\sin\theta$ down it; block 2 feels $T$ up and its weight $m_2 g$ down. The rope does not stretch, so both blocks move with the same acceleration $a$.</p>
+$$ T - m_1 g\sin\theta = m_1 a, \qquad m_2 g - T = m_2 a \quad\Longrightarrow\quad a = \frac{(m_2 - m_1\sin\theta)\,g}{m_1 + m_2}, \qquad T = \frac{m_1 m_2\,g\,(1 + \sin\theta)}{m_1 + m_2} $$
+<span class="fx"><b>In words:</b> write the second law once for each block, along its own direction of motion, and add the two equations: the tension drops out, because the rope pulls block 1 forward exactly as hard as it holds block 2 back. What is left is the hanging weight minus the down-slope pull, accelerating both masses together. With $a$ known, either equation gives the tension. A positive $a$ means the hanging block falls and block 1 slides up the ramp.<span class="sym">$m_1$ — mass on the ramp (kg); $m_2$ — hanging mass (kg); $T$ — tension in the rope (N); $a$ — acceleration of both blocks ($\mathrm{m/s^2}$)</span></span>
+<p>For the defaults (4 kg on a 30° ramp, 3 kg hanging) this gives $a = (3 - 2)\times 9.81/7 = 1.40\,\mathrm{m/s^2}$ and $T = 25.23\,\mathrm{N}$, less than the 29.43 N weight of the hanging block. That is the point: if the tension equalled the hanging weight, block 2 would feel no net force and could not accelerate.</p>
+$$ N = m\,(g + a) $$
+<span class="fx"><b>In words:</b> standing on bathroom scales in a lift, the scales read the normal force, not your weight. When the lift speeds up going upwards ($a > 0$) the floor has to push harder than your weight to accelerate you, and you feel heavier: a 70 kg person accelerating upwards at $1.0\,\mathrm{m/s^2}$ is pushed with 757 N instead of 687 N. When the lift falls freely, $a = -g$ and the reading is zero: <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">weightlessness</a>. This reading is often called the apparent weight.<span class="sym">$a$ — upward acceleration of the lift ($\mathrm{m/s^2}$, negative when it speeds up going down or slows down going up)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The normal force always equals the weight."</b> Only on a flat floor with nothing else pushing or pulling and no vertical acceleration. On a ramp it is $mg\cos\theta$, in an accelerating lift $m(g + a)$.</li>
+  <li><b>"Weight and normal force are an action–reaction pair."</b> Both act on the same object, so they cannot be a <a href="../../02-motion-forces/newtons-third-law/index.html">third-law pair</a>. The partner of the weight is the object pulling the Earth up; the partner of the normal force is the object pressing on the surface.</li>
+  <li><b>"The rope's tension equals the weight hanging on it."</b> Only when nothing accelerates. In the lab the tension is 25.23 N while the hanging block weighs 29.43 N; set the ramp flat and it drops to 16.82 N.</li>
+  <li><b>"Ropes can push."</b> A rope can only pull, along itself. If the calculation gives a negative tension, the rope has gone slack.</li>
+</ul></div>
+<p><b>About the lab.</b> An idealised textbook setup: the ramp is perfectly smooth (no friction), the rope is light and does not stretch, and the pulley has no mass and no friction, so the tension is the same all along the rope. $g = 9.81\,\mathrm{m/s^2}$. Block 1 starts in the middle of the ramp and the run stops when a block reaches the end of its travel. In the free-body diagrams all forces share one scale (the bar shows 10 N); the weight's two parts along and across the ramp can be shown as dashed arrows.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>With the defaults (30°, 4 kg on the ramp, 3 kg hanging): the normal force reads 33.98 N, less than the 39.24 N weight; the tension is 25.23 N and both blocks accelerate at 1.40 m/s², the hanging block downwards.</li>
+  <li>Set the hanging mass to 2 kg: the hanging weight exactly matches the 19.62 N down-slope pull, the acceleration is 0, and only now does the tension equal the hanging weight, 19.62 N.</li>
+  <li>Untick the rope: the tension disappears, the normal force stays at 33.98 N, and block 1 slides down at $g\sin 30° = 4.905\,\mathrm{m/s^2}$ (the readout shows 4.90).</li>
+  <li>With the rope back, set the angle to 0°: now the normal force equals the full weight, 39.24 N, the acceleration is 4.20 m/s² and the tension only 16.82 N.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Laws of Motion; D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 5 (Force and motion I: some particular forces, applying Newton's laws); OpenStax, "University Physics Volume 1", sections 5.6 Common forces and 6.1 Solving problems with Newton's laws (2016); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), and the 3rd CGPM (1901) declaration of the standard acceleration of gravity, 9.80665 m/s².</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, LR = 3.0, HB = 1.4, BS = 0.42, PR = 0.13, HW = 0.18, S0 = 1.4, DROP = 0.8;   // m
+const P = new L.Plot("#c", { height: 300, equal: true, xlim: [-0.3, 3.7], ylim: [0, 4.55], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const kg = (v) => v + " kg";
+const ui = L.controls("#ctl", {
+  th: { label: "ramp angle θ", min: 0, max: 60, step: 1, value: 30, fmt: (v) => v + "°" },
+  m1: { label: "block 1 on the ramp, m₁", min: 0.5, max: 10, step: 0.5, value: 4, fmt: kg },
+  m2: { label: "hanging block 2, m₂", min: 0, max: 10, step: 0.5, value: 3, fmt: kg },
+  rope: { type: "check", label: "rope attached", value: true },
+  comps: { type: "check", label: "show the weight's parts along and across the ramp", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Release", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+let S = null, tNow = 0, sNow = 0, stopped = false;
+function phys() {
+  const th = ui.v.th * Math.PI / 180, m1 = ui.v.m1, m2 = ui.v.m2, rope = ui.v.rope, sn = Math.sin(th), cs = Math.cos(th);
+  const W1 = m1 * G, N = W1 * cs, Wpar = W1 * sn, W2 = m2 * G;
+  const a = rope ? (m2 - m1 * sn) * G / (m1 + m2) : -G * sn;   // + = block 1 up the ramp, block 2 down
+  const T = rope ? m1 * m2 * G * (1 + sn) / (m1 + m2) : 0;
+  return { th, sn, cs, m1, m2, rope, W1, N, Wpar, Wperp: W1 * cs, W2, a, T };
+}
+function geom() {
+  const u = [S.cs, S.sn], n = [-S.sn, S.cs], top = [LR * S.cs, HB + LR * S.sn];
+  const off = BS / 2 - PR, lam = (LR * S.cs + 0.11 + off * S.sn) / S.cs;   // pulley sits just beyond the top, on the rope's line
+  const C = [lam * S.cs + n[0] * off, HB + lam * S.sn + n[1] * off];
+  return { u, n, top, C };
+}
+function init() { S = phys(); tNow = 0; sNow = 0; stopped = false; }
+function limits(Gm) {   // travel allowed for block 1 (s measured up the ramp) before something hits an end
+  const hi1 = LR - BS / 2 - 0.05 - S0, lo1 = BS / 2 + 0.05 - S0;
+  const y2top = Gm.C[1] - DROP;   // hanging block centre at s = 0
+  const hi2 = S.rope ? y2top - HW - 0.02 : Infinity, lo2 = S.rope ? -(Gm.C[1] - PR - HW - 0.12 - y2top) : -Infinity;
+  return [Math.max(lo1, lo2), Math.min(hi1, hi2)];
+}
+function poly(Pl, pts, fill, alpha, stroke) {
+  const c = Pl.ctx; c.save(); c.beginPath(); pts.forEach((p, i) => (i ? c.lineTo(Pl.X(p[0]), Pl.Y(p[1])) : c.moveTo(Pl.X(p[0]), Pl.Y(p[1])))); c.closePath();
+  c.globalAlpha = alpha; c.fillStyle = fill; c.fill(); if (stroke) { c.globalAlpha = 1; c.strokeStyle = stroke; c.lineWidth = 1.5; c.stroke(); } c.restore();
+}
+function drawScene() {
+  const Gm = geom(), { u, n, C } = Gm, s = sNow;
+  P.clear();
+  P.line([-0.3, 3.7], [0, 0], { color: L.col("ink2"), width: 2 });
+  poly(P, [[0, 0], [LR * S.cs, 0], [LR * S.cs, HB], [0, HB]], L.col("ink2"), 0.18, L.col("ink2"));
+  poly(P, [[0, HB], [LR * S.cs, HB], Gm.top], L.col("ink2"), 0.32, L.col("ink2"));
+  P.text("θ = " + ui.v.th + "°", 0.75, HB, { size: 11.5, dy: -9, color: L.col("ink") });
+  // block 1
+  const d1 = S0 + s, c1 = [d1 * S.cs + n[0] * BS / 2, HB + d1 * S.sn + n[1] * BS / 2];
+  const corner = (a, b) => [c1[0] + u[0] * a * BS / 2 + n[0] * b * BS / 2, c1[1] + u[1] * a * BS / 2 + n[1] * b * BS / 2];
+  poly(P, [corner(-1, -1), corner(1, -1), corner(1, 1), corner(-1, 1)], L.col("s1"), 0.85, L.col("ink"));
+  P.text("1", c1[0], c1[1], { size: 12, weight: 700, align: "center", color: L.col("ink") });
+  // pulley and rope
+  P.line([Gm.top[0], C[0]], [Gm.top[1], C[1]], { color: L.col("ink2"), width: 3 });
+  const pc = P.ctx; pc.save(); pc.strokeStyle = L.col("ink"); pc.lineWidth = 2; pc.beginPath(); pc.arc(P.X(C[0]), P.Y(C[1]), P.sx(PR), 0, 2 * Math.PI); pc.stroke(); pc.restore();
+  if (S.rope) {
+    const tp = [C[0] + n[0] * PR, C[1] + n[1] * PR], x2 = C[0] + PR, y2 = C[1] - DROP - s;
+    P.line([c1[0], tp[0]], [c1[1], tp[1]], { color: L.col("ink"), width: 1.8 });
+    const a0 = Math.PI / 2 + S.th, arc = L.linspace(a0, 0, 20).map((a) => [C[0] + PR * Math.cos(a), C[1] + PR * Math.sin(a)]);
+    P.polyline(arc, { color: L.col("ink"), width: 1.8 });
+    P.line([x2, x2], [C[1], y2 + HW], { color: L.col("ink"), width: 1.8 });
+    poly(P, [[x2 - HW, y2 - HW], [x2 + HW, y2 - HW], [x2 + HW, y2 + HW], [x2 - HW, y2 + HW]], L.col("s2"), 0.85, L.col("ink"));
+    P.text("2", x2, y2, { size: 12, weight: 700, align: "center", color: L.col("ink") });
+    if (Math.abs(S.a) > 1e-9) P.arrow(x2 + HW + 0.12, y2, x2 + HW + 0.12, y2 - 0.35 * Math.sign(S.a), { color: L.col("s3"), width: 2.2, head: 8 });
+  }
+  if (Math.abs(S.a) > 1e-9) { const k = 0.4 * Math.sign(S.a), b0 = [c1[0] + n[0] * 0.4, c1[1] + n[1] * 0.4];
+    P.arrow(b0[0], b0[1], b0[0] + u[0] * k, b0[1] + u[1] * k, { color: L.col("s3"), width: 2.2, head: 8 }); }
+  P.text(stopped ? "stopped: a block reached the end" : "t = " + tNow.toFixed(2) + " s", P.W - 12, 16, { px: true, size: 11.5, align: "right", color: L.col("ink2") });
+}
+function drawFBD() {
+  const W = Q.W, H = Q.H, c = Q.ctx, k = Math.min(95 / Math.max(S.W1, S.W2, S.N, S.T, 1), 3.2);   // pixels per newton, shared by every arrow
+  Q.clear();
+  const arr = (x, y, ang, F, col, lbl, dash, side) => { if (F < 1e-9) return; const x1 = x + Math.cos(ang) * F * k, y1 = y - Math.sin(ang) * F * k;
+    Q.arrow(Q.ix(x), Q.iy(y), Q.ix(x1), Q.iy(y1), { color: col, width: dash ? 2 : 3.2, head: dash ? 8 : 11, dash: dash ? [5, 4] : null });
+    if (lbl) Q.text(lbl, x1 + Math.cos(ang) * 10 + (side || 0), y1 - Math.sin(ang) * 10, { px: true, size: 11.5, weight: 700, color: col, align: Math.cos(ang) > 0.3 ? "left" : Math.cos(ang) < -0.3 ? "right" : "center" }); };
+  const box = (x, y, ang, col) => { c.save(); c.translate(x, y); c.rotate(-ang); c.globalAlpha = 0.85; c.fillStyle = col; c.fillRect(-15, -15, 30, 30); c.globalAlpha = 1; c.strokeStyle = L.col("ink"); c.lineWidth = 1.2; c.strokeRect(-15, -15, 30, 30); c.restore(); };
+  const x1 = W * 0.33, y1 = H * 0.5, th = S.th;
+  Q.text("block 1, alone", x1, 14, { px: true, size: 12, weight: 700, align: "center", color: L.col("ink2") });
+  box(x1, y1, th, L.col("s1"));
+  if (ui.v.comps) { arr(x1, y1, th + Math.PI, S.Wpar, L.col("s5"), "", true); arr(x1, y1, th - Math.PI / 2, S.Wperp, L.col("s5"), "", true);
+    const e1 = [x1 - Math.cos(th) * S.Wpar * k, y1 + Math.sin(th) * S.Wpar * k];
+    if (S.Wpar * k > 18) Q.text("mg sinθ", e1[0] - 6, e1[1] + 10, { px: true, size: 11, color: L.col("s5"), align: "right" });
+    const e2 = [x1 + Math.sin(th) * S.Wperp * k, y1 + Math.cos(th) * S.Wperp * k];
+    Q.text("mg cosθ", e2[0] + 8, e2[1] - 4, { px: true, size: 11, color: L.col("s5"), align: "left" }); }
+  arr(x1, y1, -Math.PI / 2, S.W1, L.col("s8"), "W₁ " + S.W1.toFixed(2) + " N");
+  arr(x1, y1, th + Math.PI / 2, S.N, L.col("s7"), "N " + S.N.toFixed(2) + " N");
+  if (S.rope) arr(x1, y1, th, S.T, L.col("s6"), "T " + S.T.toFixed(2) + " N");
+  if (S.rope) { const x2 = W * 0.8, y2 = H * 0.5;
+    Q.text("block 2, alone", x2, 14, { px: true, size: 12, weight: 700, align: "center", color: L.col("ink2") });
+    box(x2, y2, 0, L.col("s2"));
+    arr(x2, y2, -Math.PI / 2, S.W2, L.col("s8"), "W₂ " + S.W2.toFixed(2) + " N");
+    arr(x2, y2, Math.PI / 2, S.T, L.col("s6"), "T " + S.T.toFixed(2) + " N"); }
+  const bx = 12, by = H - 14;   // scale bar
+  c.save(); c.strokeStyle = L.col("ink"); c.lineWidth = 3; c.beginPath(); c.moveTo(bx, by); c.lineTo(bx + 10 * k, by); c.stroke(); c.restore();
+  Q.text("10 N", bx + 10 * k + 6, by, { px: true, size: 11, color: L.col("ink") });
+}
+function draw() {
+  drawScene(); drawFBD();
+  const a = S.a, dir = Math.abs(a) < 1e-9 ? "at rest (balanced)" : S.rope ? (a > 0 ? "block 2 falls, block 1 goes up" : "block 1 slides down, block 2 rises") : "block 1 slides down";
+  L.readout("#ro", { "weight W₁ = m₁g": S.W1.toFixed(2) + " N", "normal force N = m₁g cosθ": S.N.toFixed(2) + " N",
+    "down-slope pull m₁g sinθ": S.Wpar.toFixed(2) + " N", "tension T": S.rope ? S.T.toFixed(2) + " N" : "no rope",
+    "weight W₂ = m₂g": S.rope ? S.W2.toFixed(2) + " N" : "–", "acceleration": Math.abs(a).toFixed(2) + " m/s²", "motion": dir,
+    "net force on block 1 (along the ramp)": (S.m1 * a).toFixed(2) + " N" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "weight", color: L.col("s8"), kind: "line" }, { label: "normal force", color: L.col("s7"), kind: "line" }, { label: "tension", color: L.col("s6"), kind: "line" },
+  { label: "parts of the weight", color: L.col("s5"), kind: "dash" }, { label: "acceleration", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => {
+  if (stopped || tNow === 0) { tNow = 0; sNow = 0; stopped = false; }
+  const [lo, hi] = limits(geom());
+  tNow += dt; sNow = 0.5 * S.a * tNow * tNow;
+  if (sNow >= hi || sNow <= lo || tNow > 4) { sNow = L.clamp(sNow, lo, hi); stopped = true; draw(); return false; }
+  draw();
+});
+L.playButton(ui.els.play, loop, ["▶ Release", "⏸ Pause"]);
+
+// mechanism flow: 4 kg on a 30° ramp, 3 kg hanging
+(() => {
+  const m1 = 4, m2 = 3, th = Math.PI / 6, W1 = m1 * G, Wp = W1 * 0.5, Wn = W1 * Math.cos(th), W2 = m2 * G, a = (m2 - m1 * 0.5) * G / (m1 + m2), T = m2 * (G - a);
+  const f2 = (v) => v.toFixed(2);
+  const sq = (g, x, y, ang, tone, al = 1) => { const c = g.ctx; c.save(); c.translate(x, y); c.rotate(-ang); c.globalAlpha = al; c.fillStyle = g.a(tone, 0.85); c.fillRect(-16, -16, 32, 32); c.strokeStyle = g.c("ink"); c.lineWidth = 1.2; c.strokeRect(-16, -16, 32, 32); c.restore(); };
+  const vec = (g, x, y, ang, len, tone, lbl, p, dash) => { const x1 = x + Math.cos(ang) * len, y1 = y - Math.sin(ang) * len;
+    g.arrow(x, y, x1, y1, { color: tone, lw: dash ? 2 : 3.5, head: dash ? 9 : 12, p, dash: dash ? [5, 4] : null });
+    if (lbl) g.text(x1 + Math.cos(ang) * 14, y1 - Math.sin(ang) * 14, lbl, { size: 12, bold: true, color: tone, alpha: g.seg(p, 0.6, 1), align: Math.cos(ang) > 0.3 ? "left" : Math.cos(ang) < -0.3 ? "right" : "center" }); };
+  const k = (g) => Math.min(2.6, g.H * 0.0075);
+  const steps = [
+    { how: 0, title: "Cut the block free", dur: 3.5,
+      text: "A 4 kg block on a smooth 30° ramp, tied over a pulley to a 3 kg hanging block. Draw block 1 alone, without the ramp and rope: only its arrows will count.",
+      draw(g, p) { const x0 = g.W * 0.12, y0 = g.H * 0.82, L0 = g.W * 0.5, tx = x0 + L0 * Math.cos(th), ty = y0 - L0 * Math.sin(th);
+        g.line([[x0, y0], [tx, y0], [tx, ty], [x0, y0]], { color: "ink2", lw: 1.5, fill: g.a("ink2", 0.18), close: true, alpha: 1 - 0.7 * g.seg(p, 0.4, 0.9) });
+        const bx = x0 + 0.55 * L0 * Math.cos(th) - 16 * Math.sin(th), by = y0 - 0.55 * L0 * Math.sin(th) - 16 * Math.cos(th);
+        const u = g.seg(p, 0.4, 0.9), X = g.lerp(bx, g.W * 0.72, u), Y = g.lerp(by, g.H * 0.45, u);
+        sq(g, X, Y, th, "s1"); g.text(X, Y + 34, "block 1 · 4 kg", { size: 12, color: "ink", alpha: u }); } },
+    { how: 1, title: "Weight: straight down", dur: 3.5,
+      text: "Its weight is $mg = 4 \\times 9.81 = 39.24$ N, straight down. Split along the ramp: 19.62 N down the slope and 33.98 N into the ramp.",
+      draw(g, p) { const x = g.W * 0.45, y = g.H * 0.42, s = k(g); sq(g, x, y, th, "s1");
+        vec(g, x, y, -Math.PI / 2, W1 * s, "s8", "W = 39.24 N", g.seg(p, 0, 0.4));
+        vec(g, x, y, th + Math.PI, Wp * s, "s5", "19.62 N", g.seg(p, 0.45, 0.75), true);
+        vec(g, x, y, th - Math.PI / 2, Wn * s, "s5", "33.98 N", g.seg(p, 0.6, 0.9), true); } },
+    { how: 2, title: "Normal force: across the ramp", dur: 3.5,
+      text: "The ramp pushes at right angles to its surface, just enough to stop the block sinking in: $N = mg\\cos 30° = 33.98$ N, less than the weight.",
+      draw(g, p) { const x = g.W * 0.45, y = g.H * 0.42, s = k(g); sq(g, x, y, th, "s1");
+        vec(g, x, y, -Math.PI / 2, W1 * s, "s8", "W", 1); vec(g, x, y, th + Math.PI, Wp * s, "s5", "", 1, true); vec(g, x, y, th - Math.PI / 2, Wn * s, "s5", "", 1, true);
+        vec(g, x, y, th + Math.PI / 2, Wn * s, "s7", "N = 33.98 N", g.seg(p, 0.1, 0.6));
+        g.chip(g.W * 0.5, g.H * 0.9, "across the ramp: 33.98 − 33.98 = 0", { tone: "s7", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 3, title: "Tension: along the rope", dur: 4,
+      text: "The rope pulls block 1 up the slope and block 2 upwards with the same tension, $T = 25.23$ N. Block 2 also has its weight, 29.43 N, down.",
+      draw(g, p) { const x = g.W * 0.32, y = g.H * 0.45, s = k(g); sq(g, x, y, th, "s1");
+        vec(g, x, y, -Math.PI / 2, W1 * s, "s8", "W₁", 1); vec(g, x, y, th + Math.PI / 2, Wn * s, "s7", "N", 1);
+        vec(g, x, y, th, T * s, "s6", "T = 25.23 N", g.seg(p, 0.1, 0.5));
+        const x2 = g.W * 0.8, y2 = g.H * 0.5; sq(g, x2, y2, 0, "s2", g.seg(p, 0.3, 0.6));
+        vec(g, x2, y2, Math.PI / 2, T * s, "s6", "T = 25.23 N", g.seg(p, 0.45, 0.8)); vec(g, x2, y2, -Math.PI / 2, W2 * s, "s8", "W₂ = 29.43 N", g.seg(p, 0.6, 0.95)); } },
+    { how: 4, title: "Add the arrows: F = ma", dur: 4.5,
+      text: "Along the ramp, block 1: $25.23 - 19.62 = 5.61$ N $= 4 \\times 1.40$. Block 2: $29.43 - 25.23 = 4.20$ N $= 3 \\times 1.40$. Both accelerate at 1.40 m/s².",
+      draw(g, p) { const w = Math.min(300, g.W * 0.44), h = 64;
+        [[g.W * 0.27, "block 1 along the ramp", "T − m₁g sinθ = 25.23 − 19.62", "= 5.61 N = 4 kg × 1.40 m/s²", "s1"],
+         [g.W * 0.73, "block 2, vertical", "m₂g − T = 29.43 − 25.23", "= 4.20 N = 3 kg × 1.40 m/s²", "s2"]].forEach(([cx, t1, t2, t3, tone], i) => {
+          const al = g.seg(p, i * 0.35, i * 0.35 + 0.3);
+          g.box(cx - w / 2, g.H * 0.25, w, h + 40, { tone, alpha: al });
+          g.text(cx, g.H * 0.25 + 18, t1, { size: 12.5, bold: true, alpha: al, max: w - 10 });
+          g.text(cx, g.H * 0.25 + 48, t2, { size: 12.5, color: "ink", alpha: al, max: w - 10 });
+          g.text(cx, g.H * 0.25 + 74, t3, { size: 12.5, color: "ink", bold: true, alpha: al, max: w - 10 }); });
+        g.chip(g.W / 2, g.H * 0.82, "a = (m₂ − m₁ sinθ) g / (m₁ + m₂) = 1.40 m/s²", { tone: "s3", alpha: g.seg(p, 0.75, 1) }); } },
+  ];
+  L.flow({ title: "Watch a free-body diagram being drawn", steps, height: (w) => Math.max(290, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>
