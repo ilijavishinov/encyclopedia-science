@@ -20,6 +20,8 @@ Command line:
                                                  priority order (priority, then area order, then topic order);
                                                  --claim reserves them for NAME for 6 hours, so parallel builders
                                                  get different topics (tools/newpage.py releases a claim)
+  python3 tools/site.py claim NAME SLUG ...      claim these planned topics by name (refuses built or already claimed ones)
+  python3 tools/site.py next N --priority P      like next, but only topics of priority P (combine with --claim)
   python3 tools/site.py claims                   list the current claims
   python3 tools/site.py release SLUG ...         drop claims
 """
@@ -151,7 +153,20 @@ def release(*slugs):
         _save_claims(c)
 
 
-def next_topics(n=5, claim=None):
+def claim_slugs(by, *slugs):
+    """Claim named planned topics; returns (claimed, refused) with a reason per refused slug."""
+    with lock():
+        built, c, ok, bad = topics(), _claims(), [], []
+        for s in slugs:
+            if not planned(s): bad.append((s, "not in research/plan.json"))
+            elif s in built: bad.append((s, "already has a page"))
+            elif s in c and c[s][0] != by: bad.append((s, "claimed by " + c[s][0]))
+            else: c[s] = (by, time.time()); ok.append(s)
+        _save_claims(c)
+    return ok, bad
+
+
+def next_topics(n=5, claim=None, priority=None):
     """Unbuilt, unclaimed plan topics in priority order; optionally claim them."""
     p = plan()
     if not p: raise SystemExit("no research/plan.json yet: run python3 tools/import_curriculum.py first")
@@ -159,6 +174,7 @@ def next_topics(n=5, claim=None):
         built, c = topics(), _claims()
         order = {a["key"]: i for i, a in enumerate(p["areas"])}
         todo = [t for t in p["topics"] if t["slug"] not in built and t["slug"] not in c]
+        if priority is not None: todo = [t for t in todo if t["priority"] == priority]
         todo.sort(key=lambda t: (t["priority"], order.get(t["area"], 99), t["order"]))
         pick = todo[:n]
         if claim:
@@ -225,10 +241,17 @@ def main(argv):
     elif op == "next":
         claim = None
         if "--claim" in argv: i = argv.index("--claim"); claim = argv[i + 1]; del argv[i:i + 2]
+        prio = None
+        if "--priority" in argv: i = argv.index("--priority"); prio = int(argv[i + 1]); del argv[i:i + 2]
         n = int(argv[1]) if len(argv) > 1 else 5
-        for t in next_topics(n, claim):
+        for t in next_topics(n, claim, prio):
             print(f"{t['slug']}\tP{t['priority']}\t{t['area']}\t{t['name']}" + (f"\tSAFETY: {t['safety']}" if t.get("safety") else ""))
             print(f"\t\tteaches: {t['teaches']}\n\t\tlab: {t['lab']}" + (f"\n\t\tyear: {t['year']}" if t.get("year") is not None else ""))
+    elif op == "claim":
+        if len(argv) < 3: sys.exit("usage: site.py claim NAME SLUG ...")
+        ok, bad = claim_slugs(argv[1], *argv[2:])
+        for s in ok: print("claimed", s)
+        for s, why in bad: print("REFUSED", s, "-", why)
     elif op == "claims":
         for s, (by, ts) in _claims().items(): print(f"{s}\t{by}\t{time.strftime('%H:%M', time.localtime(ts))}")
     elif op == "release":
