@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reaction rates and collision theory</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="collision-theory" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture a crowded dance floor where two kinds of dancers can link arms, but only if they bump into each other hard enough and facing the right way. Most bumps are gentle glances and nothing happens. Pack more dancers on the floor and bumps happen more often; turn up the music and everyone moves faster, so bumps are not only more frequent but much more often hard enough. That is collision theory. Molecules in a gas or a solution collide all the time, but a reaction needs a collision with enough energy to break the old bonds, the activation energy, and often the right part of one molecule must hit the right part of the other. The rate of a reaction is the rate of collisions times the fraction that succeed. Because only the fastest few percent of collisions qualify, a small rise in temperature can make that fraction, and the rate, grow a lot.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Molecules fly about and collide constantly: a nitrogen molecule in air at room temperature collides about $7 \times 10^{9}$ times per second.</li>
+    <li>Only collisions whose push along the line between the two centres carries at least the activation energy $E_a$ break bonds; at temperature $T$ that is a fraction $e^{-E_a/RT}$ of all collisions.</li>
+    <li>Many reactions also need the right orientation: only a fraction $p$ (the steric factor) of the energetic collisions hit the reactive part of the molecule.</li>
+    <li>The rate is collisions per second times the energetic fraction times the orientation fraction: rate $= p\,Z\,e^{-E_a/RT}$.</li>
+    <li>So raising the concentration (more collisions), the temperature (more and much harder collisions), the surface area of a solid (more places to collide) or adding a catalyst (a lower $E_a$) speeds the reaction up.</li>
+  </ol>
+</div>
+<h2>From Arrhenius's rule to colliding molecules</h2>
+<p>Chemists had long known that heat speeds reactions up, and by surprisingly much. In 1889 Svante Arrhenius, working in Wilhelm Ostwald's laboratory in Leipzig on how acids split cane sugar, proposed that the rate constant grows with temperature as $e^{-E_a/RT}$: only molecules "activated" by an energy above $E_a$ react. (Jacobus van 't Hoff had pointed to a similar formula in 1884.) In 1916 Max Trautz, and independently William Lewis in 1918, combined this with the <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory of gases</a>: they counted how often molecules of two kinds collide, multiplied by the fraction of collisions hard enough, and obtained reaction rates from molecular sizes and speeds. For simple gas reactions the numbers came out roughly right; for complex molecules they were often far too high, which led to the steric factor $p$ for the orientations that cannot react. Today collision theory is the first model of chemical kinetics, followed by transition-state theory, which looks at the shape of the energy barrier itself.</p>
+$$ \text{rate} = p\,Z_{AB}\,e^{-E_a/RT}, \qquad Z_{AB} = \sigma\,\langle v_{\mathrm{rel}} \rangle\,n_A n_B, \qquad \langle v_{\mathrm{rel}} \rangle = \sqrt{\frac{8 k_B T}{\pi \mu}} $$
+<span class="fx"><b>In words:</b> the number of A–B collisions per second in each cubic metre is the target area of a collision times how fast the molecules approach each other times the two concentrations. Double either concentration and the collisions double; double both and they quadruple. Only the fraction $e^{-E_a/RT}$ of them is energetic enough, and only the fraction $p$ of those is well oriented. In the flat (two-dimensional) gas of the lab the target area becomes a length, twice the collision diameter, and the mean approach speed is $\sqrt{\pi k_B T / 2\mu}$, but the logic is the same.<span class="sym">$Z_{AB}$ — collision rate (collisions per second per m³); $\sigma = \pi d^2$ — collision cross-section (m²), $d$ the distance between centres at contact; $n_A, n_B$ — number of molecules per m³; $\mu = m_A m_B / (m_A + m_B)$ — reduced mass (kg); $k_B = 1.380\,649 \times 10^{-23}\,\mathrm{J/K}$; $E_a$ — activation energy (J/mol); $R = 8.314\,\mathrm{J/(mol\,K)}$; $T$ — temperature (K); $p$ — steric factor (no unit)</span></span>
+<h2>Why heat matters so much</h2>
+<p>The factor $e^{-E_a/RT}$ comes from the spread of molecular speeds. Counting collisions with the right weight (fast pairs collide more often), the energy carried along the line of centres follows an exponential distribution, and the fraction above $E_a$ is exactly $e^{-E_a/RT}$. The average energy is only $RT$, about 2.5 kJ/mol at room temperature, while typical activation energies are 50 to 100 kJ/mol or more. So reactions live on the far tail, where the exponential is very sensitive: warming the tail a little adds many qualifying collisions. A common rule of thumb is that many reactions near room temperature run about twice as fast for every 10 °C warmer, which corresponds to $E_a \approx 53$ kJ/mol. That is why food keeps longer in the fridge and why a fever speeds up the body's chemistry.</p>
+$$ k = A\,e^{-E_a/RT}, \qquad \ln k = \ln A - \frac{E_a}{R}\cdot\frac{1}{T} $$
+<span class="fx"><b>In words:</b> the Arrhenius equation. The rate constant $k$ is a fixed prefactor $A$ (how often molecules meet in a reacting orientation) times the fraction of encounters energetic enough. Plotting $\ln k$ against $1/T$ gives a straight line whose slope is $-E_a/R$: this is how activation energies are measured. Collision theory predicts $A = p\,\sigma \langle v_{\mathrm{rel}} \rangle$ (in concentration units), which grows slowly, as $\sqrt T$.<span class="sym">$k$ — rate constant (for A + B, in $\mathrm{m^3/s}$ per molecule or $\mathrm{L/(mol\,s)}$); $A$ — pre-exponential factor (same unit as $k$); $E_a$ — activation energy (J/mol); $T$ — temperature (K)</span></span>
+<p>The other factors fit the same picture. A higher concentration of a gas or a solution means more molecules per volume and more collisions. A solid reacts only at its surface, so a powder or a fine spray burns far faster than a lump: flour dust and sawdust can explode where a log only smoulders. A catalyst offers another route with a lower activation energy, so more of the existing collisions succeed; it is not used up. In solutions collisions are limited by how fast molecules can diffuse through the solvent, but the energy and orientation factors are the same.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Every collision between reactants makes product."</b> In a gas at room temperature only a tiny fraction does: at $E_a = 50$ kJ/mol and 25 °C, $e^{-E_a/RT} = 1.7 \times 10^{-9}$, about one collision in 600 million.</li>
+  <li><b>"Heating works only because molecules collide more often."</b> The collision rate rises only as $\sqrt T$, about 1.7 % for 10 °C near room temperature; the energetic fraction rises far more (about 90 % for $E_a = 50$ kJ/mol). The tail does the work.</li>
+  <li><b>"A catalyst gives the molecules more energy."</b> It changes the path, lowering the barrier; it does not heat the molecules, and it speeds up the reverse reaction just as much.</li>
+  <li><b>"The activation energy is the energy the reaction releases."</b> It is the barrier to be climbed first; the energy released or absorbed is the difference between products and reactants, a separate number.</li>
+</ul></div>
+<p><b>About the model.</b> The lab is a flat, two-dimensional gas of hard disks 0.6 nm across with a mass of 30 u each, in a box 30 nm by 18 nm, moved with real speeds (the simulation's unit of energy, $1\,\mathrm{u\,nm^2/ps^2}$, is exactly 1 kJ/mol). Every collision is elastic. An A–B collision reacts (A becomes C, B becomes D, with no energy released) when the kinetic energy of the relative motion along the line of centres, $\tfrac12 \mu v_n^2$, is at least $E_a$ and the contact point lies inside A's reactive side (the red arc). That gives exactly the fractions $e^{-E_a/RT}$ and $p$, which the readouts compare with the counts. The activation energies are kept small (up to 20 kJ/mol) so that reactions happen within a few hundred picoseconds; real barriers are larger and real reactions slower. Collisions are detected after a time step of 0.02 ps and then computed as if they had happened at the moment of contact, so the total energy is conserved exactly. The dashed curve is ideal-gas collision theory for this flat gas; the disks fill about 6 % of the box, which makes them collide 10 to 20 % more often than the ideal-gas formula says (crowding), so the simulation runs a little ahead of it. One more real effect shows up: reactions remove the fastest A and B molecules a little faster than collisions with the others replace them, so in a fast reaction the share of energetic A–B collisions can come out below the share among all collisions.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The page opens with a finished run (400 K, $E_a$ = 6 kJ/mol, half-side orientation). Of all collisions, 15.8 % carried enough energy, close to $e^{-E_a/RT} = 16.5\,\%$; of the energetic A–B collisions 61 % had the right orientation (theory 50 %; there were only 74 of them, so this count is noisy). Three quarters of A has reacted after 400 ps, half of it after 134 ps.</li>
+  <li>Set $E_a$ to 0 and the orientation to "any side": every A–B collision reacts and half of A is gone after 12 ps. Then try $E_a$ = 16 kJ/mol: only 0.6 % of the collisions are energetic enough (theory 0.8 %), and 53 of the 60 A molecules are still there after 400 ps.</li>
+  <li>At $E_a$ = 8 kJ/mol, compare 400 K and 600 K: the energetic share rises from 8.3 % to 19.7 % (theory 9.0 % and 20.1 %), while the number of collisions grows only by about a quarter. Half of A is gone after 319 ps at 400 K but after 125 ps at 600 K. In the histogram the shaded tail above the red line grows.</li>
+  <li>Narrow the reactive side to a tenth (36°): the energetic collisions are as before, but only 9.9 % of them react, and 39 of the 60 A molecules are left after 400 ps.</li>
+</ul></div>
+<div class="refs">References: S. Arrhenius, "Über die Reaktionsgeschwindigkeit bei der Inversion von Rohrzucker durch Säuren", Zeitschrift für physikalische Chemie 4, 226–248 (1889); M. Trautz, "Das Gesetz der Reaktionsgeschwindigkeit und der Gleichgewichte in Gasen …", Zeitschrift für anorganische und allgemeine Chemie 96, 1–28 (1916); W. C. McC. Lewis, "Studies in catalysis. Part IX. The calculation in absolute measure of velocity constants and equilibrium constants in gaseous systems", Journal of the Chemical Society, Transactions 113, 471–492 (1918); P. Atkins, J. de Paula and J. Keeler, "Atkins' Physical Chemistry", 11th edition (Oxford University Press, 2018), chapters on molecular collisions and reaction dynamics; K. J. Laidler, "Chemical Kinetics", 3rd edition (Harper and Row, 1987); OpenStax, "Chemistry 2e", chapter 12.5 (Collision theory) (2019); NIST, CODATA 2022 values of the Boltzmann and molar gas constants.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// units: nm, ps, u; energies in u nm²/ps², which is exactly 1 kJ/mol
+const KB = 0.00831446262;   // Boltzmann constant in u nm²/(ps² K) = molar gas constant in kJ/(mol K)
+const BW = 30, BH = 18, DIAM = 0.6, MASS = 30, MU = MASS / 2, DT = 0.02, TEND = 400, CS = 0.6, AREA = BW * BH, HB = 0.25;
+const P = new L.Plot("#c", { height: 290, equal: true, xlim: [-0.3, BW + 0.3], ylim: [-0.3, BH + 0.3], pad: { l: 34, r: 8, t: 8, b: 28 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, TEND], ylim: [0, 60], pad: { l: 50, r: 12, t: 10, b: 36 } });
+const Rh = new L.Plot("#c3", { height: 190, xlim: [0, 20], ylim: [0, 1], pad: { l: 50, r: 12, t: 10, b: 36 } });
+const ORI = { 360: "any side reacts (p = 1)", 180: "half the side, 180° (p = 1/2)", 90: "a quarter, 90° (p = 1/4)", 36: "a tenth, 36° (p = 1/10)" };
+const ui = L.controls("#ctl", {
+  T: { label: "temperature T", min: 200, max: 1000, step: 10, value: 400, fmt: (v) => v + " K" },
+  N: { label: "molecules of A and of B (each)", min: 20, max: 150, step: 10, value: 60 },
+  Ea: { label: "activation energy Ea", min: 0, max: 20, step: 0.5, value: 6, fmt: (v) => (+v).toFixed(1) + " kJ/mol" },
+  ori: { type: "select", label: "reactive side of A (orientation)", options: ORI, value: "180" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Restart", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let st = null;
+function init() {
+  const N = ui.v.N, n = 2 * N, R = L.Random(11 + N), x = new Float64Array(n), y = new Float64Array(n), vx = new Float64Array(n), vy = new Float64Array(n);
+  for (let i = 0; i < n; i++) for (let k = 0; k < 4000; k++) {
+    x[i] = DIAM / 2 + R.u() * (BW - DIAM); y[i] = DIAM / 2 + R.u() * (BH - DIAM);
+    let ok = true; for (let j = 0; j < i && ok; j++) ok = (x[i] - x[j]) ** 2 + (y[i] - y[j]) ** 2 > DIAM * DIAM * 1.1; if (ok) break;
+  }
+  const s = Math.sqrt(KB * ui.v.T / MASS); let ke = 0;
+  for (let i = 0; i < n; i++) { vx[i] = R.n(0, s); vy[i] = R.n(0, s); ke += 0.5 * MASS * (vx[i] ** 2 + vy[i] ** 2); }
+  const f = Math.sqrt(n * KB * ui.v.T / ke); for (let i = 0; i < n; i++) { vx[i] *= f; vy[i] *= f; }   // exactly N k T in 2D
+  const kind = new Int8Array(n), phi = new Float64Array(n), om = new Float64Array(n);
+  for (let i = 0; i < n; i++) { kind[i] = i < N ? 0 : 1; phi[i] = R.u() * 2 * Math.PI; om[i] = R.n(0, 1.5); }
+  const nc = [Math.floor(BW / CS), Math.floor(BH / CS)];
+  st = { n, N, x, y, vx, vy, kind, phi, om, nc, head: new Int32Array(nc[0] * nc[1]), next: new Int32Array(n), t: 0, nA: N, coll: 0, collE: 0, react: 0, S: 0, all: 0,
+    hist: new Float64Array(240), flashes: [], curve: [[0, N]], times: [], tHalf: null, Ea: ui.v.Ea, cosHalf: Math.cos(Math.PI * (+ui.v.ori) / 360), p: +ui.v.ori / 360, T: ui.v.T };
+}
+function step() {
+  const { n, x, y, vx, vy, kind, phi, om, nc, head, next } = st, r = DIAM / 2;
+  for (let i = 0; i < n; i++) {
+    x[i] += vx[i] * DT; y[i] += vy[i] * DT; phi[i] += om[i] * DT;
+    if (x[i] < r) { x[i] = 2 * r - x[i]; vx[i] = -vx[i]; } else if (x[i] > BW - r) { x[i] = 2 * (BW - r) - x[i]; vx[i] = -vx[i]; }
+    if (y[i] < r) { y[i] = 2 * r - y[i]; vy[i] = -vy[i]; } else if (y[i] > BH - r) { y[i] = 2 * (BH - r) - y[i]; vy[i] = -vy[i]; }
+  }
+  head.fill(-1);
+  const cx = (i) => Math.min(nc[0] - 1, Math.max(0, Math.floor(x[i] / CS))), cy = (i) => Math.min(nc[1] - 1, Math.max(0, Math.floor(y[i] / CS)));
+  for (let i = 0; i < n; i++) { const c = cx(i) * nc[1] + cy(i); next[i] = head[c]; head[c] = i; }
+  for (let i = 0; i < n; i++) {
+    const ax = cx(i), ay = cy(i);
+    for (let gx = Math.max(0, ax - 1); gx <= Math.min(nc[0] - 1, ax + 1); gx++) for (let gy = Math.max(0, ay - 1); gy <= Math.min(nc[1] - 1, ay + 1); gy++) {
+      for (let j = head[gx * nc[1] + gy]; j >= 0; j = next[j]) {
+        if (j <= i) continue;
+        const dx = x[j] - x[i], dy = y[j] - y[i], d2 = dx * dx + dy * dy;
+        if (d2 >= DIAM * DIAM) continue;
+        const dvx = vx[j] - vx[i], dvy = vy[j] - vy[i], dot = dx * dvx + dy * dvy;
+        if (dot >= 0) continue;   // already separating
+        const vv = dvx * dvx + dvy * dvy, sb = Math.min(DT, (dot + Math.sqrt(dot * dot + vv * (DIAM * DIAM - d2))) / vv);   // time since contact
+        const cxd = dx - dvx * sb, cyd = dy - dvy * sb, dotc = cxd * dvx + cyd * dvy;   // line of centres at the moment of contact
+        if (dotc >= 0) continue;
+        const c2 = cxd * cxd + cyd * cyd, dist = Math.sqrt(c2), vn = dotc / dist, En = 0.5 * MU * vn * vn;   // energy of the approach along the line of centres (kJ/mol)
+        st.all++; st.hist[Math.min(239, Math.floor(En / HB))]++;
+        const ki = kind[i], kj = kind[j];
+        if (ki + kj === 1) {   // one A (0) and one B (1)
+          st.coll++;
+          if (En >= st.Ea) {
+            st.collE++;
+            const a = ki === 0 ? i : j, sg = a === i ? 1 : -1, nx = sg * cxd / dist, ny = sg * cyd / dist;   // unit vector from A to B
+            if (Math.cos(phi[a]) * nx + Math.sin(phi[a]) * ny >= st.cosHalf - 1e-12) {
+              kind[a] = 2; kind[a === i ? j : i] = 3; st.react++; st.nA--; st.times.push(st.t);
+              st.flashes.push([(x[i] + x[j]) / 2, (y[i] + y[j]) / 2, st.t]);
+              if (st.tHalf === null && st.nA <= st.N / 2) st.tHalf = st.t;
+            }
+          }
+        }
+        const q = dotc / c2;   // equal masses, elastic: exchange the velocity components along the line of centres at contact
+        vx[i] += q * cxd; vy[i] += q * cyd; vx[j] -= q * cxd; vy[j] -= q * cyd;
+        x[i] += q * cxd * sb; y[i] += q * cyd * sb; x[j] -= q * cxd * sb; y[j] -= q * cyd * sb;   // as if they had bounced at the moment of contact
+      }
+    }
+  }
+  st.S += st.nA * st.nA * DT / AREA;   // ∫ N_A N_B / area dt (N_A = N_B)
+  st.t += DT;
+  if (st.t - st.curve[st.curve.length - 1][0] >= 1 - 1e-9) st.curve.push([st.t, st.nA]);
+}
+function advance(T) { while (st.t < T - 1e-9) step(); }
+const gmean = (T) => Math.sqrt(Math.PI * KB * T / (2 * MU));   // mean relative speed in 2D (nm/ps)
+const kTheory = () => st.p * Math.exp(-st.Ea / (KB * st.T)) * 2 * DIAM * gmean(st.T);   // nm²/ps
+function drawBox() {
+  const { n, x, y, kind, phi } = st, r = P.sx(DIAM / 2), c = P.ctx, half = Math.PI * st.p;
+  P.clear().axes({ xlabel: "x (nm)", ylabel: "y (nm)" });
+  P.rect(0, 0, BW, BH, { fill: L.col("neutral"), alpha: 0.3, stroke: L.col("ink2"), width: 2 });
+  const cols = [L.col("s1"), L.col("s2"), L.col("s3"), L.col("s6")];
+  for (let i = 0; i < n; i++) {
+    P.dot(x[i], y[i], { r, color: cols[kind[i]] });
+    if (kind[i] === 0 && st.p < 1) { c.strokeStyle = L.col("s8"); c.lineWidth = Math.max(2.2, r * 0.4); c.beginPath(); c.arc(P.X(x[i]), P.Y(y[i]), r + c.lineWidth / 2, -phi[i] - half, -phi[i] + half); c.stroke(); }
+  }
+  st.flashes = st.flashes.filter((f) => st.t - f[2] < 6);
+  st.flashes.forEach(([fx, fy, ft]) => { const a = 1 - (st.t - ft) / 6; c.strokeStyle = L.rgba(L.col("s4"), a); c.lineWidth = 3; c.beginPath(); c.arc(P.X(fx), P.Y(fy), r * (1.5 + 3 * (1 - a)), 0, 7); c.stroke(); });
+}
+function drawCurve() {
+  const N0 = st.N, k = kTheory();
+  Q.setLimits([0, TEND], [0, N0 * 1.05]);
+  Q.clear().axes({ xlabel: "time (ps)", ylabel: "molecules of A left" });
+  Q.fn((t) => N0 / (1 + k * N0 * t / AREA), { from: 0, to: TEND, color: L.col("ink2"), dash: [6, 4], width: 1.5 });
+  Q.line(st.curve.map((q) => q[0]), st.curve.map((q) => q[1]), { color: L.col("s1"), width: 2.2 });
+  Q.dot(st.t, st.nA, { r: 5, color: L.col("s1") });
+}
+function drawHist() {
+  const RT = KB * st.T, Emax = Math.max(5 * RT, 1.5 * st.Ea, 4), nb = 30, w = Emax / nb, H = new Float64Array(nb);
+  for (let k = 0; k < st.hist.length; k++) { const e = (k + 0.5) * HB; if (e < Emax) H[Math.floor(e / w)] += st.hist[k]; }
+  const tot = st.all || 1, dens = Array.from(H, (h) => h / tot / w), top = Math.max(1 / RT * 1.15, ...dens);
+  Rh.setLimits([0, Emax], [0, top]);
+  Rh.clear().axes({ xlabel: "energy along the line of centres in a collision (kJ/mol)", ylabel: "share per kJ/mol" });
+  const xs = L.range(nb).map((k) => (k + 0.5) * w);
+  Rh.bars(xs, dens, w * 0.92, { colors: xs.map((e) => (e >= st.Ea ? L.col("s8") : L.col("s1"))) });
+  Rh.fn((e) => Math.exp(-e / RT) / RT, { from: 0, to: Emax, color: L.col("s2"), width: 2 });
+  Rh.vline(st.Ea, { color: L.col("s8"), width: 2 });
+  Rh.text("Ea", st.Ea, top * 0.92, { size: 11, dx: 12, color: L.col("s8") });
+}
+const above = () => { let s = 0; for (let k = 0; k < st.hist.length; k++) if (k * HB >= st.Ea - 1e-9) s += st.hist[k]; return s; };   // bins start at multiples of 0.25 kJ/mol, as Ea does
+function draw() {
+  drawBox(); drawCurve(); drawHist();
+  const f = Math.exp(-st.Ea / (KB * st.T)), Zth = 2 * DIAM * gmean(st.T) * st.S, recent = st.times.filter((t) => t > st.t - 20).length / Math.min(20, Math.max(st.t, 1e-9));
+  L.readout("#ro", {
+    "time simulated": st.t.toFixed(0) + " ps of " + TEND,
+    "A left": st.nA + " of " + st.N + " (" + L.pct(st.nA / st.N, 0) + ")",
+    "A–B collisions": st.coll.toLocaleString("en-US") + " (ideal-gas collision theory: " + Math.round(Zth).toLocaleString("en-US") + ")",
+    "share of all collisions with E ≥ Ea": (st.all ? L.pct(above() / st.all, 1) : "–") + " (theory e^(−Ea/RT) = " + L.pct(f, 1) + ")",
+    "share of A–B collisions with E ≥ Ea": st.coll ? L.pct(st.collE / st.coll, 1) : "–",
+    "of those, right orientation": (st.collE ? L.pct(st.react / st.collE, 1) : "–") + " (theory p = " + L.pct(st.p, 0) + ")",
+    "reactions": st.react + "; now " + recent.toFixed(2) + " per ps",
+    "half of A gone after": st.tHalf === null ? "not yet" : st.tHalf.toFixed(0) + " ps (ideal theory " + (AREA / (kTheory() * st.N)).toFixed(0) + " ps)",
+    "average energy RT": (KB * st.T).toFixed(2) + " kJ/mol",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw; Rh.ondraw = draw;
+L.legend("#leg", [{ label: "A", color: L.col("s1"), kind: "dot" }, { label: "B", color: L.col("s2"), kind: "dot" }, { label: "products C and D", color: L.col("s3"), kind: "dot" }, { label: "reactive side of A", color: L.col("s8"), kind: "line" }, { label: "successful collision", color: L.col("s4"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "simulation", color: L.col("s1"), kind: "line" }, { label: "ideal-gas collision theory", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "collisions below Ea", color: L.col("s1") }, { label: "above Ea (enough energy)", color: L.col("s8") }, { label: "theory: e^(−E/RT) / RT", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop(() => { if (st.t >= TEND - 1e-9) init(); advance(Math.min(TEND, st.t + 0.5)); draw(); if (st.t >= TEND - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: what decides whether one collision reacts
+(() => {
+  const T = 400, Ea = 6, RT = KB * T, f = Math.exp(-Ea / RT), Z = 60 * 60 / AREA * 2 * DIAM * gmean(T), pS = 0.5;
+  const R = L.Random(9), dots = L.range(14).map((i) => ({ x: R.u() * BW, y: R.u() * BH, vx: R.n(0, 0.6), vy: R.n(0, 0.6), k: i % 2 }));
+  const fold = (u, L0) => { u = ((u % (2 * L0)) + 2 * L0) % (2 * L0); return u <= L0 ? u : 2 * L0 - u; };
+  const mol = (g, x, y, tone, cap, rr = 20) => { g.dot(x, y, rr, { tone }); if (cap != null) { const c = g.ctx; c.strokeStyle = g.c("s8"); c.lineWidth = 5; c.beginPath(); c.arc(x, y, rr - 3, cap - Math.PI / 2, cap + Math.PI / 2); c.stroke(); } };
+  const meter = (g, E, x, y, w) => { const top = 15; g.box(x, y, w, 12, { fill: "surface", stroke: "ink2", r: 3 }); g.box(x, y, w * Math.min(1, E / top), 12, { tone: E >= Ea ? "s8" : "s1", r: 3 }); const xe = x + w * Ea / top; g.line([[xe, y - 5], [xe, y + 17]], { color: "s8", lw: 2 }); g.text(xe, y - 12, "Ea = 6", { size: 11, color: "s8" }); g.text(x, y + 30, "energy along the line of centres: " + E.toFixed(1) + " kJ/mol", { size: 12, align: "left", bold: true }); };
+  const collide = (g, p, E, capA, react) => {   // A from the left, B from the right; meet at p = 0.5
+    const cx = g.W / 2, y = g.H * 0.42, u = p < 0.5 ? g.ease(p * 2) : 1 + (p - 0.5) * 2 * (react ? 0.35 : 1), d0 = g.W * 0.3, gap = 20;
+    const off = p < 0.5 ? (1 - u) * d0 : (u - 1) * d0, xa = cx - gap - off, xb = cx + gap + off, done = p >= 0.5 && react;
+    mol(g, xa, y, done ? "s3" : "s1", done ? null : capA); mol(g, xb, y, done ? "s6" : "s2", null);
+    g.text(xa, y + 36, done ? "C" : "A", { size: 12, bold: true }); g.text(xb, y + 36, done ? "D" : "B", { size: 12, bold: true });
+    if (p >= 0.5 && p < 0.75) g.ring(cx, y, 30 + 30 * (p - 0.5) * 4, { tone: react ? "s4" : "ink2", lw: 3 });
+    meter(g, E, g.W * 0.15, g.H * 0.74, g.W * 0.7);
+  };
+  const steps = [
+    { how: 0, title: "Molecules collide all the time", dur: 4,
+      text: "In a gas each molecule is hit billions of times per second (about $7 \\times 10^9$ per second for nitrogen in air). Here 14 molecules of A (blue) and B (orange) fly about for 20 ps.",
+      draw(g, p) { const s = Math.min((g.W - 40) / BW, (g.H - 30) / BH), x0 = (g.W - s * BW) / 2, y0 = 14; g.box(x0, y0, s * BW, s * BH, { fill: "surface", stroke: "ink2", r: 2, lw: 2 });
+        dots.forEach((q) => g.dot(x0 + s * fold(q.x + q.vx * 20 * p, BW), y0 + s * fold(q.y + q.vy * 20 * p, BH), 6, { tone: q.k ? "s2" : "s1" })); } },
+    { how: 1, title: "Most collisions are too gentle", dur: 4,
+      text: "This A and B meet with only 2.0 kJ/mol of energy along the line between their centres, less than $E_a$ = 6 kJ/mol. They bounce apart unchanged.",
+      draw(g, p) { collide(g, p, 2.0, 0, false); } },
+    { how: 2, title: "Hard enough, wrong side", dur: 4,
+      text: "This pair hits with 9.0 kJ/mol, enough energy, but B strikes the back of A, away from its reactive side (red). They bounce apart: orientation matters too.",
+      draw(g, p) { collide(g, p, 9.0, Math.PI, false); } },
+    { how: 2, title: "Hard enough, right side: reaction", dur: 4,
+      text: "Now 9.0 kJ/mol and B hits A's reactive side. The old bonds break, new ones form: A and B leave as the products C and D.",
+      draw(g, p) { collide(g, p, 9.0, 0, true); } },
+    { how: 3, title: "Rate = collisions × fractions", dur: 5,
+      text: "With 60 A and 60 B at 400 K: about 4.7 A–B collisions per picosecond; $e^{-E_a/RT} = 16.5\\,\\%$ carry enough energy; half of those are well oriented. Rate: $4.7 \\times 0.165 \\times 0.5 = 0.39$ reactions per ps.",
+      draw(g, p) { const vals = [Z, Z * f, Z * f * pS], labs = ["A–B collisions per ps", "with E ≥ Ea  (× " + f.toFixed(3) + ")", "right side too  (× 0.5)"], x0 = g.W * 0.36, wmax = g.W * 0.56;
+        vals.forEach((v, i) => { const a = g.seg(p, i * 0.25, i * 0.25 + 0.35), y = g.H * 0.18 + i * g.H * 0.24; g.text(x0 - 10, y + 16, labs[i], { size: 12, align: "right", alpha: Math.max(0.3, a) }); g.box(x0, y, Math.max(2, wmax * v / Z * a), 32, { tone: ["s1", "s8", "s4"][i], r: 4 }); g.text(x0 + wmax * v / Z * a + 8, y + 16, v.toFixed(2), { size: 13, bold: true, align: "left", alpha: a }); }); } },
+    { how: 4, title: "Hotter: the energetic tail grows", dur: 5,
+      text: "From 400 K to 500 K the average energy $RT$ rises from 3.3 to 4.2 kJ/mol, and the share above $E_a$ = 6 kJ/mol from 16.5 % to 23.6 %. Collisions also become 12 % more frequent: rate × 1.6.",
+      draw(g, p) { const x0 = 50, x1 = g.W - 20, yb = g.H - 40, yt = 30, Em = 16, X = (e) => x0 + (x1 - x0) * e / Em, top = 1 / (KB * 400), Y = (v) => yb - (yb - yt) * v / top;
+        g.line([[x0, yb], [x1, yb]], { color: "axis" }); g.line([[x0, yb], [x0, yt]], { color: "axis" });
+        [[400, "s1"], [500, "s8"]].forEach(([TT, tone], q) => { const rt = KB * TT, a = q === 0 ? 1 : g.seg(p, 0.3, 0.7); if (a <= 0) return; const pts = L.range(81).map((k) => [X(k * Em / 80), Y(Math.exp(-(k * Em / 80) / rt) / rt)]);
+          const tail = pts.filter(([xx]) => xx >= X(Ea)); g.line([[X(Ea), yb], ...tail, [x1, yb]], { fill: g.a(tone, 0.25 * a), color: tone, lw: 0, close: true }); g.line(pts, { color: tone, lw: 2.2 });
+          g.text(X(8.5), yt + 30 + q * 20, TT + " K: " + L.pct(Math.exp(-Ea / rt), 1) + " above Ea", { size: 12, bold: true, color: tone, align: "left" }); });
+        g.line([[X(Ea), yb], [X(Ea), yt]], { color: "s8", lw: 2, dash: [5, 4] }); g.text(X(Ea), yt - 8, "Ea = 6 kJ/mol", { size: 11, color: "s8" }); g.text((x0 + x1) / 2, yb + 18, "collision energy along the line of centres (kJ/mol)", { size: 11, color: "ink2" }); } },
+    { how: 4, title: "More crowded: more collisions", dur: 4.5,
+      text: "Double both A and B (120 each) and every A meets twice as many B: the collision rate, and the reaction rate, become four times larger. A finely divided solid works the same way: more surface, more collisions.",
+      draw(g, p) { const R2 = L.Random(4), w = g.W * 0.4, h = g.H * 0.62, y0 = 24;
+        [[0.06, 30], [0.54, 60]].forEach(([fx, n], q) => { const x0 = g.W * fx, a = q === 0 ? 1 : g.seg(p, 0.2, 0.6); g.box(x0, y0, w, h, { fill: "surface", stroke: "ink2", r: 2, lw: 1.5, alpha: Math.max(0.3, a) });
+          for (let i = 0; i < n * a; i++) g.dot(x0 + 6 + R2.u() * (w - 12), y0 + 6 + R2.u() * (h - 12), 4, { tone: i % 2 ? "s2" : "s1" });
+          g.text(x0 + w / 2, y0 + h + 18, q === 0 ? "60 + 60: " + Z.toFixed(1) + " collisions per ps" : "120 + 120: " + (4 * Z).toFixed(1) + " per ps (× 4)", { size: 12, bold: true, alpha: Math.max(0.3, a) }); }); } },
+  ];
+  L.flow({ title: "Watch which collisions react", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+L.preview(ui.els.play, () => { if (st.t >= TEND - 1e-9) return false; advance(st.t + 1); }, () => { init(); draw(); }, { draw });   // runs in the background after load
+init(); draw();
+</script>
+</body></html>

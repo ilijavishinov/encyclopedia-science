@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chemical bonds: ionic, covalent and metallic</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="chemical-bonds" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A chemical bond is a tug of war over electrons that ends in a truce. Two atoms come close, and each nucleus pulls on the outer electrons of both. If the two pull equally hard, as two chlorine atoms do, the bonding electrons settle between them and are shared: a covalent bond. If one pulls a little harder, the shared electrons sit closer to it and the bond is lopsided, slightly negative at one end and slightly positive at the other. If one pulls far harder, as chlorine does against sodium, the electron is in effect handed over: two ions with opposite charges are left, and they hold together by plain electric attraction, an ionic bond. And if both atoms pull only weakly, as in a lump of sodium metal, nobody keeps the outer electrons: they drift through the whole crystal as a shared sea that glues the positive ions together, a metallic bond. One number per element, its electronegativity, tells you roughly which of these happens.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Each element pulls on bonding electrons with a strength measured by its electronegativity $\chi$, on Pauling's scale from caesium (0.79) to fluorine (3.98).</li>
+    <li>Equal pull (Cl–Cl, $\Delta\chi = 0$): the bonding pair is shared evenly between the two nuclei, a covalent bond.</li>
+    <li>Unequal pull (H–Cl, $\Delta\chi = 0.96$): the pair shifts toward the stronger atom, which becomes slightly negative ($\delta-$) and its partner slightly positive ($\delta+$), a polar covalent bond.</li>
+    <li>Very unequal pull (Na–Cl, $\Delta\chi = 2.23$, more than about 1.8): the electron is in effect transferred, and the ions Na⁺ and Cl⁻ attract each other, an ionic bond.</li>
+    <li>Two weak pulls (metals): the outer electrons leave their atoms and form a sea around a lattice of positive ions, a metallic bond. The average and the difference of the two $\chi$ values place any pair on the bonding triangle.</li>
+  </ol>
+</div>
+<h2>Shared pairs and handed-over electrons (1916)</h2>
+<p>In 1916 two chemists explained bonds with the new picture of electrons in shells. Walther Kossel in Germany described ionic compounds such as sodium chloride as made of ions that had gained or lost electrons until they had the outer shell of a noble gas. Gilbert N. Lewis in Berkeley, in "The atom and the molecule", proposed that atoms can also share a pair of electrons, each atom counting the pair in its own outer shell: the shared electron pair, still drawn today as a line between two atoms. Irving Langmuir popularised the idea and in 1919 coined the word covalence for the number of electron pairs an atom shares. The first quantum-mechanical calculation of a bond, for the hydrogen molecule, came from Walter Heitler and Fritz London in 1927. Metals had their own picture: in 1900 Paul Drude treated the conduction electrons of a metal as a gas of free particles moving between fixed positive ions, the "sea of electrons" that also explains why metals conduct (see <a href="../../06-electricity-magnetism/ohms-law/index.html">Ohm's law</a>).</p>
+<p>What decides which kind of bond forms? In 1932 Linus Pauling noticed that a bond between two different atoms is usually stronger than the average of the bonds of each atom with itself, and that the extra energy grows with how differently the two atoms attract electrons. From measured bond energies he built a scale of electronegativity, one number per element (he received the 1954 Nobel Prize in Chemistry for his work on the chemical bond). The values in use today are A. L. Allred's 1961 revision, with hydrogen at 2.20.</p>
+$$ \chi_B - \chi_A = (\mathrm{eV})^{-1/2} \sqrt{E_d(AB) - \tfrac12\left[E_d(AA) + E_d(BB)\right]} $$
+<span class="fx"><b>In words:</b> take the energy needed to break the A–B bond and subtract the average of the A–A and B–B bond energies. The more lopsided the pull between A and B, the bigger that extra energy, because the slight transfer of charge adds electric attraction to the sharing. The square root of the extra energy, measured in electronvolts, is the difference of the two electronegativities, which are pure numbers.<span class="sym">$\chi_A, \chi_B$ — electronegativities (no unit); $E_d$ — bond dissociation energy, the energy to break the bond (eV; 1 eV = $1.602\,176\,634 \times 10^{-19}\,\mathrm{J}$)</span></span>
+<h2>From sharing to transfer: a sliding scale</h2>
+<p>The difference $\Delta\chi$ sets how lopsided a bond is. A common guide (the one in OpenStax Chemistry) calls bonds with $\Delta\chi$ below 0.4 non-polar covalent, between 0.4 and 1.8 polar covalent, and above 1.8 ionic, and warns that there are many exceptions. Pauling also gave a rough formula for the "ionic character" of a bond:</p>
+$$ \text{ionic character} \approx 1 - e^{-(\Delta\chi)^2/4} $$
+<span class="fx"><b>In words:</b> when the two pulls are equal the bond is 0 % ionic; the fraction rises slowly at first, reaches one half near $\Delta\chi = 1.7$, and approaches (but never reaches) 100 % for the most lopsided pairs: caesium fluoride, $\Delta\chi = 3.19$, comes out at 92 %. No bond is 100 % ionic. The formula is an empirical estimate, useful for comparing bonds, not a measurement.<span class="sym">$\Delta\chi = |\chi_A - \chi_B|$ — difference of electronegativities (no unit); $e \approx 2.718$ — the base of natural logarithms</span></span>
+<p>Electronegativity alone cannot tell sharing from pooling: two hydrogen atoms and two sodium atoms both have $\Delta\chi = 0$, but H–H is a covalent bond and sodium is a metal. The second clue is how strongly the atoms pull on average. In 1941 Anton van Arkel drew the bond types at the corners of a triangle, and J. A. A. Ketelaar extended it in 1947: put the average $\bar\chi$ along the bottom and the difference $\Delta\chi$ upwards. Pairs of weakly pulling atoms (metals) sit at the bottom left, strongly pulling pairs (non-metals) at the bottom right, and very unequal pairs at the top.</p>
+$$ \bar\chi = \tfrac12(\chi_A + \chi_B), \qquad \Delta\chi = |\chi_A - \chi_B|, \qquad \Delta\chi \le 2(\bar\chi - 0.79),\quad \Delta\chi \le 2(3.98 - \bar\chi) $$
+<span class="fx"><b>In words:</b> the average says how hungry for electrons the pair is, the difference how unequal. Because no element lies below caesium (0.79) or above fluorine (3.98), every pair falls inside the triangle with corners caesium metal (0.79, 0), fluorine (3.98, 0) and caesium fluoride (2.385, 3.19). In the lab, a pair's distances from the three corners decide how much of each picture is mixed into its electron cloud.<span class="sym">$\bar\chi$ — average electronegativity; $\Delta\chi$ — difference (both without units)</span></span>
+<p>Bonds also explain the properties of materials. Ionic solids such as table salt are lattices of ions with no separate molecules, hard and brittle, with high melting points (sodium chloride melts at 801 °C), and they conduct only when molten or dissolved, when the ions can move. Covalent molecules such as water or methane are held together inside by strong bonds but attract each other only weakly, which is why many are gases or liquids. Metals conduct because their pooled electrons move freely, and they bend instead of shattering because the electron sea does not care which ion sits where. The forces behind all of them are the electric attractions of <a href="../../06-electricity-magnetism/coulombs-law/index.html">Coulomb's law</a>, and which electrons take part comes from the <a href="../../10-matter-periodic-table/electron-configuration/index.html">electron configuration</a>: sodium's single 3s electron is easy to give away, chlorine is one electron short of argon's closed shell.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Bonds are either ionic or covalent."</b> They form a continuous scale. Hydrogen fluoride ($\Delta\chi = 1.78$) is called polar covalent, yet Pauling's formula gives it 55 % ionic character; sodium chloride is called ionic and still comes out at only 71 %.</li>
+  <li><b>"Breaking a bond releases energy."</b> Breaking a bond always costs energy; energy is released when bonds form. A fuel releases energy because the bonds formed in the products are stronger than the bonds broken in the fuel and oxygen.</li>
+  <li><b>"Salt is made of NaCl molecules."</b> Solid sodium chloride is a lattice in which each Na⁺ ion is surrounded by six Cl⁻ ions and each Cl⁻ by six Na⁺. The formula only gives the ratio.</li>
+  <li><b>"Atoms bond because they want eight electrons."</b> Atoms want nothing. A bond forms when the electrons and nuclei together have lower energy close together than apart; the octet rule is a useful way of counting when that happens for light elements.</li>
+</ul></div>
+<p><b>About the model.</b> The electron-density picture is a drawing, not a quantum calculation: Gaussian clouds whose position and spread follow the pair's place on the triangle (the bonding pair moves toward the more electronegative atom in proportion to Pauling's ionic character; a metallic sea fades in when both atoms pull weakly). The partial charges shown are Pauling's ionic character in units of the elementary charge, a rough estimate; measured charges depend on how one divides the cloud between atoms. The zones of the triangle follow the 0.4 and 1.8 guide for the difference, and, for the boundary between metals and non-metals, the larger of the two electronegativities (below 1.85 metallic, 1.85 to 2.2 the metalloids and semiconductors such as silicon and gallium arsenide). These borders are drawn by eye; real triangles in textbooks differ, and the triangle was made for main-group elements (transition metals such as gold, 2.54, would land in the wrong place). Electronegativities: revised Pauling values (Allred 1961) as collected by WebElements.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose chlorine for both atoms: $\Delta\chi = 0$, 0 % ionic character, and the cloud sits symmetrically between the nuclei. Change atom A to hydrogen: $\Delta\chi = 0.96$, about 21 % ionic, and the cloud slides toward chlorine (polar covalent).</li>
+  <li>Change atom A to sodium: $\Delta\chi = 2.23$, about 71 % ionic, and the cloud wraps around chlorine: Na⁺ and Cl⁻. Caesium with fluorine gives the top corner of the triangle, $\Delta\chi = 3.19$ and 92 %.</li>
+  <li>Choose sodium for both atoms, or magnesium and aluminium: the electrons spread along a whole row of ions, a metallic bond in the bottom-left corner. Silicon with silicon lands between metallic and covalent, next to gallium arsenide, the semiconductors.</li>
+  <li>Press ▶ for the tour Cl–Cl → H–Cl → Na–Cl → Na–Na and watch the cloud morph from shared to transferred to pooled; or drag the two electronegativity sliders yourself.</li>
+</ul></div>
+<div class="refs">References: G. N. Lewis, "The atom and the molecule", Journal of the American Chemical Society 38, 762–785 (1916); W. Kossel, "Über Molekülbildung als Frage des Atombaus", Annalen der Physik 49, 229–362 (1916); I. Langmuir, "The arrangement of electrons in atoms and molecules", Journal of the American Chemical Society 41, 868–934 (1919); L. Pauling, "The nature of the chemical bond. IV. The energy of single bonds and the relative electronegativity of atoms", Journal of the American Chemical Society 54, 3570–3582 (1932); A. L. Allred, "Electronegativity values from thermochemical data", Journal of Inorganic and Nuclear Chemistry 17, 215–221 (1961); L. Pauling, "The Nature of the Chemical Bond", 3rd edition (Cornell University Press, 1960); OpenStax, "Chemistry 2e", chapters 7.1 (Ionic bonding) and 7.2 (Covalent bonding) (2019); WebElements, "Electronegativity: Pauling" (data accessed 2026).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// revised Pauling electronegativities (Allred 1961, as collected by WebElements); main-group elements
+const EN = { H: 2.20, Li: 0.98, Be: 1.57, B: 2.04, C: 2.55, N: 3.04, O: 3.44, F: 3.98, Na: 0.93, Mg: 1.31, Al: 1.61, Si: 1.90, P: 2.19, S: 2.58, Cl: 3.16, K: 0.82, Ca: 1.00, Ga: 1.81, Ge: 2.01, As: 2.18, Se: 2.55, Br: 2.96, Rb: 0.82, Sr: 0.95, Sn: 1.96, I: 2.66, Cs: 0.79, Ba: 0.89 };
+const ENAME = { H: "hydrogen", Li: "lithium", Be: "beryllium", B: "boron", C: "carbon", N: "nitrogen", O: "oxygen", F: "fluorine", Na: "sodium", Mg: "magnesium", Al: "aluminium", Si: "silicon", P: "phosphorus", S: "sulfur", Cl: "chlorine", K: "potassium", Ca: "calcium", Ga: "gallium", Ge: "germanium", As: "arsenic", Se: "selenium", Br: "bromine", Rb: "rubidium", Sr: "strontium", Sn: "tin", I: "iodine", Cs: "caesium", Ba: "barium" };
+const XMIN = 0.79, XMAX = 3.98;
+const REFS = [["Cs", "Cs", "Cs"], ["Na", "Na", "Na"], ["Mg", "Al", "Mg–Al"], ["Si", "Si", "Si"], ["Ga", "As", "GaAs"], ["H", "H", "H₂"], ["C", "C", "C"], ["Cl", "Cl", "Cl₂"], ["F", "F", "F₂"], ["H", "Cl", "HCl"], ["H", "O", "O–H"], ["C", "O", "C–O"], ["Al", "Cl", "Al–Cl"], ["Mg", "O", "MgO"], ["Na", "Cl", "NaCl"], ["Li", "F", "LiF"], ["Cs", "F", "CsF"]];
+const elOpts = { custom: "custom (use the slider)" }; Object.keys(EN).forEach((s) => (elOpts[s] = s + " — " + ENAME[s] + " (" + EN[s].toFixed(2) + ")"));
+const ionic = (d) => 1 - Math.exp(-d * d / 4);   // Pauling's estimate of ionic character
+function bondOf(xa, xb) {
+  const lo = Math.min(xa, xb), hi = Math.max(xa, xb), d = hi - lo, ion = ionic(d);
+  const metal = (1 - ion) * L.clamp((2.05 - hi) / 0.4, 0, 1);
+  return { lo, hi, d, mean: (xa + xb) / 2, ion, metal, wM: (XMAX - hi) / (XMAX - XMIN), wC: (lo - XMIN) / (XMAX - XMIN), wI: d / (XMAX - XMIN), s: xb >= xa ? 1 : -1 };
+}
+function zone(hi, d) {   // rough guide used for the triangle's zones
+  if (d > 1.8) return "ionic";
+  if (hi < 1.85) return "metallic";
+  if (hi < 2.2) return "between";
+  return d < 0.4 ? "covalent" : "polar";
+}
+const ZN = { ionic: ["ionic", "s8"], metallic: ["metallic", "s1"], between: ["metalloids and semiconductors", "s7"], covalent: ["non-polar covalent", "s3"], polar: ["polar covalent", "s4"] };
+const ZTXT = { ionic: "ionic (Δχ above 1.8)", metallic: "metallic (both atoms pull weakly)", between: "between metallic and covalent (metalloids, semiconductors)", covalent: "non-polar covalent (Δχ below 0.4)", polar: "polar covalent (Δχ 0.4 to 1.8)" };
+
+const P = new L.Plot("#c", { height: 250, equal: true, xlim: [-4.4, 4.4], ylim: [-2.0, 2.0], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 300, xlim: [0.6, 4.2], ylim: [-0.12, 3.45], pad: { l: 48, r: 12, t: 10, b: 38 } });
+const ui = L.controls("#ctl", {
+  A: { type: "select", label: "atom A (left)", options: elOpts, value: "Na" },
+  B: { type: "select", label: "atom B (right)", options: elOpts, value: "Cl" },
+  xa: { label: "electronegativity of A, χA", min: 0.7, max: 4.0, step: 0.01, value: 0.93, fmt: (v) => (+v).toFixed(2) },
+  xb: { label: "electronegativity of B, χB", min: 0.7, max: 4.0, step: 0.01, value: 3.16, fmt: (v) => (+v).toFixed(2) },
+  btns: { type: "buttons", items: [{ label: "▶ Tour: Cl–Cl → H–Cl → Na–Cl → Na–Na", primary: true, id: "play" }] },
+}, (key, v) => {
+  if (key === "A" && v !== "custom") ui.set("xa", EN[v], false);
+  if (key === "B" && v !== "custom") ui.set("xb", EN[v], false);
+  if (key === "xa" && ui.v.A !== "custom" && Math.abs(EN[ui.v.A] - v) > 1e-9) ui.set("A", "custom", false);
+  if (key === "xb" && ui.v.B !== "custom" && Math.abs(EN[ui.v.B] - v) > 1e-9) ui.set("B", "custom", false);
+  draw();
+});
+const g2 = (x, y, x0, y0, sx, sy) => Math.exp(-((x - x0) ** 2) / (2 * sx * sx) - ((y - y0) ** 2) / (2 * sy * sy));
+function density(x, y, b) {   // schematic valence-electron density for the pair (A at −1.1, B at +1.1)
+  const xe = b.s * 1.1, xp = -xe;   // more and less electronegative nucleus
+  const cores = 0.75 * (1 - 0.35 * b.ion) * g2(x, y, xp, 0, 0.3, 0.3) + 0.75 * g2(x, y, xe, 0, 0.3, 0.3);
+  const pair = 1.0 * g2(x, y, xe * b.ion, 0, 0.95 - 0.35 * b.ion, 0.58 + 0.05 * b.ion);
+  const chain = [-3.3, -1.1, 1.1, 3.3].reduce((s, xn) => s + 0.55 * g2(x, y, xn, 0, 0.3, 0.3), 0);
+  const sea = 0.5 * Math.exp(-(y * y) / (2 * 0.95 * 0.95)) * L.clamp((4.3 - Math.abs(x)) / 0.6, 0, 1);
+  return (1 - b.metal) * (cores + pair) + b.metal * (chain + sea);
+}
+function drawCloud(b) {
+  P.clear();
+  P.field((x, y) => { const v = L.clamp(density(x, y, b) / 1.25, 0, 1); return [...L.seq(v)]; }, { res: 3 });
+  const symA = ui.v.A === "custom" ? "A" : ui.v.A, symB = ui.v.B === "custom" ? "B" : ui.v.B;
+  const nuc = b.metal > 0.5 ? [-3.3, -1.1, 1.1, 3.3] : [-1.1, 1.1];
+  nuc.forEach((xn) => { P.dot(xn, 0, { r: 4, color: L.col("surface") }); P.text("+", xn, 0, { size: 11, weight: 700, color: L.col("ink"), halo: false }); });
+  const q = b.ion, la = b.s > 0 ? "+" : "−", lb = b.s > 0 ? "−" : "+";
+  if (b.metal > 0.5) {
+    P.text("positive ions in a sea of shared electrons", 0, 1.62, { size: 12.5, weight: 700, color: L.col("ink") });
+    P.text(symA === symB ? symA + " metal" : symA + "–" + symB + " alloy", 0, -1.62, { size: 12, color: L.col("ink") });
+  } else {
+    P.text(symA, -1.1, 1.55, { size: 15, weight: 700, color: L.col("ink") }); P.text(symB, 1.1, 1.55, { size: 15, weight: 700, color: L.col("ink") });
+    if (q > 0.005) { P.text("δ" + la + " ≈ " + la + q.toFixed(2) + " e", -1.1, -1.55, { size: 12, color: L.col("ink") }); P.text("δ" + lb + " ≈ " + lb + q.toFixed(2) + " e", 1.1, -1.55, { size: 12, color: L.col("ink") }); }
+    else P.text("no partial charges: equal sharing", 0, -1.55, { size: 12, color: L.col("ink") });
+  }
+}
+const inside = (m, d) => d >= 0 && d <= 2 * (m - XMIN) + 1e-9 && d <= 2 * (XMAX - m) + 1e-9;
+function drawTriangle(b) {
+  Q.clear().axes({ xlabel: "average electronegativity (χA + χB) / 2", ylabel: "difference |χA − χB|" });
+  const zc = {}, al = L.isDark() ? 0.28 : 0.2; Object.keys(ZN).forEach((k) => { const c = L.col(ZN[k][1]); zc[k] = c[0] === "#" ? L.hex2rgb(c) : c.match(/\d+/g).slice(0, 3).map(Number); });
+  Q.field((m, d) => { if (!inside(m, d)) return [0, 0, 0, 0]; const rgb = zc[zone(m + d / 2, d)]; return [rgb[0], rgb[1], rgb[2], al]; }, { res: 3 });
+  Q.line([XMIN, XMAX, (XMIN + XMAX) / 2, XMIN], [0, 0, XMAX - XMIN, 0], { color: L.col("ink2"), width: 1.5 });
+  Q.text("metallic", 1.17, 0.52, { size: 11.5, weight: 700, color: L.col("ink") });
+  Q.text("covalent", 3.45, 0.45, { size: 11.5, weight: 700, color: L.col("ink") });
+  Q.text("ionic", 2.62, 3.22, { size: 11.5, weight: 700, color: L.col("ink"), align: "left" });
+  REFS.forEach(([a, c, lab]) => { const r = bondOf(EN[a], EN[c]); Q.dot(r.mean, r.d, { r: 3, color: L.col("ink2") }); Q.text(lab, r.mean, r.d, { size: 10, dx: 0, dy: -9, color: L.col("ink2") }); });
+  Q.dot(b.mean, b.d, { r: 7, color: L.col("s2") });
+}
+function draw() {
+  const b = bondOf(ui.v.xa, ui.v.xb);
+  drawCloud(b); drawTriangle(b);
+  const nm = (k, x) => (ui.v[k] === "custom" ? "custom" : ENAME[ui.v[k]]) + " (χ = " + (+x).toFixed(2) + ")";
+  L.readout("#ro", {
+    "atom A – atom B": nm("A", ui.v.xa) + " – " + nm("B", ui.v.xb),
+    "difference Δχ": b.d.toFixed(2), "average χ̄": b.mean.toFixed(3),
+    "ionic character (Pauling's estimate)": L.pct(b.ion, 0),
+    "bond type (rough guide)": ZTXT[zone(b.hi, b.d)],
+    "closeness to the corners: metallic / covalent / ionic": L.pct(b.wM, 0) + " / " + L.pct(b.wC, 0) + " / " + L.pct(b.wI, 0),
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "low electron density", color: L.rgbStr(L.seq(0.05)) }, { label: "high electron density", color: L.rgbStr(L.seq(0.95)) }, { label: "nucleus with its inner electrons (+)", color: L.col("surface"), kind: "dot" }]);
+L.legend("#leg2", Object.values(ZN).map(([lab, c]) => ({ label: lab, color: L.col(c) })).concat([{ label: "reference pairs", color: L.col("ink2"), kind: "dot" }, { label: "your pair", color: L.col("s2"), kind: "dot" }]));
+const TOUR = [["Cl", "Cl"], ["H", "Cl"], ["Na", "Cl"], ["Na", "Na"]], SEG = 3.5, MOVE = 2.5;
+let tt = 0;
+const loop = L.loop((dt) => {
+  tt += dt; const k = Math.min(TOUR.length - 2, Math.floor(tt / SEG)), u = L.clamp((tt - k * SEG) / MOVE, 0, 1), e = u * u * (3 - 2 * u);
+  const [a0, b0] = TOUR[k], [a1, b1] = TOUR[k + 1];
+  if (tt < 0.05) { ui.set("A", a0, false); ui.set("B", b0, false); }
+  ui.set("xa", +(EN[a0] + (EN[a1] - EN[a0]) * e).toFixed(2), false); ui.set("xb", +(EN[b0] + (EN[b1] - EN[b0]) * e).toFixed(2), false);
+  ui.set("A", u >= 1 ? a1 : EN[a0] === EN[a1] ? a0 : "custom", false); ui.set("B", u >= 1 ? b1 : EN[b0] === EN[b1] ? b0 : "custom", false);
+  draw();
+  if (tt >= (TOUR.length - 2) * SEG + MOVE) { tt = 0; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Tour: Cl–Cl → H–Cl → Na–Cl → Na–Na", "⏸ Pause"]);
+function init() { tt = 0; }
+
+// mechanism flow: the tug of war over a bonding pair
+(() => {
+  const cloud = (g, x, y, rx, ry, tone, a = 0.75) => { const c = g.ctx; c.save(); c.translate(x, y); c.scale(1, ry / rx); const gr = c.createRadialGradient(0, 0, 0, 0, 0, rx); gr.addColorStop(0, g.a(tone, a)); gr.addColorStop(1, g.a(tone, 0)); c.fillStyle = gr; c.beginPath(); c.arc(0, 0, rx, 0, 7); c.fill(); c.restore(); };
+  const nucleus = (g, x, y, lab, r = 16, charge = "") => { g.dot(x, y, r, { tone: "surface", stroke: "ink2" }); g.text(x, y + 1, lab, { size: 12.5, bold: true }); if (charge) g.chip(x, y - r - 16, charge, { tone: charge.includes("−") ? "s1" : "s8" }); };
+  const pairAt = (g, x, y, p) => { g.dot(x - 6 + 2 * Math.sin(p * 20), y + 2 * Math.cos(p * 17), 4.5, { tone: "s1" }); g.dot(x + 6 - 2 * Math.sin(p * 23), y - 2 * Math.cos(p * 19), 4.5, { tone: "s1" }); };
+  const two = (g) => { const d = Math.min(150, g.W * 0.22); return [g.W / 2 - d, g.W / 2 + d, g.H * 0.5]; };
+  const bondScene = (g, p, a, b, q) => {   // q: shift of the pair toward B, 0..1
+    const [xa, xb, y] = two(g), xc = g.lerp((xa + xb) / 2, xb, q);
+    cloud(g, xc, y, g.lerp(140, 70, q), g.lerp(60, 66, q), "s1", 0.6);
+    nucleus(g, xa, y, a, g.lerp(16, 12, q)); nucleus(g, xb, y, b);
+    pairAt(g, xc, y, p);
+    return [xa, xb, y, xc];
+  };
+  const steps = [
+    { how: 0, title: "Each atom pulls", dur: 4,
+      text: "Hydrogen pulls on bonding electrons with electronegativity 2.20, chlorine with 3.16, sodium with only 0.93. The scale runs from caesium (0.79) to fluorine (3.98).",
+      draw(g, p) { const items = [["Cs", 0.79], ["Na", 0.93], ["H", 2.2], ["Cl", 3.16], ["F", 3.98]], x0 = 90, x1 = g.W - 40, y0 = 50, h = 30;
+        items.forEach(([s, v], i) => { const y = y0 + i * (h + 12), w = (x1 - x0) * v / 4 * g.seg(p, i * 0.12, i * 0.12 + 0.4);
+          g.text(x0 - 12, y + h / 2, s, { size: 13, bold: true, align: "right" }); g.box(x0, y, Math.max(1, w), h, { tone: v < 1.5 ? "s1" : v < 3 ? "s4" : "s8", r: 3 });
+          if (w > 30) g.text(x0 + w - 8, y + h / 2, v.toFixed(2), { size: 12, bold: true, align: "right" }); }); } },
+    { how: 1, title: "Equal pull: shared", dur: 4,
+      text: "Two chlorine atoms pull equally ($\\Delta\\chi = 0$). The bonding pair (blue) sits symmetrically between the nuclei: a covalent bond, 0 % ionic.",
+      draw(g, p) { const [xa, xb, y] = bondScene(g, p, "Cl", "Cl", 0); g.arrow(xa + 20, y + 52, xa + 20 + 44 * g.seg(p, 0, 0.4), y + 52, { color: "s8", lw: 2.5 }); g.arrow(xb - 20, y + 52, xb - 20 - 44 * g.seg(p, 0, 0.4), y + 52, { color: "s8", lw: 2.5 }); g.chip(g.W / 2, g.H - 18, "Cl–Cl: Δχ = 0, shared evenly", { tone: "s3", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 2, title: "Unequal pull: polar", dur: 4.5,
+      text: "Hydrogen (2.20) against chlorine (3.16): $\\Delta\\chi = 0.96$. The pair shifts toward chlorine, which carries a small negative charge $\\delta-$; hydrogen is left $\\delta+$. Pauling's estimate: about 21 % ionic.",
+      draw(g, p) { const q = 0.21 * g.seg(p, 0, 0.6) * 2.2, [xa, xb, y] = bondScene(g, p, "H", "Cl", Math.min(0.46, q)); if (p > 0.6) { g.chip(xa, y - 40, "δ+", { tone: "s8" }); g.chip(xb, y - 40, "δ−", { tone: "s1" }); } g.chip(g.W / 2, g.H - 18, "H–Cl: Δχ = 0.96, polar covalent", { tone: "s4", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 3, title: "Very unequal: transferred", dur: 5,
+      text: "Sodium (0.93) against chlorine (3.16): $\\Delta\\chi = 2.23$, about 71 % ionic. In effect sodium's 3s electron moves over to chlorine; Na⁺ and Cl⁻ attract each other by Coulomb's law.",
+      draw(g, p) { const [xa, xb, y] = two(g), t = g.seg(p, 0.1, 0.55);
+        cloud(g, g.lerp((xa + xb) / 2, xb, Math.max(0.5, t)), y, g.lerp(110, 70, t), 64, "s1", 0.6);
+        nucleus(g, xa, y, "Na", g.lerp(16, 11, t), t >= 1 ? "Na⁺" : ""); nucleus(g, xb, y, "Cl", 16, t >= 1 ? "Cl⁻" : "");
+        g.dot(g.lerp(xa + 30, xb - 26, t), y - Math.sin(Math.PI * t) * 40, 5, { tone: "s1" }); g.dot(xb + 22, y + 8, 4.5, { tone: "s1" });
+        if (p > 0.6) { g.arrow(xa + 18, y + 54, xa + 60, y + 54, { color: "s8", lw: 2.5, p: g.seg(p, 0.6, 0.8) }); g.arrow(xb - 18, y + 54, xb - 60, y + 54, { color: "s8", lw: 2.5, p: g.seg(p, 0.6, 0.8) }); g.text(g.W / 2, y + 76, "electric attraction", { size: 11.5, color: "s8" }); }
+        g.chip(g.W / 2, g.H - 18, "Na–Cl: Δχ = 2.23, ionic", { tone: "s8", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 4, title: "Weak pulls: an electron sea", dur: 5,
+      text: "In sodium metal every atom pulls weakly (0.93). The 3s electrons leave their atoms and wander through the whole crystal, a shared sea that holds the Na⁺ ions together: a metallic bond.",
+      draw(g, p) { const n = 6, x0 = g.W * 0.12, dx = (g.W * 0.76) / (n - 1), y = g.H * 0.48, R = L.Random(5), seeds = L.range(n).map(() => [R.u(), R.u(), R.u()]);
+        const c = g.ctx; c.fillStyle = g.a("s1", 0.18 * g.seg(p, 0, 0.3) + 0.06); c.fillRect(x0 - 40, y - 60, g.W * 0.76 + 80, 120);
+        for (let i = 0; i < n; i++) nucleus(g, x0 + i * dx, y, "Na⁺", 14);
+        seeds.forEach(([a, b2, c2], i) => { const u = (a + p * (0.6 + b2)) % 1, xx = x0 - 30 + u * (g.W * 0.76 + 60), yy = y + Math.sin(c2 * 6 + p * 9 + i) * 40; g.dot(xx, yy, 4.5, { tone: "s1" }); });
+        g.chip(g.W / 2, g.H - 18, "Na metal: Δχ = 0, both pull weakly", { tone: "s1", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 4, title: "Every pair on one triangle", dur: 5,
+      text: "Plot the average of the two electronegativities across and their difference upwards. Cl₂ sits at the covalent corner, Na at the metallic corner, NaCl near the ionic top, HCl on the way.",
+      draw(g, p) { const X = (m) => 50 + (g.W - 90) * (m - 0.6) / 3.6, Y = (d) => g.H - 34 - (g.H - 64) * d / 3.3;
+        g.line([[X(XMIN), Y(0)], [X(XMAX), Y(0)], [X(2.385), Y(3.19)], [X(XMIN), Y(0)]], { color: "ink2", lw: 1.5 });
+        g.text(X(XMIN), Y(0) + 16, "metallic", { size: 11, color: "s1" }); g.text(X(XMAX), Y(0) + 16, "covalent", { size: 11, color: "s3" }); g.text(X(2.385) + 40, Y(3.19), "ionic", { size: 11, color: "s8" });
+        [["Cl", "Cl", "Cl₂", "s3"], ["H", "Cl", "HCl", "s4"], ["Na", "Cl", "NaCl", "s8"], ["Na", "Na", "Na", "s1"]].forEach(([a, b2, lab, tone], i) => { const r = bondOf(EN[a], EN[b2]), al = g.seg(p, 0.1 + i * 0.2, 0.3 + i * 0.2);
+          if (al > 0) { g.dot(X(r.mean), Y(r.d), 6, { tone, alpha: al }); g.text(X(r.mean), Y(r.d) - 14, lab + "  (" + r.mean.toFixed(2) + ", " + r.d.toFixed(2) + ")", { size: 11, bold: true, alpha: al }); } }); } },
+  ];
+  L.flow({ title: "Watch the tug of war over electrons", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

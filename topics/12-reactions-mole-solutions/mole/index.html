@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The mole and molar mass</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="mole" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Nobody counts rice grain by grain: a shop weighs it. If you know that one grain weighs 25 milligrams, a kilogram bag holds about 40 000 grains, and weighing is counting. Chemists face the same problem on a far smaller scale. A reaction such as hydrogen burning in oxygen goes atom by atom (two hydrogen molecules for every oxygen molecule), but atoms are so small that a drop of water holds more than a thousand billion billion molecules. So chemists count in bundles of a fixed, enormous size, the mole, and they chose the bundle cleverly: one mole of any substance weighs, in grams, the same number as the mass of one of its particles in atomic mass units. A mole of carbon atoms (mass 12 each) is 12 grams; a mole of water molecules (mass 18) is 18 grams, a little more than a tablespoon. A balance then counts molecules for you.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Particles are far too small to count one by one: a single water molecule has a mass of only $3.0 \times 10^{-23}$ g.</li>
+    <li>So we count in a fixed bundle: one mole is exactly $6.022\,140\,76 \times 10^{23}$ particles, the Avogadro constant $N_A$.</li>
+    <li>Add up the atomic masses in the formula to get the molar mass $M$, the mass of one mole: water $\mathrm{H_2O}$ is $2 \times 1.008 + 15.999 = 18.015$ g/mol.</li>
+    <li>Weigh the sample and divide by $M$: 9.0 g of water is $9.0 / 18.015 = 0.50$ mol.</li>
+    <li>Multiply by $N_A$ to count the particles ($3.0 \times 10^{23}$ molecules), and by the atoms in each particle to count atoms (three per water molecule).</li>
+  </ol>
+</div>
+<h2>From Avogadro's guess to a fixed number</h2>
+<p>In 1811 Amedeo Avogadro proposed that equal volumes of gases at the same temperature and pressure contain equal numbers of molecules. That made it possible to compare the masses of molecules by weighing equal volumes of gases, but chemists ignored the idea for half a century, until Stanislao Cannizzaro showed at the Karlsruhe Congress of 1860 how it fixed a consistent set of atomic and molecular masses. Nobody knew how many molecules there were. In 1865 Josef Loschmidt made the first estimate, from the properties of gases; in 1909 Jean Perrin, who measured it from the jiggling of small particles in water (Brownian motion), named it Avogadro's number. Perrin received the 1926 Nobel Prize in Physics, largely for this work. The name of the unit came from Wilhelm Ostwald, who in the 1890s wrote of the "Mol", the mass in grams equal to the molecular weight (from Molekül, molecule).</p>
+<p>In 1971 the mole became the seventh base unit of the <a href="../../01-foundations/si-units/index.html">SI</a>, defined as the number of atoms in 12 grams of carbon-12, so the Avogadro constant had to be measured (finally by counting atoms in nearly perfect spheres of silicon-28 crystal). Since 20 May 2019 it is the other way round: the number is fixed exactly, and the mole is that many particles of whatever you choose to count, atoms, molecules, ions or electrons.</p>
+$$ N_A = 6.022\,140\,76 \times 10^{23}\,\mathrm{mol^{-1}} \ \text{(exact)}, \qquad N = n\,N_A $$
+<span class="fx"><b>In words:</b> a mole is a number, like a dozen is twelve. The amount of substance $n$, measured in moles, times the number of particles per mole gives the number of particles. A third of a mole of electrons is $2.0 \times 10^{23}$ electrons; a mole of sand grains of one cubic millimetre each would cover France about a kilometre deep.<span class="sym">$N_A$ — Avogadro constant (per mole, $\mathrm{mol^{-1}}$); $n$ — amount of substance (mol); $N$ — number of particles (no unit)</span></span>
+<h2>Molar mass: the bridge to the balance</h2>
+<p>Atomic masses are measured in daltons (also called atomic mass units, u): one twelfth of the mass of a carbon-12 atom, $1.660\,539 \times 10^{-27}$ kg. The <a href="../../10-matter-periodic-table/periodic-table/index.html">periodic table</a> lists each element's standard atomic weight, the average mass of its atoms in daltons over its natural isotopes (hydrogen 1.008, carbon 12.011, oxygen 15.999). The mole links the two scales: a particle of mass 18.015 u has a molar mass of 18.015 g/mol, because $N_A$ daltons make (almost exactly) one gram.</p>
+$$ M = A_r \times M_u, \qquad M_u = 1.000\,000\,001\,05 \times 10^{-3}\,\mathrm{kg/mol} \approx 1\,\mathrm{g/mol}, \qquad n = \frac{m}{M} $$
+<span class="fx"><b>In words:</b> the molar mass is the formula mass in grams per mole. Add up the standard atomic weights of all atoms in the formula ($A_r$, a pure number), and read the result as grams per mole. Then the amount of a sample is its mass divided by its molar mass. Before 2019 the molar mass constant $M_u$ was exactly 1 g/mol; now it is fixed by measurement and differs from 1 g/mol by about one part in a billion (CODATA 2022), far below anything a chemist's balance can see.<span class="sym">$M$ — molar mass (g/mol); $A_r$ — relative formula mass (no unit); $M_u$ — molar mass constant; $m$ — mass of the sample (g); $n$ — amount (mol)</span></span>
+<p>With this, chemistry's recipes become numbers. The equation $\mathrm{2H_2 + O_2 \rightarrow 2H_2O}$ says two molecules of hydrogen react with one of oxygen; read in moles, 2 mol of hydrogen (4.03 g) react with 1 mol of oxygen (32.00 g) to give 2 mol of water (36.03 g), and the masses balance. The same count connects to gases: the gas constant is the <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">Boltzmann constant</a> per mole, $R = N_A k = 8.314\,\mathrm{J/(mol\,K)}$, and the dalton links to the mass of a single <a href="../../06-electricity-magnetism/coulombs-law/index.html">proton</a> (1.007 u).</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A mole is a mass" (or "a mole is 6 × 10²³ grams").</b> A mole is a number of particles. Its mass depends on the particles: a mole of hydrogen atoms is 1.008 g, a mole of gold atoms 196.97 g.</li>
+  <li><b>"One mole of every substance takes up the same space."</b> Only for ideal gases at the same temperature and pressure (Avogadro's law). A mole of liquid water is 18 cm³, a mole of gold 10.2 cm³, a mole of sugar 217 cm³.</li>
+  <li><b>"A mole of salt is a mole of particles."</b> A mole of NaCl formula units contains two moles of ions: one of Na⁺ and one of Cl⁻. Always say what you count.</li>
+  <li><b>"Molar mass and molecular mass are different numbers."</b> They are the same number in different units: 18.015 u for one water molecule, 18.015 g for a mole of them.</li>
+</ul></div>
+<p><b>About the model.</b> Molar masses are sums of the IUPAC/CIAAW abridged standard atomic weights (2024) and $N_A$ is the exact SI value; the small difference between $M_u$ and 1 g/mol is ignored. Densities: water 0.997 g/cm³ at 25 °C (NIST Chemistry WebBook), ethanol 0.789 g/cm³ at 20 °C, sugar (sucrose) 1.58 g/cm³ and table salt 2.17 g/cm³ (CRC Handbook values as quoted by PubChem), the elements as on the periodic-table page (PubChem). The picture puts the particles of the sample on a simple grid with the spacing they would have if each took a cube of the same volume, $(M / \rho N_A)^{1/3}$; real liquids are disordered (the liquids are drawn jittered), and salt's ions really sit on a cubic grid 0.28 nm apart. The sample is drawn as a cube.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Water, 18.015 g (the "one mole" button): 1.000 mol, $6.022 \times 10^{23}$ molecules and $1.807 \times 10^{24}$ atoms, in a cube 2.62 cm on a side (18.1 cm³). Zoom in to 2 nm: about 6 molecules across, 0.31 nm apart.</li>
+  <li>Press "one mole" for gold, aluminium and iron: 196.97 g, 26.98 g and 55.85 g, cubes of 10.2, 9.99 and 7.09 cm³. Different masses, the same number of atoms.</li>
+  <li>Sugar, 5 g (about a teaspoon): 0.0146 mol, $8.8 \times 10^{21}$ molecules, each 0.71 nm across. Salt, 5 g: 0.0856 mol of NaCl, that is $1.03 \times 10^{23}$ ions in all.</li>
+  <li>Press ▶ to zoom out from half a nanometre to the whole sample: eight powers of ten in length in under four seconds. The readout counts how many particles fit across the window as it grows (about $8 \times 10^7$ across the 2.6 cm cube of water).</li>
+</ul></div>
+<div class="refs">References: A. Avogadro, "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps, et les proportions selon lesquelles elles entrent dans ces combinaisons", Journal de Physique, de Chimie et d'Histoire naturelle (1811); J. Perrin, "Mouvement brownien et réalité moléculaire", Annales de Chimie et de Physique (1909); BIPM, "The International System of Units (SI)", 9th edition (2019), definition of the mole; NIST, CODATA 2022 recommended values of the Avogadro constant and the molar mass constant; CIAAW, "Abridged standard atomic weights" (2024); NIST Chemistry WebBook, thermophysical properties of water; PubChem compound records for sucrose, sodium chloride and ethanol (data accessed 2026); OpenStax, "Chemistry 2e", chapter 3.1 (Formula mass and the mole concept) (2019).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const NA = 6.02214076e23;   // per mol, exact
+const AW = { H: 1.0080, C: 12.011, O: 15.999, Na: 22.990, Cl: 35.45, Al: 26.982, Fe: 55.845, Au: 196.97 };   // CIAAW 2024 abridged
+const SUBS = {
+  water: { name: "water", f: "H₂O", parts: [["H", 2], ["O", 1]], rho: 0.997, ent: "molecule", liquid: true },
+  ethanol: { name: "ethanol (alcohol)", f: "C₂H₅OH", parts: [["C", 2], ["H", 6], ["O", 1]], rho: 0.789, ent: "molecule", liquid: true },
+  sugar: { name: "sugar (sucrose)", f: "C₁₂H₂₂O₁₁", parts: [["C", 12], ["H", 22], ["O", 11]], rho: 1.58, ent: "molecule" },
+  salt: { name: "table salt", f: "NaCl", parts: [["Na", 1], ["Cl", 1]], rho: 2.17, ent: "formula unit", ions: true },
+  carbon: { name: "carbon (graphite)", f: "C", parts: [["C", 1]], rho: 2.267, ent: "atom" },
+  aluminium: { name: "aluminium", f: "Al", parts: [["Al", 1]], rho: 2.70, ent: "atom" },
+  iron: { name: "iron", f: "Fe", parts: [["Fe", 1]], rho: 7.874, ent: "atom" },
+  gold: { name: "gold", f: "Au", parts: [["Au", 1]], rho: 19.282, ent: "atom" },
+};
+Object.values(SUBS).forEach((s) => { s.M = s.parts.reduce((t, [e, k]) => t + k * AW[e], 0); s.atoms = s.parts.reduce((t, [, k]) => t + k, 0); });
+const SUPD = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+const sci = (x, d = 3) => { if (!isFinite(x) || x === 0) return "0"; const e = Math.floor(Math.log10(Math.abs(x)) + 1e-12), m = x / 10 ** e; if (e >= -2 && e <= 4) return x.toPrecision(d + 1); return m.toFixed(d) + " × 10" + (e < 0 ? "⁻" : "") + String(Math.abs(e)).split("").map((q) => SUPD[+q]).join(""); };
+function lenStr(m) { const a = Math.abs(m); return a >= 0.01 ? +(m * 100).toPrecision(3) + " cm" : a >= 1e-3 ? +(m * 1000).toPrecision(3) + " mm" : a >= 1e-6 ? +(m * 1e6).toPrecision(3) + " µm" : +(m * 1e9).toPrecision(3) + " nm"; }
+const gStr = (g) => (g >= 1000 ? +(g / 1000).toPrecision(4) + " kg" : g >= 0.1 ? +g.toPrecision(5) + " g" : g >= 1e-4 ? +(g * 1000).toPrecision(3) + " mg" : sci(g, 2) + " g");
+
+const P = new L.Plot("#c", { height: 330, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const Q = new L.Plot("#c2", { height: 150, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const subOpts = {}; Object.keys(SUBS).forEach((k) => (subOpts[k] = SUBS[k].name + " " + SUBS[k].f));
+const ui = L.controls("#ctl", {
+  sub: { type: "select", label: "substance", options: subOpts, value: "water" },
+  lm: { label: "mass of the sample (log scale)", min: -3, max: 3, step: 0.001, value: Math.log10(SUBS.water.M), fmt: (v) => gStr(10 ** v) },
+  zoom: { label: "window width (zoom, log scale)", min: -9.3, max: -0.7, step: 0.01, value: -8.7, fmt: (v) => lenStr(10 ** v) },
+  btns: { type: "buttons", items: [{ label: "▶ Zoom out to the whole sample", primary: true, id: "play" }, { label: "one mole", onClick: () => { ui.set("lm", Math.log10(S().M), false); draw(); } }, { label: "5 g (a teaspoon)", onClick: () => { ui.set("lm", Math.log10(5), false); draw(); } }] },
+}, () => draw());
+const S = () => SUBS[ui.v.sub];
+function calc() {
+  const s = S(), m = 10 ** ui.v.lm, n = m / s.M, N = n * NA, V = m / s.rho;   // g, mol, particles, cm³
+  const per = s.ions ? 2 : 1, spacing = Math.cbrt(s.M / (s.rho * NA) / per) / 100;   // m, per drawn particle (ions drawn singly)
+  return { s, m, n, N, V, side: Math.cbrt(V) / 100, spacing, per };
+}
+const hash = (i, j) => { const x = Math.sin(i * 127.1 + j * 311.7) * 43758.5453; return x - Math.floor(x); };
+function scaleBar(c, Wpx, Hpx, kpx) {   // a 1-2-5 bar about a fifth of the window
+  const target = Wpx / 5 / kpx, e = Math.floor(Math.log10(target)), base = [1, 2, 5, 10].find((b) => b * 10 ** e >= target * 0.7) * 10 ** e;
+  const w = base * kpx, x0 = 16, y0 = Hpx - 18;
+  c.fillStyle = L.col("surface"); c.globalAlpha = 0.8; c.fillRect(x0 - 6, y0 - 20, w + 12 + 70, 28); c.globalAlpha = 1;
+  c.strokeStyle = L.col("ink"); c.lineWidth = 2.5; c.beginPath(); c.moveTo(x0, y0); c.lineTo(x0 + w, y0); c.moveTo(x0, y0 - 5); c.lineTo(x0, y0 + 5); c.moveTo(x0 + w, y0 - 5); c.lineTo(x0 + w, y0 + 5); c.stroke();
+  c.fillStyle = L.col("ink"); c.font = "600 12px sans-serif"; c.textAlign = "left"; c.textBaseline = "bottom"; c.fillText(lenStr(base), x0, y0 - 6);
+}
+function glyph(c, kind, x, y, r, i, j) {
+  if (kind === "water") { const a = hash(i, j) * 6.283; c.fillStyle = L.col("s8"); c.beginPath(); c.arc(x, y, r * 0.62, 0, 7); c.fill(); c.fillStyle = L.col("ink2");
+    [a, a + 1.82].forEach((b) => { c.beginPath(); c.arc(x + Math.cos(b) * r * 0.62, y + Math.sin(b) * r * 0.62, r * 0.36, 0, 7); c.fill(); }); return; }
+  if (kind === "ethanol") { const a = hash(i, j) * 6.283, dx = Math.cos(a) * r * 0.45, dy = Math.sin(a) * r * 0.45; c.fillStyle = L.col("ink2"); c.beginPath(); c.arc(x - dx, y - dy, r * 0.42, 0, 7); c.arc(x + dx * 0.2, y + dy * 0.2, r * 0.42, 0, 7); c.fill(); c.fillStyle = L.col("s8"); c.beginPath(); c.arc(x + dx, y + dy, r * 0.36, 0, 7); c.fill(); return; }
+  if (kind === "salt") { const na = (i + j) % 2 === 0; c.fillStyle = na ? L.col("s7") : L.col("s3"); c.beginPath(); c.arc(x, y, na ? r * 0.42 : r * 0.78, 0, 7); c.fill(); return; }
+  if (kind === "sugar") { c.fillStyle = L.col("s4"); c.beginPath(); for (let k = 0; k < 6; k++) { const b = k * 1.047 + 0.3; c.lineTo(x + Math.cos(b) * r * 0.85, y + Math.sin(b) * r * 0.85); } c.closePath(); c.fill(); return; }
+  const tone = { carbon: "ink2", aluminium: "s1", iron: "s2", gold: "s4" }[kind];
+  c.fillStyle = L.col(tone); c.beginPath(); c.arc(x, y, r * 0.88, 0, 7); c.fill();
+}
+let across = 0;
+function drawScene(r) {
+  const c = P.ctx, Wpx = P.X(1) - P.X(0), Hpx = P.Y(0) - P.Y(1), Wm = 10 ** ui.v.zoom, k = Wpx / Wm, apx = r.side * k, spx = r.spacing * k;
+  P.clear();
+  const cx = Wpx / 2, cy = Hpx / 2, x0 = Math.max(0, cx - apx / 2), x1 = Math.min(Wpx, cx + apx / 2), y0 = Math.max(0, cy - apx / 2), y1 = Math.min(Hpx, cy + apx / 2);
+  across = Wm / r.spacing;
+  const tone = { water: "s1", ethanol: "s1", sugar: "s4", salt: "s3", carbon: "ink2", aluminium: "s1", iron: "s2", gold: "s4" }[ui.v.sub];
+  c.fillStyle = L.rgba(L.col(tone), L.isDark() ? 0.22 : 0.14); c.fillRect(x0, y0, x1 - x0, y1 - y0);
+  if (apx < Wpx * 0.98) { c.strokeStyle = L.col("ink2"); c.lineWidth = 1.5; c.strokeRect(x0, y0, x1 - x0, y1 - y0); }
+  if (spx >= 6) {   // particles big enough to draw: a grid with the mean spacing (liquids jittered)
+    const liq = S().liquid, i0 = Math.ceil((x0 - cx) / spx - 0.4), i1 = Math.floor((x1 - cx) / spx + 0.4), j0 = Math.ceil((y0 - cy) / spx - 0.4), j1 = Math.floor((y1 - cy) / spx + 0.4);
+    c.save(); c.beginPath(); c.rect(x0, y0, x1 - x0, y1 - y0); c.clip();
+    for (let i = i0; i <= i1; i++) for (let j = j0; j <= j1; j++) {
+      const jx = liq ? (hash(i, j + 7) - 0.5) * 0.2 * spx : 0, jy = liq ? (hash(i + 3, j) - 0.5) * 0.2 * spx : 0;
+      glyph(c, ui.v.sub, cx + i * spx + jx, cy + j * spx + jy, spx * 0.44, i, j);
+    }
+    c.restore();
+  } else if (apx > 4) {
+    c.fillStyle = L.col("ink2"); c.font = "12px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle";
+    if (apx > 160) c.fillText("particles too small to draw at this zoom: " + sci(across, 2) + " across the window", cx, Math.min(cy, Hpx - 50));
+  }
+  if (apx <= 4) { c.fillStyle = L.col(tone); c.beginPath(); c.arc(cx, cy, 3, 0, 7); c.fill(); }
+  c.fillStyle = L.col("surface"); c.globalAlpha = 0.85; c.fillRect(6, 6, Math.min(Wpx - 12, 470), 40); c.globalAlpha = 1;
+  c.fillStyle = L.col("ink"); c.font = "700 13px sans-serif"; c.textAlign = "left"; c.textBaseline = "top";
+  c.fillText(r.s.name + ", " + gStr(r.m) + ": a cube " + lenStr(r.side) + " on a side", 12, 10);
+  c.font = "12px sans-serif"; c.fillStyle = L.col("ink2");
+  c.fillText("window " + lenStr(Wm) + " wide ≈ " + sci(across, 2) + " particle spacings (" + lenStr(r.spacing) + " each)", 12, 28);
+  scaleBar(c, Wpx, Hpx, k);
+}
+function drawChain(r) {
+  const c = Q.ctx, W = Q.X(1) - Q.X(0), H = Q.Y(0) - Q.Y(1), s = r.s;
+  Q.clear();
+  const ent = s.ent + "s", items = [["mass m", gStr(r.m), "s4"], ["amount n", sci(r.n) + " mol", "s1"], [ent + " N", sci(r.N), "s3"], [s.ions ? "ions" : "atoms", sci(r.N * (s.ions ? 2 : s.atoms)), "s7"]];
+  const ops = ["÷ M = " + s.M.toFixed(3) + " g/mol", "× N_A = 6.022 × 10²³ /mol", "× " + (s.ions ? 2 : s.atoms) + (s.ions ? " ions" : " atom" + (s.atoms > 1 ? "s" : "")) + " per " + s.ent];
+  const n = items.length, bw = Math.min(170, (W - 24) / (n + (n - 1) * 0.4)), gap = (W - 24 - n * bw) / (n - 1), y = H * 0.18, bh = H * 0.46;
+  items.forEach(([t, v, tone], i) => { const x = 12 + i * (bw + gap); c.fillStyle = L.rgba(L.col(tone), L.isDark() ? 0.3 : 0.18); c.strokeStyle = L.col(tone); c.lineWidth = 1.5; c.beginPath(); c.roundRect(x, y, bw, bh, 6); c.fill(); c.stroke();
+    c.fillStyle = L.col("ink2"); c.font = "11px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(t, x + bw / 2, y + bh * 0.28);
+    c.fillStyle = L.col("ink"); c.font = "700 " + (bw < 110 ? 11 : 13) + "px sans-serif"; c.fillText(v, x + bw / 2, y + bh * 0.66); });
+  ops.forEach((t, i) => { const xa = 12 + i * (bw + gap) + bw, xb = xa + gap, yy = y + bh / 2; c.strokeStyle = L.col("ink2"); c.lineWidth = 1.5; c.beginPath(); c.moveTo(xa + 3, yy); c.lineTo(xb - 4, yy); c.stroke(); c.fillStyle = L.col("ink2"); c.beginPath(); c.moveTo(xb - 3, yy); c.lineTo(xb - 9, yy - 4); c.lineTo(xb - 9, yy + 4); c.fill();
+    c.font = "11px sans-serif"; c.textAlign = "center"; c.textBaseline = "top"; const words = t.split(" = "); c.fillText(words[0], 12 + i * (bw + gap) + bw / 2 + (bw + gap) / 2, y + bh + 10); if (words[1]) c.fillText("= " + words[1], 12 + i * (bw + gap) + bw / 2 + (bw + gap) / 2, y + bh + 24); });
+}
+function draw() {
+  const r = calc(), s = r.s;
+  drawScene(r); drawChain(r);
+  L.readout("#ro", {
+    "substance": s.name + ", " + s.f,
+    "molar mass M": s.parts.map(([e, k]) => (k > 1 ? k + " × " : "") + AW[e]).join(" + ") + (s.parts.length > 1 || s.parts[0][1] > 1 ? " = " + s.M.toFixed(3) : "") + " g/mol",
+    "mass m": gStr(r.m), "amount n = m / M": sci(r.n) + " mol",
+    ["number of " + s.ent + "s N = n N_A"]: sci(r.N),
+    [s.ions ? "ions (Na⁺ + Cl⁻)" : "atoms"]: sci(r.N * (s.ions ? 2 : s.atoms)),
+    ["mass of one " + s.ent]: sci(s.M / NA, 3) + " g (" + s.M.toFixed(3) + " u)",
+    "volume of the sample": sci(r.V, 3) + " cm³ (density " + s.rho + " g/cm³)",
+    "particle spacing (M / ρ N_A)^(1/3)": lenStr(r.spacing) + (s.ions ? " between neighbouring ions" : ""),
+    "particles across the window": sci(across, 2),
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "the sample (drawn as a cube)", color: L.col("s1") }, { label: "oxygen (red), hydrogen and carbon (grey)", color: L.col("s8"), kind: "dot" }, { label: "Na⁺ / Cl⁻", color: L.col("s7"), kind: "dot" }, { label: "sugar molecule", color: L.col("s4"), kind: "dot" }]);
+let z0 = null;
+const loop = L.loop((dt) => {
+  const r = calc(), end = Math.min(-0.7, Math.log10(r.side * 1.6));
+  if (z0 === null || ui.v.zoom >= end - 1e-6) { z0 = -9.3; ui.set("zoom", z0, false); }
+  const z = Math.min(end, ui.v.zoom + 2.2 * dt); ui.set("zoom", z, false); draw();
+  if (z >= end) { z0 = null; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Zoom out to the whole sample", "⏸ Pause"]);
+function init() { z0 = null; }
+
+// mechanism flow: counting 9.0 g of water by weighing
+(() => {
+  const M = SUBS.water.M, m = 9.0, n = m / M, N = n * NA, m1 = M / NA;
+  const mol = (g, x, y, r, a = 0) => { g.dot(x, y, r, { tone: "s8" }); [a, a + 1.82].forEach((b) => g.dot(x + Math.cos(b) * r, y + Math.sin(b) * r, r * 0.58, { tone: "ink2" })); };
+  const balance = (g, x, y, w, reading, load) => { g.box(x - w / 2, y, w, 34, { fill: "surface", stroke: "ink2", r: 6 }); g.box(x - w * 0.42, y - 8, w * 0.84, 8, { fill: "grid", r: 2 }); g.text(x, y + 20, reading, { size: 13, bold: true, mono: true }); if (load) load(x, y - 8); };
+  const steps = [
+    { how: 0, title: "Far too small to weigh one", dur: 4,
+      text: "One water molecule has a mass of $18.015 \\times 1.6605 \\times 10^{-24}$ g $= 2.99 \\times 10^{-23}$ g. Put it on the best laboratory balance and the display does not move.",
+      draw(g, p) { balance(g, g.W / 2, g.H * 0.62, 220, "0.000 000 g", (x, y) => mol(g, x, y - 14 - 20 * (1 - g.seg(p, 0, 0.4)), 9, 0.6)); g.chip(g.W / 2, g.H * 0.2, "m(H₂O) = " + sci(m1, 2) + " g", { tone: "s8", alpha: g.seg(p, 0.4, 0.7) }); } },
+    { how: 1, title: "Count in moles", dur: 4.5,
+      text: "So we count in bundles, as eggs come in dozens: one mole is exactly $6.022\\,140\\,76 \\times 10^{23}$ particles. A dozen eggs is 12 eggs; a mole of molecules is $N_A$ molecules.",
+      draw(g, p) { const R = L.Random(3); g.box(g.W * 0.1, g.H * 0.25, g.W * 0.32, g.H * 0.5, { fill: "surface", stroke: "ink2", r: 8 });
+        for (let i = 0; i < 12; i++) g.dot(g.W * 0.14 + (i % 6) * g.W * 0.048, g.H * 0.4 + Math.floor(i / 6) * 34, 11, { tone: "s4", alpha: g.seg(p, i / 24, i / 24 + 0.1) });
+        g.text(g.W * 0.26, g.H * 0.82, "1 dozen = 12", { size: 13, bold: true });
+        g.box(g.W * 0.56, g.H * 0.25, g.W * 0.34, g.H * 0.5, { fill: "surface", stroke: "ink2", r: 8 });
+        for (let i = 0; i < 60; i++) if (R.u() < g.seg(p, 0.3, 0.9)) mol(g, g.W * 0.59 + R.u() * g.W * 0.28, g.H * 0.3 + R.u() * g.H * 0.4, 4.5, R.u() * 6);
+        g.text(g.W * 0.73, g.H * 0.82, "1 mole = 6.022 × 10²³", { size: 13, bold: true }); } },
+    { how: 2, title: "Molar mass from the formula", dur: 4.5,
+      text: "Add up the standard atomic weights in $\\mathrm{H_2O}$: $2 \\times 1.008 + 15.999 = 18.015$. One molecule has 18.015 u, so one mole has 18.015 g: $M = 18.015$ g/mol.",
+      draw(g, p) { const parts = [["H", "1.008", "ink2"], ["H", "1.008", "ink2"], ["O", "15.999", "s8"]], x0 = g.W * 0.12, w = g.W * 0.16;
+        parts.forEach(([e, v, tone], i) => { const a = g.seg(p, i * 0.15, i * 0.15 + 0.3), x = x0 + i * (w + 18); g.box(x, g.H * 0.3, w, 64, { tone, r: 6, alpha: a }); g.text(x + w / 2, g.H * 0.3 + 22, e, { size: 16, bold: true, alpha: a }); g.text(x + w / 2, g.H * 0.3 + 46, v, { size: 12, alpha: a }); if (i < 2) g.text(x + w + 9, g.H * 0.3 + 32, "+", { size: 16, alpha: a }); });
+        const a = g.seg(p, 0.55, 0.85); g.text(x0 + 3 * (w + 18) + 6, g.H * 0.3 + 32, "=", { size: 16, alpha: a }); g.box(x0 + 3 * (w + 18) + 22, g.H * 0.3, w * 1.2, 64, { tone: "s4", r: 6, alpha: a }); g.text(x0 + 3 * (w + 18) + 22 + w * 0.6, g.H * 0.3 + 22, "18.015", { size: 15, bold: true, alpha: a }); g.text(x0 + 3 * (w + 18) + 22 + w * 0.6, g.H * 0.3 + 46, "g/mol", { size: 12, alpha: a }); } },
+    { how: 3, title: "Weigh, then divide", dur: 4.5,
+      text: "Weigh out 9.0 g of water. Divide by the molar mass: $n = m / M = 9.0 / 18.015 = 0.4996$ mol, half a mole.",
+      draw(g, p) { const fillH = 50 * g.seg(p, 0, 0.5); balance(g, g.W * 0.3, g.H * 0.66, 200, (9.0 * g.seg(p, 0, 0.5)).toFixed(3) + " g", (x, y) => { g.box(x - 30, y - 60, 60, 60, { fill: "surface", stroke: "ink2", r: 4 }); g.box(x - 28, y - 2 - fillH, 56, fillH, { tone: "s1", r: 2 }); });
+        g.arrow(g.W * 0.5, g.H * 0.5, g.W * 0.62, g.H * 0.5, { color: "ink2", lw: 2, p: g.seg(p, 0.5, 0.7) }); g.text(g.W * 0.56, g.H * 0.5 - 16, "÷ 18.015 g/mol", { size: 12, alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(g.W * 0.8, g.H * 0.5, "n = " + n.toFixed(4) + " mol", { tone: "s1", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 4, title: "Multiply to count", dur: 5,
+      text: "Particles: $N = n N_A = 0.4996 \\times 6.022 \\times 10^{23} = 3.01 \\times 10^{23}$ molecules. Each has 3 atoms, so the 9.0 g hold $9.02 \\times 10^{23}$ atoms: $6.02 \\times 10^{23}$ hydrogen and $3.01 \\times 10^{23}$ oxygen.",
+      draw(g, p) { const rows = [["amount", n.toFixed(4) + " mol", "s1"], ["molecules", sci(N), "s3"], ["atoms", sci(3 * N), "s7"]];
+        rows.forEach(([t, v, tone], i) => { const a = g.seg(p, i * 0.28, i * 0.28 + 0.3), y = g.H * 0.2 + i * g.H * 0.24; g.box(g.W * 0.18, y, g.W * 0.64, g.H * 0.17, { tone, r: 6, alpha: Math.max(0.15, a) }); g.text(g.W * 0.22, y + g.H * 0.085, t, { size: 12.5, align: "left", alpha: Math.max(0.3, a) }); g.text(g.W * 0.78, y + g.H * 0.085, v, { size: 14, bold: true, align: "right", alpha: Math.max(0.3, a) });
+          if (i < 2) g.text(g.W * 0.88, y + g.H * 0.2, i === 0 ? "× N_A" : "× 3", { size: 12, color: "ink2", alpha: a }); }); } },
+  ];
+  L.flow({ title: "Watch a balance count molecules", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

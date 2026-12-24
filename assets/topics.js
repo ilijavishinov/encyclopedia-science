@@ -111,6 +111,21 @@ window.TOPICS = [
   { slug: "periodic-table", cat: "atoms", year: 1869, title: "The periodic table",
     who: "Dmitri Mendeleev (1869); Lothar Meyer (1870); Henry Moseley (1913)", paper: "D. Mendeleev, \"On the relationship of the properties of the elements to their atomic weights\", Zhurnal Russkogo Khimicheskogo Obshchestva 1 (1869)",
     blurb: "Arranged by atomic number, the elements fall into rows and columns, and the members of each column behave alike." },
+  { slug: "electron-configuration", cat: "atoms", year: 1925, title: "Electron configuration and the Pauli principle",
+    who: "Wolfgang Pauli (1925); Niels Bohr, Edmund Stoner, Friedrich Hund", paper: "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren (Zeitschrift für Physik, 1925)",
+    blurb: "Electrons fill an atom's orbitals from the lowest energy up, at most two per orbital with opposite spins, and the order of filling is the shape of the periodic table." },
+  { slug: "chemical-bonds", cat: "bond", year: 1916, title: "Chemical bonds: ionic, covalent and metallic",
+    who: "Gilbert N. Lewis and Walther Kossel (1916); Linus Pauling (1932)", paper: "G. N. Lewis, The atom and the molecule (Journal of the American Chemical Society, 1916)",
+    blurb: "How hard each atom pulls on electrons, its electronegativity, decides whether a bond shares them, hands them over or pools them into a sea." },
+  { slug: "mole", cat: "stoich", year: 1811, title: "The mole and molar mass",
+    who: "Amedeo Avogadro (1811); Wilhelm Ostwald; Jean Perrin (1909)", paper: "Essai d'une manière de déterminer les masses relatives des molécules élémentaires des corps (Journal de Physique, 1811)",
+    blurb: "The mole is a counting unit, 6.022 × 10²³ particles, chosen so that a mole of any substance weighs its molecular mass in grams." },
+  { slug: "collision-theory", cat: "kinetics", year: 1916, title: "Reaction rates and collision theory",
+    who: "Svante Arrhenius (1889); Max Trautz (1916) and William Lewis (1918)", paper: "M. Trautz, Das Gesetz der Reaktionsgeschwindigkeit und der Gleichgewichte in Gasen (Zeitschrift für anorganische und allgemeine Chemie, 1916)",
+    blurb: "Molecules react only when they collide hard enough and the right way round, which is why heat, concentration and surface area speed reactions up." },
+  { slug: "chemical-equilibrium", cat: "kinetics", year: 1864, title: "Dynamic equilibrium and the equilibrium constant",
+    who: "Cato Guldberg and Peter Waage (1864)", paper: "The law of mass action (1864; French version 1867, German 1879)",
+    blurb: "In a reversible reaction the forward and reverse reactions never stop; they settle at equal rates, which fixes the ratio of products to reactants, K." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

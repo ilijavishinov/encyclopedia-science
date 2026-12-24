@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic equilibrium and the equilibrium constant</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="chemical-equilibrium" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Imagine two rooms joined by a door, with people wandering through it at random. Start with everyone in the left room: at first people only drift right, because nobody is on the right to come back. As the right room fills, more people wander back left. Eventually as many people cross each way per minute as the other way, and the head counts stop changing, although people keep walking through the door all the time. If the right room is more inviting (people there leave less often), more end up there, but the balance point is always reached. A reversible chemical reaction behaves exactly like this. Molecules of A turn into B and molecules of B turn back into A; the reaction "stops" when the two rates are equal, a dynamic equilibrium, and the ratio of the amounts at that point is a fixed number, the equilibrium constant K.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A reversible reaction runs both ways: A turns into B with rate constant $k_f$, and B turns back into A with rate constant $k_r$.</li>
+    <li>At the start there is only A, so only the forward reaction runs, at its fastest: rate $k_f[\mathrm{A}]$.</li>
+    <li>As B builds up, the reverse reaction speeds up ($k_r[\mathrm{B}]$ grows) and the forward one slows down (fewer A left).</li>
+    <li>When the two rates are equal the amounts stop changing, but molecules keep reacting both ways: a dynamic equilibrium.</li>
+    <li>Then $k_f[\mathrm{A}] = k_r[\mathrm{B}]$, so the ratio $Q = [\mathrm{B}]/[\mathrm{A}]$ equals $K = k_f/k_r$, whatever the starting amounts. Disturb it, for example by adding A, and the reaction shifts until $Q = K$ again.</li>
+  </ol>
+</div>
+<h2>The law of mass action (1864)</h2>
+<p>For a long time chemists thought a reaction runs until one of its reactants is used up, driven by a fixed "affinity" between substances. Claude Louis Berthollet noticed around 1800 that this is not so: the amounts matter, and reactions can reach a balance between opposing processes. In 1864 the Norwegian chemists Cato Guldberg and Peter Waage measured how far a series of reactions went for different starting amounts and proposed the law of mass action: the driving force of a reaction is proportional to the "active masses" (concentrations) of the reacting substances, and at equilibrium the forward and reverse driving forces are equal. Their simplified French version (1867) wrote it as the equality of two rates; Jacobus van 't Hoff reached similar conclusions independently in 1877, and Guldberg and Waage published the general form, with the exponents equal to the numbers of molecules in the reaction equation, in 1879. The law underlies every calculation of chemical yields today, from the ammonia made for fertilisers to the carbon dioxide dissolved in blood.</p>
+$$ \text{forward rate} = k_f[\mathrm{A}], \qquad \text{reverse rate} = k_r[\mathrm{B}], \qquad k_f[\mathrm{A}]_{eq} = k_r[\mathrm{B}]_{eq} \ \Rightarrow\ K = \frac{[\mathrm{B}]_{eq}}{[\mathrm{A}]_{eq}} = \frac{k_f}{k_r} $$
+<span class="fx"><b>In words:</b> each molecule of A has the same small chance per second of turning into B, so the forward rate is proportional to how much A there is; the same holds backwards for B. The amounts stop changing when the two rates are equal, and that equality fixes the ratio of the concentrations at the ratio of the two rate constants. A large $K$ means the products win; a small $K$, the reactants. Start from pure B instead, and the same ratio is reached from the other side.<span class="sym">$[\mathrm{A}], [\mathrm{B}]$ — concentrations (mol/L); $k_f, k_r$ — forward and reverse rate constants (1/s for these one-molecule steps); $K$ — equilibrium constant (no unit here)</span></span>
+<p>How fast is the balance reached? For A ⇌ B the distance from equilibrium shrinks exponentially, with the sum of the two rate constants: both reactions together pull the system back.</p>
+$$ [\mathrm{A}](t) = [\mathrm{A}]_{eq} + \left([\mathrm{A}]_0 - [\mathrm{A}]_{eq}\right) e^{-(k_f + k_r)\,t} $$
+<span class="fx"><b>In words:</b> the gap between the present and the final amount of A falls by the same fraction every second, like <a href="../../09-atoms-nuclei-cosmos/half-life/index.html">radioactive decay</a>. The time constant $1/(k_f + k_r)$ is set by the speeds of both directions; the end point is set by their ratio. Fast reactions reach equilibrium quickly, but the equilibrium itself does not depend on the speed.<span class="sym">$[\mathrm{A}]_0$ — starting concentration (mol/L); $t$ — time (s)</span></span>
+<h2>The reaction quotient Q</h2>
+<p>For a general reaction $a\mathrm{A} + b\mathrm{B} \rightleftharpoons c\mathrm{C} + d\mathrm{D}$ the same reasoning, applied to each elementary step, gives one number to watch, the reaction quotient $Q$. At any moment it can be computed from the concentrations; at equilibrium it equals $K$. Comparing the two tells you which way the reaction will go: if $Q &lt; K$ there are too few products and the net reaction runs forwards; if $Q > K$ it runs backwards. Adding a reactant lowers $Q$, so the reaction shifts forwards to use some of it up: this is the simplest case of Le Chatelier's principle. In the lab's A + B ⇌ C mode, $K$ has the unit L/mol, because the forward step needs two molecules to meet.</p>
+$$ Q = \frac{[\mathrm{C}]^c\,[\mathrm{D}]^d}{[\mathrm{A}]^a\,[\mathrm{B}]^b}, \qquad Q \to K \ \text{at equilibrium}; \qquad \text{A + B} \rightleftharpoons \text{C}: \ K = \frac{[\mathrm{C}]_{eq}}{[\mathrm{A}]_{eq}[\mathrm{B}]_{eq}} = \frac{k_f}{k_r} $$
+<span class="fx"><b>In words:</b> products on top, reactants below, each raised to the power of its number in the balanced equation. Equilibrium is the state where this quotient has reached its special value $K$. The constant depends on the reaction and on the temperature, not on the starting amounts. (Strictly, $K$ uses activities, which for dilute solutions and gases are close to concentrations and partial pressures divided by a standard value.)<span class="sym">$Q$ — reaction quotient; $K$ — equilibrium constant; $a, b, c, d$ — numbers in the balanced equation; concentrations in mol/L</span></span>
+<p>Molecules do not know they are at equilibrium. The picture of individual molecules colliding and turning over (see <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">collision theory</a>) explains why: each forward or reverse event happens at random with a fixed chance, and with many molecules the counts settle where the two event rates match. With only a few hundred molecules, as in the lab, the amounts keep fluctuating by a few molecules around the equilibrium values; in a beaker with $10^{23}$ molecules the fluctuations are far too small to measure.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"At equilibrium the reaction has stopped."</b> Both reactions continue at full speed; only the net change is zero. The lab counts the forward and reverse events: they keep coming at equal rates.</li>
+  <li><b>"At equilibrium there are equal amounts of reactants and products."</b> The rates are equal, not the amounts. With $K = 3$ there is three times as much B as A.</li>
+  <li><b>"A catalyst shifts the equilibrium."</b> It speeds up both directions by the same factor, so $k_f / k_r$ and $K$ stay the same; equilibrium is reached sooner, but at the same place.</li>
+  <li><b>"Adding more reactant changes K."</b> It changes $Q$; the system then reacts until $Q$ is back at the same $K$. Only a change of temperature changes $K$.</li>
+</ul></div>
+<p><b>About the model.</b> The molecules in the box react at random, one event at a time, with the exact stochastic simulation method of Daniel Gillespie (1976): A → B happens with probability $k_f$ per second for each A, B → A with $k_r$ per B, A + B → C with $k_f [\mathrm{B}]$ per A (concentrations in mol/L), and C → A + B with $k_r$ per C. The box is scaled so that 100 molecules make a concentration of 1.00 mol/L. Positions are only for show: the molecules drift at random, and when A and B combine, the nearest B is chosen. The dashed curves are the deterministic rate equations (solved with RK4), the limit for very many molecules; each step is assumed to be elementary, and activities are taken equal to concentrations.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>The page opens with a finished run of the defaults (A ⇌ B, $k_f$ = 0.30/s, $k_r$ = 0.10/s, 200 molecules of A, 2.00 mol/L). The amounts level off near [A] = 0.50 and [B] = 1.50 mol/L within about 10 to 15 s; Q computed from the average amounts of the last 20 s is 2.83, close to $K = 3$. The forward and reverse events keep coming at nearly equal rates, 14.6 and 13.5 per second over the last 10 s (the rate equations say 15 each).</li>
+  <li>Start from 0 A and 200 B instead: the same end point, reached from the other side (averaged Q = 2.98 in this run; with a few hundred molecules the counts wander by several percent).</li>
+  <li>After a run, press "Add 100 A": Q drops at once to about 1 (0.92 here), the forward events outnumber the reverse ones, and the amounts settle near 0.75 and 2.25 mol/L, again with Q close to 3 (2.93).</li>
+  <li>Switch to A + B ⇌ C with 100 A and 100 B, $k_f$ = 0.50 L/(mol·s), $k_r$ = 0.10/s: $K$ = 5 L/mol, and [C] fluctuates around 0.64 mol/L, where $Q = 0.64 / 0.36^2 \approx 5$ (averaged Q = 5.10 here). Double both rate constants: the curves level off twice as fast and there are about twice as many events per second (13.6 instead of 7.5 forward), but the equilibrium is the same (averaged Q = 5.32).</li>
+</ul></div>
+<div class="refs">References: C. M. Guldberg and P. Waage, "Studier over Affiniteten", Forhandlinger i Videnskabs-Selskabet i Christiania (1864), and "Études sur les affinités chimiques" (1867); P. Atkins, J. de Paula and J. Keeler, "Atkins' Physical Chemistry", 11th edition (Oxford University Press, 2018), chapters on chemical equilibrium and reaction rates; D. T. Gillespie, "A general method for numerically simulating the stochastic time evolution of coupled chemical reactions", Journal of Computational Physics 22, 403–434 (1976); OpenStax, "Chemistry 2e", chapters 13.1 (Chemical equilibria) and 13.2 (Equilibrium constants) (2019).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const OMEGA = 100, TMAX = 40, FRAME = 0.05, BIN = 1;   // molecules per (mol/L); seconds
+const P = new L.Plot("#c", { height: 240, equal: true, xlim: [0, 20], ylim: [0, 10], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, TMAX], ylim: [0, 2], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const Rr = new L.Plot("#c3", { height: 190, xlim: [0, TMAX], ylim: [0, 0.4], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "reaction", options: { iso: "A ⇌ B", assoc: "A + B ⇌ C" }, value: "iso" },
+  kf: { label: "forward rate constant kf (per s; for A + B in L/(mol·s))", min: 0.05, max: 2, step: 0.05, value: 0.3, fmt: (v) => (+v).toFixed(2) },
+  kr: { label: "reverse rate constant kr", min: 0.05, max: 2, step: 0.05, value: 0.1, fmt: (v) => (+v).toFixed(2) + " /s" },
+  a0: { label: "molecules of A at the start", min: 0, max: 200, step: 10, value: 200, fmt: (v) => v + " (" + (v / OMEGA).toFixed(2) + " mol/L)" },
+  b0: { label: "molecules of B at the start", min: 0, max: 200, step: 10, value: 0, fmt: (v) => v + " (" + (v / OMEGA).toFixed(2) + " mol/L)" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Restart", onClick: () => { init(); draw(); } }, { label: "Add 100 A", onClick: () => { addA(100); st.tEnd = Math.max(st.tEnd, st.t + 30); if (!loop.running) { loop.start(); ui.els.play.textContent = "⏸ Pause"; } draw(); } }] },
+}, () => { init(); draw(); });
+let st = null;
+const assoc = () => ui.v.mode === "assoc";
+function rhs(c, kf, kr, as) { const f = as ? kf * c[0] * c[1] : kf * c[0], r = as ? kr * c[2] : kr * c[1]; return as ? [r - f, r - f, f - r] : [r - f, f - r, 0]; }
+function rk4(c, h, kf, kr, as) {
+  const k1 = rhs(c, kf, kr, as), k2 = rhs(c.map((v, i) => v + h / 2 * k1[i]), kf, kr, as), k3 = rhs(c.map((v, i) => v + h / 2 * k2[i]), kf, kr, as), k4 = rhs(c.map((v, i) => v + h * k3[i]), kf, kr, as);
+  return c.map((v, i) => v + h / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i]));
+}
+function eqOf(c0, kf, kr, as) {   // equilibrium concentrations from the starting ones
+  const K = kf / kr;
+  if (!as) { const tot = c0[0] + c0[1]; return [tot / (1 + K), tot * K / (1 + K), 0]; }
+  const a = c0[0] + c0[2], b = c0[1] + c0[2], s = K * (a + b) + 1, x = (s - Math.sqrt(s * s - 4 * K * K * a * b)) / (2 * K);
+  return [a - x, b - x, x];
+}
+function init() {
+  const R = L.Random(21 + ui.v.a0 + 7 * ui.v.b0), mols = [];
+  const put = (k, n) => { for (let i = 0; i < n; i++) mols.push({ k, x: 0.3 + R.u() * 19.4, y: 0.3 + R.u() * 9.4 }); };
+  put(0, ui.v.a0); put(1, ui.v.b0);
+  st = { R, mols, t: 0, tEnd: TMAX, tAdd: -1e9, nf: 0, nr: 0, binsF: [], binsR: [], hist: [[0, ui.v.a0, ui.v.b0, 0]], ode: [[0, ui.v.a0 / OMEGA, ui.v.b0 / OMEGA, 0]], flashes: [], qs: [], events: [] };
+}
+const counts = () => { const c = [0, 0, 0]; st.mols.forEach((m) => c[m.k]++); return c; };
+function addA(n) { st.tAdd = st.t; for (let i = 0; i < n; i++) st.mols.push({ k: 0, x: 0.3 + st.R.u() * 19.4, y: 0.3 + st.R.u() * 9.4 }); const c = counts(); st.hist.push([st.t, ...c]); st.ode.push([st.t, c[0] / OMEGA, c[1] / OMEGA, c[2] / OMEGA]); }
+function react(fwd) {   // carry out one event on the molecules
+  const as = assoc(), R = st.R, pick = (k) => { const idx = []; st.mols.forEach((m, i) => { if (m.k === k) idx.push(i); }); return idx[Math.floor(R.u() * idx.length)]; };
+  if (!as) { const i = pick(fwd ? 0 : 1), m = st.mols[i]; m.k = fwd ? 1 : 0; st.flashes.push([m.x, m.y, st.t, fwd]); }
+  else if (fwd) { const i = pick(0), a = st.mols[i]; let best = -1, bd = 1e9; st.mols.forEach((m, j) => { if (m.k === 1) { const d = (m.x - a.x) ** 2 + (m.y - a.y) ** 2; if (d < bd) { bd = d; best = j; } } });
+    const b = st.mols[best]; a.k = 2; a.x = (a.x + b.x) / 2; a.y = (a.y + b.y) / 2; st.mols.splice(best, 1); st.flashes.push([a.x, a.y, st.t, true]); }
+  else { const i = pick(2), c = st.mols[i], ang = R.u() * 6.283; c.k = 0; st.mols.push({ k: 1, x: L.clamp(c.x + 0.5 * Math.cos(ang), 0.3, 19.7), y: L.clamp(c.y + 0.5 * Math.sin(ang), 0.3, 9.7) }); c.x = L.clamp(c.x - 0.5 * Math.cos(ang), 0.3, 19.7); c.y = L.clamp(c.y - 0.5 * Math.sin(ang), 0.3, 9.7); st.flashes.push([c.x, c.y, st.t, false]); }
+  if (fwd) st.nf++; else st.nr++;
+  const b = Math.floor(st.t / BIN); (fwd ? st.binsF : st.binsR)[b] = ((fwd ? st.binsF : st.binsR)[b] || 0) + 1;
+}
+function advance(T1) {   // Gillespie's exact stochastic simulation up to time T1
+  const as = assoc(), kf = ui.v.kf, kr = ui.v.kr, R = st.R;
+  while (true) {
+    const c = counts(), af = as ? kf * c[0] * c[1] / OMEGA : kf * c[0], ar = as ? kr * c[2] : kr * c[1], a = af + ar;
+    const dt = a > 0 ? -Math.log(1 - R.u()) / a : Infinity;
+    if (st.t + dt > T1) { st.t = T1; break; }
+    st.t += dt; react(R.u() * a < af);
+  }
+  const c = counts(); st.hist.push([st.t, ...c]);
+  let ode = st.ode[st.ode.length - 1].slice(1), t0 = st.ode[st.ode.length - 1][0];
+  while (t0 < st.t - 1e-9) { const h = Math.min(0.02, st.t - t0); ode = rk4(ode, h, kf, kr, as); t0 += h; }
+  st.ode.push([st.t, ...ode]);
+  st.qs.push([st.t, qOf(c)]);
+}
+function qOf(c) { return assoc() ? (c[0] > 0 && c[1] > 0 ? (c[2] / OMEGA) / ((c[0] / OMEGA) * (c[1] / OMEGA)) : NaN) : (c[0] > 0 ? c[1] / c[0] : NaN); }
+function jiggle() { const R = st.R; st.mols.forEach((m) => { m.x = L.clamp(m.x + R.n(0, 0.12), 0.3, 19.7); m.y = L.clamp(m.y + R.n(0, 0.12), 0.3, 9.7); }); }
+const COL = () => [L.col("s1"), L.col("s2"), L.col("s3")];
+function drawBox() {
+  const col = COL(), r = P.sx(0.22);
+  P.clear(); P.rect(0, 0, 20, 10, { fill: L.col("neutral"), alpha: 0.3, stroke: L.col("ink2"), width: 2 });
+  st.mols.forEach((m) => { if (m.k === 2) { P.dot(m.x - 0.17, m.y, { r, color: col[0] }); P.dot(m.x + 0.17, m.y, { r, color: col[1] }); } else P.dot(m.x, m.y, { r, color: col[m.k] }); });
+  st.flashes = st.flashes.filter((f) => st.t - f[2] < 0.6);
+  const c = P.ctx; st.flashes.forEach(([x, y, t0, fwd]) => { const a = 1 - (st.t - t0) / 0.6; c.strokeStyle = L.rgba(L.col(fwd ? "s4" : "s8"), a); c.lineWidth = 2.5; c.beginPath(); c.arc(P.X(x), P.Y(y), r * (1.6 + 2 * (1 - a)), 0, 7); c.stroke(); });
+}
+function drawConc() {
+  const as = assoc(), col = COL(), H = st.hist, O = st.ode, top = Math.max(0.5, ...H.map((h) => Math.max(h[1], h[2], h[3]) / OMEGA)) * 1.1;
+  Q.setLimits([0, st.tEnd], [0, top]);
+  Q.clear().axes({ xlabel: "time (s)", ylabel: "concentration (mol/L)" });
+  const sp = as ? [0, 1, 2] : [0, 1];
+  sp.forEach((i) => { Q.line(O.map((o) => o[0]), O.map((o) => o[i + 1]), { color: col[i], width: 1.4, dash: [5, 4] }); Q.line(H.map((h) => h[0]), H.map((h) => h[i + 1] / OMEGA), { color: col[i], width: 2 }); });
+}
+function drawRates() {
+  const nb = Math.ceil(st.tEnd / BIN), done = Math.floor(st.t / BIN), xs = [], f = [], r = [];
+  for (let b = 0; b < Math.min(nb, done); b++) { xs.push((b + 0.5) * BIN); f.push((st.binsF[b] || 0) / BIN / OMEGA); r.push((st.binsR[b] || 0) / BIN / OMEGA); }
+  const as = assoc(), O = st.ode, kf = ui.v.kf, kr = ui.v.kr, of = O.map((o) => (as ? kf * o[1] * o[2] : kf * o[1])), orr = O.map((o) => (as ? kr * o[3] : kr * o[2]));
+  const top = Math.max(0.05, ...f, ...r, ...of, ...orr) * 1.1;
+  Rr.setLimits([0, st.tEnd], [0, top]);
+  Rr.clear().axes({ xlabel: "time (s)", ylabel: "reaction rate (mol/(L·s))" });
+  Rr.line(O.map((o) => o[0]), of, { color: L.col("s4"), width: 1.4, dash: [5, 4] }); Rr.line(O.map((o) => o[0]), orr, { color: L.col("s8"), width: 1.4, dash: [5, 4] });
+  if (xs.length) { Rr.line(xs, f, { color: L.col("s4"), width: 2 }); Rr.line(xs, r, { color: L.col("s8"), width: 2 }); }
+}
+function draw() {
+  drawBox(); drawConc(); drawRates(); legends();
+  const c = counts(), as = assoc(), K = ui.v.kf / ui.v.kr, q = qOf(c), recent = st.hist.filter((h) => h[0] > st.t - 20 && h[0] >= st.tAdd + 5);
+  const avg = [1, 2, 3].map((i) => (recent.length ? L.mean(recent.map((h) => h[i])) : NaN)), qAvg = recent.length > 20 ? qOf(avg) : NaN;
+  const b1 = Math.floor(st.t / BIN), b0 = Math.max(0, b1 - 10), sumB = (arr) => { let s = 0; for (let b = b0; b < b1; b++) s += arr[b] || 0; return s; }, lastF = sumB(st.binsF), lastR = sumB(st.binsR), nbin = b1 - b0;
+  const last = st.ode[st.ode.length - 1], e = eqOf(last.slice(1), ui.v.kf, ui.v.kr, as);
+  L.readout("#ro", {
+    "time": st.t.toFixed(1) + " s",
+    "now": "[A] = " + (c[0] / OMEGA).toFixed(2) + ", [B] = " + (c[1] / OMEGA).toFixed(2) + (as ? ", [C] = " + (c[2] / OMEGA).toFixed(2) : "") + " mol/L",
+    "equilibrium (rate equations)": "[A] = " + e[0].toFixed(3) + ", [B] = " + e[1].toFixed(3) + (as ? ", [C] = " + e[2].toFixed(3) : "") + " mol/L",
+    ["Q = " + (as ? "[C]/([A][B])" : "[B]/[A]") + " now"]: isFinite(q) ? q.toFixed(2) : "–",
+    "Q from the average amounts of the last 20 s": isFinite(qAvg) ? qAvg.toFixed(2) : "–",
+    ["K = kf / kr"]: K.toFixed(2) + (as ? " L/mol" : ""),
+    "events per second, last 10 s": nbin > 0 ? "forward " + (lastF / (nbin * BIN)).toFixed(1) + ", reverse " + (lastR / (nbin * BIN)).toFixed(1) : "–",
+    "events so far": "forward " + st.nf + ", reverse " + st.nr,
+  });
+}
+P.ondraw = draw; Q.ondraw = draw; Rr.ondraw = draw;
+function legends() {
+  const as = assoc();
+  L.legend("#leg", [{ label: "A", color: L.col("s1"), kind: "dot" }, { label: "B", color: L.col("s2"), kind: "dot" }].concat(as ? [{ label: "C (A and B joined)", color: L.col("s3"), kind: "dot" }] : []).concat([{ label: "forward event", color: L.col("s4"), kind: "dot" }, { label: "reverse event", color: L.col("s8"), kind: "dot" }]));
+  L.legend("#leg2", [{ label: "molecules in the box", color: L.col("ink2"), kind: "line" }, { label: "rate equations (many molecules)", color: L.col("ink2"), kind: "dash" }, { label: "A", color: L.col("s1") }, { label: "B", color: L.col("s2") }].concat(as ? [{ label: "C", color: L.col("s3") }] : []));
+  L.legend("#leg3", [{ label: "forward (counted per second)", color: L.col("s4"), kind: "line" }, { label: "reverse (counted)", color: L.col("s8"), kind: "line" }, { label: "rate equations", color: L.col("ink2"), kind: "dash" }]);
+}
+const loop = L.loop(() => { if (st.t >= st.tEnd - 1e-9) init(); advance(Math.min(st.tEnd, st.t + FRAME)); jiggle(); draw(); if (st.t >= st.tEnd - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: A ⇌ B with kf = 0.30/s and kr = 0.10/s, starting from 1.00 mol/L of A
+(() => {
+  const kf = 0.3, kr = 0.1, K = kf / kr, at = (t, a0 = 1, b0 = 0) => { const tot = a0 + b0, ae = tot / (1 + K), a = ae + (a0 - ae) * Math.exp(-(kf + kr) * t); return [a, tot - a]; };
+  const tanks = (g, a, b, o = {}) => {   // two columns with the amounts and arrows for the two rates
+    const base = g.H - 40, hmax = g.H - 110, w = Math.min(110, g.W * 0.18), xa = g.W * 0.3 - w / 2, xb = g.W * 0.7 - w / 2, sc = hmax / (o.top || 1.2);
+    g.box(xa, base - a * sc, w, Math.max(1, a * sc), { tone: "s1", r: 4 }); g.box(xb, base - b * sc, w, Math.max(1, b * sc), { tone: "s2", r: 4 });
+    g.text(xa + w / 2, base + 16, "[A] = " + a.toFixed(2), { size: 12.5, bold: true }); g.text(xb + w / 2, base + 16, "[B] = " + b.toFixed(2), { size: 12.5, bold: true });
+    const rf = kf * a, rr = kr * b, mid = g.W / 2, y1 = 46, y2 = 84;
+    g.arrow(mid - 70, y1, mid + 70, y1, { color: "s4", lw: 1.5 + 18 * rf, head: 14 }); g.text(mid, y1 - 16, "forward kf[A] = " + rf.toFixed(3), { size: 12, color: "s4", bold: true });
+    g.arrow(mid + 70, y2, mid - 70, y2, { color: "s8", lw: 1.5 + 18 * rr, head: 14 }); g.text(mid, y2 + 22, "reverse kr[B] = " + rr.toFixed(3), { size: 12, color: "s8", bold: true });
+  };
+  const R = L.Random(2), ms = L.range(24).map((i) => ({ x: R.u(), y: R.u(), k: i < 6 ? 0 : 1, ph: R.u() }));
+  const steps = [
+    { how: 0, title: "Both directions", dur: 4,
+      text: "A turns into B with rate constant $k_f$ = 0.30 per second, and B turns back into A with $k_r$ = 0.10 per second. Each molecule flips at random with that chance per second.",
+      draw(g, p) { g.text(g.W / 2, 34, "A  ⇌  B", { size: 22, bold: true }); g.text(g.W / 2, 60, "forward: kf = 0.30 per s      reverse: kr = 0.10 per s", { size: 12, color: "ink2" });
+        ms.forEach((m) => { const flip = (p * 3 + m.ph) % 1 < 0.08, k = flip ? 1 - m.k : m.k; g.dot(g.W * 0.15 + m.x * g.W * 0.7, 90 + m.y * (g.H - 120), 7, { tone: k ? "s2" : "s1" }); if (flip) g.ring(g.W * 0.15 + m.x * g.W * 0.7, 90 + m.y * (g.H - 120), 12, { tone: k ? "s4" : "s8", lw: 2 }); }); } },
+    { how: 1, title: "At first only forward", dur: 4,
+      text: "Start with 1.00 mol/L of A and no B. The forward rate is $k_f[\\mathrm{A}] = 0.30$ mol/(L·s), the reverse rate zero: B can only grow.",
+      draw(g, p) { tanks(g, 1, 0); } },
+    { how: 2, title: "B builds up, the rates approach", dur: 5,
+      text: "After 2 s: [A] = 0.59, [B] = 0.41. The forward rate has dropped to 0.18 and the reverse rate risen to 0.04 mol/(L·s). The gap closes as $e^{-(k_f + k_r) t}$.",
+      draw(g, p) { const [a, b] = at(2 * p); tanks(g, a, b); g.chip(g.W / 2, g.H - 14, "t = " + (2 * p).toFixed(1) + " s", { tone: "ink2" }); } },
+    { how: 3, title: "Equal rates: dynamic equilibrium", dur: 5,
+      text: "After about 12 s: [A] = 0.25, [B] = 0.75, and both rates are 0.075 mol/(L·s). The amounts no longer change, yet every second 0.075 mol/L of A turns into B and as much B turns back.",
+      draw(g, p) { const [a, b] = at(2 + 13 * g.seg(p, 0, 0.5)); tanks(g, a, b); g.chip(g.W / 2, g.H - 14, "t = " + (2 + 13 * g.seg(p, 0, 0.5)).toFixed(1) + " s", { tone: "ink2" }); } },
+    { how: 4, title: "Q reaches K", dur: 4.5,
+      text: "Now $k_f[\\mathrm{A}] = k_r[\\mathrm{B}]$, so $Q = [\\mathrm{B}]/[\\mathrm{A}] = 0.75/0.25 = 3 = k_f/k_r = K$. Starting from pure B gives the same ratio.",
+      draw(g, p) { const ts = L.linspace(0, 15, 60), x0 = 60, x1 = g.W - 30, yb = g.H - 36, yt = 30, X = (t) => x0 + (x1 - x0) * t / 15, Y = (q) => yb - (yb - yt) * Math.min(q, 6) / 6;
+        g.line([[x0, yb], [x1, yb]], { color: "axis" }); g.line([[x0, yb], [x0, yt]], { color: "axis" }); g.line([[x0, Y(3)], [x1, Y(3)]], { color: "ink2", dash: [6, 4] }); g.text(x1, Y(3) - 10, "K = 3", { size: 12, align: "right", color: "ink2" });
+        const n = Math.max(2, Math.round(60 * p)); g.line(ts.slice(0, n).map((t) => { const [a, b] = at(t); return [X(t), Y(b / a)]; }), { color: "s1", lw: 2.5 });
+        g.line(ts.slice(1, n).map((t) => { const [a, b] = at(t, 0, 1); return [X(t), Y(b / a)]; }), { color: "s2", lw: 2.5 });
+        g.text(X(7.5), Y(1.1), "from pure A", { size: 12, color: "s1", bold: true }); g.text(X(4), Y(5.6), "from pure B", { size: 12, color: "s2", bold: true }); g.text((x0 + x1) / 2, yb + 18, "time (s); Q = [B]/[A]", { size: 11, color: "ink2" }); } },
+    { how: 4, title: "Disturb it: add A", dur: 5,
+      text: "Add 0.50 mol/L of A: [A] = 0.75, [B] = 0.75, so $Q = 1 &lt; K$. The forward rate jumps to 0.225 while the reverse stays at 0.075, until a new balance at [A] = 0.375, [B] = 1.125 (Q = 3 again).",
+      draw(g, p) { const t = 12 * g.seg(p, 0.15, 1), [a, b] = at(t, 0.75, 0.75); tanks(g, a, b, { top: 1.3 }); g.chip(g.W / 2, g.H - 14, t < 0.01 ? "just after adding A" : t.toFixed(1) + " s after adding A", { tone: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch the two directions balance", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+L.preview(ui.els.play, () => { if (st.t >= st.tEnd - 1e-9) return false; advance(Math.min(st.tEnd, st.t + FRAME)); jiggle(); }, () => { init(); draw(); }, { draw });   // the finished example run, computed after load
+init(); draw();
+</script>
+</body></html>

@@ -120,7 +120,7 @@
   G("ideal gas law|ideal gas equation|equation of state of an ideal gas", "pV = NkT (or pV = nRT in moles): pressure times volume is proportional to the number of molecules and the absolute temperature.", "kinetic-theory");
   G("ideal gas|perfect gas", "A model gas whose molecules take up no room and do not attract each other; real gases behave like it at low density.", "kinetic-theory");
   G("Boltzmann constant", "The constant k = 1.380649 × 10⁻²³ J/K (exact in the SI) that converts a temperature into an energy per molecule.", "kinetic-theory");
-  G("Avogadro constant|Avogadro's number", "The number of particles in one mole: exactly 6.02214076 × 10²³ per mole.", "kinetic-theory");
+  G("Avogadro constant|Avogadro's number", "The number of particles in one mole: exactly 6.02214076 × 10²³ per mole.", "mole");
   G("molar gas constant|gas constant|universal gas constant", "R = 8.314 J/(mol K): the Boltzmann constant times the Avogadro constant, used in pV = nRT.", "kinetic-theory");
   G("rms speed|root-mean-square speed", "The square root of the average squared speed of the molecules, √(3kT/m) for a gas; for argon at 300 K about 433 m/s.", "kinetic-theory");
   G("absolute temperature|thermodynamic temperature", "Temperature measured from absolute zero, in kelvins; for a gas it is proportional to the average kinetic energy of its molecules.", "kinetic-theory");
@@ -278,6 +278,65 @@
   G("sublimation|sublimes", "Turning straight from a solid into a gas without becoming liquid, as carbon and arsenic do at atmospheric pressure.", "periodic-table");
   G("s block|p block|d block|f block", "The four parts of the periodic table named after the kind of electron orbital (s, p, d, f) that fills along each part of a row.", "periodic-table");
   G("neutron|neutrons", "The uncharged particle in the atomic nucleus, slightly heavier than the proton.", "periodic-table");
+
+  G("orbital|orbitals|atomic orbital|atomic orbitals", "A standing-wave state of an electron in an atom, labelled by its quantum numbers; it holds at most two electrons and is a cloud of probability, not a path.", "electron-configuration");
+  G("subshell|subshells", "The orbitals of one shell with the same type (s, p, d or f): 1, 3, 5 or 7 orbitals holding up to 2, 6, 10 or 14 electrons.", "electron-configuration");
+  G("electron shell|electron shells", "All the orbitals with the same principal quantum number n; shell n holds up to 2n² electrons.", "electron-configuration");
+  G("electron configuration|electron configurations|electronic configuration", "The list of which subshells of an atom hold how many electrons, such as iron's 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶.", "electron-configuration");
+  G("Pauli exclusion principle|Pauli principle|exclusion principle", "No two electrons in an atom can have all four quantum numbers the same, so one orbital holds at most two electrons, with opposite spins.", "electron-configuration");
+  G("Aufbau principle|building-up principle", "The rule that an atom's electrons fill the lowest-energy free places first, one electron at a time.", "electron-configuration");
+  G("Madelung rule|n + l rule", "The empirical filling order: subshells fill in order of increasing n + l, and for equal sums the smaller n first (4s before 3d).", "electron-configuration");
+  G("Hund's rule|Hund's rules|Hund's first rule", "In a subshell, electrons occupy empty orbitals singly with parallel spins before any orbital takes a second electron.", "electron-configuration");
+  G("electron spin|spin quantum number", "A built-in property of the electron with exactly two possible values along any direction, drawn as ↑ and ↓.", "electron-configuration");
+  G("magnetic quantum number", "The number m_l, from −l to +l, that tells which orbital of a subshell an electron occupies.", "electron-configuration");
+  G("angular momentum quantum number|azimuthal quantum number", "The number l (0, 1, 2, 3 for s, p, d, f) that gives an orbital's type and shape; it runs from 0 to n − 1.", "electron-configuration");
+  G("noble-gas core|noble gas core", "The inner electrons of an atom that repeat the configuration of the previous noble gas, written in brackets, as in [Ar] 4s² 3d⁶.", "electron-configuration");
+  G("valence electron|valence electrons", "The outer electrons of an atom, the ones that take part in chemical bonds.", "electron-configuration");
+  G("unpaired electron|unpaired electrons", "An electron alone in its orbital; atoms and ions with unpaired electrons are pulled into a magnetic field.", "electron-configuration");
+
+  G("chemical bond|chemical bonds", "The attraction that holds atoms together in a molecule or solid, made by electrons shared, transferred or pooled between them.", "chemical-bonds");
+  G("covalent bond|covalent bonds|covalent", "A bond in which two atoms share a pair of electrons that sits between their nuclei.", "chemical-bonds");
+  G("polar covalent bond|polar covalent|polar bond", "A covalent bond in which the shared electrons sit closer to the more electronegative atom, leaving small opposite charges at the two ends.", "chemical-bonds");
+  G("ionic bond|ionic bonds", "The attraction between oppositely charged ions formed when one atom in effect hands electrons to another, as in sodium chloride.", "chemical-bonds");
+  G("metallic bond|metallic bonding", "The bond in a metal: outer electrons leave their atoms and form a shared sea that holds a lattice of positive ions together.", "chemical-bonds");
+  G("electronegativity|electronegativities", "A number for how strongly an atom in a bond pulls on the bonding electrons; on Pauling's scale from caesium (0.79) to fluorine (3.98).", "chemical-bonds");
+  G("ion|ions", "An atom or group of atoms with more or fewer electrons than protons, so it carries an electric charge.", "chemical-bonds");
+  G("cation|cations", "A positive ion: an atom that has lost electrons, such as Na⁺.", "chemical-bonds");
+  G("anion|anions", "A negative ion: an atom that has gained electrons, such as Cl⁻.", "chemical-bonds");
+  G("partial charge|partial charges", "A fraction of the elementary charge carried by an atom at one end of a polar bond, written δ+ or δ−.", "chemical-bonds");
+  G("ionic character", "How far a bond is from equal sharing toward full transfer of the bonding electrons; Pauling estimated it as 1 − exp(−Δχ²/4).", "chemical-bonds");
+  G("octet rule", "The bookkeeping rule that atoms of light elements tend to bond until they have eight outer electrons, the outer shell of a noble gas.", "chemical-bonds");
+  G("bonding triangle|van Arkel–Ketelaar triangle|van Arkel-Ketelaar triangle", "A chart with the average electronegativity of two atoms across and their difference upwards; its corners are metallic, covalent and ionic bonding.", "chemical-bonds");
+  G("bond dissociation energy|bond energy|bond energies", "The energy needed to break a particular bond and separate the two atoms.", "chemical-bonds");
+  G("electron sea|sea of electrons", "The pooled outer electrons of a metal, free to move through the whole crystal.", "chemical-bonds");
+
+  G("mole|moles", "The SI unit of amount of substance: exactly 6.022 140 76 × 10²³ particles (atoms, molecules, ions or whatever is counted).", "mole");
+  G("molar mass|molar masses", "The mass of one mole of a substance, in grams per mole; numerically equal to its formula mass in daltons (water: 18.015 g/mol).", "mole");
+  G("amount of substance", "The quantity measured in moles: how many particles a sample holds, counted in units of the Avogadro constant.", "mole");
+  G("molar mass constant", "The constant M_u ≈ 1 g/mol that turns a relative formula mass into a molar mass; since 2019 it is measured, 1.000 000 001 05 × 10⁻³ kg/mol.", "mole");
+  G("formula unit|formula units", "The smallest repeating group given by a formula of an ionic solid, such as one Na⁺ with one Cl⁻ for NaCl.", "mole");
+  G("relative formula mass|relative molecular mass|molecular mass|formula mass", "The sum of the standard atomic weights of the atoms in a formula, a pure number (water: 18.015).", "mole");
+
+  G("collision theory", "The model of reaction rates in which molecules react only when they collide with enough energy and in a suitable orientation.", "collision-theory");
+  G("activation energy|activation energies", "The energy barrier a collision must overcome for a reaction to happen, usually given in kJ/mol.", "collision-theory");
+  G("reaction rate|rate of reaction|reaction rates", "How fast reactants are used up or products made, for example in moles per litre per second.", "collision-theory");
+  G("rate constant|rate constants", "The factor k in a rate law that sets how fast a reaction runs at given concentrations; it depends strongly on temperature.", "collision-theory");
+  G("Arrhenius equation|Arrhenius law", "The rule k = A e^(−Ea/RT): a rate constant grows exponentially as the temperature rises, set by the activation energy Ea.", "collision-theory");
+  G("pre-exponential factor|frequency factor", "The prefactor A in the Arrhenius equation: how often molecules meet in a reacting orientation.", "collision-theory");
+  G("steric factor|orientation factor", "The fraction p of sufficiently energetic collisions in which the molecules hit each other the right way round to react.", "collision-theory");
+  G("catalyst|catalysts", "A substance that speeds up a reaction by offering a path with a lower activation energy, without being used up.", "collision-theory");
+  G("collision frequency|collision rate", "The number of collisions per second, for one molecule or between two kinds of molecules in a given volume.", "collision-theory");
+  G("collision cross-section", "The target area for a collision between two molecules, π d² with d the distance between their centres at contact.", "collision-theory");
+  G("reduced mass", "The combination μ = m₁m₂/(m₁ + m₂) that describes the relative motion of two colliding bodies.", "collision-theory");
+  G("line of centres", "The straight line through the centres of two colliding molecules at the moment they touch.", "collision-theory");
+
+  G("dynamic equilibrium", "The state of a reversible reaction in which the forward and reverse reactions still run but at equal rates, so the amounts no longer change.", "chemical-equilibrium");
+  G("equilibrium constant", "The value K of the reaction quotient once equilibrium is reached: products over reactants, each concentration raised to its coefficient. It depends on temperature only.", "chemical-equilibrium");
+  G("reaction quotient", "The same products-over-reactants ratio as the equilibrium constant, but taken at any moment. Below K the reaction runs forward, above K it runs back.", "chemical-equilibrium");
+  G("law of mass action", "The rule that the rate of an elementary step is proportional to the concentrations of its reactants, which leads to a fixed ratio K at equilibrium (Guldberg and Waage, 1864).", "chemical-equilibrium");
+  G("Le Chatelier's principle|Le Châtelier's principle", "A disturbed equilibrium shifts in the direction that partly undoes the disturbance, for example adding reactant makes more product.", "chemical-equilibrium");
+  G("reversible reaction", "A chemical reaction that runs in both directions, reactants to products and products back to reactants.", "chemical-equilibrium");
+  G("Gillespie algorithm|stochastic simulation algorithm", "A way to simulate reactions one molecular event at a time: draw a random waiting time from the total rate, then pick which reaction happens with probability proportional to its rate.", "chemical-equilibrium");
 
   window.GLOSSARY = out;
 })();

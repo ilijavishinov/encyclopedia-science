@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electron configuration and the Pauli principle</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="electron-configuration" data-noterms="range">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of an atom as a block of flats with the nucleus in the basement. Each flat (an orbital) has room for two tenants, and two tenants of one flat must be of opposite kinds: one "spin up", one "spin down". Electrons move in one at a time and always take the lowest free flat, because lower means more tightly held. When a floor has several flats of the same height, newcomers take an empty flat of their own before anyone doubles up. Follow these house rules from hydrogen (one electron) to oganesson (118) and you rebuild the periodic table: a new row starts whenever a new floor (shell) opens, and the shape of each part of the table, two columns wide, six, ten or fourteen, is the number of places on the floor being filled.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Electrons live in orbitals, grouped into subshells named by their shell number $n$ and their type: s, p, d and f subshells have 1, 3, 5 and 7 orbitals.</li>
+    <li>Pauli's rule: one orbital holds at most two electrons, and then their spins are opposite. So a subshell holds 2, 6, 10 or 14 electrons.</li>
+    <li>Each new electron takes the lowest-energy free place; the order is 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p, 5s, … (the $n + l$ rule).</li>
+    <li>Hund's rule: inside a subshell the electrons first spread out, one per orbital with parallel spins, and only then pair up.</li>
+    <li>The subshell being filled decides the element's block (s, p, d or f) and its place in the table; elements in one column share their outer configuration. Twenty atoms, such as chromium and copper, deviate a little from the simple order.</li>
+  </ol>
+</div>
+<h2>From shells of 2, 8, 18 to Pauli's rule</h2>
+<p>By the early 1920s chemists and physicists knew that electrons come in groups. Gilbert Lewis (1916) suggested that atoms like to hold eight outer electrons, Irving Langmuir (1919) arranged electrons in shells, and Niels Bohr (1922) built the atoms up one electron at a time, with closed shells of 2, 8 and 18 electrons. That "building-up" idea is still called by Bohr's German word, the Aufbau principle. Nobody knew why a shell should close at those numbers. In 1924 Edmund Stoner noticed that the number of separate energy levels that an alkali atom's outer electron can occupy in a magnetic field matches the number of electrons in the closed shell with the same $n$.</p>
+<p>In 1925 Wolfgang Pauli turned this into a rule. He gave each electron four quantum numbers, the fourth a strange "two-valued" one, and stated that no two electrons in an atom can have all four the same. Later that year Samuel Goudsmit and George Uhlenbeck identified the two-valued number as the electron's spin. With the shapes of the orbitals from the Schrödinger equation (1926), the rule explains the length of every row of the <a href="../../10-matter-periodic-table/periodic-table/index.html">periodic table</a>. Pauli received the 1945 Nobel Prize in Physics for it. The principle is also why matter takes up room at all: electrons cannot all crowd into the lowest orbital, so atoms have a size and resist being squeezed (a rigorous proof that ordinary matter is stable because of it came from Freeman Dyson and Andrew Lenard in 1967).</p>
+$$ n = 1, 2, 3, \dots \qquad l = 0, 1, \dots, n-1 \qquad m_l = -l, \dots, +l \qquad m_s = +\tfrac12 \text{ or } -\tfrac12 $$
+<span class="fx"><b>In words:</b> four numbers label each place for an electron. The principal number $n$ is the shell, the same $n$ as the <a href="../../09-atoms-nuclei-cosmos/bohr-hydrogen/index.html">Bohr levels</a> of hydrogen. The number $l$ gives the orbital's type, written as a letter: $l = 0, 1, 2, 3$ are s, p, d, f. For each $l$ there are $2l + 1$ orbitals, one for each value of $m_l$, and each orbital takes the two spins. Pauli's exclusion principle: no two electrons in one atom share all four numbers.<span class="sym">$n$ — principal quantum number (shell); $l$ — angular momentum quantum number (subshell type); $m_l$ — magnetic quantum number (which orbital); $m_s$ — spin quantum number; all without units</span></span>
+$$ \text{electrons in a subshell} \le 2(2l+1) = 2,\ 6,\ 10,\ 14 \qquad \text{electrons in shell } n \le 2n^2 = 2,\ 8,\ 18,\ 32 $$
+<span class="fx"><b>In words:</b> count the places. An s subshell has one orbital, so two electrons; p has three orbitals, so six; d has five, so ten; f has seven, so fourteen. A whole shell holds twice the square of its number. These are the widths of the table's blocks (2, 6, 10 and 14 columns) and its row lengths 2, 8, 18 and 32.<span class="sym">$l$ — subshell type (0 to 3); $n$ — shell number</span></span>
+<h2>The filling order</h2>
+<p>In hydrogen all orbitals of one shell have the same energy. In an atom with many electrons they do not: an s electron spends part of its time very close to the nucleus, inside the inner electrons, so it is held more tightly than a p electron of the same shell, and a p more tightly than a d. The splitting is large enough that the 4s subshell fills before 3d, and 6s before 4f. Erwin Madelung stated the empirical rule in 1936 (Charles Janet and Vladimir Karapetoff had published it in 1930):</p>
+$$ \text{fill in order of increasing } n + l; \quad \text{for equal } n + l, \text{ the smaller } n \text{ first} $$
+<span class="fx"><b>In words:</b> add the two numbers and fill the smallest sum first. 4s has $4 + 0 = 4$ and 3d has $3 + 2 = 5$, so 4s comes first; 3d, 4p and 5s all have the sum 5 and come in the order of their $n$. The result is the sequence 1s 2s 2p 3s 3p 4s 3d 4p 5s 4d 5p 6s 4f 5d 6p 7s 5f 6d 7p, which holds exactly 118 electrons.<span class="sym">$n$ — shell number; $l$ — subshell type</span></span>
+<p>Within one subshell, Hund's first rule (Friedrich Hund, around 1925) says the lowest-energy arrangement has the most unpaired electrons, all with parallel spins: nitrogen's three 2p electrons sit in three different orbitals, pointing the same way, and only the fourth (oxygen) pairs up. Electrons in separate orbitals avoid each other and are less screened from the nucleus. Atoms and ions with unpaired electrons are magnetic: a magnetic field pulls on them, which is one way of counting unpaired electrons in the laboratory.</p>
+<h2>Reading a configuration</h2>
+<p>A configuration lists the occupied subshells with the number of electrons as a superscript: iron is 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Because the inner part repeats the previous noble gas, it is shortened to iron = [Ar] 4s² 3d⁶. Some books (and NIST's tables) write the subshells in order of $n$, [Ar] 3d⁶ 4s²; it is the same configuration. The electrons beyond the noble-gas core are the ones that take part in chemistry: sodium's single 3s electron is easy to remove (ionisation energy 5.14 eV, against 21.56 eV for neon's closed shell), which is why sodium forms Na⁺ ions so readily. Elements of one column have the same outer pattern: lithium 2s¹, sodium 3s¹, potassium 4s¹.</p>
+<p>The rule is not perfect. Comparing it with the measured ground states (NIST's tables) gives 20 exceptions: chromium [Ar] 4s¹ 3d⁵ and copper [Ar] 4s¹ 3d¹⁰ instead of 4s² 3d⁴ and 4s² 3d⁹, then niobium, molybdenum, ruthenium, rhodium, palladium (with no 5s electron at all), silver, platinum and gold, lanthanum, cerium and gadolinium, actinium, thorium, protactinium, uranium, neptunium and curium, and lawrencium, whose last electron goes into 7p. Where 3d and 4s (or 4d and 5s) are almost equal in energy, small effects decide; half-filled and filled d subshells are often favoured, but there is no simple rule that predicts every case. In ions the order changes again: the 4s electrons leave first, so Fe²⁺ is [Ar] 3d⁶.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Electrons orbit the nucleus like planets."</b> An orbital is not a path. It is a standing wave, a cloud that tells where the electron is likely to be found (see <a href="../../08-relativity-quantum/particle-in-a-box/index.html">the particle in a box</a> for the simplest standing waves). The boxes in the diagram are places in a list, not positions in space.</li>
+  <li><b>"Spin means the electron is a tiny spinning ball."</b> Spin is a built-in property with exactly two possible values along any direction, like charge is a built-in property. The arrows ↑ and ↓ are a bookkeeping picture of those two values.</li>
+  <li><b>"4s is always lower in energy than 3d."</b> It fills first in potassium and calcium, but when transition metals form ions the 4s electrons are the first to leave (Fe²⁺ is [Ar] 3d⁶): once the 3d orbitals hold electrons, the order of their energies is not the order of filling.</li>
+  <li><b>"Every element follows the filling order."</b> Twenty of the 108 elements with tabulated ground states do not, and the box picture itself is a simplification (see About the model).</li>
+</ul></div>
+<p><b>About the model.</b> The box diagram is the one-electron picture of chemistry textbooks: each electron is given its own orbital, and the spin arrows follow Hund's rule. The filling order is drawn as a ladder of equal steps, not to scale: real orbital energies shift from atom to atom, which is why the exceptions exist. "Measured" uses the ground-state configurations of NIST's Atomic Spectra Database (W. C. Martin and coworkers) for Z = 1 to 108; for the heaviest elements these are partly from calculations, and from Z = 109 on the lab shows the rule's prediction. The count of unpaired electrons from Hund's rule matches the total spin of NIST's ground level for every element where that level is given in the usual (LS) notation, except cerium, whose 4f and 5d electrons pair into a state of zero total spin. The table is laid out by the rule, with lanthanum to ytterbium in the f rows and lutetium and lawrencium in group 3 (one of the layouts in use). First ionisation energies are NIST's measured values (some of the heaviest are estimates).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Start at iron (Z = 26): [Ar] 4s² 3d⁶, four unpaired electrons, d block, period 4, group 8. Go down to Z = 24: chromium is flagged as an exception, [Ar] 4s¹ 3d⁵ with 6 unpaired electrons instead of the rule's 4s² 3d⁴ with 4. Switch to "Madelung rule only" and the red marks disappear.</li>
+  <li>Step from argon (18) to potassium (19), calcium (20) and scandium (21): the 19th and 20th electrons go into 4s, and only the 21st opens 3d, which is where the ten-wide d block starts in the table.</li>
+  <li>In the ionisation chart, the peaks are the noble gases (helium 24.59 eV, neon 21.56 eV, argon 15.76 eV) and each is followed by a deep drop to an alkali metal (lithium 5.39 eV, sodium 5.14 eV, potassium 4.34 eV): a new shell has started.</li>
+  <li>Press "Next exception" repeatedly and read the rule's prediction for each of the 20 cases. Palladium (46) is the odd one: [Kr] 4d¹⁰, with an empty 5s. Press ▶ to build all 118 elements one by one.</li>
+</ul></div>
+<div class="refs">References: W. Pauli, "Über den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren", Zeitschrift für Physik 31, 765–783 (1925); E. C. Stoner, "The distribution of electrons among atomic levels", Philosophical Magazine 48, 719–736 (1924); W. C. Martin, A. Musgrove, S. Kotochigova and J. E. Sansonetti, "Ground Levels and Ionization Energies for the Neutral Atoms" (NIST Standard Reference Database 111, now in the NIST Atomic Spectra Database, data accessed 2026); OpenStax, "Chemistry 2e", chapter 6.4 (Electronic structure of atoms) (2019); P. Atkins, J. de Paula and J. Keeler, "Atkins' Physical Chemistry", 11th edition (Oxford University Press, 2018), chapter on atomic structure; E. Scerri, "The Periodic Table: Its Story and Its Significance", 2nd edition (Oxford University Press, 2020).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const SYM = "H He Li Be B C N O F Ne Na Mg Al Si P S Cl Ar K Ca Sc Ti V Cr Mn Fe Co Ni Cu Zn Ga Ge As Se Br Kr Rb Sr Y Zr Nb Mo Tc Ru Rh Pd Ag Cd In Sn Sb Te I Xe Cs Ba La Ce Pr Nd Pm Sm Eu Gd Tb Dy Ho Er Tm Yb Lu Hf Ta W Re Os Ir Pt Au Hg Tl Pb Bi Po At Rn Fr Ra Ac Th Pa U Np Pu Am Cm Bk Cf Es Fm Md No Lr Rf Db Sg Bh Hs Mt Ds Rg Cn Nh Fl Mc Lv Ts Og".split(" ");
+const NAME = "hydrogen helium lithium beryllium boron carbon nitrogen oxygen fluorine neon sodium magnesium aluminium silicon phosphorus sulfur chlorine argon potassium calcium scandium titanium vanadium chromium manganese iron cobalt nickel copper zinc gallium germanium arsenic selenium bromine krypton rubidium strontium yttrium zirconium niobium molybdenum technetium ruthenium rhodium palladium silver cadmium indium tin antimony tellurium iodine xenon caesium barium lanthanum cerium praseodymium neodymium promethium samarium europium gadolinium terbium dysprosium holmium erbium thulium ytterbium lutetium hafnium tantalum tungsten rhenium osmium iridium platinum gold mercury thallium lead bismuth polonium astatine radon francium radium actinium thorium protactinium uranium neptunium plutonium americium curium berkelium californium einsteinium fermium mendelevium nobelium lawrencium rutherfordium dubnium seaborgium bohrium hassium meitnerium darmstadtium roentgenium copernicium nihonium flerovium moscovium livermorium tennessine oganesson".split(" ");
+// first ionisation energies in eV, Z = 1..108 (NIST Atomic Spectra Database)
+const IE = [13.598,24.587,5.392,9.323,8.298,11.26,14.534,13.618,17.423,21.565,5.139,7.646,5.986,8.152,10.487,10.36,12.968,15.76,4.341,6.113,6.561,6.828,6.746,6.767,7.434,7.902,7.881,7.64,7.726,9.394,5.999,7.899,9.789,9.752,11.814,14.0,4.177,5.695,6.217,6.634,6.759,7.092,7.119,7.361,7.459,8.337,7.576,8.994,5.786,7.344,8.608,9.01,10.451,12.13,3.894,5.212,5.577,5.539,5.47,5.525,5.582,5.644,5.67,6.15,5.864,5.939,6.021,6.108,6.184,6.254,5.426,6.825,7.55,7.864,7.834,8.438,8.967,8.959,9.226,10.438,6.108,7.417,7.286,8.418,9.318,10.748,4.073,5.278,5.38,6.307,5.89,6.194,6.266,6.026,5.974,5.992,6.198,6.282,6.368,6.5,6.58,6.626,4.96,6.02,6.8,7.8,7.7,7.6];
+// measured ground states that differ from the Madelung rule (NIST): only the subshells that differ
+const EXC = { 24: "4s1 3d5", 29: "4s1 3d10", 41: "5s1 4d4", 42: "5s1 4d5", 44: "5s1 4d7", 45: "5s1 4d8", 46: "5s0 4d10", 47: "5s1 4d10", 57: "4f0 5d1", 58: "4f1 5d1", 64: "4f7 5d1", 78: "6s1 5d9", 79: "6s1 5d10", 89: "5f0 6d1", 90: "5f0 6d2", 91: "5f2 6d1", 92: "5f3 6d1", 93: "5f4 6d1", 96: "5f7 6d1", 103: "6d0 7p1" };
+const EXZ = Object.keys(EXC).map(Number);
+const LT = "spdf", NG = [2, 10, 18, 36, 54, 86], BLC = ["s8", "s3", "s4", "s7"];
+const SUB = [];
+for (let n = 1; n <= 7; n++) for (let l = 0; l < Math.min(n, 4); l++) SUB.push([n, l]);
+SUB.sort((a, b) => a[0] + a[1] - b[0] - b[1] || a[0] - b[0]);
+SUB.length = 19;   // 1s … 7p holds 118 electrons
+const CAP = SUB.map(([, l]) => 2 * (2 * l + 1));
+const subName = (i) => SUB[i][0] + LT[SUB[i][1]];
+const SUP = "⁰¹²³⁴⁵⁶⁷⁸⁹", sup = (k) => String(k).split("").map((d) => SUP[+d]).join("");
+function madelung(Z) { const c = SUB.map(() => 0); let left = Z; for (let i = 0; i < SUB.length && left > 0; i++) { c[i] = Math.min(left, CAP[i]); left -= c[i]; } return c; }
+function measured(Z) {
+  const c = madelung(Z), e = EXC[Z];
+  if (e) e.split(" ").forEach((t) => { const m = t.match(/^(\d)([spdf])(\d+)$/); c[SUB.findIndex(([n, l]) => n === +m[1] && l === LT.indexOf(m[2]))] = +m[3]; });
+  return c;
+}
+const confOf = (Z, mode) => ((mode || ui.v.mode) === "nist" && Z <= 108 ? measured(Z) : madelung(Z));
+const confStr = (c, from = 0) => c.map((k, i) => (i >= from && k > 0 ? subName(i) + sup(k) : "")).filter(Boolean).join(" ");
+function shorthand(Z, c) {
+  const core = NG.filter((g) => g < Z).pop();
+  if (!core) return confStr(c);
+  const cc = madelung(core);
+  return "[" + SYM[core - 1] + "] " + c.map((k, i) => (cc[i] === 0 && k > 0 ? subName(i) + sup(k) : "")).filter(Boolean).join(" ");
+}
+const unpairedOf = (c) => c.reduce((s, k, i) => { const m = 2 * SUB[i][1] + 1; return s + (k <= m ? k : 2 * m - k); }, 0);
+function position(Z) {   // block, period and group from the rule (as the table is laid out)
+  const c = madelung(Z); let li = 0; c.forEach((k, i) => { if (k > 0) li = i; });
+  const [n, l] = SUB[li], k = c[li], period = Math.max(...SUB.filter((s, i) => c[i] > 0).map((s) => s[0]));
+  const group = l === 0 ? (Z === 2 ? 18 : k) : l === 1 ? 12 + k : l === 2 ? 2 + k : null;
+  return { block: LT[l], l, period, group, fcol: l === 3 ? k : null };
+}
+
+const P = new L.Plot("#c", { height: 430, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const Rp = new L.Plot("#c3", { height: 190, xlim: [0, 110], ylim: [0, 26], pad: { l: 46, r: 12, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  Z: { label: "atomic number Z (number of electrons)", min: 1, max: 118, step: 1, value: 26, fmt: (v) => v + " (" + SYM[v - 1] + ", " + NAME[v - 1] + ")" },
+  mode: { type: "select", label: "configuration", options: { nist: "measured ground state (NIST)", rule: "Madelung rule only" }, value: "nist" },
+  btns: { type: "buttons", items: [{ label: "▶ Build up from hydrogen", primary: true, id: "play" }, { label: "Next exception", onClick: () => { const z = EXZ.find((q) => q > ui.v.Z) || EXZ[0]; ui.set("Z", z, false); if (ui.v.mode !== "nist") ui.set("mode", "nist", false); draw(); } }] },
+}, () => draw());
+
+const hund = (k, m, j) => [j < Math.min(k, m), j < k - m];   // [up, down] in orbital j of a subshell with k electrons
+function arrowPx(c, x, y0, y1, up, color, lw) {
+  c.strokeStyle = color; c.fillStyle = color; c.lineWidth = lw;
+  c.beginPath(); c.moveTo(x, y0); c.lineTo(x, y1); c.stroke();
+  const ty = up ? y1 : y0, d = up ? 1 : -1, h = Math.max(2.5, Math.abs(y1 - y0) * 0.3);
+  c.beginPath(); c.moveTo(x, ty - d * 0.5); c.lineTo(x - h * 0.45, ty + d * h); c.lineTo(x + h * 0.45, ty + d * h); c.closePath(); c.fill();
+}
+function drawLadder() {
+  const c = P.ctx, W = P.X(1) - P.X(0), H = P.Y(0) - P.Y(1), Z = ui.v.Z, cf = confOf(Z), rule = madelung(Z);
+  const prev = Z > 1 ? confOf(Z - 1) : SUB.map(() => 0), mode = ui.v.mode;
+  P.clear();
+  const rowH = (H - 34) / SUB.length, gap = 12, note = W > 520 ? 118 : 0;
+  const b = Math.max(7, Math.min(rowH - 3, (W - 70 - 3 * gap - note) / 16));
+  const xl = (l) => 52 + [0, 1, 4, 9][l] * b + l * gap, yRow = (i) => H - 22 - (i + 0.5) * rowH;
+  c.save();
+  c.strokeStyle = L.col("ink2"); c.fillStyle = L.col("ink2"); c.lineWidth = 1.2;
+  c.beginPath(); c.moveTo(10, H - 18); c.lineTo(10, 14); c.stroke();
+  c.beginPath(); c.moveTo(10, 8); c.lineTo(6, 16); c.lineTo(14, 16); c.closePath(); c.fill();
+  c.translate(22, H / 2); c.rotate(-Math.PI / 2); c.font = "11px sans-serif"; c.textAlign = "center"; c.fillText("energy (filling order, not to scale)", 0, 0); c.restore();
+  c.save(); c.font = "11px sans-serif"; c.fillStyle = L.col("ink2"); c.textAlign = "center";
+  ["s", "p", "d", "f"].forEach((t, l) => { c.fillStyle = L.col(BLC[l]); c.font = "700 12px sans-serif"; c.fillText(t, xl(l) + (2 * l + 1) * b / 2, H - 6); });
+  c.restore();
+  SUB.forEach(([n, l], i) => {
+    const m = 2 * l + 1, y = yRow(i), x0 = xl(l), k = cf[i], col = L.col(BLC[l]);
+    const differs = mode === "nist" && Z <= 108 && k !== rule[i], changed = k !== prev[i];
+    c.save(); c.font = "600 " + Math.min(12, rowH * 0.62) + "px sans-serif"; c.fillStyle = k > 0 ? L.col("ink") : L.col("ink2"); c.textAlign = "right"; c.textBaseline = "middle";
+    c.fillText(n + LT[l], x0 - 5, y); c.restore();
+    for (let j = 0; j < m; j++) {
+      const bx = x0 + j * b, by = y - b / 2;
+      c.fillStyle = k > 0 ? L.rgba(col, L.isDark() ? 0.32 : 0.22) : L.col("surface"); c.fillRect(bx, by, b, b);
+      c.strokeStyle = differs ? L.col("s8") : changed ? L.col("s1") : L.col("ink2"); c.lineWidth = differs || changed ? 2 : 0.8; c.strokeRect(bx + 0.5, by + 0.5, b - 1, b - 1);
+      const [up, dn] = hund(k, m, j);
+      if (up) arrowPx(c, bx + b * 0.33, by + b * 0.85, by + b * 0.15, true, L.col("ink"), 1.1);
+      if (dn) arrowPx(c, bx + b * 0.67, by + b * 0.15, by + b * 0.85, false, L.col("ink"), 1.1);
+    }
+    if (note && (differs || (k > 0 && i === lastIdx(cf)))) {
+      c.save(); c.font = "11px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle"; c.fillStyle = differs ? L.col("s8") : L.col("ink2");
+      c.fillText(differs ? "rule: " + subName(i) + sup(rule[i]) + ", measured " + subName(i) + sup(k) : k + " of " + CAP[i] + " places", xl(3) + 7 * b + 8, y); c.restore();
+    }
+  });
+  c.save(); c.font = "700 13px sans-serif"; c.fillStyle = L.col("ink"); c.textAlign = "right"; c.textBaseline = "top";
+  c.fillText(SYM[Z - 1] + " (Z = " + Z + "): " + shorthand(Z, cf), W - 8, 8);
+  c.font = "11px sans-serif"; c.fillStyle = L.col("ink2");
+  c.fillText(Z > 108 && mode === "nist" ? "no measured value: rule prediction" : mode === "nist" ? (EXC[Z] ? "exception to the Madelung rule" : "measured = Madelung rule") : "Madelung rule", W - 8, 26);
+  c.restore();
+}
+function lastIdx(cf) { let li = -1; cf.forEach((k, i) => { if (k > 0) li = i; }); return li; }
+function drawTable() {
+  const c = Q.ctx, W = Q.X(1) - Q.X(0), H = Q.Y(0) - Q.Y(1), Z = ui.v.Z, me = position(Z);
+  Q.clear();
+  const s = Math.min((W - 20) / 18, (H - 16) / 9.5), x0 = (W - 18 * s) / 2, y0 = 6;
+  const cell = (z) => { const p = position(z); return p.l === 3 ? [x0 + (2 + p.fcol - 1) * s, y0 + (p.period + 1.5) * s] : [x0 + (p.group - 1) * s, y0 + (p.period - 1) * s]; };
+  for (let z = 1; z <= 118; z++) {
+    const p = position(z), [x, y] = cell(z), col = L.col(BLC[p.l]), on = z <= Z;
+    c.fillStyle = on ? L.rgba(col, z === Z ? 0.95 : L.isDark() ? 0.5 : 0.38) : L.rgba(col, 0.08);
+    c.fillRect(x + 1, y + 1, s - 2, s - 2);
+    if (z === Z) { c.strokeStyle = L.col("ink"); c.lineWidth = 2.2; c.strokeRect(x + 1, y + 1, s - 2, s - 2); }
+    if (EXC[z] && on) { c.fillStyle = L.col("s8"); c.beginPath(); c.arc(x + s - 4.5, y + 4.5, 2.2, 0, 7); c.fill(); }
+    if (s >= 15) { c.fillStyle = on ? L.col("ink") : L.col("ink2"); c.font = (z === Z ? "700 " : "") + Math.min(11, s * 0.42) + "px sans-serif"; c.textAlign = "center"; c.textBaseline = "middle"; c.fillText(SYM[z - 1], x + s / 2, y + s / 2 + 0.5); }
+  }
+  c.fillStyle = L.col("ink2"); c.font = "11px sans-serif"; c.textAlign = "left"; c.textBaseline = "middle";
+  c.fillText(me.block + " block, period " + me.period + (me.group ? ", group " + me.group : ", f row"), x0 + 2.2 * s, y0 + 0.5 * s);
+}
+function drawIE() {
+  const Z = ui.v.Z;
+  Rp.clear().axes({ xlabel: "atomic number Z", ylabel: "1st ionisation energy (eV)" });
+  NG.forEach((z) => { Rp.vline(z, { color: L.col("s5"), dash: [2, 3], width: 1 }); Rp.text(SYM[z - 1], z, 24.8, { size: 9.5, color: L.col("s5") }); });
+  Rp.line(IE.map((v, i) => i + 1), IE, { color: L.col("s1"), width: 1.6 });
+  if (Z <= 108) Rp.dot(Z, IE[Z - 1], { r: 6, color: L.col("s2") });
+}
+function draw() {
+  drawLadder(); drawTable(); drawIE();
+  const Z = ui.v.Z, cf = confOf(Z), rule = madelung(Z), p = position(Z), un = unpairedOf(cf), nmax = Math.max(...SUB.filter((s, i) => cf[i] > 0).map((s) => s[0]));
+  const core = NG.filter((g) => g < Z).pop() || 0;
+  const status = ui.v.mode === "rule" ? "(showing the rule)" : Z > 108 ? "no measured value; rule prediction shown" : EXC[Z] ? "exception: the rule predicts " + shorthand(Z, rule) + " (" + unpairedOf(rule) + " unpaired)" : "follows the Madelung rule";
+  const ro = {
+    "element": NAME[Z - 1] + " (" + SYM[Z - 1] + "), Z = " + Z,
+    "configuration": confStr(cf),
+    "noble-gas shorthand": shorthand(Z, cf),
+    "measured vs rule": status,
+    "block, period, group": p.block + " block, period " + p.period + (p.group ? ", group " + p.group : " (f row)"),
+    "electrons beyond the noble-gas core": String(Z - core),
+    "unpaired electrons (Hund)": un + (Z === 58 && ui.v.mode === "nist" ? " in the box picture; the measured ground level has zero total spin" : ""),
+    "1st ionisation energy": Z <= 108 ? IE[Z - 1].toFixed(3) + " eV" : "no value",
+  };
+  if (p.block === "s" || p.block === "p") ro["electrons in the outer shell (n = " + nmax + ")"] = String(cf.reduce((s, k, i) => s + (SUB[i][0] === nmax ? k : 0), 0));
+  L.readout("#ro", ro);
+}
+P.ondraw = draw; Q.ondraw = draw; Rp.ondraw = draw;
+L.legend("#leg", [{ label: "s subshell", color: L.col("s8") }, { label: "p", color: L.col("s3") }, { label: "d", color: L.col("s4") }, { label: "f", color: L.col("s7") }, { label: "changed from Z − 1", color: L.col("s1"), kind: "line" }, { label: "differs from the rule", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg2", [{ label: "elements 1 … Z built so far", color: L.col("s4") }, { label: "not yet", color: L.rgba(L.col("s4"), 0.15) }, { label: "exception to the rule", color: L.col("s8"), kind: "dot" }]);
+L.legend("#leg3", [{ label: "1st ionisation energy (NIST)", color: L.col("s1"), kind: "line" }, { label: "noble gases", color: L.col("s5"), kind: "dash" }, { label: "this element", color: L.col("s2"), kind: "dot" }]);
+let acc = 0;
+const loop = L.loop((dt) => { acc += dt; if (acc < 0.4) return; acc = 0; const z = ui.v.Z >= 118 ? 1 : ui.v.Z + 1; ui.set("Z", z, false); draw(); if (z >= 118) return false; });
+L.playButton(ui.els.play, loop, ["▶ Build up from hydrogen", "⏸ Pause"]);
+function init() { acc = 0; }
+
+// mechanism flow: building atoms up to chromium in the seven lowest subshells
+(() => {
+  const N7 = 7;   // 1s 2s 2p 3s 3p 4s 3d
+  const geo = (g, x0 = null, wmax = 0) => { const rh = Math.min(36, (g.H - 30) / (N7 + 0.4)), b = Math.min(30, rh - 4, wmax ? (wmax - 24) / 9 : 99), xs = x0 == null ? g.W * 0.08 + 34 : x0;
+    return { rh, b, xl: (l) => xs + [0, 1, 4][l] * b + l * 10, y: (i) => g.H - 24 - (i + 0.5) * rh }; };
+  const arrow = (g, x, yA, yB, up, color) => { g.line([[x, yA], [x, yB]], { color, lw: 1.8 }); const t = up ? yB : yA, d = up ? 1 : -1; g.line([[x - 3, t + 5 * d], [x, t], [x + 3, t + 5 * d]], { color, lw: 1.8 }); };
+  function ladder(g, cnt, o = {}) {   // cnt: electrons in the 7 subshells; o.hl: subshell to highlight; o.x0, o.bad
+    const G = geo(g, o.x0, o.wmax);
+    for (let i = 0; i < N7; i++) {
+      const [n, l] = SUB[i], m = 2 * l + 1, y = G.y(i), x0 = G.xl(l), k = cnt[i] || 0;
+      g.text(x0 - 8, y + 1, n + LT[l], { size: 12, bold: true, align: "right", color: k ? "ink" : "ink2" });
+      for (let j = 0; j < m; j++) {
+        const bx = x0 + j * G.b, by = y - G.b / 2;
+        g.box(bx, by, G.b, G.b, { fill: k ? null : "surface", tone: k ? BLC[l] : null, r: 2, lw: o.hl === i ? 2.4 : 1, stroke: o.bad === i ? "s8" : o.hl === i ? "ink" : "axis", alpha: o.dim && o.hl !== i ? 0.45 : 1 });
+        const [up, dn] = hund(k, m, j);
+        if (up) arrow(g, bx + G.b * 0.33, by + G.b * 0.82, by + G.b * 0.18, true, "ink");
+        if (dn) arrow(g, bx + G.b * 0.67, by + G.b * 0.18, by + G.b * 0.82, false, "ink");
+      }
+    }
+    return G;
+  }
+  const fill = (Z) => madelung(Z).slice(0, N7);
+  const slotXY = (g, Z, G) => {   // where electron number Z lands (Madelung + Hund), in flow pixels
+    const c = madelung(Z), i = lastIdx(c), m = 2 * SUB[i][1] + 1, k = c[i] - 1, j = k < m ? k : k - m, up = k < m;
+    return [G.xl(SUB[i][1]) + j * G.b + G.b * (up ? 0.33 : 0.67), G.y(i), i];
+  };
+  const confLine = (Z) => SYM[Z - 1] + " (Z = " + Z + "):  " + confStr(madelung(Z));
+  const drop = (g, p, Zfrom, Zto) => {   // electrons Zfrom+1 … Zto fall in one after another
+    const n = Zto - Zfrom, u = p * n, k = Math.min(n, Math.floor(u)), cur = Zfrom + k;
+    const G = ladder(g, fill(cur), { hl: cur > 0 ? lastIdx(madelung(cur)) : -1 });
+    if (k < n) { const [x, y] = slotXY(g, cur + 1, G), t = g.ease(u - k); g.dot(x, g.lerp(14, y, t), 5, { tone: "s1" }); }
+    g.text(g.W * 0.97, 22, confLine(Math.max(1, cur)), { size: 12.5, bold: true, align: "right" });
+    return G;
+  };
+  const steps = [
+    { how: 0, title: "Orbitals come in subshells", dur: 3.5,
+      text: "The seven lowest subshells, lowest energy at the bottom. Each box is one orbital: an s subshell has 1, p has 3, d has 5 (and f, higher up, has 7).",
+      draw(g, p) { const G = ladder(g, []); [[0, "1 orbital"], [2, "3 orbitals"], [6, "5 orbitals"]].forEach(([i, t], q) => g.chip(G.xl(2) + 5 * G.b + 60, G.y(i), t, { tone: BLC[SUB[i][1]], alpha: g.seg(p, 0.15 + q * 0.25, 0.4 + q * 0.25) })); } },
+    { how: 1, title: "Two per orbital, spins opposite", dur: 4.5,
+      text: "Helium's two electrons share the 1s orbital with opposite spins (↑↓). Lithium's third electron cannot join them: no third value of spin exists. It must go up to 2s.",
+      draw(g, p) {
+        const G = geo(g);
+        if (p < 0.55) { const u = p / 0.55, k = u < 0.5 ? 0 : 1; ladder(g, [k + (u >= 1 ? 1 : 0)], { hl: 0 }); const [x, y] = slotXY(g, k + 1, G); g.dot(x, g.lerp(14, y, g.ease((u * 2) % 1)), 5, { tone: "s1" }); g.text(g.W * 0.97, 22, "He: 1s²", { size: 12.5, bold: true, align: "right" }); }
+        else { const u = (p - 0.55) / 0.45; ladder(g, u > 0.85 ? [2, 1] : [2], { hl: u > 0.85 ? 1 : 0, bad: u > 0.2 && u < 0.85 ? 0 : -1 });
+          const x1 = G.xl(0) + G.b * 1.25, y0 = G.y(0), y1 = G.y(1);
+          if (u <= 0.85) { const t = g.seg(u, 0, 0.4), back = g.seg(u, 0.45, 0.85); g.dot(x1, back > 0 ? g.lerp(y0, y1, back) : g.lerp(14, y0, t), 5, { tone: back > 0 ? "s1" : "s8" }); }
+          if (u > 0.2 && u < 0.85) g.chip(x1 + 60, y0, "1s is full: no room", { tone: "s8" });
+          g.text(g.W * 0.97, 22, u > 0.85 ? "Li: 1s² 2s¹" : "Li: third electron", { size: 12.5, bold: true, align: "right" }); } } },
+    { how: 2, title: "Lowest free place first", dur: 5,
+      text: "Beryllium to neon: electrons 4 to 10 fill 2s and then 2p. At neon (1s² 2s² 2p⁶) the second shell is closed, and the next electron (sodium) opens 3s.",
+      draw(g, p) { drop(g, p, 3, 10); } },
+    { how: 3, title: "Hund: spread out before pairing", dur: 4.5,
+      text: "In 2p, carbon's two electrons take separate orbitals with parallel spins, nitrogen has three unpaired, and only oxygen's fourth pairs up: 2, 3 and 2 unpaired electrons.",
+      draw(g, p) { const w = Math.min(g.W / 3, 200);
+        [[6, "carbon 2p²", 2], [7, "nitrogen 2p³", 3], [8, "oxygen 2p⁴", 2]].forEach(([Z, lab, un], q) => { const a = g.seg(p, q * 0.25, q * 0.25 + 0.3), cx = g.W / 2 + (q - 1) * w, b = 30, x0 = cx - 1.5 * b, y = g.H * 0.45, k = Z - 4;
+          for (let j = 0; j < 3; j++) { g.box(x0 + j * b, y - b / 2, b, b, { tone: "s3", r: 2, lw: 1, alpha: Math.max(0.25, a) }); const [up, dn] = hund(k, 3, j); if (up && a > 0.2) arrow(g, x0 + j * b + b * 0.33, y + b * 0.32, y - b * 0.32, true, "ink"); if (dn && a > 0.6) arrow(g, x0 + j * b + b * 0.67, y - b * 0.32, y + b * 0.32, false, "ink"); }
+          g.text(cx, y - b, lab, { size: 12.5, bold: true, alpha: Math.max(0.3, a) }); g.chip(cx, y + b + 10, un + " unpaired", { tone: "s3", alpha: a }); }); } },
+    { how: 2, title: "4s fills before 3d", dur: 5,
+      text: "After argon (Z = 18), 4s ($n + l = 4$) is lower than 3d ($n + l = 5$): potassium's and calcium's electrons go into 4s. Only scandium's 21st electron opens 3d, the start of the d block.",
+      draw(g, p) { drop(g, p, 18, 21); } },
+    { how: 4, title: "Chromium breaks the rule", dur: 5,
+      text: "The rule gives chromium [Ar] 4s² 3d⁴ with 4 unpaired electrons. Measured: one 4s electron sits in 3d instead, [Ar] 4s¹ 3d⁵, a half-filled d subshell with 6 unpaired electrons.",
+      draw(g, p) { const half = g.W / 2, t = g.seg(p, 0.35, 0.75), real = measured(24).slice(0, N7);
+        ladder(g, fill(24), { x0: 46, dim: true, hl: 6, wmax: half - 50 }); g.text(46 + 60, 18, "rule: 4s² 3d⁴", { size: 12, bold: true, color: "ink2" });
+        const G = ladder(g, t < 1 ? fill(24).map((k, i) => (i === 5 ? 1 : k)) : real, { x0: half + 46, hl: 6, bad: 5, wmax: half - 50 });
+        if (t > 0 && t < 1) { const xa = G.xl(0) + G.b * 0.67, ya = G.y(5), xb = G.xl(2) + 4 * G.b + G.b * 0.33, yb = G.y(6); g.dot(g.lerp(xa, xb, t), g.lerp(ya, yb, t) - Math.sin(Math.PI * t) * 24, 5, { tone: "s8" }); }
+        g.text(half + 46 + 60, 18, "measured: 4s¹ 3d⁵", { size: 12, bold: true, color: "s8" });
+        g.chip(46 + 120, g.H - 12, "4 unpaired", { tone: "ink2" }); g.chip(half + 46 + 120, g.H - 12, (t >= 1 ? 6 : 4) + " unpaired", { tone: t >= 1 ? "s8" : "ink2" }); } },
+    { how: 4, title: "The last subshell names the block", dur: 4.5,
+      text: "Colour every element by the subshell the rule fills last: s (groups 1–2 and helium), p (groups 13–18), d (groups 3–12) and f (the two separate rows). Chromium's last subshell is 3d: d block, period 4, group 6.",
+      draw(g, p) { const s = Math.min((g.W - 20) / 18, (g.H - 30) / 9.6), x0 = (g.W - 18 * s) / 2, y0 = 8;
+        for (let z = 1; z <= 118; z++) { if (z / 118 > p * 1.4) break; const q = position(z), x = q.l === 3 ? x0 + (1 + q.fcol) * s : x0 + (q.group - 1) * s, y = q.l === 3 ? y0 + (q.period + 1.5) * s : y0 + (q.period - 1) * s;
+          g.box(x + 1, y + 1, s - 2, s - 2, { tone: BLC[q.l], r: 2, lw: z === 24 ? 2.5 : 0.8, stroke: z === 24 ? "ink" : null }); }
+        [["s", 1, 6.5], ["d", 7.5, 5.5], ["p", 15, 2], ["f", 8, 9.3]].forEach(([t, cx, r], q) => g.chip(x0 + cx * s, y0 + r * s - (t === "f" ? 0 : 0), t + " block", { tone: BLC[LT.indexOf(t)], alpha: g.seg(p, 0.6 + q * 0.08, 0.8 + q * 0.08) }));
+        const q = position(24); g.chip(x0 + (q.group - 0.5) * s, y0 + (q.period) * s + 10, "Cr", { tone: "s4", alpha: g.seg(p, 0.75, 0.95) }); } },
+  ];
+  L.flow({ title: "Watch the atoms fill up", steps, height: (w) => Math.max(300, Math.min(360, w * 0.56)) });
+})();
+init(); draw();
+</script>
+</body></html>
