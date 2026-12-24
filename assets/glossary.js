@@ -19,7 +19,7 @@
   G("ampere", "The SI unit of electric current: about 6.24 × 10¹⁸ elementary charges passing a point each second.", "si-units");
   G("candela", "The SI unit of luminous intensity: how bright a light source looks to the human eye in a given direction.", "si-units");
   G("defining constant|defining constants", "One of the seven constants of nature (such as the speed of light) whose values were fixed exactly in 2019 to define the SI units.", "si-units");
-  G("order of magnitude|orders of magnitude", "A factor of ten. Two quantities differ by three orders of magnitude when one is about a thousand times the other.", "si-units");
+  G("order of magnitude|orders of magnitude", "A factor of ten. Two quantities differ by three orders of magnitude when one is about a thousand times the other.", "scientific-notation");
 
   G("vector|vectors", "A quantity that has both a size and a direction, such as a displacement, a velocity or a force; drawn as an arrow.", "vectors");
   G("scalar|scalars", "A quantity fully described by one number with a unit, with no direction: mass, time, temperature, energy.", "vectors");
@@ -347,7 +347,7 @@
   G("strong acid|strong acids", "An acid that gives up all its protons to water, such as hydrochloric acid: the hydronium concentration equals the amount of acid dissolved.", "ph-scale");
   G("strong base|strong bases", "A base that releases all its hydroxide in water, such as sodium hydroxide.", "ph-scale");
   G("neutral solution", "A water solution with equal concentrations of hydronium and hydroxide ions. Its pH is half of pKw: 7.00 at 25 °C but 6.13 at 100 °C.", "ph-scale");
-  G("logarithmic scale|log scale", "A scale on which equal steps mean equal factors (often ten) rather than equal differences, used for quantities that range over many powers of ten.", "ph-scale");
+  G("logarithmic scale|log scale", "A scale on which equal steps mean equal factors (often ten) rather than equal differences, used for quantities that range over many powers of ten.", "scientific-notation");
   G("pH meter", "An instrument that measures pH from the voltage of a glass electrode dipped in the solution, compared with a reference electrode.", "ph-scale");
   G("molar concentration|molarity", "The amount of a dissolved substance in moles per litre of solution (mol/L).", "ph-scale");
   G("activity coefficient|chemical activity|thermodynamic activity", "The correction for crowding between ions in real solutions: the activity is the concentration multiplied by an activity coefficient, close to 1 only in very dilute solutions. pH meters respond to activity.", "ph-scale");
@@ -359,7 +359,7 @@
   G("reducing agent|reducing agents|reductant", "A substance that gives electrons to another and is itself oxidised, such as zinc metal, carbon or hydrogen.", "redox");
   G("half-equation|half-equations|half-reaction|half-reactions", "One side of a redox reaction written on its own, with the electrons shown, such as Zn → Zn²⁺ + 2e⁻. Adding the oxidation and reduction halves cancels the electrons.", "redox");
   G("reactivity series|activity series", "The list of metals in order of how easily they give up electrons: a metal pushes any metal below it out of solution.", "redox");
-  G("standard electrode potential|standard reduction potential|standard potential|standard potentials|electrode potential", "The voltage E° of a metal and its ion (or another redox pair) measured against the standard hydrogen electrode at 25 °C and 1 mol/L; the higher it is, the more strongly the oxidised form takes electrons.", "redox");
+  G("standard electrode potential|standard reduction potential|standard potential|standard potentials|electrode potential", "The voltage E° of a metal and its ion (or another redox pair) measured against the standard hydrogen electrode at 25 °C and 1 mol/L; the higher it is, the more strongly the oxidised form takes electrons.", "galvanic-cells");
   G("spectator ion|spectator ions", "An ion that is present in a solution but does not change during the reaction, such as sulfate when zinc reacts with copper sulfate.", "redox");
   G("Faraday constant", "The charge of one mole of electrons: 96 485.332 C/mol, the Avogadro constant times the elementary charge.", "redox");
   G("displacement reaction|single displacement|single-displacement reaction|metal displacement", "A reaction in which a more reactive element pushes a less reactive one out of its compound, such as zinc taking the place of copper in copper sulfate.", "redox");
@@ -406,6 +406,51 @@
   G("mass number", "The total number of protons and neutrons in a nucleus, A = Z + N; it is the number in a name like carbon-14.", "atoms-isotopes");
   G("natural abundance|natural abundances|isotopic abundance|isotopic abundances", "The share of an element's atoms in nature that belong to one isotope, such as 98.93 % carbon-12 and 1.07 % carbon-13.", "atoms-isotopes");
   G("mass spectrometer|mass spectrometers|mass spectrometry|mass spectrograph", "An instrument that separates charged atoms or molecules by mass and measures how much of each there is.", "atoms-isotopes");
+
+  G("scientific notation|standard form|normalised scientific notation", "Writing a number as a front number between 1 and 10 times a power of ten, such as 1.5 × 10¹¹ for 150 000 000 000.", "scientific-notation");
+  G("mantissa|significand", "The front number a in a × 10ⁿ, between 1 and 10 in scientific notation; its digits are the significant figures.", "scientific-notation");
+  G("engineering notation", "Scientific notation with the exponent always a multiple of three, so that it matches an SI prefix: 47 × 10³ Ω is 47 kΩ.", "scientific-notation");
+  G("E notation", "The way calculators and computers write scientific notation: 6.022E23 means 6.022 × 10²³.", "scientific-notation");
+  G("base-ten logarithm|common logarithm", "The power you must raise 10 to, to get a number: log₁₀ 1000 = 3, log₁₀ 2 ≈ 0.301.", "scientific-notation");
+
+  G("scientific method", "The cycle of science: make a simplified model, use it to predict something not yet measured, test the prediction against measurements with error bars, and keep or change the model accordingly.", "scientific-method");
+  G("falsifiability|falsifiable", "Karl Popper's test for a scientific statement (1934): some possible observation must be able to show that it is false.", "scientific-method");
+  G("hypothesis|hypotheses", "A proposed explanation or model that makes predictions which experiments can test.", "scientific-method");
+  G("chi-squared|chi-squared test|χ² test", "The sum of the squared misses between measurements and a model, each in units of its error bar; for a correct model it comes out near the number of measurements.", "scientific-method");
+  G("method of least squares|least squares|least-squares fit", "Choosing a model's unknown numbers so that the sum of the squared misses between model and measurements is as small as possible (Legendre 1805, Gauss 1809).", "scientific-method");
+  G("terminal velocity|terminal speed", "The top speed of a falling object, reached when air drag has grown to balance its weight: about 6.7 m/s for a badminton shuttlecock.", "scientific-method");
+  G("error bar|error bars", "A line drawn through a measured point to show its uncertainty: how far the true value could plausibly be from the reading.", "measurement-uncertainty");
+  G("random error|random errors", "The part of a measurement error that changes from reading to reading, partly cancelling when readings are averaged.", "measurement-uncertainty");
+  G("systematic error|systematic errors|systematic offset", "The part of a measurement error that is the same in every reading, such as a wrong zero; averaging does not reduce it, only calibration finds it.", "measurement-uncertainty");
+  G("standard deviation", "A typical distance of single readings from their mean: the square root of the average squared distance (dividing by N − 1 for a sample).", "measurement-uncertainty");
+  G("standard uncertainty|combined standard uncertainty", "A measurement's uncertainty expressed as a standard deviation; independent contributions combine as the square root of the sum of their squares.", "measurement-uncertainty");
+  G("expanded uncertainty|coverage factor", "The standard uncertainty multiplied by a coverage factor k (about 2) to give an interval that holds the true value with about 95 % confidence.", "measurement-uncertainty");
+  G("standard error|standard error of the mean", "The uncertainty of a mean of N readings, s/√N: four times as many readings halve it.", "measurement-uncertainty");
+  G("significant figures|significant figure|significant digits", "The digits of a number that carry real information, from the first non-zero digit to the last digit justified by the uncertainty.", "measurement-uncertainty");
+  G("normal distribution|Gaussian distribution|bell curve", "The bell-shaped spread of many random errors; about 68 % of values lie within one standard deviation of the mean and 95 % within two.", "measurement-uncertainty");
+  G("Student's t|t-distribution|Student's t-distribution", "The spread used instead of the normal distribution when the scatter is estimated from only a few readings; it widens the error bar for small N (Gosset, 1908).", "measurement-uncertainty");
+  G("Type A evaluation|Type B evaluation", "The two ways of evaluating an uncertainty in the GUM: Type A from the statistics of repeated readings, Type B from other knowledge such as the instrument's resolution or a calibration certificate.", "measurement-uncertainty");
+
+  G("dimensional analysis", "Checking or finding a formula by making the dimensions (mass, length, time, …) match on both sides, as in T ∝ √(L/g) for a pendulum.", "dimensional-analysis");
+  G("dimensionless|dimensionless number|dimensionless group|dimensionless quantity", "A quantity with no unit because its dimensions cancel, such as an angle in radians, a ratio of two lengths or the Reynolds number.", "dimensional-analysis");
+  G("Buckingham pi theorem|pi theorem", "Buckingham's 1914 rule: a law relating n quantities built from k base dimensions can be written as a relation between n − k dimensionless groups.", "dimensional-analysis");
+  G("dimensional homogeneity|dimensionally consistent", "The rule that every term added or equated in a correct equation has the same dimensions.", "dimensional-analysis");
+  G("conversion factor|conversion factors", "A fraction equal to one, such as 1609.344 m per mile, used to change the unit of a quantity without changing the quantity.", "dimensional-analysis");
+  G("Reynolds number", "The dimensionless ratio ρvL/μ that compares inertia with viscosity in a flow; scale models behave like the real thing when it matches.", "dimensional-analysis");
+
+  G("galvanic cell|galvanic cells|voltaic cell|voltaic cells|electrochemical cell", "A device that keeps the two halves of a redox reaction apart so that the electrons must flow through an outside wire: a battery cell.", "galvanic-cells");
+  G("half-cell|half-cells", "One electrode dipping into its solution, such as zinc in zinc sulfate: one half of a galvanic cell, where one half-reaction happens.", "galvanic-cells");
+  G("salt bridge", "A tube or porous barrier holding a salt solution (such as potassium nitrate) that lets ions drift between the two half-cells, closing the circuit without mixing them.", "galvanic-cells");
+  G("anode|anodes", "The electrode where oxidation happens. In a galvanic cell it is the negative terminal; in electrolysis it is the positive one.", "galvanic-cells");
+  G("cathode|cathodes", "The electrode where reduction happens. In a galvanic cell it is the positive terminal; in electrolysis it is the negative one.", "galvanic-cells");
+  G("electrode|electrodes", "A conductor, usually a metal or graphite, through which electrons enter or leave a solution or another medium.", "galvanic-cells");
+  G("Daniell cell", "J. F. Daniell's 1836 battery cell: zinc in zinc sulfate and copper in copper sulfate, kept apart by a porous barrier; about 1.1 V.", "galvanic-cells");
+  G("standard hydrogen electrode|hydrogen electrode", "The reference half-cell for electrode potentials: platinum in acid at 1 mol/L under hydrogen gas at 1 bar, given 0 V by convention.", "galvanic-cells");
+  G("cell voltage|cell potential|standard cell potential|standard cell voltage", "The voltage between the two electrodes of a galvanic cell: the cathode's electrode potential minus the anode's.", "galvanic-cells");
+  G("Nernst equation", "The rule for how an electrode potential or cell voltage changes with concentration: about 0.0592 V divided by the number of electrons for every factor of ten, at 25 °C.", "galvanic-cells");
+  G("Gibbs energy|Gibbs free energy|free energy change", "The energy of a reaction that is available to do useful work at constant temperature and pressure; it is negative for a reaction that runs by itself, and ΔG = −nFE for a cell.", "galvanic-cells");
+  G("concentration cell", "A galvanic cell with the same electrode on both sides but different ion concentrations; it runs until the concentrations are equal.", "galvanic-cells");
+  G("electrolyte|electrolytes", "A substance that conducts electricity through moving ions, such as a salt solution or the paste inside a battery.", "galvanic-cells");
 
   window.GLOSSARY = out;
 })();

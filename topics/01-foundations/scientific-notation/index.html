@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scientific notation and orders of magnitude</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>.eqbox{font-size:14px;margin:6px 0 2px;overflow-x:auto}</style>
+</head>
+<body data-topic="scientific-notation">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>The Sun is about 150 000 000 000 metres away and a red blood cell is about 0.000 007 5 metres across. Written out like this, the numbers are mostly zeros, and it is easy to drop one and be off by a factor of ten. Scientific notation splits every number into two parts with two jobs: a short number between 1 and 10 that carries the digits you actually know, and a power of ten that says how big the thing is. The Sun's distance becomes $1.5 \times 10^{11}\,\mathrm{m}$ and the blood cell $7.5 \times 10^{-6}\,\mathrm{m}$. The power of ten, the exponent, is the order of magnitude: it tells you at a glance that the two differ by about 17 steps of "ten times bigger". Think of a staircase where every step multiplies the height by ten: the exponent is the step you stand on, and the short number tells you how far up that step you are.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Move the decimal point until exactly one non-zero digit stands in front of it: 149 600 000 000 becomes 1.496.</li>
+    <li>Count the places you moved it. Moving left by 11 places gives the exponent $+11$, so $149\,600\,000\,000 = 1.496 \times 10^{11}$. For a small number you move right and the exponent is negative: $0.000\,007\,5 = 7.5 \times 10^{-6}$.</li>
+    <li>Read the exponent as a position on a ruler where each mark is ten times the one before. Numbers with the same exponent are of the same order of magnitude.</li>
+    <li>To multiply, multiply the front numbers and add the exponents; to divide, divide them and subtract the exponents. Then tidy up so the front number is between 1 and 10 again.</li>
+    <li>To compare two quantities, divide them: the exponent of the ratio says how many powers of ten apart they are.</li>
+  </ol>
+</div>
+<h2>Counting the grains of sand</h2>
+<p>Around 250 BCE Archimedes wrote a short book, <i>The Sand Reckoner</i>, to answer people who said the grains of sand were too many to count. Greek numerals stopped at a myriad (10 000), so he built a system of "orders": numbers up to a myriad of myriads ($10^8$) formed the first order, that number became the unit of the second order, and so on. With it he estimated that the whole universe, as the astronomers of his day pictured it, would hold no more than about $10^{63}$ grains of sand. The key idea, that what matters about a huge number is how many times you multiply by a fixed base, is exactly what the exponent records.</p>
+<p>Today the notation is everywhere numbers span many powers of ten. Calculators and programming languages write $6.022 \times 10^{23}$ as <code>6.022E23</code> or <code>6.022e23</code> (the "E" means "times ten to the"), a style that spread with the first FORTRAN compilers in the 1950s. Engineers often use engineering notation, where the exponent is always a multiple of three so that it matches an <a href="../../01-foundations/si-units/index.html">SI prefix</a>: $47 \times 10^{3}\,\Omega = 47\,\mathrm{k\Omega}$.</p>
+$$ x = a \times 10^{\,n}, \qquad 1 \le |a| < 10, \quad n \text{ a whole number} $$
+<span class="fx"><b>In words:</b> any number other than zero can be written as a front number times ten to some power. The rule that the front number lies between 1 and 10 makes the form unique: $1496 \times 10^{8}$ and $0.1496 \times 10^{12}$ are the same value, but only $1.496 \times 10^{11}$ is in normalised scientific notation. The digits in $a$ are the significant figures: writing $1.50 \times 10^{11}$ claims three of them, $1.5 \times 10^{11}$ only two.<span class="sym">$x$ — the number (with its unit, if it is a quantity); $a$ — the mantissa or significand (no unit); $n$ — the exponent, the order of magnitude (no unit)</span></span>
+<h2>Arithmetic with powers of ten</h2>
+<p>Because $10^{m}$ means $m$ tens multiplied together, multiplying $10^{m}$ by $10^{n}$ just puts $m + n$ tens together. That turns the hard part of the arithmetic, the size, into adding small whole numbers, and leaves only the short mantissas to multiply.</p>
+$$ (a \times 10^{m}) \times (b \times 10^{n}) = (a\,b) \times 10^{\,m+n}, \qquad \frac{a \times 10^{m}}{b \times 10^{n}} = \frac{a}{b} \times 10^{\,m-n} $$
+<span class="fx"><b>In words:</b> multiply or divide the front numbers, add or subtract the exponents, then tidy up. Light from the Sun needs $\frac{1.496 \times 10^{11}\,\mathrm{m}}{2.998 \times 10^{8}\,\mathrm{m/s}} = 0.499 \times 10^{3}\,\mathrm{s}$; moving the point one place right lowers the exponent by one, giving $4.99 \times 10^{2}\,\mathrm{s}$, about 8.3 minutes. Adding is different: $2 \times 10^{3} + 3 \times 10^{2}$ is not $5 \times 10^{5}$. First write both with the same exponent, $2 \times 10^{3} + 0.3 \times 10^{3} = 2.3 \times 10^{3}$.<span class="sym">$a, b$ — mantissas (no unit); $m, n$ — exponents (whole numbers); the speed of light $c = 299\,792\,458\,\mathrm{m/s}$ is exact in the SI</span></span>
+<h2>Orders of magnitude and the logarithmic ruler</h2>
+<p>On an ordinary ruler equal steps add the same amount. On a <b>logarithmic scale</b> equal steps multiply by the same factor: from 1 to 10 is as far as from 10 to 100 or from $10^{-6}$ to $10^{-5}$. The position of a number on that ruler is its base-ten logarithm, and it splits neatly into the two parts of scientific notation: the exponent says which step you are on, the mantissa how far along that step.</p>
+$$ \log_{10} x = n + \log_{10} a, \qquad 0 \le \log_{10} a < 1 $$
+<span class="fx"><b>In words:</b> the position of $x = a \times 10^{n}$ on the logarithmic ruler is the whole number $n$ plus a fraction set by the mantissa. Inside one step the marks are not evenly spaced: 2 sits 30 % of the way along ($\log_{10} 2 = 0.301$), 5 sits 70 % of the way ($\log_{10} 5 = 0.699$), and 10 is the start of the next step. So $5 \times 10^{3}$ is much closer to $10^{4}$ than to $10^{3}$.<span class="sym">$\log_{10}$ — the base-ten logarithm: the power you must raise 10 to, to get the number</span></span>
+$$ \Delta = \log_{10}\!\frac{B}{A} $$
+<span class="fx"><b>In words:</b> the number of orders of magnitude between two quantities is the logarithm of their ratio, which on the ruler is simply the distance between them. Two quantities are "of the same order of magnitude" when this distance is less than about one. A person (1.7 m) and the Earth's diameter ($1.28 \times 10^{7}\,\mathrm{m}$) are 6.9 orders of magnitude apart: the Earth is about 7.5 million times wider. Only quantities with the same unit can be compared this way: a ratio of a length to a mass has no meaning.<span class="sym">$A, B$ — two quantities with the same unit; $\Delta$ — distance in orders of magnitude (no unit)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A negative exponent means a negative number."</b> $10^{-3}$ is $0.001$, a small positive number. A negative number has a minus sign in front of the mantissa: $-1 \times 10^{3} = -1000$.</li>
+  <li><b>"$10^{0}$ is zero."</b> It is 1: zero steps up the staircase leaves you where you started.</li>
+  <li><b>"Three orders of magnitude is three times as much."</b> It is $10^{3}$, a thousand times. Each order is another factor of ten.</li>
+  <li><b>"Exponents add when numbers add."</b> They add only when numbers multiply. To add, first give both numbers the same exponent.</li>
+  <li><b>"Zero has a place on the log ruler."</b> It does not: however far left you go, you only reach smaller positive numbers. That is why a quantity that can be zero is never drawn on a log axis.</li>
+</ul></div>
+<p><b>About the lab.</b> The quantities are typical rounded values from the sources below (a red blood cell is about 7.5 µm across, but real cells vary; a lightning flash releases very roughly a gigajoule). Values marked "about" are good to a factor of two or so, which is close enough for comparing orders of magnitude. The ratio and the exponent arithmetic are exact for the values shown. Dragged markers snap to two significant figures.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Lengths, red blood cell against person: the ratio is $\frac{1.7 \times 10^{0}}{7.5 \times 10^{-6}} = 0.227 \times 10^{6} = 2.27 \times 10^{5}$, so a person is 5.4 orders of magnitude bigger. Watch how the tidy-up step moves the point and lowers the exponent by one.</li>
+  <li>Press <b>▶ Hop by powers of ten</b>: the token jumps one ×10 step at a time from the blood cell towards the person. After 5 jumps it is at $7.5 \times 10^{-1}\,\mathrm{m}$, and the last factor 2.27 brings it to 1.7 m.</li>
+  <li>Switch to masses and compare the electron with the proton: they are only 3.3 orders of magnitude apart, a ratio of about 1836. Then compare the Earth with the Sun: a ratio of $3.33 \times 10^{5}$, also 5.5 orders.</li>
+  <li>Drag marker A along the ruler and watch the lower panel: within one step of ten the mantissa 2 sits at 30 % and 5 at 70 % of the way, not at 20 % and 50 %.</li>
+</ul></div>
+<div class="refs">References: Archimedes, "The Sand Reckoner", in T. L. Heath (ed.), "The Works of Archimedes" (Cambridge University Press, 1897); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), section 5.4 on writing numbers and the SI prefixes; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022" (electron and proton masses, speed of light); NASA Goddard, Planetary Fact Sheets for the Earth, the Moon and the Sun (masses, diameters, astronomical unit); IAU 2015 Resolution B3 (nominal solar luminosity $3.828 \times 10^{26}\,\mathrm{W}$); Planck Collaboration, "Planck 2018 results VI: Cosmological parameters", Astronomy &amp; Astrophysics 641, A6 (2020) (age of the universe, 13.79 billion years); P. Morrison and P. Morrison, "Powers of Ten" (Scientific American Library, 1982).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div><canvas id="c2"></canvas></div>
+<div class="eqbox" id="eq"></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// catalogue: [name, value in the category's SI unit, rough?]
+const CAT = {
+  len: { unit: "m", title: "lengths", items: [
+    ["proton (diameter)", 1.7e-15], ["hydrogen atom", 1.06e-10], ["flu virus", 1e-7], ["red blood cell", 7.5e-6],
+    ["human hair (width)", 7e-5], ["person", 1.7], ["Mount Everest (height)", 8849], ["Earth (diameter)", 1.2756e7],
+    ["Earth–Sun distance", 1.496e11], ["1 light-year", 9.461e15], ["Milky Way (diameter)", 9.5e20, 1], ["observable universe", 8.8e26]] },
+  mass: { unit: "kg", title: "masses", items: [
+    ["electron", 9.109e-31], ["proton", 1.673e-27], ["water molecule", 2.991e-26], ["E. coli bacterium", 1e-15, 1],
+    ["sand grain", 1.7e-7, 1], ["raindrop (2 mm)", 4.2e-6], ["person", 70, 1], ["car", 1500, 1], ["Moon", 7.346e22],
+    ["Earth", 5.972e24], ["Sun", 1.989e30]] },
+  time: { unit: "s", title: "times", items: [
+    ["one cycle of green light", 1.8e-15], ["one tick of a 3 GHz chip", 3.3e-10], ["blink of an eye", 0.3, 1],
+    ["heartbeat", 0.8, 1], ["one day", 86400], ["one year", 3.156e7], ["human lifetime (80 years)", 2.52e9],
+    ["age of the Earth", 1.43e17], ["age of the universe", 4.35e17]] },
+  energy: { unit: "J", title: "energies", items: [
+    ["photon of green light", 3.6e-19], ["food kilocalorie", 4184], ["AA battery", 1e4, 1], ["daily food (2000 kcal)", 8.4e6],
+    ["litre of petrol", 3.4e7], ["lightning flash", 1e9, 1], ["Hiroshima bomb", 6.3e13], ["world energy use, one year", 6.2e20, 1],
+    ["Sun's output in one second", 3.828e26]] },
+};
+const SUP = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹" };
+const sup = (n) => String(n).split("").map((c) => SUP[c] || c).join("");
+function sci(x, d = 3) {            // normalised parts: {a, n} with 1 <= a < 10 after rounding to d significant figures
+  let n = Math.floor(Math.log10(x) + 1e-12), a = Number((x / Math.pow(10, n)).toPrecision(d));
+  if (a >= 10) { a = Number((a / 10).toPrecision(d)); n += 1; }
+  return { a, n };
+}
+const sciStr = (x, d = 3) => { const s = sci(x, d); return s.a + " × 10" + sup(s.n); };
+const sciTex = (x, d = 3) => { const s = sci(x, d); return s.a + " \\times 10^{" + s.n + "}"; };
+function catOpts(k) { const o = {}; CAT[k].items.forEach(([nm], i) => { o[i] = nm; }); o.custom = "custom (drag the marker)"; return o; }
+
+const P = new L.Plot("#c", { height: 230, xlim: [-16, 28], ylim: [0, 1], pad: { l: 14, r: 14, t: 10, b: 30 } });
+const P2 = new L.Plot("#c2", { height: 150, xlim: [0, 1], ylim: [0, 1], pad: { l: 14, r: 14, t: 6, b: 6 } });
+let cat = "len", valA = 7.5e-6, valB = 1.7, hop = -1, hopT = 0;
+const ui = L.controls("#ctl", {
+  cat: { type: "select", label: "kind of quantity", options: { len: "lengths (m)", mass: "masses (kg)", time: "times (s)", energy: "energies (J)" }, value: "len" },
+  A: { type: "select", label: "quantity A (blue)", options: catOpts("len"), value: "3" },
+  B: { type: "select", label: "quantity B (orange)", options: catOpts("len"), value: "5" },
+  zoom: { type: "check", label: "zoom the ruler to A and B", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Hop by powers of ten", primary: true, id: "play" }] },
+}, (k, vals) => {
+  const v = vals[k];
+  if (k === "cat") { setCat(v); }
+  if (k === "A" && v !== "custom") valA = CAT[cat].items[+v][1];
+  if (k === "B" && v !== "custom") valB = CAT[cat].items[+v][1];
+  hop = -1; draw();
+});
+function rebuildSelect(key, k, val) {
+  const el = ui.els[key]; if (!el || el.tagName !== "SELECT") return;
+  el.innerHTML = ""; Object.entries(catOpts(k)).forEach(([v, t]) => { const o = document.createElement("option"); o.value = v; o.textContent = t; el.appendChild(o); });
+  el.value = val; ui.v[key] = val;
+}
+function setCat(k) {
+  cat = k; const it = CAT[k].items, iA = 0, iB = Math.min(it.length - 1, Math.round(it.length / 2));
+  rebuildSelect("A", k, String(iA)); rebuildSelect("B", k, String(iB));
+  valA = it[iA][1]; valB = it[iB][1];
+}
+function limits(full) {
+  const ls = CAT[cat].items.map((d) => Math.log10(d[1]));
+  const LO = Math.floor(Math.min(...ls)) - 1, HI = Math.ceil(Math.max(...ls)) + 1;
+  if (full || !ui.v.zoom) return [LO, HI];
+  const a = Math.log10(valA), b = Math.log10(valB);
+  let lo = Math.floor(Math.min(a, b)) - 1, hi = Math.ceil(Math.max(a, b)) + 1;
+  while (hi - lo < 8) { lo--; hi++; }
+  return [lo, hi];
+}
+const nameOf = (key, v) => (ui.v[key] === "custom" ? "custom" : CAT[cat].items[+ui.v[key]][0]);
+const Y0 = 0.5;   // height of the ruler in data units
+
+function draw() {
+  const [lo, hi] = limits(); P.setLimits([lo, hi], [0, 1]);
+  const ink = L.col("ink"), ink2 = L.col("ink2"), cA = L.col("s1"), cB = L.col("s2"), U = CAT[cat].unit;
+  P.clear();
+  const span = hi - lo, every = span > 30 ? 5 : span > 16 ? 2 : 1;
+  // the ruler: one mark per power of ten, minor marks at 2..9
+  P.line([lo, hi], [Y0, Y0], { color: ink2, width: 2 });
+  for (let n = lo; n <= hi; n++) {
+    P.line([n, n], [Y0 - 0.06, Y0 + 0.06], { color: ink2, width: 1.5 });
+    if (n < hi && span <= 24) for (let m = 2; m < 10; m++) { const x = n + Math.log10(m); P.line([x, x], [Y0 - 0.025, Y0 + 0.025], { color: ink2, width: 0.8 }); }
+    if ((n - lo) % every === 0) P.text("10" + sup(n), n, Y0 - 0.13, { size: 11, align: "center", color: ink2 });
+  }
+  const right = Math.log10(valB) < (lo + hi) / 2;   // the caption goes on the side away from B's label
+  P.text(CAT[cat].title + " in " + U + " (each long mark: ×10)", right ? hi - 0.05 : lo + 0.05, 0.98, { size: 11, color: ink2, align: right ? "right" : "left", baseline: "top" });
+  // catalogue dots
+  P.clip(true);
+  CAT[cat].items.forEach(([nm, v]) => P.dot(Math.log10(v), Y0, { r: 3, color: L.col("ink2") }));
+  P.clip(false);
+  // jump arc between A and B with one small arc per power of ten
+  const xa = Math.log10(valA), xb = Math.log10(valB), dir = xb >= xa ? 1 : -1, nJ = Math.floor(Math.abs(xb - xa) + 1e-9);
+  const arc = (x0, x1, h, o) => { const xs = [], ys = []; for (let i = 0; i <= 24; i++) { const t = i / 24; xs.push(x0 + (x1 - x0) * t); ys.push(Y0 + 0.04 + h * 4 * t * (1 - t)); } P.line(xs, ys, o); };
+  for (let j = 0; j < nJ; j++) arc(xa + dir * j, xa + dir * (j + 1), 0.12, { color: L.col("s3"), width: j < hop ? 2.2 : 1.2, alpha: j < hop || hop < 0 ? 1 : 0.35 });
+  if (Math.abs(xb - xa - dir * nJ) > 1e-6) arc(xa + dir * nJ, xb, 0.07, { color: L.col("s4"), width: 1.6, dash: [4, 3] });
+  if (nJ > 0) P.text((dir > 0 ? "×10" : "÷10") + " × " + nJ, (xa + xb) / 2, Y0 + 0.21, { size: 11.5, align: "center", color: L.col("s3"), weight: "bold" });
+  // hop token
+  if (hop >= 0) { const xt = hop <= nJ ? xa + dir * Math.min(hop, nJ) : xb; P.dot(xt, Y0 + 0.04, { r: 6, color: L.col("s3") }); }
+  // markers A and B, labels above and below
+  const mk = (x, c, lab, val, up) => {
+    P.line([x, x], [Y0, up ? 0.8 : 0.26], { color: c, width: 1.5 });
+    P.dot(x, Y0, { r: 7, color: c });
+    P.text(lab, x, up ? 0.9 : 0.18, { size: 12, align: "center", color: ink, weight: "bold" });
+    P.text(sciStr(val) + " " + U, x, up ? 0.82 : 0.1, { size: 11.5, align: "center", color: ink });
+  };
+  mk(xa, cA, "A: " + nameOf("A"), valA, false);
+  mk(xb, cB, "B: " + nameOf("B"), valB, true);
+  drawDecades();
+  // the arithmetic of the ratio
+  const sa = sci(valA), sb = sci(valB), raw = sb.a / sa.a, nraw = sb.n - sa.n, r = valB / valA;
+  let t = "\\frac{B}{A} = \\frac{" + sb.a + " \\times 10^{" + sb.n + "}}{" + sa.a + " \\times 10^{" + sa.n + "}} = " + Number(raw.toPrecision(3)) + " \\times 10^{" + nraw + "}";
+  if (raw < 1 || raw >= 10) t += " = " + sciTex(r);
+  document.getElementById("eq").innerHTML = L.tex(t, true);
+  L.readout("#ro", { "A": sciStr(valA) + " " + U, "B": sciStr(valB) + " " + U, "ratio B/A": sciStr(r), "orders of magnitude apart": L.fmt(Math.log10(r), 2) });
+}
+function drawDecades() {   // lower panel: where the mantissa sits inside its power of ten
+  P2.clear();
+  const ink = L.col("ink"), ink2 = L.col("ink2");
+  [[valA, L.col("s1"), "A", 0.7], [valB, L.col("s2"), "B", 0.25]].forEach(([v, c, lab, y]) => {
+    const s = sci(v), f = Math.log10(s.a);
+    P2.line([0.08, 0.98], [y, y], { color: ink2, width: 2 });
+    for (let m = 1; m <= 10; m++) { const x = 0.08 + 0.9 * Math.log10(m); P2.line([x, x], [y - 0.05, y + 0.05], { color: ink2, width: m === 1 || m === 10 ? 1.6 : 1 });
+      P2.text(m === 10 ? "10" + sup(s.n + 1) : m + (m === 1 ? " × 10" + sup(s.n) : ""), x, y - 0.14, { size: 10.5, align: m === 1 ? "left" : "center", color: ink2 }); }
+    P2.rect(0.08, y - 0.035, 0.08 + 0.9 * f, y + 0.035, { fill: c, alpha: 0.35 });
+    P2.dot(0.08 + 0.9 * f, y, { r: 6, color: c });
+    P2.text(lab, 0.035, y, { size: 13, align: "center", baseline: "middle", color: ink, weight: "bold" });
+    P2.text("mantissa " + s.a + " sits " + Math.round(100 * f) + " % of the way to the next power of ten", 0.08, y + 0.14, { size: 11, align: "left", color: ink });
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+P.interact({
+  down(x, y) { const da = Math.abs(P.X(x) - P.X(Math.log10(valA))), db = Math.abs(P.X(x) - P.X(Math.log10(valB)));
+    if (Math.min(da, db) > 18) return false; this.which = da <= db ? "A" : "B"; return true; },
+  drag(x) { const [lo, hi] = limits(true), v = Number(Math.pow(10, L.clamp(x, lo, hi)).toPrecision(2));
+    if (this.which === "A") { valA = v; ui.set("A", "custom", false); } else { valB = v; ui.set("B", "custom", false); }
+    hop = -1; draw(); },
+});
+L.legend("#leg", [{ label: "A", color: L.col("s1"), kind: "dot" }, { label: "B", color: L.col("s2"), kind: "dot" }, { label: "one ×10 step", color: L.col("s3"), kind: "line" }, { label: "the remaining factor", color: L.col("s4"), kind: "dash" }]);
+const loop = L.loop((dt) => {
+  const nJ = Math.floor(Math.abs(Math.log10(valB / valA)) + 1e-9);
+  if (hop < 0) { hop = 0; hopT = 0; }
+  hopT += dt; if (hopT > 0.45) { hopT = 0; hop++; }
+  draw();
+  if (hop > nJ) { return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Hop by powers of ten", "⏸ Pause"]);
+function init() { hop = -1; }
+
+// mechanism flow: writing numbers in scientific notation, then dividing and comparing them
+(() => {
+  const big = "149600000000", small = "0.0000075";
+  const digitsRow = (g, s, pointAt, y, hl) => {     // draw digits with a decimal point after index pointAt (digits counted)
+    const ds = s.replace(".", ""), w = Math.min(30, (g.W - 80) / (ds.length + 1)), x0 = (g.W - ds.length * w) / 2;
+    ds.split("").forEach((d, i) => g.text(x0 + i * w + w / 2, y, d, { size: 20, align: "center", mono: true, bold: true, color: hl && hl(i) ? "s1" : "ink" }));
+    const px = x0 + pointAt * w; g.dot(px, y + 9, 3.5, { tone: "s8" });
+    return { x0, w };
+  };
+  const ruler = (g, y, lo, hi) => {
+    const x0 = 40, x1 = g.W - 40, X = (v) => x0 + (x1 - x0) * (v - lo) / (hi - lo);
+    g.line([[x0, y], [x1, y]], { color: "axis", lw: 2 });
+    for (let n = lo; n <= hi; n++) { g.line([[X(n), y - 5], [X(n), y + 5]], { color: "axis", lw: 1.2 }); if (n % 2 === 0) g.text(X(n), y + 18, "10" + sup(n), { size: 10.5, align: "center", color: "ink2" }); }
+    return X;
+  };
+  const steps = [
+    { how: 0, title: "Move the point", dur: 4.5,
+      text: "The Earth–Sun distance is 149 600 000 000 m. Move the decimal point left until a single non-zero digit stands in front of it: 1.496.",
+      draw(g, p) {
+        const moves = Math.round(11 * g.seg(p, 0.1, 0.85)), at = 12 - moves;
+        digitsRow(g, big, at, g.H * 0.4, (i) => i < 4);
+        g.chip(g.W / 2, g.H * 0.62, "places moved: " + moves, { tone: "s8" });
+        g.text(g.W / 2, g.H * 0.8, "the blue digits are the ones we actually know", { size: 12, align: "center", color: "ink2" });
+      } },
+    { how: 1, title: "Count the moves: the exponent", dur: 4.5,
+      text: "Eleven moves to the left give $1.496 \\times 10^{11}$ m. A small number moves the other way: 0.000 007 5 m needs 6 moves to the right, so it is $7.5 \\times 10^{-6}$ m.",
+      draw(g, p) {
+        g.chip(g.W / 2, g.H * 0.2, "149 600 000 000 m = 1.496 × 10¹¹ m", { tone: "s1" });
+        const moves = Math.round(6 * g.seg(p, 0.25, 0.85));
+        digitsRow(g, small, 1 + moves, g.H * 0.5, (i) => i >= 6);
+        g.chip(g.W / 2, g.H * 0.72, moves < 6 ? "moves to the right: " + moves : "0.000 007 5 m = 7.5 × 10⁻⁶ m", { tone: moves < 6 ? "s8" : "s2" });
+      } },
+    { how: 2, title: "Place both on the ruler", dur: 4,
+      text: "On a logarithmic ruler each mark is ten times the one before. The exponent says on which step a number sits: 11 for the Sun's distance, −6 for the blood cell.",
+      draw(g, p) {
+        const X = ruler(g, g.H * 0.55, -8, 14);
+        const a = g.seg(p, 0.1, 0.5), b = g.seg(p, 0.5, 0.9);
+        g.dot(X(Math.log10(7.5e-6)), g.H * 0.55, 8, { tone: "s2", alpha: a });
+        g.chip(X(Math.log10(7.5e-6)), g.H * 0.33, "red blood cell 7.5 × 10⁻⁶ m", { tone: "s2", alpha: a });
+        g.dot(X(Math.log10(1.496e11)), g.H * 0.55, 8, { tone: "s1", alpha: b });
+        g.chip(X(Math.log10(1.496e11)), g.H * 0.33, "Earth–Sun 1.496 × 10¹¹ m", { tone: "s1", alpha: b });
+      } },
+    { how: 3, title: "Divide: subtract the exponents", dur: 5,
+      text: "How long does sunlight take? Divide by $c = 2.998 \\times 10^{8}$ m/s: $1.496/2.998 = 0.499$ and $11 - 8 = 3$, giving $0.499 \\times 10^{3}$ s. Tidy up: $4.99 \\times 10^{2}$ s, about 8.3 minutes.",
+      draw(g, p) {
+        const y = g.H * 0.45, w = Math.min(150, (g.W - 80) / 4), gap = (g.W - 4 * w) / 5;
+        const parts = [["1.496 × 10¹¹ m", "distance"], ["÷ 2.998 × 10⁸ m/s", "speed of light"], ["0.499 × 10³ s", "1.496/2.998, 11 − 8"], ["4.99 × 10² s", "tidy: point right, exponent −1"]];
+        parts.forEach(([t, s], i) => { const x = gap + i * (w + gap), a = g.seg(p, i * 0.22, i * 0.22 + 0.18);
+          g.box(x, y - 30, w, 60, { tone: i === 3 ? "s3" : i === 2 ? "s4" : "s1", text: t, sub: s, alpha: a, size: 12 });
+          if (i) g.arrow(x - gap + 2, y, x - 2, y, { p: a, color: "ink2" }); });
+        g.chip(g.W / 2, y + 62, "= 499 s ≈ 8.3 min", { tone: "s3", alpha: g.seg(p, 0.85, 1) });
+      } },
+    { how: 4, title: "Compare: count the steps between", dur: 5,
+      text: "Divide the Sun's distance by the blood cell: $\\frac{1.496}{7.5} = 0.199$ and $11 - (-6) = 17$, so the ratio is $2.0 \\times 10^{16}$: about 16.3 orders of magnitude, 16 jumps of ×10 and a last factor of 2.",
+      draw(g, p) {
+        const y = g.H * 0.6, X = ruler(g, y, -8, 14), xa = Math.log10(7.5e-6), xb = Math.log10(1.496e11);
+        g.dot(X(xa), y, 7, { tone: "s2" }); g.dot(X(xb), y, 7, { tone: "s1" });
+        const k = Math.floor(16 * g.seg(p, 0.05, 0.85));
+        for (let j = 0; j < k; j++) { const a0 = X(xa + j), a1 = X(xa + j + 1), pts = []; for (let i = 0; i <= 10; i++) { const t = i / 10; pts.push([a0 + (a1 - a0) * t, y - 4 - 22 * 4 * t * (1 - t)]); } g.line(pts, { color: "s3", lw: 1.8 }); }
+        g.chip(g.W / 2, g.H * 0.22, "jumps of ×10: " + k + (k === 16 ? "  then ×2.0" : ""), { tone: "s3" });
+      } },
+  ];
+  L.flow({ title: "Watch numbers being written and compared", steps, height: (w) => Math.max(250, Math.min(300, w * 0.45)) });
+})();
+init(); draw();
+</script>
+</body></html>

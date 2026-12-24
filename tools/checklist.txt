@@ -2,12 +2,12 @@
 # Written by tools/import_curriculum.py from research/curriculum.md; tools/newpage.py fills in the slugs.
 
 ## Foundations: units, measurement and the language of physics
-What science is: models, predictions and tests | how physicists and chemists build a simplified model, predict with it and keep it only while it survives measurement
+What science is: models, predictions and tests | how physicists and chemists build a simplified model, predict with it and keep it only while it survives measurement | scientific-method
 SI units and prefixes | the seven base units, how every other unit is built from them, and prefixes from nano to giga | si-units
-Scientific notation and orders of magnitude | writing very large and very small numbers as a times ten to the n, and comparing quantities by their powers of ten
-Unit conversion and dimensional analysis | carrying units through a calculation like algebra, and using dimensions to check or even guess a formula
+Scientific notation and orders of magnitude | writing very large and very small numbers as a times ten to the n, and comparing quantities by their powers of ten | scientific-notation
+Unit conversion and dimensional analysis | carrying units through a calculation like algebra, and using dimensions to check or even guess a formula | dimensional-analysis
 Estimation and Fermi problems | getting within a factor of ten with rough numbers, and why errors in many factors partly cancel
-Measurement uncertainty, accuracy and precision | random versus systematic error, significant figures and why the mean of repeated readings is more trustworthy
+Measurement uncertainty, accuracy and precision | random versus systematic error, significant figures and why the mean of repeated readings is more trustworthy | measurement-uncertainty
 Graphs, slopes and areas | reading a graph as a story: slope is a rate, area under the curve is an accumulation
 Scalars and vectors | quantities that need a direction, drawing arrows, adding them tip to tail and splitting them into components | vectors
 Ratios, proportionality and scaling laws | what "doubles when", inverse-square and square-cube laws, and why giants and ants differ
@@ -212,7 +212,7 @@ Buffers | a weak acid with its conjugate base soaks up added acid or base, holdi
 Titration curves and indicators | adding base to acid drop by drop traces an S-shaped pH curve whose jump marks the equivalence point
 Solubility equilibria and precipitation | sparingly soluble salts dissolve until the ion product reaches Ksp, and a common ion pushes it lower
 Oxidation states and redox reactions | in redox reactions electrons move from the substance oxidised to the substance reduced, tracked by oxidation numbers | redox
-Galvanic cells and electrode potentials | separating the two halves of a redox reaction forces electrons through a wire, with a voltage set by the electrode pair
+Galvanic cells and electrode potentials | separating the two halves of a redox reaction forces electrons through a wire, with a voltage set by the electrode pair | galvanic-cells
 The Nernst equation | cell voltage changes with concentrations and falls to zero as the reaction reaches equilibrium
 Batteries and fuel cells | practical cells package redox reactions for portable power, and rechargeable ones run them backwards
 Electrolysis | an outside voltage drives non-spontaneous redox reactions, and the charge passed fixes the amount of product (Faraday)

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit conversion and dimensional analysis</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>.eqbox{font-size:14px;margin:6px 0 2px;overflow-x:auto}</style>
+</head>
+<body data-topic="dimensional-analysis">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A unit is part of a number, and it obeys algebra like a letter does. Metres divided by seconds gives metres per second; metres times metres gives square metres; a mile per hour times "1609 metres per mile" lets the miles cancel. That bookkeeping does two jobs. It converts between units without guesswork, and it checks formulas: every quantity is built from a few basic kinds, its dimensions (mass, length, time, …), and both sides of a true equation must have the same ones. You cannot add a length to a time, just as you cannot add apples to hours. Pushed one step further, the same bookkeeping can even guess a formula. The swing time of a pendulum could depend on its length, its mass and the strength of gravity, but there is only one way to combine those three into something measured in seconds.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>List the quantities the answer could depend on: for a pendulum's period $T$, the length $L$, the mass $m$ of the bob and the gravitational acceleration $g$.</li>
+    <li>Write each one in base dimensions: $L$ is a length [L], $m$ a mass [M], $g$ is [L T⁻²] (metres per second squared), and the period is a time [T].</li>
+    <li>Guess a product of powers, $T = C\,L^{a}\,m^{b}\,g^{c}$, and collect the dimensions it gives: $[\mathrm{M}]^{b}\,[\mathrm{L}]^{a+c}\,[\mathrm{T}]^{-2c}$.</li>
+    <li>Make the powers match a time: no mass ($b = 0$), time to the first power ($-2c = 1$), no length ($a + c = 0$). So $a = \tfrac{1}{2}$ and $c = -\tfrac{1}{2}$: $T = C\sqrt{L/g}$.</li>
+    <li>The bookkeeping cannot give the pure number $C$: measure or simulate one pendulum to find it ($C = 2\pi$ for small swings), and the formula then predicts every other pendulum.</li>
+  </ol>
+</div>
+<h2>From Fourier's heat to Taylor's bomb</h2>
+<p>Joseph Fourier introduced dimensions in his <i>Analytical Theory of Heat</i> of 1822: he noted that every term of an equation must have the same "exponents of dimension" in length, time and temperature, or the equation would change its meaning when the units were changed. James Clerk Maxwell wrote them with square brackets, [L], [M], [T], in 1871. Lord Rayleigh had used dimensional reasoning in 1871 to explain why the sky is blue (light scattered by particles much smaller than its wavelength grows as the inverse fourth power of the wavelength, so blue is scattered most); Edgar Buckingham turned the method into a theorem in 1914, and Rayleigh's 1915 article "The principle of similitude" made it a standard tool. Today engineers rely on it to test ships and aircraft as small models in tanks and wind tunnels: a model behaves like the full-size machine when the right dimensionless numbers, such as the Reynolds number, are the same.</p>
+<p>The most famous use was a calculation that was not supposed to be possible. In 1950 G. I. Taylor estimated the energy of the first atomic explosion, still a secret, from a series of photographs of the fireball published with a time scale. The radius $R$ of the blast after a time $t$ can only depend on the energy $E$ and the air density $\rho$, and the only combination with the right dimensions is $R \propto (E\,t^2/\rho)^{1/5}$. Reading $R$ and $t$ off the pictures gave an energy close to the secret value, to the dismay of the officials who had kept it.</p>
+$$ 60\,\frac{\mathrm{mi}}{\mathrm{h}} \times \frac{1609.344\,\mathrm{m}}{1\,\mathrm{mi}} \times \frac{1\,\mathrm{h}}{3600\,\mathrm{s}} = 26.8\,\frac{\mathrm{m}}{\mathrm{s}} $$
+<span class="fx"><b>In words:</b> to convert, multiply by fractions that equal one, because top and bottom are the same length or the same time written in different units. Then cancel units exactly as you would cancel letters: miles on top cancel miles at the bottom, hours cancel hours, and what is left, metres per second, is the unit of the answer. If the leftover unit is not the one you wanted, a fraction was upside down. The mile is defined as exactly 1609.344 m (since 1959), so this conversion is exact before rounding.<span class="sym">mi — mile; h — hour; m — metre; s — second (see <a href="../../01-foundations/si-units/index.html">SI units</a>)</span></span>
+$$ [F] = [m]\,[a] = \mathrm{M\,L\,T^{-2}}, \qquad [E] = [F]\,[d] = \mathrm{M\,L^{2}\,T^{-2}}, \qquad [g] = \mathrm{L\,T^{-2}} $$
+<span class="fx"><b>In words:</b> the dimension of a quantity is its recipe in base quantities, whatever units you use. A force is a mass times an acceleration, so it is mass times length divided by time squared, which is why a newton is $\mathrm{kg\,m/s^2}$. An energy is a force times a distance. Any equation must have the same recipe in every term it adds or equates: $E = \tfrac{1}{2} m v^2$ passes ($\mathrm{M\,L^2\,T^{-2}}$ on both sides), "$E = m v$" fails. Numbers like $\tfrac{1}{2}$ and $2\pi$, and the arguments of $\sin$, $\exp$ and $\log$, must be dimensionless.<span class="sym">[ ] — "the dimension of"; M — mass; L — length; T — time; $F$ — force; $E$ — energy; $d$ — distance; $g$ — gravitational acceleration</span></span>
+$$ T = C\,L^{a}\,m^{b}\,g^{c} \;\Rightarrow\; \mathrm{T}^{1} = \mathrm{M}^{b}\,\mathrm{L}^{a+c}\,\mathrm{T}^{-2c} \;\Rightarrow\; b = 0,\; c = -\tfrac{1}{2},\; a = \tfrac{1}{2} $$
+<span class="fx"><b>In words:</b> the period must come out in seconds, so the powers of mass, length and time on the right must be 0, 0 and 1. Mass appears only in $m^b$, so $b$ must be 0: the period cannot depend on the mass at all, because nothing else could cancel its kilograms. Time appears only in $g$, as $\mathrm{T}^{-2}$, so $c = -\tfrac{1}{2}$; and then $a = \tfrac{1}{2}$ cancels the length. Three equations for three unknowns: one answer, $T = C\sqrt{L/g}$.<span class="sym">$T$ — period (s); $L$ — length (m); $m$ — mass of the bob (kg); $g$ — gravitational acceleration (m/s²); $a, b, c$ — the powers (no unit); $C$ — a pure number</span></span>
+$$ T = \sqrt{\frac{L}{g}}\; f(\theta_0), \qquad f(\theta_0) \to 2\pi \text{ for small swings} $$
+<span class="fx"><b>In words:</b> the starting angle $\theta_0$ is already dimensionless, so dimensions cannot rule it out: the honest result is "$\sqrt{L/g}$ times some function of the angle". This is Buckingham's pi theorem at work: five quantities ($T, L, m, g, \theta_0$) built from three dimensions leave $5 - 3 = 2$ dimensionless groups, here $T\sqrt{g/L}$ and $\theta_0$, and the physics is a relation between them. A simulation or experiment gives $f$: $2\pi = 6.283$ for small swings, 1.7 % more at 30°, 18 % more at 90°.<span class="sym">$\theta_0$ — starting angle (radians, no dimension); $f$ — a dimensionless function found by experiment or by solving the equation of motion</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Units are labels you add at the end."</b> Carry them through every step: they catch upside-down conversion factors and wrong formulas, as in the loss of NASA's Mars Climate Orbiter (see <a href="../../01-foundations/si-units/index.html">SI units</a>).</li>
+  <li><b>"If the dimensions match, the formula is right."</b> Dimensions say nothing about pure numbers: $T = \sqrt{L/g}$ and $T = 2\pi\sqrt{L/g}$ both pass, but only one is correct.</li>
+  <li><b>"A heavier pendulum swings more slowly."</b> The mass cannot appear in the period, since nothing else in the problem has kilograms to cancel it. The lab's simulation agrees.</li>
+  <li><b>"Small numbers of different units can be added."</b> $3\,\mathrm{m} + 2\,\mathrm{s}$ has no meaning at any size; $3\,\mathrm{m} + 2\,\mathrm{cm}$ is fine once both are in the same unit.</li>
+</ul></div>
+<p><b>About the model.</b> The pendulum in the lab is a point mass on a massless, rigid rod with no friction or air drag; for small swings its motion is the <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a> of an oscillator. Its swing is integrated with the RK4 method from the full equation of motion, $\ddot\theta = -(g/L)\sin\theta$ (not the small-angle shortcut), and the period is timed from the first quarter swing. The candidate formula's number $C$ is calibrated once, on a reference pendulum of 1 m and 1 kg under the Earth's $g = 9.81\,\mathrm{m/s^2}$ at the same starting angle; it is then used, unchanged, for every other length, mass and planet. Surface gravities: Moon 1.62, Mars 3.71, Jupiter 24.8 m/s² (NASA fact sheets).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Start with the default guess $T = C\,L$ (powers 1, 0, 0): the dimension bars show a length, not a time, and the red line misses the simulated periods everywhere except at the 1 m reference.</li>
+  <li>Set the powers to $a = 0.5$, $b = 0$, $c = -0.5$: all three bars turn green, the line runs through every dot, and the calibrated number reads $C = 6.295$, close to $2\pi = 6.283$ (the 10° swing adds 0.19 %).</li>
+  <li>With the correct powers, change the mass from 1 kg to 20 kg and the planet to the Moon: the prediction still matches the simulation (for 1 m on the Moon, 4.95 s). Now try $b = 1$: the bars turn red and a 20 kg bob is predicted to swing 20 times slower, which the simulation refuses to do.</li>
+  <li>Raise the starting angle to 90°: the powers stay right, but $C$ grows to 7.416, 18 % above $2\pi$. Dimensions fix the powers, never the dimensionless function of the angle.</li>
+</ul></div>
+<div class="refs">References: J. Fourier, "Théorie analytique de la chaleur" (Firmin Didot, Paris, 1822); J. C. Maxwell, "Remarks on the mathematical classification of physical quantities", Proceedings of the London Mathematical Society 3, 224–233 (1871); E. Buckingham, "On physically similar systems: illustrations of the use of dimensional equations", Physical Review 4, 345–376 (1914); Lord Rayleigh, "The principle of similitude", Nature 95, 66–68 (1915); G. I. Taylor, "The formation of a blast wave by a very intense explosion", Proceedings of the Royal Society A 201, 159–174 (1950); Lord Rayleigh, "On the light from the sky, its polarization and colour", Philosophical Magazine 41, 107–120 (1871); BIPM, "The International System of Units (SI Brochure)", 9th edition (2019), section 2.3.3 on dimensions; NIST Special Publication 811, "Guide for the Use of the International System of Units" (2008), appendix B (the international mile, 1609.344 m); NASA Goddard, Planetary Fact Sheets (surface gravity); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters on units and on the simple pendulum.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div><canvas id="c2"></canvas></div>
+<div class="eqbox" id="eq"></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const GS = { earth: ["Earth", 9.81], moon: ["Moon", 1.62], mars: ["Mars", 3.71], jupiter: ["Jupiter", 24.8] };
+const Ls = [0.1, 0.2, 0.5, 1, 2, 5, 10];                       // lengths of the simulated pendulums (m)
+const P = new L.Plot("#c", { height: 250, xlim: [0, 1], ylim: [0, 1], pad: { l: 0, r: 0, t: 0, b: 0 } });
+const P2 = new L.Plot("#c2", { height: 240, xlim: [-1.1, 1.1], ylim: [-1, 1.4], pad: { l: 52, b: 34, r: 12, t: 8 } });
+const half = (v) => (v > 0 ? "+" : "") + v;
+const ui = L.controls("#ctl", {
+  a: { label: "power of length a", min: -2, max: 2, step: 0.5, value: 1, fmt: half },
+  b: { label: "power of mass b", min: -2, max: 2, step: 0.5, value: 0, fmt: half },
+  c: { label: "power of gravity c", min: -2, max: 2, step: 0.5, value: 0, fmt: half },
+  L: { label: "length L", min: 0.1, max: 10, step: 0.1, value: 1, fmt: (v) => v.toFixed(1) + " m" },
+  m: { label: "mass m", min: 0.1, max: 20, step: 0.1, value: 1, fmt: (v) => v.toFixed(1) + " kg" },
+  planet: { type: "select", label: "gravity g", options: { earth: "Earth, 9.81 m/s²", moon: "Moon, 1.62 m/s²", mars: "Mars, 3.71 m/s²", jupiter: "Jupiter, 24.8 m/s²" }, value: "earth" },
+  th: { label: "starting angle θ₀", min: 2, max: 160, step: 1, value: 10, fmt: (v) => v + "°" },
+  btns: { type: "buttons", items: [{ label: "▶ Swing", primary: true, id: "play" }] },
+}, () => { theta = ui.v.th * Math.PI / 180; om = 0; tSim = 0; draw(); });
+
+// RK4 for theta'' = -(g/L) sin(theta)
+function rk4(th, w, h, k) {
+  const f = (t, o) => [o, -k * Math.sin(t)];
+  const [a1, b1] = f(th, w), [a2, b2] = f(th + h / 2 * a1, w + h / 2 * b1), [a3, b3] = f(th + h / 2 * a2, w + h / 2 * b2), [a4, b4] = f(th + h * a3, w + h * b3);
+  return [th + h / 6 * (a1 + 2 * a2 + 2 * a3 + a4), w + h / 6 * (b1 + 2 * b2 + 2 * b3 + b4)];
+}
+const cache = {};
+function period(Lm, g, th0) {         // time the first quarter swing (theta reaches 0), then multiply by 4
+  const key = Lm + "|" + g + "|" + th0; if (cache[key]) return cache[key];
+  const k = g / Lm, h = Math.sqrt(Lm / g) / 400; let th = th0, w = 0, t = 0;
+  for (let i = 0; i < 200000; i++) {
+    const [n1, n2] = rk4(th, w, h, k);
+    if (n1 <= 0) { const frac = th / (th - n1); t += frac * h; break; }   // linear interpolation of the crossing
+    th = n1; w = n2; t += h;
+  }
+  return (cache[key] = 4 * t);
+}
+let theta = 10 * Math.PI / 180, om = 0, tSim = 0;
+function current() {
+  const { a, b, c } = ui.v, g = GS[ui.v.planet][1], th0 = ui.v.th * Math.PI / 180;
+  const Tref = period(1, 9.81, th0), C = Tref / (Math.pow(1, a) * Math.pow(1, b) * Math.pow(9.81, c));
+  const pred = (Lm, m, gg) => C * Math.pow(Lm, a) * Math.pow(m, b) * Math.pow(gg, c);
+  return { a, b, c, g, th0, C, pred, Tsim: period(ui.v.L, g, th0), Tpred: pred(ui.v.L, ui.v.m, g), dims: { M: b, L: a + c, T: -2 * c } };
+}
+function draw() {
+  const S = current();
+  // left: the pendulum; right: the dimension bars
+  P.clear();
+  const ink = L.col("ink"), ink2 = L.col("ink2");
+  const px = 0.25, py = 0.9, len = 0.12 + 0.62 * Math.log10(ui.v.L * 10) / 2;   // drawn length on a log scale
+  const asp = P.sy(1) / P.sx(1);
+  const bx = px + len * Math.sin(theta) * asp, by = py - len * Math.cos(theta);
+  P.line([0.1, 0.4], [py, py], { color: ink2, width: 3 });
+  P.line([px, bx], [py, by], { color: ink, width: 1.8 });
+  P.dot(bx, by, { r: 5 + 6 * Math.cbrt(ui.v.m / 20), color: L.col("s2") });
+  P.text("L = " + ui.v.L.toFixed(1) + " m, m = " + ui.v.m.toFixed(1) + " kg, " + GS[ui.v.planet][0], px, 0.04, { size: 11, align: "center", color: ink2 });
+  if (tSim > 0) P.text("t = " + tSim.toFixed(2) + " s", 0.1, py + 0.05, { size: 11, align: "left", color: ink2 });
+  const target = { M: 0, L: 0, T: 1 }, x0 = 0.55, w = 0.12;
+  P.text("dimensions of C·Lᵃ·mᵇ·gᶜ", 0.76, 0.95, { size: 12, align: "center", color: ink, weight: "bold" });
+  const Yb = (v) => 0.5 + v * 0.1;
+  P.line([x0 - 0.02, 0.98], [Yb(0), Yb(0)], { color: ink2, width: 1 });
+  ["M", "L", "T"].forEach((d, i) => {
+    const x = x0 + i * (w + 0.03), v = S.dims[d], ok = Math.abs(v - target[d]) < 1e-9;
+    P.rect(x, 0.2, x + w, 0.82, { fill: L.col(ok ? "s3" : "s8"), alpha: 0.1, stroke: L.col(ok ? "s3" : "s8"), width: 1 });
+    P.rect(x + 0.015, Yb(0), x + w - 0.015, Yb(L.clamp(v, -3, 3)), { fill: L.col(ok ? "s3" : "s8"), alpha: 0.8 });
+    P.line([x - 0.005, x + w + 0.005], [Yb(target[d]), Yb(target[d])], { color: ink, width: 2, dash: [4, 3] });
+    P.text({ M: "M (mass)", L: "L (length)", T: "T (time)" }[d], x + w / 2, 0.1, { size: 11.5, align: "center", color: ink, weight: "bold" });
+    P.text("power " + (v > 0 ? "+" : "") + v + (ok ? " ✓" : ""), x + w / 2, 0.16, { size: 11, align: "center", color: ink });
+  });
+  P.text("dashed: a time needs M⁰ L⁰ T¹", 0.76, 0.86, { size: 10.5, align: "center", color: ink2 });
+  // lower: simulated periods against the candidate formula
+  const lo = Math.log10(0.1), hi = Math.log10(10);
+  const pts = Ls.map((Lm) => [Math.log10(Lm), Math.log10(period(Lm, S.g, S.th0))]);
+  const line = Ls.map((Lm) => Math.log10(S.pred(Lm, ui.v.m, S.g)));
+  P2.setLimits([lo - 0.05, hi + 0.05], [-1, 1.6]);
+  P2.clear().axes({ xlabel: "length L (m, log scale)", ylabel: "period T (s, log)", xticks: [-1, 0, 1], yticks: [-1, 0, 1],
+    xfmt: (v) => ({ "-1": "0.1", "0": "1", "1": "10" })[Math.round(v)] || "", yfmt: (v) => ({ "-1": "0.1", "0": "1", "1": "10" })[Math.round(v)] || "" });
+  const good = Math.abs(S.dims.M) < 1e-9 && Math.abs(S.dims.L) < 1e-9 && Math.abs(S.dims.T - 1) < 1e-9;
+  P2.clip(true);
+  P2.fn((x) => Math.log10(S.pred(Math.pow(10, x), ui.v.m, S.g)), { from: lo - 0.05, to: hi + 0.05, n: 60, color: L.col(good ? "s3" : "s8"), width: 2.2 });
+  P2.points(pts, { r: 4.5, color: L.col("s1") });
+  P2.marker(Math.log10(ui.v.L), Math.log10(S.Tsim), { r: 9 });
+  P2.clip(false);
+  const ex = (v) => "^{" + v + "}";
+  document.getElementById("eq").innerHTML = L.tex("T = " + S.C.toFixed(3) + "\\,L" + ex(S.a) + "\\,m" + ex(S.b) + "\\,g" + ex(S.c) + "\\quad\\Rightarrow\\quad \\mathrm{M}^{" + S.dims.M + "}\\,\\mathrm{L}^{" + S.dims.L + "}\\,\\mathrm{T}^{" + S.dims.T + "}" + (good ? "\\ \\text{(a time)}" : "\\ \\text{(not a time)}"), true);
+  L.readout("#ro", {
+    "calibrated number C": S.C.toFixed(3) + (good ? "  (2π = 6.283)" : ""),
+    "simulated period": S.Tsim.toFixed(3) + " s", "predicted period": S.Tpred.toPrecision(4) + " s",
+    "prediction / simulation": L.fmt(S.Tpred / S.Tsim, 3),
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "simulated periods (RK4)", color: L.col("s1"), kind: "dot" }, { label: "candidate formula, right dimensions", color: L.col("s3"), kind: "line" }, { label: "candidate formula, wrong dimensions", color: L.col("s8"), kind: "line" }]);
+const loop = L.loop((dt) => {
+  const g = GS[ui.v.planet][1], k = g / ui.v.L, h = Math.min(0.002, Math.sqrt(ui.v.L / g) / 200);
+  let left = Math.min(dt, 0.05); while (left > 1e-12) { const s = Math.min(h, left); [theta, om] = rk4(theta, om, s, k); left -= s; tSim += s; }
+  draw();
+  if (tSim > 3 * period(ui.v.L, g, ui.v.th * Math.PI / 180)) { tSim = 0; theta = ui.v.th * Math.PI / 180; om = 0; draw(); return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Swing", "⏸ Pause"]);
+function init() { theta = ui.v.th * Math.PI / 180; om = 0; tSim = 0; }
+
+// mechanism flow: finding the pendulum formula from dimensions alone
+(() => {
+  const T1 = period(1, 9.81, 10 * Math.PI / 180);
+  const tile = (g, x, y, w, h, title, sub, tone, a) => g.box(x, y, w, h, { tone, text: title, sub, alpha: a, size: 13 });
+  const row = (g, items, y, a, tones) => { const n = items.length, w = Math.min(150, (g.W - 40) / n - 12), gap = (g.W - n * w) / (n + 1);
+    items.forEach(([t, s], i) => tile(g, gap + i * (w + gap), y, w, 54, t, s, tones ? tones[i] : "s1", a(i))); return (i) => gap + i * (w + gap) + w / 2; };
+  const steps = [
+    { how: 0, title: "What could the period depend on?", dur: 3.5,
+      text: "A pendulum's period $T$ could depend on its length $L$, the mass $m$ of the bob and the gravitational acceleration $g$. Nothing else is in the problem (for now, small swings).",
+      draw(g, p) { row(g, [["T", "period: ?"], ["L", "length"], ["m", "mass"], ["g", "gravity"]], g.H * 0.18, (i) => g.seg(p, i * 0.2, i * 0.2 + 0.25), ["s2", "s1", "s1", "s1"]);
+        g.wrap(40, g.H * 0.6, "Left out on purpose: the colour of the bob, air drag and friction. Leaving things out is an assumption, and the final test will show whether it was a good one.", g.W - 80, { size: 12.5 }); } },
+    { how: 1, title: "Write each in base dimensions", dur: 4,
+      text: "Period: [T]. Length: [L]. Mass: [M]. Gravity is metres per second squared: [L T⁻²].",
+      draw(g, p) { row(g, [["[T]", "seconds"], ["[L]", "metres"], ["[M]", "kilograms"], ["[L T⁻²]", "m/s²"]], g.H * 0.18, (i) => g.seg(p, i * 0.2, i * 0.2 + 0.25), ["s2", "s1", "s1", "s1"]);
+        g.chip(g.W / 2, g.H * 0.62, "g = 9.81 m/s² = 9.81 m · s⁻²  →  [L T⁻²]", { tone: "s4", alpha: g.seg(p, 0.8, 1) }); } },
+    { how: 2, title: "Guess powers and collect", dur: 4.5,
+      text: "Try $T = C\\,L^a m^b g^c$. The right-hand side then has the dimensions $\\mathrm{M}^{b}\\,\\mathrm{L}^{a+c}\\,\\mathrm{T}^{-2c}$.",
+      draw(g, p) { g.chip(g.W / 2, g.H * 0.22, "T = C · Lᵃ · mᵇ · gᶜ", { tone: "s2" });
+        row(g, [["Mᵇ", "from mᵇ"], ["Lᵃ⁺ᶜ", "from Lᵃ and gᶜ"], ["T⁻²ᶜ", "from gᶜ"]], g.H * 0.36, (i) => g.seg(p, 0.15 + i * 0.25, 0.4 + i * 0.25), ["s7", "s1", "s4"]);
+        g.wrap(40, g.H * 0.76, "Each factor brings its own powers: gᶜ = (L T⁻²)ᶜ gives Lᶜ and T⁻²ᶜ.", g.W - 80, { size: 12.5 }); } },
+    { how: 3, title: "Match a time: solve for the powers", dur: 5,
+      text: "For seconds the powers must be M⁰ L⁰ T¹: so $b = 0$, $-2c = 1$ and $a + c = 0$, giving $a = \\tfrac{1}{2}$ and $c = -\\tfrac{1}{2}$: $T = C\\sqrt{L/g}$, with no mass at all.",
+      draw(g, p) { row(g, [["b = 0", "M⁰: no mass"], ["c = −½", "T¹ = T^(−2c)"], ["a = +½", "L⁰ = L^(a+c)"]], g.H * 0.25, (i) => g.seg(p, i * 0.22, i * 0.22 + 0.2), ["s3", "s3", "s3"]);
+        g.chip(g.W / 2, g.H * 0.6, "T = C · √(L / g)", { tone: "s3", alpha: g.seg(p, 0.7, 0.85) });
+        g.chip(g.W / 2, g.H * 0.8, "check: √(m ÷ m/s²) = √(s²) = s ✓", { tone: "s4", alpha: g.seg(p, 0.85, 1) }); } },
+    { how: 4, title: "One simulation fixes C", dur: 5,
+      text: "Dimensions cannot give the pure number $C$. Simulate one pendulum, 1 m long on Earth at 10°: it takes " + T1.toFixed(3) + " s, so $C = " + T1.toFixed(3) + "\\times\\sqrt{9.81/1} = " + (T1 * Math.sqrt(9.81)).toFixed(3) + "$, close to $2\\pi$. Now the formula predicts every pendulum.",
+      draw(g, p) { const cx = g.W * 0.25, cy = 26, len = g.H * 0.62, th = 0.35 * Math.cos(2 * Math.PI * 1.5 * p);
+        g.line([[cx - 50, cy], [cx + 50, cy]], { color: "axis", lw: 3 }); const bx = cx + len * Math.sin(th), by = cy + len * Math.cos(th);
+        g.line([[cx, cy], [bx, by]], { color: "ink", lw: 1.8 }); g.dot(bx, by, 9, { tone: "s2" });
+        g.chip(g.W * 0.68, g.H * 0.3, "T = " + T1.toFixed(3) + " s for L = 1 m", { tone: "s1", alpha: g.seg(p, 0.2, 0.4) });
+        g.chip(g.W * 0.68, g.H * 0.5, "C = " + (T1 * Math.sqrt(9.81)).toFixed(3) + " ≈ 2π", { tone: "s3", alpha: g.seg(p, 0.5, 0.7) });
+        g.chip(g.W * 0.68, g.H * 0.7, "1 m on the Moon: " + (T1 * Math.sqrt(9.81 / 1.62)).toFixed(2) + " s", { tone: "s4", alpha: g.seg(p, 0.75, 0.95) }); } },
+  ];
+  L.flow({ title: "Watch the pendulum formula come out of the units", steps, height: (w) => Math.max(250, Math.min(300, w * 0.46)) });
+})();
+init(); draw();
+</script>
+</body></html>

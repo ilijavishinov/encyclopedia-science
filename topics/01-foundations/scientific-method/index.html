@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What science is: models, predictions and tests</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="scientific-method">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Science is a way of making guesses that can be caught out. You look at something, say a ball dropped from a tower, and make a <b>model</b>: a deliberately simplified description, often a formula, such as "it speeds up at a constant rate". The model is useful only if it says something you have not yet seen, for example where the ball will be after two seconds. Then you measure, and because every measurement wobbles a little, you also say how far it could be off: its error bar. If the prediction falls outside the error bars, the model is wrong, or at least incomplete, and you change it. If it falls inside, you keep the model, but only until a sharper measurement or a new situation catches it out. Nothing is ever proved true once and for all; models earn trust by surviving tests that could have sunk them.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Observe and ask a precise question: how far has a dropped ball fallen after a given time?</li>
+    <li>Make a model with as few assumptions as possible, and fix its unknown numbers from a first set of measurements: "constant acceleration", with $g$ read off the first second of the fall.</li>
+    <li>Use the model to predict what has not been measured yet: where the ball will be one, two or three seconds later.</li>
+    <li>Measure those positions, each with an honest error bar that says how much the reading scatters.</li>
+    <li>Compare: if the predictions sit inside the error bars, the model survives for now; if they fall clearly outside, it is refuted, and you improve it (here, by adding air drag) and test again.</li>
+  </ol>
+</div>
+<h2>From Galileo's ramps to Popper's test</h2>
+<p>For two thousand years the standard answer to "how do things fall?" came from Aristotle, who taught that heavy bodies fall faster than light ones, in proportion to their weight. It was an argument, not a measurement. In his <i>Two New Sciences</i> of 1638 Galileo Galilei described an experiment instead: he let bronze balls roll down a long, smooth, inclined groove, timed them with a water clock, and found that the distances covered from rest grew as the squares of the times, 1, 4, 9, 16. That is the signature of constant acceleration, a model you can meet on its own page, <a href="../../02-motion-forces/constant-acceleration/index.html">constant acceleration</a>. The ramp slowed the fall so that it could be timed, an early example of designing an experiment to make a model testable.</p>
+<p>Francis Bacon (1620) argued that knowledge should be built up from careful observation, and Isaac Newton's "rules of reasoning" in the <i>Principia</i> (1687) asked scientists to admit no more causes than are needed to explain what they see. In 1934 the philosopher Karl Popper added the point that sits at the heart of this page: a statement is scientific only if some possible observation could show it to be false. "Things fall" cannot fail any test; "things fall $4.9\,\mathrm{m}$ in the first second, whatever their mass, as long as air is negligible" can, and it has passed every test, including the hammer and feather that the astronaut David Scott dropped together on the airless Moon in 1971.</p>
+$$ \text{constant speed: } y = v\,t, \qquad \text{constant acceleration: } y = \tfrac{1}{2}\,g\,t^2, \qquad \text{with drag: } y = \frac{v_t^2}{g}\,\ln\cosh\!\left(\frac{g\,t}{v_t}\right) $$
+<span class="fx"><b>In words:</b> three models of the distance fallen after a time $t$, from the simplest to the richest. The first says the ball moves at a steady speed; the second that its speed grows steadily, so the distance grows as the square of the time; the third adds air drag that grows with the square of the speed, so the speed creeps up to a top value $v_t$, the terminal velocity, and the distance ends up growing in a straight line. Each has one unknown number ($v$, $g$ or $v_t$) that the lab fits to the first part of the measurements. For short times the third formula turns into the second, so the drag model contains the free-fall model as a special case.<span class="sym">$y$ — distance fallen (m); $t$ — time since release (s); $v$ — speed (m/s); $g$ — acceleration of free fall, about $9.81\,\mathrm{m/s^2}$ at the Earth's surface; $v_t$ — terminal velocity (m/s); $\ln\cosh$ — natural logarithm of the hyperbolic cosine</span></span>
+<h2>Comparing a prediction with a measurement</h2>
+<p>A single reading never matches a prediction exactly, so "does it agree?" needs a rule. The usual one compares the miss with the size of the error bar. If the readings scatter by a typical amount $\sigma$ (the standard deviation, see <a href="../../01-foundations/measurement-uncertainty/index.html">measurement uncertainty</a>), then a correct model should miss by less than $2\sigma$ about 95 % of the time. A model that misses by $5\sigma$ again and again is not unlucky: it is wrong. The chi-squared sum turns this into one number for a whole set of readings.</p>
+$$ \chi^2 = \sum_{i=1}^{N} \left( \frac{y_i - f(t_i)}{\sigma} \right)^2 $$
+<span class="fx"><b>In words:</b> for each measurement, take how far it is from the model's prediction, in units of the error bar, square it so that misses in both directions count, and add them up. For a correct model each term is about 1 on average, so $\chi^2$ comes out near $N$. A value far above $N$ means the misses are too big to be noise. The lab converts $\chi^2$ into a probability $p$: the chance that a correct model would miss by this much or more. Below $p = 0.01$ it calls the model refuted.<span class="sym">$y_i$ — the $i$-th measured distance (m); $f(t_i)$ — the model's prediction at that time (m); $\sigma$ — the measurement scatter (m); $N$ — number of test measurements; $\chi^2$ — chi-squared (no unit)</span></span>
+<p>Two habits keep this honest. First, the numbers in a model are fitted on one set of data and tested on another: the lab fits on the first half of the readings and tests its prediction on the second half. A model tested on the very data it was tuned to can look good without predicting anything. Second, a model is only as refuted as the measurements are sharp: with large error bars the wrong model can survive, and the right answer is a better experiment, not a stronger opinion.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Science proves things true."</b> Tests can refute a model but never prove it for every case. Free fall without drag survived for centuries and is still excellent for a steel ball, yet it fails for a shuttlecock.</li>
+  <li><b>"A theory is just a guess."</b> In science a theory is a model that has passed many tests that could have sunk it, such as Newton's gravity or the atomic theory.</li>
+  <li><b>"Heavier objects fall faster."</b> Not in a vacuum: there every object gains speed at the same rate. Air drag makes light, broad objects fall slower, which is what the drag model adds.</li>
+  <li><b>"Any disagreement kills a model."</b> Only a disagreement bigger than the error bars. A miss of half an error bar is expected; ten misses of five error bars are not.</li>
+  <li><b>"A model that fits better is always the better model."</b> One that fits the old data perfectly but predicts new data badly has only memorised the noise. The test is the prediction.</li>
+</ul></div>
+<p><b>About the model.</b> The "true" fall in the lab is quadratic air drag on a ball released from rest, $y = (v_t^2/g)\ln\cosh(g t/v_t)$ with $g = 9.81\,\mathrm{m/s^2}$, measured every 0.1 s with seeded random scatter of the chosen size. Terminal velocities are estimates: about 60 m/s for a steel ball 2 cm across and about 22 m/s for a tennis ball (from the mass, size and a drag coefficient near 0.5), and 6.7 m/s for a badminton shuttlecock, as measured by Cohen and co-workers. Wind, spin and a drag coefficient that changes with speed are ignored. Each model's single number is fitted by least squares to the first half of the readings and then tested, unchanged, on the rest. A number fitted on noisy data is itself a little uncertain, and that uncertainty grows when the model extrapolates; the lab adds it to the error bars (the shaded band, and a $\chi^2$ that allows for it), so that a correct model is refuted only about 1 % of the time, as the $p = 0.01$ rule intends.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults: a tennis ball dropped 20 m (it lands after 2.16 s), scatter 5 cm, model "constant acceleration". Fitted on the readings up to 1.1 s it gives $g = 9.50\,\mathrm{m/s^2}$, then overshoots the later ones: none of the 10 test points sits inside the band and $\chi^2/N = 47$. Refuted.</li>
+  <li>Switch the model to "with drag": the fitted terminal velocity is 20.8 m/s (the hidden truth is 22 m/s), all 10 test points agree, $\chi^2/N = 0.79$ and $p = 0.64$. The richer model survives.</li>
+  <li>Now choose the steel ball: plain constant acceleration survives too ($g = 9.77\,\mathrm{m/s^2}$, $p = 0.40$): for a heavy, small ball the drag is too weak to see at 5 cm. Lower the scatter to 2 cm and even the steel ball shows its drag: $\chi^2/N = 5.7$, refuted.</li>
+  <li>Pick the shuttlecock and the constant-speed model: with 5 cm scatter none of 17 test points agrees. Raise the scatter to 2 m: now the constant-speed model "survives" ($p = 0.15$), because the measurements are too coarse to show its failure; constant acceleration is still refuted.</li>
+</ul></div>
+<div class="refs">References: Galileo Galilei, "Discorsi e dimostrazioni matematiche intorno a due nuove scienze" (Elzevir, Leiden, 1638), Third Day; F. Bacon, "Novum Organum" (1620); I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687), Book III, "Rules of Reasoning in Philosophy"; K. Popper, "Logik der Forschung" (1934; English "The Logic of Scientific Discovery", 1959); NASA, Apollo 15 Lunar Surface Journal (hammer and feather drop, 2 August 1971); C. Cohen, B. Darbois Texier, D. Quéré and C. Clanet, "The physics of badminton", New Journal of Physics 17, 063001 (2015); International Tennis Federation, rules on ball mass and size; J. R. Taylor, "An Introduction to Error Analysis", 2nd edition (University Science Books, 1997), chapters on the chi-squared test.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+let CAL = 1 / 2;                                 // fraction of the readings used to fit
+const G = 9.81, DT = 0.1;                       // m/s², seconds between readings
+const OBJ = { steel: { name: "steel ball (2 cm)", vt: 60 }, tennis: { name: "tennis ball", vt: 22 }, shuttle: { name: "badminton shuttlecock", vt: 6.7 } };
+const MOD = { lin: "constant speed", acc: "constant acceleration", drag: "with drag" };
+const MCOL = { lin: "s7", acc: "s1", drag: "s3" };
+const P = new L.Plot("#c", { height: 270, xlim: [0, 3], ylim: [0, 20], pad: { l: 50, b: 34, r: 66 } });
+const P2 = new L.Plot("#c2", { height: 130, xlim: [0, 3], ylim: [-6, 6], pad: { l: 50, b: 30, r: 66 } });
+let seed = 7, noise = [], data = [], fits = {}, reveal = Infinity;
+const ui = L.controls("#ctl", {
+  obj: { type: "select", label: "what is dropped (hidden truth)", options: { steel: OBJ.steel.name, tennis: OBJ.tennis.name, shuttle: OBJ.shuttle.name }, value: "tennis" },
+  model: { type: "select", label: "model to test", options: MOD, value: "acc" },
+  h: { label: "drop height", min: 5, max: 50, step: 1, value: 20, fmt: (v) => v + " m" },
+  sig: { label: "measurement scatter σ", min: 0.01, max: 2, step: 0.01, value: 0.05, fmt: (v) => (v < 1 ? Math.round(v * 100) + " cm" : v.toFixed(2) + " m") },
+  all: { type: "check", label: "show all three models", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Drop", primary: true, id: "play" }, { label: "New measurements", onClick: () => { seed++; init(); compute(); draw(); } }] },
+}, () => { compute(); draw(); });
+
+const truth = (t, vt) => (vt * vt / G) * Math.log(Math.cosh(G * t / vt));
+const model = {
+  lin: (t, q) => q * t, acc: (t, q) => 0.5 * q * t * t, drag: (t, q) => truth(t, q),
+};
+function fitOne(m, pts) {              // least-squares fit of the model's one number to the calibration points
+  if (m === "lin") { let a = 0, b = 0; pts.forEach(([t, y]) => { a += y * t; b += t * t; }); return a / b; }
+  if (m === "acc") { let a = 0, b = 0; pts.forEach(([t, y]) => { a += y * t * t / 2; b += t ** 4 / 4; }); return a / b; }
+  const sse = (vt) => pts.reduce((s, [t, y]) => s + (y - truth(t, vt)) ** 2, 0);
+  let lo = Math.log(0.5), hi = Math.log(1000);             // golden-section search on log(vt)
+  for (let k = 0; k < 80; k++) { const m1 = lo + 0.382 * (hi - lo), m2 = lo + 0.618 * (hi - lo); if (sse(Math.exp(m1)) < sse(Math.exp(m2))) hi = m2; else lo = m1; }
+  return Math.exp((lo + hi) / 2);
+}
+function init() { const R = L.Random(seed); noise = L.range(400).map(() => R.n()); reveal = Infinity; }
+let tEnd = 2, nCal = 0;
+function compute() {
+  const vt = OBJ[ui.v.obj].vt, sig = ui.v.sig, H = ui.v.h;
+  // time to fall H (bisection on the true motion), then readings every 0.1 s while the ball is still falling
+  let a = 0, b = 60; for (let k = 0; k < 60; k++) { const m = (a + b) / 2; if (truth(m, vt) < H) a = m; else b = m; }
+  tEnd = a;
+  data = []; for (let i = 1; i * DT <= tEnd + 1e-9; i++) { const t = i * DT; data.push([t, truth(t, vt) + sig * noise[i]]); }
+  nCal = Math.max(2, Math.round(data.length * CAL));
+  const cal = data.slice(0, nCal), test = data.slice(nCal);
+  fits = {};
+  Object.keys(MOD).forEach((m) => {
+    const q = fitOne(m, cal);
+    // how the prediction moves with the fitted number (for drag, with the drag strength k = 1/vt², in which it is nearly linear)
+    const J = m === "drag" ? ((k, dk) => (t) => (truth(t, 1 / Math.sqrt(k + dk)) - truth(t, 1 / Math.sqrt(Math.max(1e-12, k - dk)))) / (2 * dk))(1 / (q * q), 1e-3 / (q * q))
+      : (t) => (model[m](t, q * 1.0001) - model[m](t, q * 0.9999)) / (2e-4 * q);
+    const vq = sig * sig / cal.reduce((s, [t]) => s + J(t) ** 2, 0);             // variance of the fitted number
+    let rr = 0, Jr = 0, JJ = 0, inside = 0;
+    test.forEach(([t, y]) => { const r = y - model[m](t, q), j = J(t); rr += r * r; Jr += j * r; JJ += j * j;
+      if (Math.abs(r) <= 2 * Math.sqrt(sig * sig + vq * j * j)) inside++; });
+    // chi-squared with the uncertainty of the fitted number included (Sherman–Morrison form of r' C^-1 r)
+    const chi2 = (rr - vq * Jr * Jr / (sig * sig + vq * JJ)) / (sig * sig);
+    const N = test.length, pv = N ? 1 - L.chi2Cdf(chi2, N) : 1;
+    fits[m] = { q, chi2, N, inside, p: pv, vq, J };
+  });
+}
+function draw() {
+  const m = ui.v.model, f = fits[m], sig = ui.v.sig, H = ui.v.h, tMax = Math.max(1, Math.ceil(tEnd * 2) / 2);
+  P.setLimits([0, tMax], [0, H * 1.15]);
+  P.clear().axes({ xlabel: "time since release t (s)", ylabel: "distance fallen y (m)" });
+  const tCal = data[nCal - 1][0];
+  P.rect(0, 0, tCal, H * 1.15, { fill: L.col("neutral"), alpha: 0.5 });
+  P.text("fit here", tCal / 2, H * 1.1, { size: 11, align: "center", color: L.col("ink2") });
+  P.text("predict and test here", (tCal + tMax) / 2, H * 1.1, { size: 11, align: "center", color: L.col("ink2") });
+  const shown = data.filter(([t]) => t <= reveal + 1e-9);
+  const keys = ui.v.all ? Object.keys(MOD) : [m];
+  P.clip(true);
+  keys.forEach((k) => {
+    const q = fits[k].q, w = k === m ? 2.6 : 1.3, al = k === m ? 1 : 0.55;
+    P.fn((t) => model[k](t, q), { from: 0, to: tCal, n: 80, color: L.col(MCOL[k]), width: w, alpha: al });
+    P.fn((t) => model[k](t, q), { from: tCal, to: tMax, n: 160, color: L.col(MCOL[k]), width: w, alpha: al, dash: [6, 4] });
+  });
+  { const xs = L.linspace(tCal, tMax, 80), lo = [], hi = [];
+    xs.forEach((t) => { const c = model[m](t, f.q), w = 2 * Math.sqrt(sig * sig + f.vq * f.J(t) ** 2); lo.push(c - w); hi.push(c + w); });
+    P.band(xs, lo, hi, { color: L.col(MCOL[m]), alpha: 0.18 }); }
+  P.hline(H, { color: L.col("ink2"), dash: [2, 3] });
+  shown.forEach(([t, y], i) => {
+    P.line([t, t], [y - sig, y + sig], { color: L.col("ink"), width: 1.2 });
+    P.dot(t, y, { r: 2.8, color: i < nCal ? L.col("ink2") : L.col("ink") });
+  });
+  P.clip(false);
+  P.text("ground", 0, H, { size: 10.5, align: "left", dx: 6, dy: -8, color: L.col("ink2") });
+  // the falling ball, at the latest revealed time
+  const tb = Math.min(reveal, tEnd), yb = truth(tb, OBJ[ui.v.obj].vt);
+  P.dot(tMax, Math.min(yb, H), { r: 6, color: L.col("s2") });
+  P.text("ball", tMax, Math.min(yb, H), { size: 10.5, align: "left", dx: 10, dy: 12, color: L.col("ink2") });
+  // residuals of the chosen model, in error bars
+  P2.setLimits([0, tMax], [-6, 6]);
+  P2.clear().axes({ xlabel: "time t (s)", ylabel: "miss / error", yticks: [-4, -2, 0, 2, 4] });
+  P2.rect(0, -2, tMax, 2, { fill: L.col("s3"), alpha: 0.12 });
+  P2.hline(0, { color: L.col("ink2") });
+  shown.forEach(([t, y], i) => { const z = (y - model[m](t, f.q)) / Math.sqrt(sig * sig + f.vq * f.J(t) ** 2); P2.dot(t, L.clamp(z, -5.8, 5.8), { r: 3, color: L.col(i < nCal ? "ink2" : MCOL[m]) }); });
+  P2.text("±2σ", tMax, 2, { size: 10.5, align: "left", dx: 4, baseline: "middle", color: L.col("ink2") });
+  const done = reveal >= tEnd, unit = { lin: " m/s", acc: " m/s²", drag: " m/s" }[m];
+  const name = { lin: "fitted speed v", acc: "fitted g", drag: "fitted terminal velocity" }[m];
+  L.readout("#ro", {
+    [name]: f.q.toFixed(2) + unit,
+    "test points inside the band": done ? f.inside + " of " + f.N : "…",
+    "χ² / N": done ? L.fmt(f.chi2 / f.N, 2) : "…",
+    "verdict": done ? (f.p < 0.01 ? "refuted (p " + (f.p < 0.001 ? "< 0.001" : "= " + f.p.toFixed(3)) + ")" : "survives (p = " + f.p.toFixed(2) + ")") : "measuring…",
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "constant speed", color: L.col("s7"), kind: "line" }, { label: "constant acceleration", color: L.col("s1"), kind: "line" },
+  { label: "with drag", color: L.col("s3"), kind: "line" }, { label: "prediction", color: L.col("ink2"), kind: "dash" }, { label: "readings ± σ", color: L.col("ink"), kind: "dot" }]);
+const loop = L.loop((dt) => { if (reveal > tEnd) reveal = 0; reveal += dt; draw(); if (reveal >= tEnd) { reveal = Infinity; draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Drop", "⏸ Pause"]);
+
+// mechanism flow: one round of the method on the page's default example
+(() => {
+  const vt = 22, sig = 0.05, H = 20;
+  init(); ui.set("obj", "tennis"); ui.set("model", "acc"); ui.set("h", 20); ui.set("sig", 0.05); compute();
+  const D = data.slice(), nC = nCal, FA = fits.acc, FD = fits.drag, tE = tEnd;
+  const box = (g) => ({ x0: 64, y0: 30, x1: g.W - 30, y1: g.H - 40 });
+  const frame = (g, a) => {
+    const b = box(g), X = (t) => b.x0 + (b.x1 - b.x0) * t / 2.2, Y = (y) => b.y1 - (b.y1 - b.y0) * y / 22;
+    g.line([[b.x0, b.y0], [b.x0, b.y1], [b.x1, b.y1]], { color: "axis", lw: 1.2, alpha: a });
+    [0, 0.5, 1, 1.5, 2].forEach((t) => g.text(X(t), b.y1 + 14, t + " s", { size: 10.5, align: "center", color: "ink2", alpha: a }));
+    [0, 10, 20].forEach((y) => g.text(b.x0 - 6, Y(y), y + " m", { size: 10.5, align: "right", base: "middle", color: "ink2", alpha: a }));
+    return { X, Y };
+  };
+  const curve = (g, F, q, t0, t1, tone, dash) => { const { X, Y } = frame(g, 0); const pts = []; for (let i = 0; i <= 50; i++) { const t = t0 + (t1 - t0) * i / 50; pts.push([X(t), Y(F(t, q))]); } g.line(pts, { color: tone, lw: 2.2, dash }); };
+  const pts = (g, from, to, tone) => { const { X, Y } = frame(g, 0); D.slice(from, to).forEach(([t, y]) => { g.line([[X(t), Y(y - 10 * sig)], [X(t), Y(y + 10 * sig)]], { color: "ink", lw: 1 }); g.dot(X(t), Y(y), 3, { tone }); }); };
+  const tC = D[nC - 1][0];
+  const steps = [
+    { how: 0, title: "Ask a precise question", dur: 3.5,
+      text: "A tennis ball is dropped from 20 m. How far has it fallen after each tenth of a second, until it lands after " + tE.toFixed(2) + " s?",
+      draw(g, p) { frame(g, 1); const { X, Y } = frame(g, 0); const t = 2.1 * g.seg(p, 0.1, 0.9); g.dot(X(t), Y(Math.min(H, (vt * vt / G) * Math.log(Math.cosh(G * t / vt)))), 7, { tone: "s2" }); g.chip(g.W / 2, 18, "question: y(t) = ?", { tone: "s2" }); } },
+    { how: 1, title: "Model, fitted on the first half", dur: 4.5,
+      text: "Model: constant acceleration, $y = \\tfrac{1}{2} g t^2$. The first " + nC + " readings (up to " + tC.toFixed(1) + " s) fix its one number: $g = " + FA.q.toFixed(2) + "\\,\\mathrm{m/s^2}$.",
+      draw(g, p) { frame(g, 1); pts(g, 0, nC, "ink2"); curve(g, model.acc, FA.q, 0, tC * g.seg(p, 0.2, 0.8) + 1e-3, "s1"); g.chip(g.W / 2, 18, "fitted g = " + FA.q.toFixed(2) + " m/s²", { tone: "s1", alpha: g.seg(p, 0.7, 1) }); } },
+    { how: 2, title: "Predict the rest", dur: 4,
+      text: "Before looking, the model predicts where the ball will be at every later reading: the dashed curve, ending at " + model.acc(D[D.length - 1][0], FA.q).toFixed(1) + " m after " + D[D.length - 1][0].toFixed(1) + " s.",
+      draw(g, p) { frame(g, 1); pts(g, 0, nC, "ink2"); curve(g, model.acc, FA.q, 0, tC, "s1"); curve(g, model.acc, FA.q, tC, tC + (D[D.length - 1][0] - tC) * g.seg(p, 0.1, 0.8), "s1", [6, 4]); } },
+    { how: 3, title: "Measure, with error bars", dur: 4,
+      text: "The new readings arrive, each with a scatter of about σ = 5 cm (error bars drawn 10 times larger so that you can see them).",
+      draw(g, p) { frame(g, 1); curve(g, model.acc, FA.q, 0, tC, "s1"); curve(g, model.acc, FA.q, tC, D[D.length - 1][0], "s1", [6, 4]); pts(g, 0, nC + Math.round((D.length - nC) * g.seg(p, 0, 0.9)), "ink"); } },
+    { how: 4, title: "Compare: refuted", dur: 4.5,
+      text: (FA.inside ? "Only " + FA.inside : "None") + " of the " + FA.N + " test readings fall inside the band of prediction ± 2 error bars; $\\chi^2/N = " + (FA.chi2 / FA.N).toFixed(0) + "$. The ball falls short of free fall: the model is refuted.",
+      draw(g, p) { frame(g, 1); curve(g, model.acc, FA.q, 0, tC, "s1"); curve(g, model.acc, FA.q, tC, D[D.length - 1][0], "s1", [6, 4]); pts(g, 0, D.length, "ink");
+        const { X, Y } = frame(g, 0), [t, y] = D[D.length - 1]; g.arrow(X(t) + 18, Y(model.acc(t, FA.q)), X(t) + 18, Y(y), { p: g.seg(p, 0.2, 0.6), color: "s8", lw: 2 });
+        g.chip(g.W / 2, 18, "refuted: misses far bigger than the error bars", { tone: "s8", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 4, title: "Improve and test again", dur: 4.5,
+      text: "Add air drag and fit its terminal velocity on the same first half: $v_t = " + FD.q.toFixed(1) + "\\,\\mathrm{m/s}$. Now " + FD.inside + " of " + FD.N + " test readings fall inside the band: the improved model survives, for now.",
+      draw(g, p) { frame(g, 1); curve(g, model.acc, FA.q, 0, D[D.length - 1][0], "s1", [3, 4]); curve(g, model.drag, FD.q, 0, D[D.length - 1][0] * g.seg(p, 0.1, 0.7) + 1e-3, "s3"); pts(g, 0, D.length, "ink");
+        g.chip(g.W / 2, 18, "survives: drag model with vt = " + FD.q.toFixed(1) + " m/s", { tone: "s3", alpha: g.seg(p, 0.7, 1) }); } },
+  ];
+  L.flow({ title: "Watch one round of the scientific method", steps, height: (w) => Math.max(270, Math.min(340, w * 0.52)) });
+})();
+init(); compute(); draw();
+</script>
+</body></html>

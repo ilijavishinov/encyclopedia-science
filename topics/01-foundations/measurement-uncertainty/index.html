@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Measurement uncertainty, accuracy and precision</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="measurement-uncertainty">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Measure the same rod ten times with a good caliper and you will not get the same number ten times. Each reading is the true length plus two kinds of error. Random error is different every time: a slightly different angle, a hand that presses a little harder, a last digit that flickers. Systematic error is the same every time: a caliper whose zero is a little off, a ruler that has stretched. Think of darts. If your darts land in a tight cluster you are <b>precise</b>; if the cluster is centred on the bullseye you are <b>accurate</b>. You can be precise and still miss, when every dart is pushed the same way. Averaging many readings helps against random error, because the misses to the left and right partly cancel. It does nothing against systematic error: averaging a hundred darts that all lean left gives a very confident wrong answer. An honest result is therefore a best value with an uncertainty, such as $100.03 \pm 0.12\,\mathrm{mm}$.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Every reading is the true value plus a systematic offset (the same every time) plus random scatter (different every time), rounded to what the instrument can show.</li>
+    <li>Take $N$ readings and average them: the random parts partly cancel, so the mean is more trustworthy than any single reading.</li>
+    <li>The spread of the readings, their standard deviation $s$, measures the precision. The mean wobbles much less: its uncertainty is $s/\sqrt{N}$, so four times as many readings halve it.</li>
+    <li>Add the instrument's own limit, its resolution, and quote the mean with an expanded uncertainty (about two standard uncertainties, for roughly 95 % confidence), rounded to sensible significant figures.</li>
+    <li>Repeating can never reveal a systematic offset. Find it by checking the instrument against a known standard (calibration), or by measuring the same thing with a completely different method.</li>
+  </ol>
+</div>
+<h2>From the errors of astronomers to a world guide</h2>
+<p>Astronomers met the problem first: different observers timing the same star got different answers, and they needed a rule for combining them. In 1805 Adrien-Marie Legendre published the method of least squares, and in 1809 Carl Friedrich Gauss justified it by assuming that random errors follow the bell-shaped curve now called the normal or Gaussian distribution. With that assumption the mean of the readings is the best estimate, and the uncertainty of the mean shrinks as $1/\sqrt{N}$. In 1908 William Sealy Gosset, a chemist at the Guinness brewery in Dublin who published as "Student", worked out how much less sure you are when $N$ is small and the scatter itself has to be estimated from the same few readings: the factor $t$ used below.</p>
+<p>Different countries and fields long wrote uncertainties in different ways. In 1993 the international metrology organisations published the <i>Guide to the Expression of Uncertainty in Measurement</i> (the GUM, today JCGM 100:2008), which every calibration laboratory now follows. It replaced the old split into "random" and "systematic" errors with two ways of evaluating an uncertainty: Type A from the statistics of repeated readings, and Type B from everything else, such as a calibration certificate or the instrument's resolution. Both are expressed as standard deviations and combined the same way.</p>
+$$ \bar{x} = \frac{1}{N}\sum_{i=1}^{N} x_i, \qquad s = \sqrt{\frac{1}{N-1}\sum_{i=1}^{N} (x_i - \bar{x})^2} $$
+<span class="fx"><b>In words:</b> the mean is the sum of the readings divided by how many there are. The standard deviation $s$ is a typical distance of a single reading from the mean: square each distance so that misses on both sides count, average, and take the square root to get back to the unit of the readings. Dividing by $N - 1$ instead of $N$ corrects for the fact that the mean was computed from the same readings, which makes them look a little closer together than they really are. For a bell-shaped scatter about two readings in three fall within $\pm s$ of the mean.<span class="sym">$x_i$ — the $i$-th reading (here in mm); $N$ — number of readings; $\bar{x}$ — mean (mm); $s$ — standard deviation of the readings (mm)</span></span>
+$$ u_A = \frac{s}{\sqrt{N}}, \qquad u_B = \frac{\delta}{\sqrt{12}}, \qquad u_c = \sqrt{u_A^2 + u_B^2}, \qquad U = k\,u_c $$
+<span class="fx"><b>In words:</b> the mean of $N$ readings scatters $\sqrt{N}$ times less than one reading: that is the standard uncertainty $u_A$ of the mean. An instrument that shows steps of $\delta$ hides where the true value lies inside its last step; spread evenly over a step, that hiding adds a standard uncertainty of $\delta/\sqrt{12}$, about 0.29 steps. Independent uncertainties add like the sides of a right triangle, so the combined uncertainty is the square root of the sum of squares. Finally the expanded uncertainty $U$ multiplies by a coverage factor $k$: about 2 for 95 % confidence with many readings, more for few readings (with 5 readings, Student's $t$ gives $k = 2.78$).<span class="sym">$u_A$ — Type A standard uncertainty of the mean (mm); $\delta$ — resolution, the instrument's smallest step (mm); $u_B$ — Type B standard uncertainty from the resolution (mm); $u_c$ — combined standard uncertainty (mm); $k$ — coverage factor (no unit); $U$ — expanded uncertainty (mm)</span></span>
+<h2>Significant figures: say what you know, no more</h2>
+<p>The digits of a result should match its uncertainty. A calculator may show a mean of 100.0347 mm, but if the uncertainty is 0.12 mm, the third and fourth decimals are noise. The usual rule is to round the uncertainty to one or two significant figures and the value to the same decimal place: $100.03 \pm 0.12\,\mathrm{mm}$. Written without an uncertainty, the number of significant figures is itself a rough claim: "100 mm" suggests the nearest 1 mm or worse, "100.0 mm" the nearest 0.1 mm. Scientific notation (see <a href="../../01-foundations/scientific-notation/index.html">scientific notation</a>) makes the claim unambiguous: $1.00 \times 10^{2}\,\mathrm{mm}$ has three significant figures.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"An error is a mistake."</b> In measurement, "error" means the unavoidable difference between a reading and the true value. Mistakes (misreading a scale, writing the wrong number) are blunders, and they are removed, not averaged.</li>
+  <li><b>"Precise means accurate."</b> Tight scatter says nothing about where the cluster is centred. A precise instrument with a wrong zero is precisely wrong.</li>
+  <li><b>"More readings fix every error."</b> They shrink the random part as $1/\sqrt{N}$ and leave the systematic part untouched: with many readings the error bar shrinks around the wrong value.</li>
+  <li><b>"The spread of the readings is the uncertainty of the mean."</b> The spread $s$ describes a single reading; the mean of ten readings is about three times surer, $s/\sqrt{10}$.</li>
+  <li><b>"More decimal places mean a better measurement."</b> Digits beyond the uncertainty are noise, not information.</li>
+</ul></div>
+<p><b>About the model.</b> Each reading is $100.00\,\mathrm{mm}$ plus the chosen offset plus normally distributed scatter, rounded to the instrument's resolution, with seeded random numbers. The coverage factor is Student's $t$ for $N - 1$ degrees of freedom at 95 %, applied to the combined uncertainty; this is the usual simple recipe (the GUM's more careful Welch–Satterthwaite rule gives slightly different factors when the resolution term dominates). Real instruments add more Type B terms, such as temperature and calibration, that the lab leaves out.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults: 10 readings with 0.5 mm scatter on a 0.1 mm caliper. Single readings spread with $s = 0.55\,\mathrm{mm}$, but the mean comes out as $99.99 \pm 0.39\,\mathrm{mm}$ and covers the true 100.00 mm. Press <b>Repeat 1000 times</b>: 94.9 % of the intervals cover the truth, close to the promised 95 %.</li>
+  <li>Raise the readings to 40, four times as many: the expanded uncertainty falls to 0.17 mm, less than half (the coverage factor also drops, from 2.26 to 2.02), while the spread of single readings stays near 0.5 mm.</li>
+  <li>Now set a systematic offset of +0.50 mm with 10 readings: the interval covers the truth in only 21 % of the repeats. Raise the readings to 100 and it never does (0 of 1000): the result, $100.58 \pm 0.11\,\mathrm{mm}$, is precise and wrong.</li>
+  <li>Set the scatter to 0.02 mm and choose the 1 mm ruler: every reading is the same, $s = 0$, and only the resolution term $\delta/\sqrt{12} = 0.29\,\mathrm{mm}$ is left, giving $100.00 \pm 0.65\,\mathrm{mm}$. With 100 readings it is still $\pm 0.57\,\mathrm{mm}$: more readings cannot help, only a finer instrument can.</li>
+</ul></div>
+<div class="refs">References: JCGM 100:2008, "Evaluation of measurement data: Guide to the Expression of Uncertainty in Measurement" (BIPM and partners, 2008), sections 4.2, 4.3, 5.1 and annex G; B. N. Taylor and C. E. Kuyatt, "Guidelines for Evaluating and Expressing the Uncertainty of NIST Measurement Results", NIST Technical Note 1297 (1994); C. F. Gauss, "Theoria motus corporum coelestium" (1809); A.-M. Legendre, "Nouvelles méthodes pour la détermination des orbites des comètes" (1805); Student, "The probable error of a mean", Biometrika 6, 1–25 (1908); J. R. Taylor, "An Introduction to Error Analysis", 2nd edition (University Science Books, 1997).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const TRUE = 100.0;                                   // mm
+const RES = { ruler: 1, caliper: 0.1, micrometer: 0.01 };
+const P = new L.Plot("#c", { height: 230, xlim: [97, 103], ylim: [0, 1], pad: { l: 20, r: 20, b: 34, t: 8 } });
+const P2 = new L.Plot("#c2", { height: 170, xlim: [0, 10], ylim: [97, 103], pad: { l: 56, b: 34, r: 20 } });
+let seed = 3, z = [], shown = Infinity, cover = null;
+const ui = L.controls("#ctl", {
+  sig: { label: "random scatter σ", min: 0, max: 2, step: 0.01, value: 0.5, fmt: (v) => v.toFixed(2) + " mm" },
+  off: { label: "systematic offset", min: -1.5, max: 1.5, step: 0.05, value: 0, fmt: (v) => (v > 0 ? "+" : "") + v.toFixed(2) + " mm" },
+  N: { label: "number of readings N", min: 2, max: 100, step: 1, value: 10 },
+  inst: { type: "select", label: "instrument (resolution δ)", options: { ruler: "ruler, 1 mm", caliper: "caliper, 0.1 mm", micrometer: "micrometer, 0.01 mm" }, value: "caliper" },
+  btns: { type: "buttons", items: [{ label: "▶ Measure", primary: true, id: "play" }, { label: "New readings", onClick: () => { seed++; init(); draw(); } },
+    { label: "Repeat 1000 times", onClick: () => { coverage(); draw(); } }] },
+}, () => { cover = null; draw(); });
+
+function init() { const R = L.Random(seed); z = L.range(100).map(() => R.n()); shown = Infinity; cover = null; }
+const roundTo = (x, d) => Math.round(x / d) * d;
+function readings(zs, n) { const d = RES[ui.v.inst]; return zs.slice(0, n).map((e) => roundTo(TRUE + ui.v.off + ui.v.sig * e, d)); }
+function stats(xs) {
+  const n = xs.length, m = L.mean(xs), s = n > 1 ? Math.sqrt(xs.reduce((a, x) => a + (x - m) ** 2, 0) / (n - 1)) : NaN;
+  const d = RES[ui.v.inst], uA = s / Math.sqrt(n), uB = d / Math.sqrt(12), uc = Math.sqrt(uA * uA + uB * uB);
+  const k = n > 1 ? L.tInv(0.975, n - 1) : NaN;
+  return { n, m, s, uA, uB, uc, k, U: k * uc };
+}
+function coverage() {             // how often does mean ± U contain the true value?
+  const R = L.Random(1000 + seed), N = ui.v.N; let hit = 0;
+  for (let r = 0; r < 1000; r++) { const zs = L.range(N).map(() => R.n()), st = stats(readings(zs, N)); if (Math.abs(st.m - TRUE) <= st.U + 1e-12) hit++; }
+  cover = hit / 1000;
+}
+function fmtResult(m, U) {        // round U to 2 significant figures and the mean to the same decimal place
+  if (!(U > 0)) return L.fmt(m, 2) + " mm";
+  const dp = Math.max(0, 1 - Math.floor(Math.log10(U)));
+  return m.toFixed(dp) + " ± " + U.toFixed(dp) + " mm";
+}
+function draw() {
+  const N = ui.v.N, all = readings(z, N), n = Math.min(N, shown), xs = all.slice(0, n), st = stats(xs), d = RES[ui.v.inst];
+  const span = Math.max(1.5, 3 * ui.v.sig + Math.abs(ui.v.off) + 0.6, d * 3), lo = TRUE - span, hi = TRUE + span;
+  // upper panel: the readings stack up like darts along the scale
+  P.setLimits([lo, hi], [0, 1]);
+  P.clear().axes({ xlabel: "reading (mm)", yticks: [], grid: false });
+  const bw = Math.max(d, (hi - lo) / 60), cols = {};
+  const rdot = Math.max(2, Math.min(5, P.sx(bw) * 0.42));
+  xs.forEach((x) => { const b = Math.round((x - lo) / bw); cols[b] = (cols[b] || 0) + 1; const h = cols[b];
+    P.dot(lo + b * bw, 0.04 + (h - 0.5) * (2.2 * rdot) / P.sy(1), { r: rdot, color: L.col("s1"), alpha: 0.85 }); });
+  P.vline(TRUE, { color: L.col("s3"), width: 2 });
+  P.text("true value", TRUE, 0.95, { size: 11, align: "center", color: L.col("ink"), dx: 0 });
+  if (n > 1) {
+    const yb = 0.8;
+    P.line([st.m - st.s, st.m + st.s], [yb + 0.07, yb + 0.07], { color: L.col("ink2"), width: 1.5, dash: [4, 3] });
+    P.text("± s (one reading)", st.m + st.s, yb + 0.07, { size: 10.5, align: "left", dx: 4, baseline: "middle", color: L.col("ink2") });
+    P.line([st.m - st.U, st.m + st.U], [yb, yb], { color: L.col("s2"), width: 3 });
+    [st.m - st.U, st.m + st.U].forEach((x) => P.line([x, x], [yb - 0.04, yb + 0.04], { color: L.col("s2"), width: 3 }));
+    P.dot(st.m, yb, { r: 6, color: L.col("s2") });
+    P.text("mean ± U", st.m + st.U, yb - 0.07, { size: 10.5, align: "left", dx: 4, baseline: "middle", color: L.col("ink") });
+  }
+  // lower panel: the running mean and its interval as readings accumulate
+  P2.setLimits([0, N + 1], [lo, hi]);
+  P2.clear().axes({ xlabel: "readings so far", ylabel: "mean (mm)" });
+  const ks = [], ml = [], mh = [], mm = [];
+  for (let j = 2; j <= n; j++) { const sj = stats(all.slice(0, j)); ks.push(j); mm.push(sj.m); ml.push(sj.m - sj.U); mh.push(sj.m + sj.U); }
+  P2.clip(true);
+  if (ks.length > 1) P2.band(ks, ml, mh, { color: L.col("s2"), alpha: 0.2 });
+  if (ks.length > 1) P2.line(ks, mm, { color: L.col("s2"), width: 2 });
+  P2.hline(TRUE, { color: L.col("s3"), width: 2 });
+  if (ui.v.off !== 0) P2.hline(TRUE + ui.v.off, { color: L.col("s8"), width: 1.2, dash: [5, 4] });
+  P2.clip(false);
+  const covers = n > 1 && Math.abs(st.m - TRUE) <= st.U + 1e-12;
+  L.readout("#ro", {
+    "mean": n ? L.fmt(st.m, 3) + " mm" : "–", "spread s": n > 1 ? L.fmt(st.s, 3) + " mm" : "–",
+    "u_A = s/√N": n > 1 ? L.fmt(st.uA, 3) + " mm" : "–", "u_B = δ/√12": L.fmt(st.uB, 3) + " mm",
+    ["U = " + (n > 1 ? st.k.toFixed(2) : "k") + " × u_c"]: n > 1 ? L.fmt(st.U, 3) + " mm" : "–",
+    "result": n > 1 ? fmtResult(st.m, st.U) : "measuring…",
+    "covers the true value?": n > 1 ? (covers ? "yes" : "no") : "–",
+    "coverage in 1000 repeats": cover === null ? "press Repeat" : L.pct(cover, 1),
+  });
+}
+P.ondraw = draw; P2.ondraw = draw;
+L.legend("#leg", [{ label: "readings", color: L.col("s1"), kind: "dot" }, { label: "true value", color: L.col("s3"), kind: "line" },
+  { label: "mean ± expanded uncertainty U", color: L.col("s2"), kind: "line" }, { label: "true value + offset", color: L.col("s8"), kind: "dash" }]);
+let acc = 0;
+const loop = L.loop((dt) => { if (shown >= ui.v.N) { shown = 0; acc = 0; } acc += dt * Math.max(6, ui.v.N / 3); while (acc > 1 && shown < ui.v.N) { shown++; acc -= 1; } draw(); if (shown >= ui.v.N) { shown = Infinity; draw(); return false; } });
+L.playButton(ui.els.play, loop, ["▶ Measure", "⏸ Pause"]);
+
+// mechanism flow: ten caliper readings of the rod, from single readings to a quoted result
+(() => {
+  init();
+  const N = 10, xs = readings(z, N), st = stats(xs), d = 0.1;
+  const scale = (g, y, lo, hi) => { const x0 = 40, x1 = g.W - 40, X = (v) => x0 + (x1 - x0) * (v - lo) / (hi - lo);
+    g.line([[x0, y], [x1, y]], { color: "axis", lw: 1.5 });
+    for (let v = Math.ceil(lo * 2) / 2; v <= hi + 1e-9; v += 0.5) { g.line([[X(v), y - 4], [X(v), y + 4]], { color: "axis", lw: 1 }); g.text(X(v), y + 16, v.toFixed(1), { size: 10.5, align: "center", color: "ink2" }); }
+    g.text(x1, y + 30, "mm", { size: 10.5, align: "right", color: "ink2" }); return X; };
+  const stack = (g, X, y, vals, tone, upto) => { const c = {}; vals.slice(0, upto).forEach((v) => { const k = Math.round(v / 0.1); c[k] = (c[k] || 0) + 1; g.dot(X(v), y - 8 - (c[k] - 1) * 11, 5, { tone }); }); };
+  const i0 = L.argmax(z.slice(0, N).map(Math.abs)), e0 = ui.v.sig * z[i0], r0 = xs[i0];
+  const steps = [
+    { how: 0, title: "One reading", dur: 4.5,
+      text: "Reading " + (i0 + 1) + " = true 100.00 mm + offset 0 + random " + (e0 >= 0 ? "+" : "") + e0.toFixed(2) + " mm, shown by the caliper in 0.1 mm steps: " + r0.toFixed(1) + " mm.",
+      draw(g, p) { const y = g.H * 0.62, X = scale(g, y, 98.5, 101.5);
+        g.line([[X(100), y - 60], [X(100), y + 6]], { color: "s3", lw: 2 }); g.chip(X(100), y - 72, "true 100.00", { tone: "s3" });
+        g.arrow(X(100), y - 30, X(100 + e0), y - 30, { p: g.seg(p, 0.2, 0.6), color: "s1", lw: 2 });
+        g.chip((X(100) + X(100 + e0)) / 2, y - 44, "random " + e0.toFixed(2), { tone: "s1", alpha: g.seg(p, 0.4, 0.6) });
+        g.dot(X(r0), y - 8, 6, { tone: "s1", alpha: g.seg(p, 0.6, 0.8) }); g.chip(X(r0), y + 44, "reads " + r0.toFixed(1), { tone: "s1", alpha: g.seg(p, 0.7, 0.9) }); } },
+    { how: 1, title: "Ten readings and their mean", dur: 5,
+      text: "Ten readings land between " + Math.min(...xs).toFixed(1) + " and " + Math.max(...xs).toFixed(1) + " mm. Their mean, " + st.m.toFixed(2) + " mm, is closer to the truth than most single readings.",
+      draw(g, p) { const y = g.H * 0.72, X = scale(g, y, 98.5, 101.5), k = Math.round(10 * g.seg(p, 0, 0.7));
+        g.line([[X(100), y - 90], [X(100), y + 6]], { color: "s3", lw: 2 }); stack(g, X, y, xs, "s1", k);
+        if (k === 10) { g.dot(X(st.m), y - 100, 7, { tone: "s2", alpha: g.seg(p, 0.75, 0.9) }); g.chip(X(st.m), y - 118, "mean " + st.m.toFixed(2), { tone: "s2", alpha: g.seg(p, 0.8, 1) }); } } },
+    { how: 2, title: "Spread versus uncertainty of the mean", dur: 5,
+      text: "The readings spread by $s = " + st.s.toFixed(2) + "$ mm, but the mean wobbles only by $s/\\sqrt{10} = " + st.uA.toFixed(2) + "$ mm: averaging ten readings makes it about 3 times surer.",
+      draw(g, p) { const y = g.H * 0.72, X = scale(g, y, 98.5, 101.5); stack(g, X, y, xs, "s1", 10);
+        const a = g.seg(p, 0.1, 0.4), b = g.seg(p, 0.5, 0.8), yy = y - 105;
+        g.line([[X(st.m - st.s), yy], [X(st.m + st.s), yy]], { color: "ink2", lw: 2, dash: [5, 4], alpha: a }); g.text(X(st.m + st.s) + 6, yy, "± s = " + st.s.toFixed(2) + " mm", { size: 11.5, align: "left", base: "middle", alpha: a });
+        g.line([[X(st.m - st.uA), yy + 22], [X(st.m + st.uA), yy + 22]], { color: "s2", lw: 4, alpha: b }); g.text(X(st.m + st.uA) + 6, yy + 22, "± s/√10 = " + st.uA.toFixed(2) + " mm", { size: 11.5, align: "left", base: "middle", alpha: b }); } },
+    { how: 3, title: "Quote the result", dur: 5,
+      text: "Add the caliper's step: $u_B = 0.1/\\sqrt{12} = 0.029$ mm. Combined, $u_c = " + st.uc.toFixed(3) + "$ mm; with Student's $k = " + st.k.toFixed(2) + "$ for 10 readings, $U = " + st.U.toFixed(2) + "$ mm. Result: " + fmtResult(st.m, st.U) + ".",
+      draw(g, p) { const parts = [["u_A = " + st.uA.toFixed(3), "from the scatter"], ["u_B = 0.029", "from the 0.1 mm step"], ["u_c = " + st.uc.toFixed(3), "√(u_A² + u_B²)"], ["U = " + st.U.toFixed(2), "× k = " + st.k.toFixed(2)]];
+        const w = Math.min(150, (g.W - 70) / 4), gap = (g.W - 4 * w) / 5, y = g.H * 0.35;
+        parts.forEach(([t, s], i) => { const x = gap + i * (w + gap), a = g.seg(p, i * 0.18, i * 0.18 + 0.15); g.box(x, y - 28, w, 56, { tone: i === 3 ? "s2" : "s1", text: t + " mm", sub: s, alpha: a, size: 12 }); if (i) g.arrow(x - gap + 2, y, x - 2, y, { p: a, color: "ink2" }); });
+        g.chip(g.W / 2, g.H * 0.68, "length = " + fmtResult(st.m, st.U), { tone: "s3", alpha: g.seg(p, 0.8, 1) }); } },
+    { how: 4, title: "Repeats cannot see an offset", dur: 5,
+      text: "Four archers: tight or loose groups (precision), centred or pushed aside (accuracy). A caliper whose zero is off by +0.5 mm is the precise but inaccurate archer: more readings tighten the group but never move it back. Only a check against a known gauge block finds the offset.",
+      draw(g, p) { const R = L.Random(11), w = (g.W - 50) / 4, r = Math.min(w * 0.42, g.H * 0.3), cy = g.H * 0.45;
+        const cases = [["accurate, precise", 0, 0.12], ["precise, not accurate", 0.45, 0.12], ["accurate, not precise", 0, 0.45], ["neither", 0.45, 0.45]];
+        cases.forEach(([lab, off, sp], i) => { const cx = 25 + w * i + w / 2; [1, 0.66, 0.33].forEach((f) => g.ring(cx, cy, r * f, { tone: "ink2", lw: 1 })); g.dot(cx, cy, 3, { tone: "s3" });
+          const k = Math.round(8 * g.seg(p, i * 0.15, i * 0.15 + 0.3)); for (let j = 0; j < 8; j++) { const dx = (off + sp * R.n()) * r, dy = (-off * 0.6 + sp * R.n()) * r; if (j < k) g.dot(cx + dx, cy + dy, 3.5, { tone: "s1" }); }
+          g.text(cx, cy + r + 18, lab, { size: 11, align: "center", max: w - 6 }); }); } },
+  ];
+  L.flow({ title: "Watch a measurement become a result", steps, height: (w) => Math.max(260, Math.min(320, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

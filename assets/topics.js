@@ -141,6 +141,21 @@ window.TOPICS = [
   { slug: "nuclear-structure", cat: "nuclear", year: 1932, title: "The nucleus: protons, neutrons and the strong force",
     who: "James Chadwick, Dmitri Ivanenko, Werner Heisenberg (1932)", paper: "C. F. von Weizsäcker, Zur Theorie der Kernmassen (1935)",
     blurb: "A nucleus is held together by the short-range strong force, which beats the electric repulsion of the protons only for the right mix of neutrons; off that mix, beta decay turns one kind into the other." },
+  { slug: "scientific-notation", cat: "found", year: null, title: "Scientific notation and orders of magnitude",
+    who: "Archimedes (The Sand Reckoner, about 250 BCE)", paper: "",
+    blurb: "Any number as a × 10ⁿ: a short mantissa for the digits, a power of ten for the size, and a ruler on which each step means ten times more." },
+  { slug: "scientific-method", cat: "found", year: null, title: "What science is: models, predictions and tests",
+    who: "Galileo Galilei (1638), Karl Popper (1934)", paper: "K. Popper, Logik der Forschung (1934)",
+    blurb: "A scientific model is a simplified guess that makes a prediction; it is kept only as long as measurements, with their error bars, agree with it." },
+  { slug: "measurement-uncertainty", cat: "found", year: null, title: "Measurement uncertainty, accuracy and precision",
+    who: "Carl Friedrich Gauss (1809), William Sealy Gosset \"Student\" (1908)", paper: "JCGM 100:2008, Guide to the Expression of Uncertainty in Measurement (GUM)",
+    blurb: "Every reading is the true value plus a fixed offset plus random scatter; averaging shrinks the scatter as 1/√N but never the offset." },
+  { slug: "dimensional-analysis", cat: "found", year: 1822, title: "Unit conversion and dimensional analysis",
+    who: "Joseph Fourier (1822), Lord Rayleigh (1915), Edgar Buckingham (1914)", paper: "J. Fourier, Théorie analytique de la chaleur (1822)",
+    blurb: "Treat units like algebra: multiply by factors equal to one to convert, and make the dimensions match to check a formula, or even to guess one." },
+  { slug: "galvanic-cells", cat: "acidredox", year: 1836, title: "Galvanic cells and electrode potentials",
+    who: "Alessandro Volta (1800), John Frederic Daniell (1836)", paper: "J. F. Daniell, On voltaic combinations, Philosophical Transactions of the Royal Society 126 (1836)",
+    blurb: "Put the two halves of a redox reaction in separate beakers, and the electrons have to take the wire: a battery whose voltage comes from a table of electrode potentials." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

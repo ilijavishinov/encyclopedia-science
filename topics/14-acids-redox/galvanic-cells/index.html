@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Galvanic cells and electrode potentials</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+<style>.eqbox{font-size:14px;margin:6px 0 2px;overflow-x:auto}</style>
+</head>
+<body data-topic="galvanic-cells">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>Classroom cells use real salts. Copper(II) sulfate is harmful if swallowed and irritates eyes and skin; silver nitrate burns skin and eyes; lead salts are toxic. Wear goggles and gloves, and never pour the solutions down the drain. Never open, puncture or short-circuit a commercial battery: lithium cells can catch fire.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Drop zinc into copper sulfate and the zinc hands electrons straight to the copper ions touching it: the energy of the <a href="../../14-acids-redox/redox/index.html">redox reaction</a> just warms the solution. Now keep the two partners apart. Put a zinc strip in zinc sulfate in one beaker and a copper strip in copper sulfate in another, and join the strips with a wire. Zinc still wants to give electrons away and copper ions still want to take them, but the only road between them is the wire, so the electrons must travel through it, and on the way they can light a lamp or run a clock. A tube of salt solution, the salt bridge, closes the loop by letting ions drift between the beakers. How hard the electrons are pushed, the cell's voltage, depends only on which two metals you chose (and a little on the concentrations), so a single table of electrode potentials predicts the voltage of every pairing.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Split the redox reaction into two half-cells: zinc in a zinc sulfate solution, copper in a copper sulfate solution. Electrons can pass between them only through the wire.</li>
+    <li>At the anode, the electrode with the lower electrode potential, the metal is oxidised: $\mathrm{Zn \rightarrow Zn^{2+} + 2e^-}$. Zinc ions go into the solution, and the electrons left behind make the zinc the negative terminal.</li>
+    <li>The electrons flow through the wire to the cathode, the positive terminal, where ions take them and are reduced: $\mathrm{Cu^{2+} + 2e^- \rightarrow Cu}$. Copper plates onto the strip.</li>
+    <li>The salt bridge lets ions drift to keep both solutions neutral: negative ions towards the anode, where positive zinc ions appear, and positive ions towards the cathode, where copper ions disappear. Without it the current stops at once.</li>
+    <li>The voltage is the difference of the two electrode potentials, cathode minus anode: $0.337 - (-0.762) = 1.099\,\mathrm{V}$ for zinc and copper at 1 mol/L. Multiplied by the charge that flows, it gives the electrical energy the reaction delivers.</li>
+  </ol>
+</div>
+<h2>From frogs' legs to the Daniell cell</h2>
+<p>In 1791 Luigi Galvani reported that a dissected frog's leg twitched when touched with two different metals, and concluded that animals produce "animal electricity". Alessandro Volta suspected the metals instead. In 1800 he announced the first battery: a pile of zinc and copper (or silver) discs separated by cardboard soaked in brine, which gave a steady current for the first time. The pile had a flaw: hydrogen bubbles collected on the copper and the voltage soon sagged. In 1836 John Frederic Daniell solved it by giving each metal its own solution, zinc in zinc sulfate and copper in copper sulfate, separated by a porous pot. His cell delivered a steady 1.1 V and powered the electric telegraph for decades; the "voltaic" or "galvanic" cell is named after both pioneers.</p>
+<p>Every battery since works on the same plan: two half-reactions kept apart, with an electrolyte that lets ions through but not electrons. To build a table, chemists measure each half-cell against one agreed reference, the standard hydrogen electrode (platinum in acid at 1 mol/L under hydrogen at 1 bar), which is given the value 0 V by convention.</p>
+$$ \mathrm{Zn(s)\,|\,Zn^{2+}(aq)\,\|\,Cu^{2+}(aq)\,|\,Cu(s)}, \qquad E^\circ_{\text{cell}} = E^\circ_{\text{cathode}} - E^\circ_{\text{anode}} $$
+<span class="fx"><b>In words:</b> the cell notation writes the anode on the left and the cathode on the right; a single bar is the boundary between a metal and its solution, the double bar is the salt bridge. The standard cell voltage is the reduction potential of the cathode minus that of the anode, both taken from the table. A positive result means the cell runs by itself in the direction written. Electrode potentials are a property of the pair of substances, not of the amount: to get $\mathrm{Zn + 2Ag^+ \rightarrow Zn^{2+} + 2Ag}$ you double the silver half-equation, but you never double its 0.800 V.<span class="sym">$E^\circ$ — standard reduction potential at 25 °C, 1 mol/L and 1 bar, measured against the standard hydrogen electrode (V); s — solid; aq — dissolved in water</span></span>
+$$ \Delta G^\circ = -\,n\,F\,E^\circ_{\text{cell}} $$
+<span class="fx"><b>In words:</b> the electrical work a cell can do is the charge that flows times the voltage that pushes it. For each mole of reaction, $n$ moles of electrons flow, carrying $nF$ coulombs, so the energy is $nFE$. It is written with a minus sign as the change in the Gibbs energy of the chemicals: positive $E$ means negative $\Delta G$, a reaction that runs by itself. For the Daniell cell, $\Delta G^\circ = -2 \times 96\,485 \times 1.099 = -212\,\mathrm{kJ}$ per mole of zinc.<span class="sym">$\Delta G^\circ$ — standard Gibbs energy change of the reaction (J per mole of reaction); $n$ — moles of electrons transferred per mole of reaction; $F$ — Faraday constant, $96\,485.332\,\mathrm{C/mol}$ (CODATA 2022, exact from the SI defining constants); $E^\circ_{\text{cell}}$ — standard cell voltage (V)</span></span>
+$$ E = E^\circ - \frac{RT}{zF}\,\ln\frac{1}{c} \quad \text{for each electrode, so at } 25\,{}^\circ\mathrm{C}:\; E = E^\circ + \frac{0.0592\,\mathrm{V}}{z}\,\log_{10} c $$
+<span class="fx"><b>In words:</b> away from 1 mol/L each electrode potential shifts a little: a more dilute solution of the metal's ions makes that electrode less eager to take electrons, by 0.0592 V for every factor of ten when one electron is involved, and 0.0296 V when two are. This is the Nernst equation for a single metal electrode; the cell voltage is still cathode minus anode. Diluting the copper sulfate from 1 to 0.01 mol/L lowers the Daniell cell from 1.099 V to 1.040 V. Concentrations matter only logarithmically, which is why a battery's voltage stays nearly constant until it is almost flat.<span class="sym">$R$ — molar gas constant, $8.314\,\mathrm{J\,mol^{-1}\,K^{-1}}$; $T$ — temperature, 298.15 K; $z$ — charge of the metal ion; $c$ — concentration of the ion in mol/L (strictly its activity); $RT\ln 10/F = 0.05916\,\mathrm{V}$ at 25 °C</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Electrons flow through the salt bridge."</b> Electrons travel only through the metal wire and electrodes. In the solutions and the salt bridge the current is carried by ions.</li>
+  <li><b>"The anode is the positive terminal."</b> In a galvanic cell the anode, where oxidation happens, is negative. In electrolysis, where an outside source drives the reaction backwards, the anode is positive. What defines the anode is oxidation, not the sign.</li>
+  <li><b>"Bigger electrodes give a higher voltage."</b> The voltage is set by the chemistry and the concentrations. Size sets how much current the cell can deliver and for how long.</li>
+  <li><b>"Doubling the equation doubles the voltage."</b> Potentials are not multiplied by the coefficients of a balanced equation; the energy $nFE$ doubles because $n$ does.</li>
+  <li><b>"A battery stores electric charge."</b> It stores chemical energy. The charge that flows out of one terminal flows back into the other; what is used up is the reactants.</li>
+</ul></div>
+<p><b>About the model.</b> Standard reduction potentials are the values in OpenStax "Chemistry 2e", appendix L (the same as on the <a href="../../14-acids-redox/redox/index.html">redox</a> page); concentrations enter through the Nernst equation at 25 °C with concentration in place of activity, which is only approximate above about 0.01 mol/L. The voltmeter is ideal (it draws no current), and the open-circuit reading is shown. For <b>▶ Run</b> the cell drives a 10 Ω load with its internal resistance ignored, so the current is $I = E/R$ by <a href="../../06-electricity-magnetism/ohms-law/index.html">Ohm's law</a>, each half-cell holds 100 mL, and the clock runs fast (one second of animation is three hours of cell time). Each moving dot stands for a huge number of particles. Real cells lose voltage faster as they age, because ions cannot reach the electrodes quickly enough; magnesium also reacts slowly with water, which the model ignores.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults, the Daniell cell with both solutions at 1 mol/L: 1.099 V, zinc is the negative anode, and $\Delta G^\circ = -212\,\mathrm{kJ/mol}$. Press <b>▶ Run</b>: electrons go round the wire from zinc to copper, nitrate ions in the bridge drift towards the zinc, potassium ions towards the copper. After about 50 hours of cell time and 5355 mAh the copper ions are used up, yet the voltage has only fallen to 1.00 V.</li>
+  <li>Untick the salt bridge: the circuit is broken, no current flows, and the meter reads 0 V.</li>
+  <li>Choose magnesium on the left and silver on the right: $0.7996 - (-2.372) = 3.172\,\mathrm{V}$. Two silver ions take magnesium's two electrons, so $n = 2$ and $\Delta G^\circ = -612\,\mathrm{kJ/mol}$, but the voltage is not doubled.</li>
+  <li>Back to zinc and copper, set the copper ions to 0.01 mol/L: the voltage drops by only 0.059 V, to 1.040 V. Then make both electrodes copper, at 0.01 and 1 mol/L: a concentration cell of 0.059 V, with the dilute side as the anode.</li>
+</ul></div>
+<div class="refs">References: L. Galvani, "De viribus electricitatis in motu musculari commentarius" (Bologna, 1791); A. Volta, "On the electricity excited by the mere contact of conducting substances of different kinds", Philosophical Transactions of the Royal Society 90, 403–431 (1800); J. F. Daniell, "On voltaic combinations", Philosophical Transactions of the Royal Society 126, 107–124 (1836); OpenStax, "Chemistry 2e", chapter 17 (electrochemistry) and appendix L (standard electrode potentials) (2019); IUPAC, "Compendium of Chemical Terminology" (Gold Book): standard hydrogen electrode, anode, cathode, galvanic cell; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022" (Faraday constant, molar gas constant); A. J. Bard and L. R. Faulkner, "Electrochemical Methods", 2nd edition (Wiley, 2001), chapter 2; PubChem (National Library of Medicine), GHS hazard classifications of copper(II) sulfate and silver nitrate.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="eqbox" id="eq"></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const F = 96485.332, RG = 8.314462618, TK = 298.15, VOL = 0.1, RLOAD = 10;   // C/mol, J/(mol K), K, L, ohm
+const MET = {   // standard reduction potentials (V), OpenStax Chemistry 2e appendix L; ion charge; molar mass (g/mol); ion colour
+  Mg: { name: "magnesium", z: 2, E: -2.372, M: 24.305 }, Zn: { name: "zinc", z: 2, E: -0.7618, M: 65.38 },
+  Fe: { name: "iron", z: 2, E: -0.447, M: 55.845, tint: "s3", ta: 0.12 }, Ni: { name: "nickel", z: 2, E: -0.257, M: 58.693, tint: "s3", ta: 0.35 },
+  Pb: { name: "lead", z: 2, E: -0.1262, M: 207.2 }, Cu: { name: "copper", z: 2, E: 0.337, M: 63.546, tint: "s1", ta: 0.45 },
+  Ag: { name: "silver", z: 1, E: 0.7996, M: 107.87 },
+};
+const opts = {}; Object.entries(MET).forEach(([k, m]) => { opts[k] = m.name + " (E° " + (m.E > 0 ? "+" : "") + m.E.toFixed(3) + " V)"; });
+const P = new L.Plot("#c", { height: 340, xlim: [0, 10], ylim: [0, 6.6], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const cfmt = (v) => { const c = Math.pow(10, v); return (c < 0.1 ? c.toPrecision(1) : c < 1 ? c.toFixed(2) : c.toFixed(1)) + " mol/L"; };
+const ui = L.controls("#ctl", {
+  left: { type: "select", label: "left half-cell metal", options: opts, value: "Zn" },
+  right: { type: "select", label: "right half-cell metal", options: opts, value: "Cu" },
+  cl: { label: "left ion concentration", min: -3, max: 0.3, step: 0.05, value: 0, fmt: cfmt },
+  cr: { label: "right ion concentration", min: -3, max: 0.3, step: 0.05, value: 0, fmt: cfmt },
+  bridge: { type: "check", label: "salt bridge (KNO₃) in place", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+
+let c = { l: 1, r: 1 }, q = 0, tCell = 0, phase = 0, flat = false;
+function init() { c = { l: Math.pow(10, ui.v.cl), r: Math.pow(10, ui.v.cr) }; q = 0; tCell = 0; phase = 0; flat = false; }
+const kT = RG * TK / F;                                  // 0.025693 V
+const Eel = (k, conc) => MET[k].E + (kT / MET[k].z) * Math.log(conc);   // Nernst for M^z+ + z e- -> M
+function state() {
+  const El = Eel(ui.v.left, c.l), Er = Eel(ui.v.right, c.r), an = El <= Er ? "l" : "r", ca = an === "l" ? "r" : "l";
+  const A = an === "l" ? ui.v.left : ui.v.right, C = an === "l" ? ui.v.right : ui.v.left;
+  const za = MET[A].z, zc = MET[C].z, n = za * zc / (za === zc ? za : 1);    // lcm of the two charges (1 or 2 here)
+  const E0 = MET[C].E - MET[A].E, E = Math.abs(Er - El);
+  return { El, Er, an, ca, A, C, za, zc, n, E0, E, Emeter: ui.v.bridge ? E : 0 };
+}
+function ce(k, z) { return "\\mathrm{" + k + "^{" + (z > 1 ? z : "") + "+}}"; }
+function eqTex(S) {
+  if (S.E < 1e-9) return "\\text{both half-cells are identical: no voltage, no reaction}";
+  const a = S.n / S.za, b = S.n / S.zc, co = (k) => (k > 1 ? k : "");
+  return "\\text{anode (−): } " + co(a) + "\\mathrm{" + S.A + "} \\rightarrow " + co(a) + ce(S.A, S.za) + " + " + S.n + "e^-\\qquad \\text{cathode (+): } " +
+    co(b) + ce(S.C, S.zc) + " + " + S.n + "e^- \\rightarrow " + co(b) + "\\mathrm{" + S.C + "}";
+}
+function draw() {
+  const S = state(), ink = L.col("ink"), ink2 = L.col("ink2"), on = ui.v.bridge;
+  P.clear();
+  const beaker = (x0, side) => {
+    const k = side === "l" ? ui.v.left : ui.v.right, m = MET[k], conc = c[side];
+    const tint = m.tint ? L.col(m.tint) : L.col("neutral"), a = m.tint ? L.clamp(m.ta * (0.35 + 0.65 * Math.log10(conc * 1000) / 3.3), 0.03, 0.6) : 0.35;
+    P.rect(x0, 0.5, x0 + 3.4, 2.9, { fill: tint, alpha: a });
+    P.line([x0, x0, x0 + 3.4, x0 + 3.4], [3.5, 0.5, 0.5, 3.5], { color: ink2, width: 2 });
+    const ex = x0 + 1.2;
+    P.rect(ex - 0.28, 1.0, ex + 0.28, 4.4, { fill: k === "Cu" ? L.col("s2") : L.col("ink2"), alpha: k === "Cu" ? 0.75 : 0.55, stroke: ink2, width: 1 });
+    P.text(k, ex, 3.75, { size: 13, align: "center", baseline: "middle", color: ink, weight: "bold" });
+    P.text(m.name + " in " + m.name + " ion solution", x0 + 1.7, 0.22, { size: 10.5, align: "center", color: ink2 });
+    P.text(k + (m.z === 2 ? "²⁺" : "⁺") + " " + (conc < 0.1 ? conc.toPrecision(2) : conc.toFixed(conc < 1 ? 3 : 2)) + " mol/L", x0 + 2.55, 1.2, { size: 11, align: "center", color: ink });
+    const isAn = S.E > 1e-9 && S.an === side;
+    if (S.E > 1e-9) P.text(isAn ? "anode (−): oxidation" : "cathode (+): reduction", ex + 0.4, 4.1, { size: 11.5, align: "left", color: L.col(isAn ? "s8" : "s1"), weight: "bold" });
+    return ex;
+  };
+  const xl = beaker(0.3, "l"), xr = beaker(6.3, "r");
+  // wire and voltmeter
+  const wy = 5.7, wire = [[xl, 4.4], [xl, wy], [xr, wy], [xr, 4.4]];
+  P.line(wire.map((p) => p[0]), wire.map((p) => p[1]), { color: ink, width: 2 });
+  const meter = () => { P.rect(4.1, wy - 0.42, 5.9, wy + 0.42, { fill: L.col("surface"), stroke: ink, width: 1.5, alpha: 1 });
+    P.text(S.Emeter.toFixed(3) + " V", 5, wy, { size: 15, align: "center", baseline: "middle", color: ink, weight: "bold" }); };
+  // salt bridge: an upside-down U tube
+  const br = [[3.25, 1.6], [3.25, 3.25], [6.65, 3.25], [6.65, 1.6]];
+  P.line(br.map((p) => p[0]), br.map((p) => p[1]), { color: L.col(on ? "s4" : "ink2"), width: on ? 9 : 2, dash: on ? null : [5, 4], alpha: on ? 0.55 : 0.8 });
+  P.text(on ? "salt bridge (K⁺ NO₃⁻)" : "no salt bridge: circuit open", 4.95, 3.55, { size: 11, align: "center", color: ink2 });
+  // moving charges while running
+  if (S.E > 1e-9 && on && !flat) {
+    const fromL = S.an === "l", path = fromL ? wire : wire.slice().reverse();
+    const along = (pts, u) => { let tot = 0; const seg = []; for (let i = 1; i < pts.length; i++) { const d = Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]); seg.push(d); tot += d; }
+      let s = u * tot; for (let i = 0; i < seg.length; i++) { if (s <= seg[i]) { const t = s / seg[i]; return [pts[i][0] + t * (pts[i + 1][0] - pts[i][0]), pts[i][1] + t * (pts[i + 1][1] - pts[i][1])]; } s -= seg[i]; } return pts[pts.length - 1]; };
+    for (let k = 0; k < 9; k++) { const [x, y] = along(path, (k / 9 + phase) % 1); P.dot(x, y, { r: 4, color: L.col("s1") }); }
+    P.text("e⁻", 5, wy + 0.65, { size: 12, align: "center", color: L.col("s1"), weight: "bold" });
+    P.arrow(fromL ? 4.0 : 6.0, wy + 0.65, fromL ? 6.0 : 4.0, wy + 0.65, { color: L.col("s1"), width: 1.5, head: 8 });
+    const anX = fromL ? 3.25 : 6.65, caX = fromL ? 6.65 : 3.25;
+    for (let k = 0; k < 4; k++) { const u = (k / 4 + phase * 0.6) % 1;
+      P.dot(L.lerp(caX, anX, u), 3.25 + 0.09, { r: 3.5, color: L.col("s7") });     // NO3- towards the anode
+      P.dot(L.lerp(anX, caX, u), 3.25 - 0.09, { r: 3.5, color: L.col("s2") }); }   // K+ towards the cathode
+  }
+  meter();
+  document.getElementById("eq").innerHTML = L.tex(eqTex(S), true);
+  const dG = -S.n * F * S.E0 / 1000;
+  L.readout("#ro", {
+    "standard cell voltage E°": S.E < 1e-9 && S.E0 === 0 ? "0 V" : S.E0.toFixed(3) + " V",
+    "cell voltage E (25 °C)": S.E.toFixed(3) + " V", "ΔG° = −nFE°": Math.abs(S.E0) < 1e-12 ? "0 kJ/mol" : dG.toFixed(0) + " kJ/mol (n = " + S.n + ")",
+    "meter reads": S.Emeter.toFixed(3) + " V" + (on ? "" : " (open circuit)"),
+    "charge delivered": (q / 3.6).toFixed(0) + " mAh", "cell time": (tCell / 3600).toFixed(1) + " h" + (flat ? " (flat)" : ""),
+  });
+}
+P.ondraw = draw;
+L.legend("#leg", [{ label: "electrons e⁻ (in the wire)", color: L.col("s1"), kind: "dot" }, { label: "NO₃⁻ ions (to the anode)", color: L.col("s7"), kind: "dot" }, { label: "K⁺ ions (to the cathode)", color: L.col("s2"), kind: "dot" }]);
+function step(dtCell) {          // the cell drives the 10 ohm load: charge flows, the ions are used up and made
+  const S = state(); if (!ui.v.bridge || S.E < 1e-9 || flat) return;
+  const I = S.E / RLOAD, dq = I * dtCell, mol = dq / F;
+  c[S.ca] -= mol / S.zc / VOL; c[S.an] += mol / S.za / VOL; q += dq; tCell += dtCell;
+  if (c[S.ca] < 1e-3 * Math.pow(10, S.ca === "l" ? ui.v.cl : ui.v.cr)) { c[S.ca] = Math.max(c[S.ca], 1e-12); flat = true; }
+  if (state().E < 1e-4 || tCell > 1000 * 3600) flat = true;   // a concentration cell only creeps towards equal sides: stop at 1000 h
+}
+const loop = L.loop((dt) => {
+  phase = (phase + dt * 0.25) % 1;
+  for (let i = 0; i < 20; i++) step(3 * 3600 * Math.min(dt, 0.05) / 20);
+  draw(); if (flat || !ui.v.bridge) return false;
+});
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: the Daniell cell, one stage at a time
+(() => {
+  const E0 = MET.Cu.E - MET.Zn.E, dG = 2 * F * E0 / 1000;
+  const scene = (g, hl, p) => {
+    const W = g.W, H = g.H, bw = Math.min(170, W * 0.3), by = H * 0.42, bh = H * 0.42, x1 = W * 0.08, x2 = W - x1 - bw;
+    g.box(x1, by, bw, bh, { fill: g.a("neutral", 0.5), stroke: "ink2" }); g.box(x2, by, bw, bh, { fill: g.a("s1", 0.25), stroke: "ink2" });
+    const e1 = x1 + bw * 0.35, e2 = x2 + bw * 0.65, ey = by - H * 0.14;
+    g.box(e1 - 9, ey, 18, by + bh * 0.75 - ey, { fill: g.a("ink2", 0.6), glow: hl === 1 ? 1 : 0 }); g.box(e2 - 9, ey, 18, by + bh * 0.75 - ey, { fill: g.a("s2", 0.8), glow: hl === 2 ? 1 : 0 });
+    g.text(e1 - 14, ey + 10, "Zn (−)", { size: 12, align: "right", bold: true }); g.text(e2 + 14, ey + 10, "Cu (+)", { size: 12, align: "left", bold: true });
+    g.text(x1 + bw / 2, by + bh + 14, "Zn²⁺ 1 mol/L", { size: 11, align: "center", color: "ink2" }); g.text(x2 + bw / 2, by + bh + 14, "Cu²⁺ 1 mol/L", { size: 11, align: "center", color: "ink2" });
+    const wy = 20, wire = [[e1, ey], [e1, wy], [e2, wy], [e2, ey]];
+    g.line(wire, { color: "ink", lw: 2 });
+    const bx1 = x1 + bw * 0.8, bx2 = x2 + bw * 0.2, bry = by + 6;
+    const bridge = [[bx1, by + bh * 0.5], [bx1, bry], [bx2, bry], [bx2, by + bh * 0.5]];
+    g.line(bridge, { color: hl === 3 ? "s4" : "ink2", lw: hl === 3 ? 8 : 4, alpha: hl === 3 ? 0.7 : 0.4 });
+    return { wire, bridge, e1, e2, by, bh, x1, x2, bw };
+  };
+  const steps = [
+    { how: 0, title: "Two half-cells, one wire", dur: 3.5,
+      text: "Zinc in zinc sulfate on the left, copper in copper sulfate on the right, both at 1 mol/L. The only path for electrons is the wire on top.",
+      draw(g, p) { scene(g, 0, p); g.chip(g.W / 2, 44, "electrons: only through the wire", { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 1, title: "Oxidation at the zinc anode", dur: 4,
+      text: "Zinc atoms give up two electrons each and leave as $\\mathrm{Zn^{2+}}$ ions: $\\mathrm{Zn \\rightarrow Zn^{2+} + 2e^-}$. The electrons stay behind in the metal, so zinc is the negative terminal.",
+      draw(g, p) { const s = scene(g, 1, p); for (let k = 0; k < 4; k++) { const u = g.seg(p, k * 0.15, k * 0.15 + 0.5); g.dot(s.e1 + 12 + 30 * u, s.by + s.bh * (0.3 + 0.12 * k), 5, { tone: "s3", alpha: u > 0 ? 1 : 0, label: "" }); }
+        g.chip(s.e1, s.by + s.bh + 34, "Zn → Zn²⁺ + 2e⁻", { tone: "s8" }); } },
+    { how: 2, title: "Electrons through the wire, reduction at copper", dur: 4.5,
+      text: "The electrons flow round the wire to the copper, where $\\mathrm{Cu^{2+}}$ ions take them and become copper metal: $\\mathrm{Cu^{2+} + 2e^- \\rightarrow Cu}$.",
+      draw(g, p) { const s = scene(g, 2, p); for (let k = 0; k < 8; k++) { const [x, y] = g.along(s.wire, (k / 8 + p * 0.6) % 1); g.dot(x, y, 4.5, { tone: "s1" }); }
+        g.chip(s.e2, s.by + s.bh + 34, "Cu²⁺ + 2e⁻ → Cu", { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 3, title: "The salt bridge keeps the books neutral", dur: 4.5,
+      text: "Zinc ions pile up on the left and copper ions vanish on the right. Nitrate ions drift left and potassium ions drift right through the salt bridge, so neither side builds up charge.",
+      draw(g, p) { const s = scene(g, 3, p);
+        for (let k = 0; k < 3; k++) { const u = (k / 3 + p * 0.7) % 1; g.dot(...g.along(s.bridge.slice().reverse(), u), 5, { tone: "s7" }); g.dot(...g.along(s.bridge, (u + 0.15) % 1), 5, { tone: "s2" }); }
+        g.chip(g.W / 2, s.by - 18, "NO₃⁻ ←   → K⁺", { tone: "s4", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 4, title: "The voltage from the table", dur: 5,
+      text: "$E^\\circ_{\\text{cell}} = E^\\circ_{\\text{Cu}} - E^\\circ_{\\text{Zn}} = 0.337 - (-0.762) = " + E0.toFixed(3) + "\\,\\mathrm{V}$. With 2 mol of electrons per mol of zinc, the reaction can deliver $nFE^\\circ = " + dG.toFixed(0) + "\\,\\mathrm{kJ}$.",
+      draw(g, p) { const s = scene(g, 0, p); g.box(g.W / 2 - 52, 6, 104, 30, { fill: "surface", stroke: "ink", text: (E0 * g.seg(p, 0, 0.6)).toFixed(3) + " V", size: 14 });
+        g.chip(g.W / 2, s.by + s.bh * 0.5, "ΔG° = −" + dG.toFixed(0) + " kJ/mol", { tone: "s3", alpha: g.seg(p, 0.6, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch the Daniell cell run", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>
