@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pH scale and water's self-ionisation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="ph-scale">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>Strong acids (battery acid, drain and descaling products) and strong bases (oven and drain cleaners, caustic soda) burn skin and eyes within seconds: wear goggles and gloves, and rinse with plenty of running water if any splashes. Never mix household cleaners. Bleach mixed with ammonia releases toxic chloramine gases, and bleach mixed with an acid (vinegar, many toilet and rust cleaners) releases chlorine gas. If it happens, leave for fresh air at once.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Water is not quite just H<sub>2</sub>O molecules. Every so often one water molecule hands a proton (the nucleus of a hydrogen atom) to a neighbour, leaving a hydroxide ion OH<sup>−</sup> and making a hydronium ion H<sub>3</sub>O<sup>+</sup>; elsewhere such pairs meet and turn back into water. The two processes balance at a tiny level: in pure water at 25 °C only about two molecules in every billion are split at any moment. Acids are substances that hand protons to water and raise the number of hydronium ions; bases take protons away and raise the number of hydroxide ions. The amounts involved range over more than a dozen powers of ten, from about 1 mole per litre in strong acid to 10<sup>−14</sup> in strong alkali, so chemists stopped writing the numbers and started counting their zeros. That count is the pH. It works like the stops on a camera or the Richter scale: one step means a factor of ten.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Water ionises itself: $\mathrm{H_2O + H_2O \rightleftharpoons H_3O^+ + OH^-}$, a proton jumping from one molecule to another, and back.</li>
+    <li>At equilibrium the product of the two concentrations is fixed at a given temperature: $[\mathrm{H_3O^+}][\mathrm{OH^-}] = K_w = 1.0 \times 10^{-14}$ at 25 °C, so in pure water each is $1.0 \times 10^{-7}\,\mathrm{mol/L}$.</li>
+    <li>An acid adds hydronium ions. Most of the hydroxide ions then meet one and become water, until the product is back at $K_w$: more of one always means less of the other.</li>
+    <li>pH counts the powers of ten: $\mathrm{pH} = -\log_{10}[\mathrm{H_3O^+}]$. One mole per litre is pH 0, $10^{-7}$ is pH 7, $10^{-12}$ is pH 12; every step down the scale is ten times more hydronium.</li>
+    <li>Neutral means equal amounts of the two ions, $\mathrm{pH} = \tfrac{1}{2}\,\mathrm{p}K_w$. That is 7.00 only at 25 °C: water ionises more when warm, and hot pure water is neutral at about pH 6.1.</li>
+  </ol>
+</div>
+<h2>Sørensen's hydrogen-ion exponent (1909)</h2>
+<p>That salts, acids and bases in water are split into charged ions was Svante Arrhenius's theory of 1884, and it already implied that pure water itself is slightly ionised. The acidity of a solution was then measured by titration, which tells how much acid is present, not how strongly it acts. In 1909 Søren Peter Lauritz Sørensen, head of the chemistry department of the Carlsberg Laboratory in Copenhagen, was studying how enzymes depend on acidity. He found that what matters is the concentration of hydrogen ions, which in his solutions ranged over many powers of ten, and proposed to describe it by a single number: the "hydrogen ion exponent", written p<sub>H</sub>, the logarithm of the reciprocal of the hydrogen-ion concentration. He measured it with electrodes and with colour indicators. In 1923 Johannes Brønsted and Thomas Lowry described acids as proton donors and bases as proton acceptors, which pictured water's own ionisation as a proton handed between two water molecules. The definition was refined in 1924 to the modern pH, based on the measured electrode potential rather than on the concentration, and in 1934 Arnold Beckman at Caltech built the first electronic pH meter, for a citrus growers' cooperative that wanted to test lemon juice quickly. Today pH is measured in blood tests, swimming pools, soils, wine, rivers and the oceans (average surface seawater is about pH 8.1, according to NOAA).</p>
+<p>Strictly, a "hydrogen ion" H<sup>+</sup>, a bare proton, does not float free in water: it is always attached to water molecules. Chemists write either H<sup>+</sup> or H<sub>3</sub>O<sup>+</sup> for the same thing, and this page uses both. The number in square brackets is a <a href="../../12-reactions-mole-solutions/mole/index.html">molar</a> concentration, in moles per litre, divided by 1 mol/L so that its logarithm is a pure number.</p>
+$$ K_w = [\mathrm{H_3O^+}]\,[\mathrm{OH^-}] = 1.0 \times 10^{-14} \ \ \text{at 25 °C}, \qquad \mathrm{p}K_w = -\log_{10} K_w = 14.00 $$
+<span class="fx"><b>In words:</b> the self-ionisation of water is a <a href="../../13-thermochem-kinetics-equilibrium/chemical-equilibrium/index.html">dynamic equilibrium</a>, and $K_w$ is its equilibrium constant. Water itself is left out of the product because there is so much of it (about 55 mol/L) that its amount barely changes. The product, not each concentration, is what stays fixed: push one ion up and the other comes down by the same factor. Ionising water breaks bonds and costs energy, so $K_w$ grows when water is warmed: $\mathrm{p}K_w$ is 14.95 at 0 °C, 14.00 at 25 °C and 12.25 at 100 °C.<span class="sym">$[\mathrm{H_3O^+}]$ — hydronium concentration (mol/L, written as a number); $[\mathrm{OH^-}]$ — hydroxide concentration (mol/L); $K_w$ — the ionic product of water (no unit); $\mathrm{p}K_w$ — its negative logarithm</span></span>
+$$ \mathrm{pH} = -\log_{10}[\mathrm{H_3O^+}], \qquad \mathrm{pOH} = -\log_{10}[\mathrm{OH^-}], \qquad \mathrm{pH} + \mathrm{pOH} = \mathrm{p}K_w $$
+<span class="fx"><b>In words:</b> the "p" means "minus the power of ten". A hydronium concentration of $10^{-3}$ mol/L has pH 3, and $2 \times 10^{-3}$ has pH 2.70. The minus sign makes the numbers positive, but it also flips the direction: a lower pH means more acid. Taking the logarithm of $K_w$ turns the product into a sum, so the two p-numbers always add up to $\mathrm{p}K_w$, 14 at 25 °C.<span class="sym">pH — acidity number (no unit); pOH — the same count for hydroxide; $\log_{10}$ — logarithm to base ten (how many times 10 is multiplied)</span></span>
+<h2>Adding a strong acid or a strong base</h2>
+<p>A strong acid such as hydrochloric acid, HCl, gives all its protons to water: a solution made with $c$ moles of HCl per litre gets $c$ moles of extra hydronium per litre, and the chloride ions just stand by. A strong base such as sodium hydroxide, NaOH, adds $c$ moles of hydroxide per litre. If $c$ is much larger than $10^{-7}$, the water's own ions hardly matter and the pH is simply $-\log_{10} c$: 0.01 mol/L HCl has pH 2, 0.01 mol/L NaOH has pOH 2 and pH 12 at 25 °C. For very dilute acid the water's ions count too. Balancing the charges ($[\mathrm{H_3O^+}] = c + [\mathrm{OH^-}]$) and using $K_w$ gives an exact formula:</p>
+$$ [\mathrm{H_3O^+}] = \frac{c}{2} + \sqrt{\frac{c^2}{4} + K_w} $$
+<span class="fx"><b>In words:</b> for a large $c$ the square root is almost $c/2$ and the formula gives $[\mathrm{H_3O^+}] \approx c$; for $c = 0$ it gives $\sqrt{K_w} = 10^{-7}$, pure water. In between, the acid's protons hold back the water's own ionisation, so the two sources do not simply add. This is why diluting an acid further and further brings its pH close to 7 but never past it: $10^{-8}$ mol/L HCl has pH 6.98, not 8. For a strong base the same formula gives $[\mathrm{OH^-}]$.<span class="sym">$c$ — concentration of strong acid added (mol/L); $K_w$ — ionic product of water at the solution's temperature</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Pure water contains no ions."</b> It always contains hydronium and hydroxide, $1.0 \times 10^{-7}$ mol/L of each at 25 °C, which is why very pure water still conducts electricity a little.</li>
+  <li><b>"pH 7 always means neutral."</b> Neutral means $[\mathrm{H_3O^+}] = [\mathrm{OH^-}]$. In pure water at 100 °C that happens at pH 6.13 and at 0 °C at pH 7.47; boiling water is not acidic.</li>
+  <li><b>"pH 3 is a little more acidic than pH 4."</b> It has ten times as much hydronium, and pH 2 has a hundred times as much.</li>
+  <li><b>"Diluting an acid enough makes it basic."</b> Dilution moves the pH towards neutral and stops there; the water's own ions take over.</li>
+  <li><b>"The scale ends at 0 and 14."</b> Those are only where 1 mol/L of strong acid or base lands at 25 °C; concentrated acids reach negative pH values.</li>
+</ul></div>
+<p><b>About the model.</b> The lab uses concentrations, as in an ideal very dilute solution. In real solutions ions crowd each other, and the pH that a pH meter measures follows the "effective concentration", the activity; above about 0.01 mol/L the lab's pH is therefore only approximate. $K_w$ at each temperature comes from the formula adopted by IAPWS, the international association for the properties of water and steam (Bandura and Lvov, 2006), at a pressure of 0.1 MPa, with water's density from Kell's formula (1975); it reproduces the tabulated $\mathrm{p}K_w$ values to within 0.005. The acid or base is assumed fully ionised, and the volume of the added substance is ignored. The everyday substances on the scale are typical values from NOAA's pH chart: real lemons, coffees and cleaners vary.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Choose pure water at 25 °C: both ions sit at $1.01 \times 10^{-7}$ mol/L (about 1.8 hydronium ions per billion water molecules) and pH is 7.00. Now heat to 100 °C: pH falls to 6.13, but $[\mathrm{H_3O^+}]$ and $[\mathrm{OH^-}]$ are still equal ($7.48 \times 10^{-7}$ each): the water is still neutral. At 0 °C it reads 7.47.</li>
+  <li>Choose strong acid at 25 °C and set $10^{-3}$ mol/L: pH 3.00, and hydroxide drops to $1.01 \times 10^{-11}$ mol/L. Each tenfold step of the slider moves the pH by one unit. Press ▶ to add acid step by step and watch the pH stay near 7 until the acid passes about $10^{-7}$ mol/L.</li>
+  <li>Set the acid to $10^{-8}$ mol/L: the pH is 6.98, not 8. At $10^{-6}$ it is 5.996, almost exactly 6.</li>
+  <li>Choose strong base, $10^{-2}$ mol/L: pH 11.99 at 25 °C (not quite 12, because $\mathrm{p}K_w$ there is 13.995). Heat to 100 °C and the pH falls to 10.25, while a $10^{-2}$ mol/L acid stays at 2.00 at every temperature: the lower chart shows why (the hydroxide is fixed, and $K_w$ decides the hydronium).</li>
+</ul></div>
+<div class="refs">References: S. P. L. Sørensen, "Über die Messung und die Bedeutung der Wasserstoffionenkonzentration bei enzymatischen Prozessen", Biochemische Zeitschrift 21, 131–304 (1909); A. V. Bandura and S. N. Lvov, "The ionization constant of water over wide ranges of temperature and density", Journal of Physical and Chemical Reference Data 35, 15–30 (2006), and IAPWS Release R11-07 on the ionization constant of H<sub>2</sub>O; G. S. Kell, "Density, thermal expansivity, and compressibility of liquid water from 0° to 150 °C", Journal of Chemical and Engineering Data 20, 97–105 (1975), as tabulated by F. E. Jones and G. L. Harris, Journal of Research of NIST 97, 335–340 (1992); R. P. Buck et al., "Measurement of pH. Definition, standards, and procedures" (IUPAC Recommendations 2002), Pure and Applied Chemistry 74, 2169–2200 (2002); NOAA Pacific Marine Environmental Laboratory, "The pH scale with some common examples"; Washington State Department of Health, "Dangers of mixing bleach with cleaners"; OpenStax, "Chemistry 2e", chapter 14.2 (pH and pOH) (2019).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// water: density at 0.1 MPa (Kell 1975, t in °C, kg/m³) and pKw (Bandura & Lvov 2006, IAPWS R11-07, density in g/cm³)
+const rhoW = (t) => (999.83952 + 16.945176 * t - 7.9870401e-3 * t * t - 46.170461e-6 * t ** 3 + 105.56302e-9 * t ** 4 - 280.54253e-12 * t ** 5) / (1 + 16.879850e-3 * t);
+function pKw(t) {
+  const T = t + 273.15, D = rhoW(t) / 1000, n = 6;
+  const Z = D * Math.exp(-0.864671 + 8659.19 / T - 22786.2 / (T * T) * Math.pow(D, 2 / 3));
+  const pG = 0.61415 + 48251.33 / T - 67707.93 / (T * T) + 10102100 / (T * T * T);   // ideal-gas part
+  return -2 * n * (Math.log10(1 + Z) - Z / (Z + 1) * D * (0.642044 - 56.8534 / T - 0.375754 * D)) + pG + 2 * Math.log10(18.015268 / 1000);
+}
+function solve(kind, c, t) {   // exact: charge balance [H+] - [OH-] = c_acid - c_base, and [H+][OH-] = Kw
+  const Kw = Math.pow(10, -pKw(t)), d = kind === "acid" ? c : kind === "base" ? -c : 0;
+  let h, oh;
+  if (d >= 0) { h = d / 2 + Math.sqrt(d * d / 4 + Kw); oh = Kw / h; } else { oh = -d / 2 + Math.sqrt(d * d / 4 + Kw); h = Kw / oh; }
+  return { h, oh, Kw, pH: -Math.log10(h), pOH: -Math.log10(oh), pKw: pKw(t) };
+}
+const SUP = { "-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹" };
+const pow10 = (e) => "10" + String(e).replace("−", "-").split("").map((ch) => SUP[ch] || "").join("");
+function mant(v, d) { let e = Math.floor(Math.log10(v)), m = v / Math.pow(10, e); if (+m.toFixed(d) >= 10) { m /= 10; e++; } return [m.toFixed(d), e]; }
+const sci = (v, d = 1) => { const [m, e] = mant(v, d); return m + " × " + pow10(e); };
+const texSci = (v, d = 1) => { const [m, e] = mant(v, d); return m + " \\times 10^{" + e + "}"; };
+// typical values read from NOAA PMEL's pH chart
+const THINGS = [[0, "battery acid"], [2, "lemon juice, stomach acid"], [2.8, "vinegar, cola"], [5, "black coffee"], [6.5, "milk"], [7.4, "blood (7.35–7.45)"], [8.1, "seawater"], [8.5, "baking soda"], [11.3, "household ammonia"], [12.7, "household bleach"], [13.9, "sodium hydroxide"]];
+const P = new L.Plot("#c", { height: 420, xlim: [0, 10], ylim: [-15.6, 1.5], pad: { l: 58, r: 6, t: 12, b: 10 } });
+const Q = new L.Plot("#c2", { height: 220, xlim: [0, 100], ylim: [0, 14], pad: { l: 46, r: 12, t: 10, b: 34 } });
+const ui = L.controls("#ctl", {
+  kind: { type: "select", label: "what is dissolved in the water", options: { water: "nothing: pure water", acid: "strong acid (HCl)", base: "strong base (NaOH)" }, value: "acid" },
+  lc: { label: "concentration added c (mol/L)", min: -10, max: 0, step: 0.1, value: -3, fmt: (v) => sci(Math.pow(10, +v)) + " mol/L" },
+  T: { label: "temperature", min: 0, max: 100, step: 1, value: 25, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Add acid step by step", primary: true, id: "play" }, { label: "Pure water, 25 °C", onClick: () => { loop.stop(); ui.set("kind", "water", false); ui.set("T", 25, false); draw(); } }] },
+}, () => draw());
+const state = () => solve(ui.v.kind, Math.pow(10, +ui.v.lc), +ui.v.T);
+function drawLadder(s) {
+  const c = P.ctx, yH = Math.log10(s.h), yO = Math.log10(s.oh), yN = -s.pKw / 2;
+  P.clear().axes({ x: false, ylabel: "concentration (mol/L)", yticks: L.range(0, 8).map((k) => -2 * k), yfmt: (v) => pow10(Math.round(v)), grid: true });
+  const base = -15.6;
+  P.rect(0.4, base, 1.9, yH, { fill: L.col("s2"), alpha: 0.85 });
+  P.rect(2.3, base, 3.8, yO, { fill: L.col("s1"), alpha: 0.85 });
+  P.text("H₃O⁺", 1.15, Math.max(yH, -14.6) + 0.35, { size: 12, weight: "bold", color: L.col("s2"), baseline: "bottom" });
+  P.text("OH⁻", 3.05, Math.max(yO, -14.6) + 0.35, { size: 12, weight: "bold", color: L.col("s1"), baseline: "bottom" });
+  P.hline(yN, { color: L.col("ink2"), dash: [5, 4], width: 1.2 });
+  // the pH strip: pH = −log10 [H3O+], drawn on the same vertical axis
+  const x0 = P.X(4.6), x1 = P.X(5.15);
+  for (let k = 0; k < 140; k++) { const ph = k / 10, ya = P.Y(-ph), yb = P.Y(-(ph + 0.1)); c.fillStyle = L.rgbStr(L.div(L.clamp((7 - ph) / 7, -1, 1))); c.fillRect(x0, ya, x1 - x0, yb - ya + 0.5); }
+  c.strokeStyle = L.col("axis"); c.lineWidth = 1; c.strokeRect(x0 + 0.5, P.Y(0) + 0.5, x1 - x0, P.Y(-14) - P.Y(0));
+  for (let ph = 0; ph <= 14; ph += 1) P.text(String(ph), 4.875, -ph, { size: 10, color: L.col("ink") });
+  P.text("pH", 4.875, 0.75, { size: 11.5, weight: "bold", color: L.col("ink") });
+  // everyday substances, pushed apart so the labels do not overlap
+  let last = -1e9; c.font = "10.5px " + getComputedStyle(document.body).fontFamily;
+  for (const [ph, name] of THINGS) {
+    const yt = Math.max(P.Y(-ph), last + 13); last = yt;
+    c.strokeStyle = L.col("ink2"); c.lineWidth = 0.8; c.beginPath(); c.moveTo(x1, P.Y(-ph)); c.lineTo(x1 + 8, P.Y(-ph)); c.lineTo(x1 + 14, yt); c.stroke();
+    c.fillStyle = L.col("ink2"); c.textAlign = "left"; c.textBaseline = "middle"; c.fillText((ph % 1 ? ph.toFixed(1) : ph) + "  " + name, x1 + 17, yt);
+  }
+  // the meter's pointer at the solution's pH
+  const yp = P.Y(-L.clamp(s.pH, -0.8, 15.4));
+  c.fillStyle = L.col("ink"); c.beginPath(); c.moveTo(x0 - 2, yp); c.lineTo(x0 - 14, yp - 7); c.lineTo(x0 - 14, yp + 7); c.closePath(); c.fill();
+  P.text("pH " + s.pH.toFixed(2), 4.6, -L.clamp(s.pH, -0.8, 15.4), { size: 12.5, weight: "bold", color: L.col("ink"), align: "right", dx: -18 });
+}
+function drawT(s) {
+  const kind = ui.v.kind, cc = Math.pow(10, +ui.v.lc), ts = L.linspace(0, 100, 101);
+  Q.clear().axes({ xlabel: "temperature (°C)", ylabel: "pH" });
+  Q.line(ts, ts.map((t) => pKw(t) / 2), { color: L.col("ink2"), width: 1.6, dash: [5, 4] });
+  if (kind !== "water") Q.line(ts, ts.map((t) => solve(kind, cc, t).pH), { color: L.col("s7"), width: 2.4 });
+  Q.dot(+ui.v.T, s.pH, { r: 5.5, color: L.col("s8") });
+}
+const fix2 = (v) => (Math.abs(v) < 0.005 ? 0 : v).toFixed(2);
+const perBillion = (v) => (v >= 100 ? Math.round(v).toLocaleString("en-US") : v >= 0.01 ? v.toPrecision(3) : sci(v, 2));
+function draw() {
+  const s = state(), wat = rhoW(+ui.v.T) / 18.015268;   // mol of water per litre
+  drawLadder(s); drawT(s);
+  const verdict = Math.abs(s.pH - s.pKw / 2) < 0.005 ? "neutral" : s.pH < s.pKw / 2 ? "acidic" : "basic (alkaline)";
+  L.readout("#ro", {
+    "[H₃O⁺]": sci(s.h, 2) + " mol/L", "[OH⁻]": sci(s.oh, 2) + " mol/L", "pH": fix2(s.pH), "pOH": fix2(s.pOH),
+    "Kw = [H₃O⁺][OH⁻]": sci(s.Kw, 2), "pKw": s.pKw.toFixed(3), "neutral pH = pKw / 2": (s.pKw / 2).toFixed(2), "the solution is": verdict,
+    "H₃O⁺ per billion water molecules": perBillion(s.h / wat * 1e9),
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "[H₃O⁺] hydronium", color: L.col("s2"), kind: "box" }, { label: "[OH⁻] hydroxide", color: L.col("s1"), kind: "box" }, { label: "neutral level (pH = pKw / 2)", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "neutral pH of pure water", color: L.col("ink2"), kind: "dash" }, { label: "this solution at other temperatures", color: L.col("s7"), kind: "line" }, { label: "now", color: L.col("s8"), kind: "dot" }]);
+let sweep = -10;
+const loop = L.loop((dt) => {
+  if (ui.v.kind !== "acid") ui.set("kind", "acid", false);
+  sweep = Math.min(-1, sweep + 1.5 * dt); ui.set("lc", Math.round(sweep * 10) / 10, false); draw();
+  if (sweep >= -1) { sweep = -10; return false; }
+});
+L.playButton(ui.els.play, loop, ["▶ Add acid step by step", "⏸ Pause"]);
+function init() { sweep = -10; }
+
+// mechanism flow: water's own ions, then an acid, then heat
+(() => {
+  const s25 = solve("water", 0, 25), sA = solve("acid", 1e-3, 25), s100 = solve("water", 0, 100);
+  const mol = (g, x, y, kind, o = {}) => {   // a water molecule, hydronium or hydroxide; returns nothing
+    const r = o.r || 15, a = o.alpha == null ? 1 : o.alpha, hs = kind === "h2o" ? [-52, 52] : kind === "h3o" ? [-60, 60, 180] : [0];
+    for (const d of hs) { const ang = (d - 90) * Math.PI / 180; g.dot(x + Math.cos(ang) * r * 1.05, y + Math.sin(ang) * r * 1.05, r * 0.5, { tone: "ink2", alpha: a }); }
+    g.dot(x, y, r, { tone: kind === "h3o" ? "s2" : kind === "oh" ? "s1" : "neutral", alpha: a, stroke: "axis" });
+    g.text(x, y, kind === "h3o" ? "+" : kind === "oh" ? "−" : "O", { size: 12, bold: true, color: kind === "h2o" ? "ink2" : "surface", alpha: a });
+  };
+  const bars = (g, x, w, lh, lo, label) => {   // two log bars: heights are powers of ten, from 10^-15
+    const yb = g.H * 0.84, yt = g.H * 0.16, Y = (l) => yb - (l + 15) / 15 * (yb - yt);
+    g.line([[x - 8, yt], [x - 8, yb], [x + 2 * w + 26, yb]], { color: "axis", lw: 1 });
+    for (const k of [0, -7, -14]) g.text(x - 12, Y(k), pow10(k), { size: 10.5, align: "right", color: "ink2" });
+    g.box(x, Y(lh), w, yb - Y(lh), { fill: "s2", stroke: "s2", alpha: 0.85, r: 2 });
+    g.box(x + w + 14, Y(lo), w, yb - Y(lo), { fill: "s1", stroke: "s1", alpha: 0.85, r: 2 });
+    g.text(x + w / 2, yb + 13, "H₃O⁺", { size: 11, color: "s2", bold: true }); g.text(x + 1.5 * w + 14, yb + 13, "OH⁻", { size: 11, color: "s1", bold: true });
+    if (label) g.text(x + w + 7, yt - 10, label, { size: 11, color: "ink2" });
+  };
+  const steps = [
+    { how: 0, title: "A proton jumps between two water molecules", dur: 4.5,
+      text: "Two water molecules meet and one hands a proton to the other. One becomes a hydroxide ion OH⁻, the other a hydronium ion H₃O⁺. Elsewhere, such pairs meet and the proton jumps back.",
+      draw(g, p) { const cx = g.W / 2, cy = g.H * 0.5, sep = g.W * 0.12, u = g.seg(p, 0.15, 0.6), v = g.seg(p, 0.6, 0.9);
+        if (u < 1) { mol(g, cx - sep, cy, "h2o", { r: 18 }); mol(g, cx + sep, cy, "h2o", { r: 18 });
+          const hx = g.lerp(cx - sep + 18, cx + sep - 30, u), hy = cy + 6 * Math.sin(u * Math.PI); g.dot(hx, hy, 9, { tone: "s4", glow: 1 }); g.text(hx, hy - 18, "H⁺", { size: 11, color: "s4", bold: true, alpha: u > 0.05 ? 1 : 0 }); }
+        else { mol(g, cx - sep - 30 * v, cy, "oh", { r: 18 }); mol(g, cx + sep + 30 * v, cy, "h3o", { r: 18 });
+          g.text(cx - sep - 30 * v, cy + 42, "hydroxide OH⁻", { size: 12, color: "s1", bold: true }); g.text(cx + sep + 30 * v, cy + 42, "hydronium H₃O⁺", { size: 12, color: "s2", bold: true }); }
+        g.text(cx, g.H * 0.12, "H₂O + H₂O  ⇌  H₃O⁺ + OH⁻", { size: 14, bold: true, color: "ink" }); } },
+    { how: 1, title: "A tiny, fixed product", dur: 4.5,
+      text: "In pure water at 25 °C each ion is at $1.0 \\times 10^{-7}$ mol/L among about 55 mol/L of water molecules: roughly " + (s25.h / (rhoW(25) / 18.015268) * 1e9).toFixed(1) + " in every billion. The product is $K_w = 1.0 \\times 10^{-14}$.",
+      draw(g, p) { bars(g, g.W * 0.12, g.W * 0.08, Math.log10(s25.h), Math.log10(s25.oh), "pure water, 25 °C");
+        const x0 = g.W * 0.5; g.text(x0, g.H * 0.3, "[H₃O⁺] = " + sci(s25.h, 1), { size: 13, align: "left", color: "s2", bold: true }); g.text(x0, g.H * 0.42, "[OH⁻] = " + sci(s25.oh, 1), { size: 13, align: "left", color: "s1", bold: true });
+        g.text(x0, g.H * 0.56, "product Kw = " + sci(s25.Kw, 1), { size: 13, align: "left", color: "ink", alpha: g.seg(p, 0.3, 0.6) });
+        g.text(x0, g.H * 0.68, "fixed at a given temperature", { size: 11.5, align: "left", color: "ink2", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 2, title: "Acid pushes hydronium up, hydroxide down", dur: 5,
+      text: "Add 0.001 mol of HCl per litre: hydronium rises to $1.0 \\times 10^{-3}$ mol/L. Hydroxide ions meet the extra hydronium and turn into water until the product is back at $10^{-14}$: hydroxide falls to $1.0 \\times 10^{-11}$ mol/L.",
+      draw(g, p) { const u = g.seg(p, 0.1, 0.8), lh = g.lerp(-7, Math.log10(sA.h), u), lo = g.lerp(-7, Math.log10(sA.oh), u);
+        bars(g, g.W * 0.12, g.W * 0.08, lh, lo, "add 0.001 mol/L HCl");
+        const x0 = g.W * 0.5; g.text(x0, g.H * 0.3, "[H₃O⁺] = " + sci(Math.pow(10, lh), 1), { size: 13, align: "left", color: "s2", bold: true }); g.text(x0, g.H * 0.42, "[OH⁻] = " + sci(Math.pow(10, lo), 1), { size: 13, align: "left", color: "s1", bold: true });
+        g.text(x0, g.H * 0.56, "product = " + sci(Math.pow(10, lh + lo), 1), { size: 13, align: "left", color: "ink" });
+        g.text(x0, g.H * 0.68, "H₃O⁺ + OH⁻ → 2 H₂O", { size: 12, align: "left", color: "ink2", alpha: g.seg(p, 0.2, 0.5) }); } },
+    { how: 3, title: "pH counts the powers of ten", dur: 4.5,
+      text: "$\\mathrm{pH} = -\\log_{10}(1.0 \\times 10^{-3}) = 3.00$. Every rung of the ladder is ten times more hydronium than the one below: pH 3 has ten times the hydronium of pH 4 and ten thousand times that of pure water.",
+      draw(g, p) { const x0 = g.W * 0.2, x1 = g.W * 0.8, y = g.H * 0.45, X = (ph) => g.lerp(x0, x1, ph / 14);
+        for (let ph = 0; ph < 14; ph++) g.box(X(ph) + 1, y - 16, X(1) - X(0) - 2, 32, { fill: null, alpha: 1, r: 3, stroke: "axis" });
+        for (let ph = 0; ph <= 14; ph += 1) { g.text(X(ph), y + 30, String(ph), { size: 11, color: "ink2" }); }
+        for (let ph = 0; ph <= 14; ph += 2) g.text(X(ph), y - 30, pow10(-ph), { size: 10.5, color: "ink2" });
+        const at = g.lerp(7, sA.pH, g.seg(p, 0.1, 0.6)); g.dot(X(at), y, 9, { tone: "s2", glow: 1 }); g.chip(X(at), y + 56, "pH " + at.toFixed(2), { tone: "s2" });
+        g.text(g.W / 2, g.H * 0.12, "pH: the number of the power of ten of [H₃O⁺]", { size: 12.5, color: "ink" });
+        g.text(g.W / 2, g.H * 0.88, "× 10 per step", { size: 11.5, color: "ink2", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 4, title: "Hot water is neutral below pH 7", dur: 5,
+      text: "Heat pure water to 100 °C: more molecules split, $K_w$ grows to $" + texSci(s100.Kw) + "$ and each ion reaches $" + texSci(s100.h) + "$ mol/L. The two are still equal, so the water is neutral, at pH " + s100.pH.toFixed(2) + ".",
+      draw(g, p) { const u = g.seg(p, 0.1, 0.8), l = g.lerp(Math.log10(s25.h), Math.log10(s100.h), u), T = g.lerp(25, 100, u);
+        bars(g, g.W * 0.12, g.W * 0.08, l, l, "pure water, " + Math.round(T) + " °C");
+        const x0 = g.W * 0.5; g.text(x0, g.H * 0.3, "[H₃O⁺] = [OH⁻] = " + sci(Math.pow(10, l), 1), { size: 13, align: "left", color: "ink", bold: true });
+        g.text(x0, g.H * 0.44, "neutral pH = " + (-l).toFixed(2), { size: 13, align: "left", color: "s7", bold: true });
+        g.text(x0, g.H * 0.58, "0 °C: 7.47    25 °C: 7.00    100 °C: 6.13", { size: 11.5, align: "left", color: "ink2", alpha: g.seg(p, 0.6, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch water ionise and an acid tip the balance", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

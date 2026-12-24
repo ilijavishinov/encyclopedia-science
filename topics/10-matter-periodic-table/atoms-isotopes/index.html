@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protons, neutrons, electrons and isotopes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="atoms-isotopes">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Every atom is built from three kinds of particle. A tiny, heavy nucleus at the centre holds protons, each with one positive charge, and neutrons, with no charge; around it, in a cloud a hundred thousand times wider than the nucleus, move the light, negative electrons. The count of protons is the atom's identity card: six protons means carbon, always, whatever else changes. Neutrons only add mass, so atoms of one element can come in several weights, its isotopes, which behave chemically almost the same, like the same model of car with and without a heavy load in the boot. Electrons can be added or removed fairly easily, which makes the atom an ion but leaves the element unchanged. And because most elements in nature are a fixed mixture of isotopes, the "atomic weight" printed in the periodic table is an average, often not a whole number.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Count the protons: the atomic number $Z$ fixes the element. Every atom with $Z = 6$ is carbon, every atom with $Z = 17$ is chlorine.</li>
+    <li>Add neutrons: the mass number $A = Z + N$ counts all particles in the nucleus. Carbon-12 has 6 neutrons, carbon-13 has 7, carbon-14 has 8: three isotopes of one element.</li>
+    <li>Add electrons: with as many electrons as protons the atom is neutral; with fewer it is a positive ion, with more a negative ion. Chemistry is done by the electrons, so isotopes react almost identically.</li>
+    <li>Weigh it: a proton and a neutron each weigh about one atomic mass unit, an electron 1836 times less. An atom weighs about $A$ units, and slightly less than its parts, because binding the nucleus releases energy.</li>
+    <li>Average over nature's mix: chlorine is 75.76 % chlorine-35 and 24.24 % chlorine-37, so its atomic weight is 35.45, a mass no single chlorine atom has.</li>
+  </ol>
+</div>
+<h2>From one kind of atom to three particles</h2>
+<p>At the start of the 20th century the atom was thought to be the smallest piece of an element. Then its parts appeared one by one. J. J. Thomson identified the electron in 1897; Ernest Rutherford's scattering experiments of 1911 showed that nearly all of an atom's mass sits in a tiny positive nucleus (the picture used on the <a href="../../09-atoms-nuclei-cosmos/bohr-hydrogen/index.html">Bohr model</a> page); and in 1913 Henry Moseley found that each element has a nuclear charge one unit higher than the one before it, the atomic number by which the <a href="../../10-matter-periodic-table/periodic-table/index.html">periodic table</a> is ordered. The same year Frederick Soddy, puzzling over some forty radioactive "radioelements" that had to fit into eleven places of the table, proposed that atoms with different masses and radioactive behaviour can occupy the same place. The name "isotope", Greek for "at the same place", was suggested to him by the physician Margaret Todd. Thomson found the first isotopes of a stable element in 1913, two kinds of neon with masses near 20 and 22, and Francis Aston's mass spectrograph showed from 1919 that isotope masses are always close to whole numbers: chlorine's 35.45 is an average of 35 and 37.</p>
+<p>What made isotopes different remained a puzzle until 1932, when James Chadwick, repeating experiments by Irène Curie and Frédéric Joliot in which alpha particles struck beryllium, showed that the penetrating radiation that came out consisted of neutral particles about as heavy as protons: neutrons. Isotopes of an element have the same number of protons and different numbers of neutrons. Today isotopes are used to date rocks and archaeological finds (see <a href="../../09-atoms-nuclei-cosmos/half-life/index.html">half-life</a>), to trace where water and food come from, and in medical scans.</p>
+$$ A = Z + N, \qquad \text{charge} = (Z - n_e)\,e, \qquad {}^{A}_{Z}\mathrm{X}^{\,q} \quad \text{for example } {}^{12}_{\ 6}\mathrm{C},\ {}^{37}_{17}\mathrm{Cl}^{-} $$
+<span class="fx"><b>In words:</b> the mass number adds up the protons and neutrons; the charge is protons minus electrons, in units of the elementary charge. The full symbol carries all of it: the mass number top left, the atomic number bottom left (often left out, because the letter already says it), the charge top right. So $^{37}_{17}\mathrm{Cl}^-$ is a chlorine atom with 17 protons, 20 neutrons and 18 electrons. In words one writes chlorine-37.<span class="sym">$Z$ — atomic number, number of protons; $N$ — number of neutrons; $A$ — mass number (all three are counts, no unit); $n_e$ — number of electrons; $e = 1.602\,176\,634 \times 10^{-19}\,\mathrm{C}$ — elementary charge (exact)</span></span>
+<h2>How much the parts weigh</h2>
+<p>Atomic masses are given in daltons, also called unified atomic mass units: one twelfth of the mass of a carbon-12 atom, $1.660\,539 \times 10^{-27}\,\mathrm{kg}$ (CODATA 2022). On that scale the proton weighs 1.007 276 u, the neutron 1.008 665 u and the electron 0.000 549 u, so a proton is 1836 times heavier than an electron, and almost all of an atom's mass is in its nucleus.</p>
+$$ m_{\text{atom}} = Z\,m_p + N\,m_n + Z\,m_e - \frac{B}{c^2} \;\approx\; A\ \mathrm{u} $$
+<span class="fx"><b>In words:</b> an atom weighs a bit less than its separate parts. Six protons, six neutrons and six electrons add up to 12.099 u, but a carbon-12 atom weighs exactly 12 u. The missing 0.099 u is the binding energy $B$ that was released when the nucleus formed, 92.2 MeV, through Einstein's $E = mc^2$; the binding of the electrons is a million times smaller. The page on <a href="../../09-atoms-nuclei-cosmos/nuclear-structure/index.html">the nucleus</a> explains where that energy comes from.<span class="sym">$m_p = 1.007\,276\,466\,6\,\mathrm{u}$, $m_n = 1.008\,664\,916\,1\,\mathrm{u}$, $m_e = 0.000\,548\,579\,909\,\mathrm{u}$ — proton, neutron and electron masses (CODATA 2022); $B$ — nuclear binding energy (MeV; $1\,\mathrm{u}\,c^2 = 931.494\,\mathrm{MeV}$)</span></span>
+<h2>The atomic weight is an average</h2>
+<p>Most elements found on Earth are mixtures of isotopes in nearly fixed proportions, because they were mixed long before the Earth formed. Copper is 69.15 % copper-63 and 30.85 % copper-65; carbon is 98.93 % carbon-12 and 1.07 % carbon-13; fluorine, sodium, aluminium and phosphorus have a single natural isotope each. A mass spectrometer, the descendant of Aston's instrument, separates the isotopes by mass and measures how much of each there is. The standard atomic weight in the table is then the weighted average:</p>
+$$ A_r = \sum_i x_i\, m_i \qquad \text{chlorine: } 0.7576 \times 34.9689 + 0.2424 \times 36.9659 = 35.453 $$
+<span class="fx"><b>In words:</b> multiply each isotope's mass by its share of the atoms (as a fraction) and add up. The result is what a large sample "weighs per atom", which is what chemists need when they count atoms by weighing (see <a href="../../12-reactions-mole-solutions/mole/index.html">the mole</a>). For some elements the mix varies a little between sources, and IUPAC gives an interval: hydrogen is [1.007 84, 1.008 11], usually rounded to 1.008.<span class="sym">$x_i$ — fraction of the atoms that are isotope $i$ (no unit, the fractions add up to 1); $m_i$ — mass of isotope $i$ (u); $A_r$ — standard atomic weight (no unit, or g/mol as a molar mass)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Isotopes are radioactive."</b> "Isotope" just means a version of an element with a certain number of neutrons. Carbon-12 and carbon-13 are stable; carbon-14 is radioactive.</li>
+  <li><b>"The atomic weight is the mass of one atom."</b> No chlorine atom weighs 35.45 u: each weighs about 34.97 u or 36.97 u. The table gives the average of nature's mix.</li>
+  <li><b>"Adding or removing electrons changes the element."</b> It makes an ion. Only changing the number of protons changes the element, and that takes a nuclear reaction.</li>
+  <li><b>"Electrons add a lot of mass."</b> All the electrons of an atom together are less than 0.03 % of its mass.</li>
+  <li><b>"Electrons circle the nucleus like planets."</b> They are spread out in clouds (orbitals) around it; the rings in the lab only mark the shells they belong to.</li>
+</ul></div>
+<p><b>About the data.</b> Isotope masses and natural abundances are the NIST values ("Atomic weights and isotopic compositions", from the IUPAC evaluations); particle masses are CODATA 2022; standard atomic weights are the CIAAW abridged values. The lab knows the isotopes found in nature for the first 36 elements; for any other combination it says only that it is not found in nature (such nuclei are radioactive if they can be made at all; see <a href="../../09-atoms-nuclei-cosmos/nuclear-structure/index.html">the nucleus</a>). The drawing is not to scale: a real nucleus is about 100 000 times smaller than the electron cloud, and the electron shells are filled in the order of the <a href="../../10-matter-periodic-table/electron-configuration/index.html">electron configuration</a> page, grouped by their principal quantum number.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults, 6 protons, 6 neutrons, 6 electrons: carbon-12, neutral, 98.93 % of natural carbon. Its parts add up to 12.0989 u but the atom weighs 12.0000 u; the difference, 92.2 MeV, is the nucleus's binding energy.</li>
+  <li>Add neutrons one at a time: carbon-13 (1.07 % of carbon), then carbon-14, which is not among the natural isotopes listed (it exists in nature only in traces, because it decays). Remove protons instead and the element changes: 5 protons is boron.</li>
+  <li>Set 17 protons, 20 neutrons and 18 electrons: the chlorine-37 ion $\mathrm{Cl^-}$, with charge −1. Press "Make it neutral" to remove the extra electron.</li>
+  <li>In the isotope mix choose chlorine: the natural 24.24 % of chlorine-37 gives 35.453, the table's 35.45. Slide the share to 50 % and the average moves to 35.967; at 0 % it is 34.969, the mass of chlorine-35.</li>
+</ul></div>
+<div class="refs">References: F. Soddy, "Intra-atomic charge", Nature 92, 399–400 (1913); F. W. Aston, "Isotopes and atomic weights", Nature 105, 617–619 (1920); J. Chadwick, "Possible existence of a neutron", Nature 129, 312 (1932); NIST Physical Measurement Laboratory, "Atomic weights and isotopic compositions with relative atomic masses" (data accessed 2026); NIST, CODATA 2022 recommended values of the fundamental physical constants (proton, neutron and electron masses, atomic mass constant); CIAAW, "Abridged standard atomic weights" (2024); OpenStax, "Chemistry 2e", chapter 2.3 (atomic structure and symbolism) (2019).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl2"></div>
+<div id="ro2"></div>
+</aside>
+</div>
+<script>
+const NAMES = "hydrogen,H|helium,He|lithium,Li|beryllium,Be|boron,B|carbon,C|nitrogen,N|oxygen,O|fluorine,F|neon,Ne|sodium,Na|magnesium,Mg|aluminium,Al|silicon,Si|phosphorus,P|sulfur,S|chlorine,Cl|argon,Ar|potassium,K|calcium,Ca|scandium,Sc|titanium,Ti|vanadium,V|chromium,Cr|manganese,Mn|iron,Fe|cobalt,Co|nickel,Ni|copper,Cu|zinc,Zn|gallium,Ga|germanium,Ge|arsenic,As|selenium,Se|bromine,Br|krypton,Kr".split("|").map((s) => s.split(","));
+// natural isotopes, NIST "Atomic weights and isotopic compositions": Z: A/relative atomic mass/abundance (fraction of atoms)
+const ISO_SRC = "1:1/1.007825/0.999885,2/2.014102/0.000115|2:3/3.016029/1.34e-06,4/4.002603/0.99999866|3:6/6.015123/0.0759,7/7.016003/0.9241|4:9/9.012183/1.0|5:10/10.012937/0.199,11/11.009305/0.801|6:12/12.0/0.9893,13/13.003355/0.0107|7:14/14.003074/0.99636,15/15.000109/0.00364|8:16/15.994915/0.99757,17/16.999132/0.00038,18/17.99916/0.00205|9:19/18.998403/1.0|10:20/19.99244/0.9048,21/20.993847/0.0027,22/21.991385/0.0925|11:23/22.989769/1.0|12:24/23.985042/0.7899,25/24.985837/0.1,26/25.982593/0.1101|13:27/26.981539/1.0|14:28/27.976927/0.92223,29/28.976495/0.04685,30/29.97377/0.03092|15:31/30.973762/1.0|16:32/31.972071/0.9499,33/32.971459/0.0075,34/33.967867/0.0425,36/35.967081/0.0001|17:35/34.968853/0.7576,37/36.965903/0.2424|18:36/35.967545/0.003336,38/37.962732/0.000629,40/39.962383/0.996035|19:39/38.963706/0.932581,40/39.963998/0.000117,41/40.961825/0.067302|20:40/39.962591/0.96941,42/41.958618/0.00647,43/42.958766/0.00135,44/43.955482/0.02086,46/45.953689/4e-05,48/47.952523/0.00187|21:45/44.955908/1.0|22:46/45.952628/0.0825,47/46.951759/0.0744,48/47.947942/0.7372,49/48.947866/0.0541,50/49.944787/0.0518|23:50/49.947156/0.0025,51/50.943957/0.9975|24:50/49.946042/0.04345,52/51.940506/0.83789,53/52.940648/0.09501,54/53.938879/0.02365|25:55/54.938044/1.0|26:54/53.939609/0.05845,56/55.934936/0.91754,57/56.935393/0.02119,58/57.933274/0.00282|27:59/58.933194/1.0|28:58/57.935342/0.68077,60/59.930786/0.26223,61/60.931056/0.011399,62/61.928345/0.036346,64/63.927967/0.009255|29:63/62.929598/0.6915,65/64.92779/0.3085|30:64/63.929142/0.4917,66/65.926034/0.2773,67/66.927128/0.0404,68/67.924845/0.1845,70/69.925319/0.0061|31:69/68.925573/0.60108,71/70.924703/0.39892|32:70/69.924249/0.2057,72/71.922076/0.2745,73/72.923459/0.0775,74/73.921178/0.365,76/75.921403/0.0773|33:75/74.921595/1.0|34:74/73.922476/0.0089,76/75.919214/0.0937,77/76.919914/0.0763,78/77.917309/0.2377,80/79.916522/0.4961,82/81.916699/0.0873|35:79/78.918338/0.5069,81/80.91629/0.4931|36:78/77.920365/0.00355,80/79.916378/0.02286,82/81.913483/0.11593,83/82.914127/0.115,84/83.911498/0.56987,86/85.910611/0.17279";
+const ISO = {}; ISO_SRC.split("|").forEach((b) => { const [z, r] = b.split(":"); ISO[+z] = r.split(",").map((t) => { const [a, m, x] = t.split("/").map(Number); return { a, m, x }; }); });
+const MP = 1.0072764665789, MN = 1.00866491606, ME = 5.485799090441e-4, UMEV = 931.49410372;   // CODATA 2022 (u, MeV)
+const SUPD = "⁰¹²³⁴⁵⁶⁷⁸⁹", sup = (k) => String(k).split("").map((d) => SUPD[+d]).join("");
+const chargeTxt = (q) => (q === 0 ? "" : (Math.abs(q) > 1 ? sup(Math.abs(q)) : "") + (q > 0 ? "⁺" : "⁻"));
+const P = new L.Plot("#c", { height: 330, xlim: [0, 10], ylim: [0, 6], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const Q = new L.Plot("#c2", { height: 220, xlim: [0, 1], ylim: [0, 1.12], pad: { l: 50, r: 14, t: 12, b: 36 } });
+const ui = L.controls("#ctl", {
+  Z: { label: "protons Z", min: 1, max: 36, step: 1, value: 6 },
+  N: { label: "neutrons N", min: 0, max: 50, step: 1, value: 6 },
+  E: { label: "electrons", min: 0, max: 40, step: 1, value: 6 },
+  btns: { type: "buttons", items: [{ label: "Make it neutral", onClick: () => { ui.set("E", ui.v.Z, false); draw(); } }, { label: "Most common isotope", onClick: () => { const z = +ui.v.Z, best = ISO[z].reduce((a, b) => (b.x > a.x ? b : a)); ui.set("N", best.a - z, false); draw(); } }] },
+}, () => draw());
+const MIXES = { H: [1, 1.008], Li: [3, 6.94], B: [5, 10.81], C: [6, 12.011], N: [7, 14.007], Cl: [17, 35.45], Cu: [29, 63.546], Br: [35, 79.904] };   // Z, CIAAW abridged weight
+const ui2 = L.controls("#ctl2", {
+  el: { type: "select", label: "isotope mix of", options: Object.fromEntries(Object.keys(MIXES).map((s) => [s, NAMES[MIXES[s][0] - 1][0]])), value: "Cl" },
+  x: { label: "share of the heavier isotope", min: 0, max: 100, step: 0.01, value: 24.24, fmt: (v) => (+v).toFixed(2) + " %" },
+  btns: { type: "buttons", items: [{ label: "Nature's mix", onClick: () => { natural(); draw(); } }] },
+}, (k) => { if (k === "el") natural(); draw(); });
+function natural() { const iso = ISO[MIXES[ui2.v.el][0]]; ui2.set("x", +(iso[1].x * 100).toFixed(2), false); }
+// electrons per shell n, filled in the Madelung order (1s 2s 2p 3s 3p 4s 3d 4p 5s ...)
+const ORDER = [[1, 2], [2, 2], [2, 6], [3, 2], [3, 6], [4, 2], [3, 10], [4, 6], [5, 2], [4, 10], [5, 6]];
+function shells(ne) { const out = [0, 0, 0, 0, 0, 0]; let left = ne; for (const [n, cap] of ORDER) { const k = Math.min(cap, left); out[n - 1] += k; left -= k; if (!left) break; } return out.filter((v, i) => v > 0 || i === 0); }
+function atomInfo() {
+  const Z = +ui.v.Z, N = +ui.v.N, ne = +ui.v.E, A = Z + N, [name, sym] = NAMES[Z - 1], iso = ISO[Z].find((i) => i.a === A);
+  const parts = Z * MP + N * MN + ne * ME;
+  return { Z, N, ne, A, name, sym, iso, parts, q: Z - ne, Bmev: iso ? (Z * MP + N * MN + Z * ME - iso.m) * UMEV : null };
+}
+function drawAtom(s) {
+  const c = P.ctx, cx = P.X(2.9), cy = P.Y(3.0), unit = Math.min(P.X(1) - P.X(0), P.Y(0) - P.Y(1));
+  P.clear();
+  // electron shells (not to scale)
+  const sh = shells(s.ne);
+  sh.forEach((k, i) => { const r = unit * (1.05 + 0.62 * i); c.strokeStyle = L.col("ink2"); c.globalAlpha = 0.45; c.setLineDash([3, 4]); c.beginPath(); c.arc(cx, cy, r, 0, 6.2832); c.stroke(); c.setLineDash([]); c.globalAlpha = 1;
+    for (let j = 0; j < k; j++) { const t = -1.5708 + 6.2832 * j / k + i * 0.4; c.beginPath(); c.arc(cx + r * Math.cos(t), cy + r * Math.sin(t), 4.2, 0, 6.2832); c.fillStyle = L.col("s1"); c.fill(); } });
+  // nucleus: protons and neutrons packed on a sunflower spiral, mixed in a fixed pseudo-random order
+  const A = s.A, R = L.Random(1000 * s.Z + s.N), kinds = L.range(A).map((i) => (i < s.Z ? 1 : 0)); R.shuffle(kinds);
+  const rb = Math.max(3.2, Math.min(7, unit * 0.62 / Math.sqrt(A + 1)));
+  for (let i = 0; i < A; i++) { const r = rb * 1.05 * Math.sqrt(i + 0.5) * 1.15, t = i * 2.39996; c.beginPath(); c.arc(cx + r * Math.cos(t), cy + r * Math.sin(t), rb, 0, 6.2832); c.fillStyle = kinds[i] ? L.col("s8") : L.col("ink2"); c.fill(); c.strokeStyle = L.col("surface"); c.lineWidth = 0.8; c.stroke(); }
+  P.text("not to scale: the real nucleus is about 100 000 times smaller", 0.15, 0.25, { size: 10.5, color: L.col("ink2"), align: "left" });
+  // the symbol, big
+  const x0 = 7.4, y0 = 3.5;
+  P.text(s.sym, x0, y0, { size: 46, weight: "bold", color: L.col("ink") });
+  P.text(String(s.A), x0 - 0.3, y0 + 0.62, { size: 17, color: L.col("ink"), align: "right" });
+  P.text(String(s.Z), x0 - 0.3, y0 - 0.62, { size: 17, color: L.col("s8"), align: "right" });
+  if (s.q) P.text((Math.abs(s.q) > 1 ? Math.abs(s.q) : "") + (s.q > 0 ? "+" : "−"), x0 + 0.3, y0 + 0.62, { size: 17, color: L.col("s1"), align: "left" });
+  P.text(s.name + "-" + s.A + (s.q ? (s.q > 0 ? " positive ion" : " negative ion") : ""), x0, y0 - 1.35, { size: 13.5, weight: "bold", color: L.col("ink") });
+  P.text(s.iso ? "in nature: " + L.fmt(s.iso.x * 100, s.iso.x < 0.001 ? 4 : 2) + " % of the atoms" : "not found in nature", x0, y0 - 1.85, { size: 11.5, color: s.iso ? L.col("s3") : L.col("s8") });
+  P.text(s.Z + " p   " + s.N + " n   " + s.ne + " e", x0, y0 + 1.35, { size: 12, color: L.col("ink2") });
+}
+function drawMix() {
+  const z = MIXES[ui2.v.el][0], iso = ISO[z], lo = iso[0], hi = iso[1], x = ui2.v.x / 100, avg = (1 - x) * lo.m + x * hi.m;
+  const m0 = Math.floor(lo.m) - 1, m1 = Math.ceil(hi.m) + 1;
+  Q.setLimits([m0, m1], [0, 1.12]);
+  Q.clear().axes({ xlabel: "mass (u)", ylabel: "share of atoms", xticks: L.range(m0, m1 + 1), yticks: [0, 0.25, 0.5, 0.75, 1], yfmt: (v) => Math.round(v * 100) + " %" });
+  Q.bars([lo.m, hi.m], [1 - x, x], 0.28, { colors: [L.col("s1"), L.col("s2")] });
+  Q.text(NAMES[z - 1][1] + "-" + lo.a, lo.m, Math.min(1.04, 1 - x + 0.06), { size: 11, color: L.col("s1"), weight: "bold" });
+  Q.text(NAMES[z - 1][1] + "-" + hi.a, hi.m, Math.min(1.04, x + 0.06), { size: 11, color: L.col("s2"), weight: "bold" });
+  Q.vline(avg, { color: L.col("s7"), width: 2.4 });
+  Q.vline(MIXES[ui2.v.el][1], { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  Q.text("average " + avg.toFixed(3), avg, 1.08, { size: 11.5, color: L.col("s7"), weight: "bold" });
+  L.readout("#ro2", { "average atomic mass": avg.toFixed(4) + " u", "standard atomic weight (CIAAW)": String(MIXES[ui2.v.el][1]),
+    [NAMES[z - 1][1] + "-" + lo.a]: lo.m.toFixed(4) + " u, " + ((1 - x) * 100).toFixed(2) + " %", [NAMES[z - 1][1] + "-" + hi.a]: hi.m.toFixed(4) + " u, " + (x * 100).toFixed(2) + " %",
+    "nature's mix of the heavier one": (hi.x * 100).toFixed(hi.x < 0.01 ? 4 : 2) + " %" });
+}
+function draw() {
+  const s = atomInfo();
+  drawAtom(s); drawMix();
+  L.readout("#ro", {
+    "element (set by Z)": s.name + " (" + s.sym + ")", "mass number A = Z + N": String(s.A), "charge": s.q === 0 ? "0 (neutral atom)" : (s.q > 0 ? "+" : "−") + Math.abs(s.q) + " (" + (s.q > 0 ? "positive" : "negative") + " ion)",
+    "symbol": sup(s.A) + s.sym + chargeTxt(s.q),
+    "in nature": s.iso ? L.fmt(s.iso.x * 100, s.iso.x < 0.001 ? 4 : 2) + " % of " + s.name + " atoms" : "not among the natural isotopes; radioactive if it can be made",
+    "parts: Z·mₚ + N·mₙ + electrons": s.parts.toFixed(4) + " u",
+    "measured mass of the neutral atom": s.iso ? s.iso.m.toFixed(4) + " u" : "–",
+    "missing mass → binding energy": s.Bmev != null ? ((s.Z * MP + s.N * MN + s.Z * ME) - s.iso.m).toFixed(4) + " u = " + s.Bmev.toFixed(1) + " MeV" : "–",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "proton (+1)", color: L.col("s8"), kind: "dot" }, { label: "neutron (0)", color: L.col("ink2"), kind: "dot" }, { label: "electron (−1)", color: L.col("s1"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "lighter isotope", color: L.col("s1"), kind: "box" }, { label: "heavier isotope", color: L.col("s2"), kind: "box" }, { label: "average atomic mass", color: L.col("s7"), kind: "line" }, { label: "standard atomic weight", color: L.col("ink2"), kind: "dash" }]);
+function init() { natural(); }
+
+// mechanism flow: building carbon, then averaging chlorine
+(() => {
+  const nuc = (g, cx, cy, Z, N, o = {}) => { const A = Z + N, R = L.Random(1000 * Z + N + 7), k = L.range(A).map((i) => (i < Z ? 1 : 0)); R.shuffle(k); const rb = o.r || 8;
+    for (let i = 0; i < A; i++) { const r = rb * 1.2 * Math.sqrt(i + 0.5), t = i * 2.39996; g.dot(cx + r * Math.cos(t), cy + r * Math.sin(t), rb, { tone: k[i] ? "s8" : "ink2", alpha: o.hl === "n" && k[i] ? 0.35 : o.hl === "p" && !k[i] ? 0.35 : 1 }); } };
+  const ring = (g, cx, cy, r, k, a = 1) => { g.ring(cx, cy, r, { tone: "ink2", dash: [3, 4] }); for (let j = 0; j < k; j++) { const t = -1.5708 + 6.2832 * j / k; g.dot(cx + r * Math.cos(t), cy + r * Math.sin(t), 5, { tone: "s1", alpha: a }); } };
+  const steps = [
+    { how: 0, title: "Six protons make carbon", dur: 4,
+      text: "Put six protons together and the nucleus has charge +6: that is carbon, and only carbon. With five it would be boron, with seven nitrogen.",
+      draw(g, p) { const cx = g.W * 0.32, cy = g.H * 0.5, k = Math.max(1, Math.ceil(g.seg(p, 0, 0.6) * 6)); nuc(g, cx, cy, k, 0, { r: 10 });
+        g.text(g.W * 0.68, g.H * 0.4, "Z = " + k, { size: 22, bold: true, color: "s8" }); g.text(g.W * 0.68, g.H * 0.56, k === 6 ? "carbon" : ["hydrogen", "helium", "lithium", "beryllium", "boron"][k - 1], { size: 15, color: "ink" }); } },
+    { how: 1, title: "Neutrons make the isotopes", dur: 5,
+      text: "Six neutrons give carbon-12 (98.93 % of natural carbon); a seventh gives carbon-13 (1.07 %); an eighth gives carbon-14, which is radioactive. All three are carbon.",
+      draw(g, p) { const k = p < 0.4 ? 6 : p < 0.7 ? 7 : 8, cx = g.W * 0.32, cy = g.H * 0.5; nuc(g, cx, cy, 6, k, { r: 9 });
+        g.text(g.W * 0.68, g.H * 0.36, "carbon-" + (6 + k), { size: 20, bold: true, color: "ink" }); g.text(g.W * 0.68, g.H * 0.5, "A = 6 + " + k + " = " + (6 + k), { size: 14, color: "ink2" });
+        g.text(g.W * 0.68, g.H * 0.63, k === 6 ? "98.93 % of carbon" : k === 7 ? "1.07 % of carbon" : "radioactive, half-life 5700 years", { size: 12.5, color: k === 8 ? "s8" : "s3" }); } },
+    { how: 2, title: "Electrons set the charge", dur: 4.5,
+      text: "Six electrons balance the six protons: a neutral atom. Take one away and it becomes the ion C⁺, with charge +1, but it is still carbon. The electrons do the chemistry, so carbon-12 and carbon-13 react the same way.",
+      draw(g, p) { const cx = g.W * 0.32, cy = g.H * 0.5, gone = p > 0.55; nuc(g, cx, cy, 6, 6, { r: 6 }); ring(g, cx, cy, 34, 2); ring(g, cx, cy, 66, gone ? 3 : 4);
+        if (gone) { const u = g.seg(p, 0.55, 0.9); g.dot(g.lerp(cx + 66, g.W * 0.58, u), g.lerp(cy, cy - 50, u), 5, { tone: "s1", alpha: 1 - 0.5 * u }); }
+        g.text(g.W * 0.75, g.H * 0.42, gone ? "C⁺" : "C", { size: 28, bold: true, color: gone ? "s1" : "ink" }); g.text(g.W * 0.75, g.H * 0.58, gone ? "6 p, 6 n, 5 e: charge +1" : "6 p, 6 n, 6 e: neutral", { size: 12.5, color: "ink2" }); } },
+    { how: 3, title: "The atom weighs less than its parts", dur: 5,
+      text: "6 protons, 6 neutrons and 6 electrons weigh 12.0989 u, but a carbon-12 atom weighs 12.0000 u by definition. The missing 0.0989 u is the binding energy of the nucleus, 92.2 MeV.",
+      draw(g, p) { const x0 = g.W * 0.12, w = g.W * 0.76, y1 = g.H * 0.32, y2 = g.H * 0.6, sc = w / 12.2, a = g.seg(p, 0.3, 0.7);
+        g.box(x0, y1, 6 * MP * sc, 30, { fill: "s8", alpha: 0.85, r: 2 }); g.box(x0 + 6 * MP * sc, y1, 6 * MN * sc, 30, { fill: "ink2", alpha: 0.85, r: 2 });
+        g.text(x0, y1 - 12, "parts: 6 × 1.00728 + 6 × 1.00866 + 6 × 0.00055 = 12.0989 u", { size: 11.5, align: "left", color: "ink" });
+        g.box(x0, y2, 12 * sc, 30, { fill: "s3", alpha: 0.85 * a, r: 2 }); g.text(x0, y2 - 12, "carbon-12 atom: 12.0000 u", { size: 11.5, align: "left", color: "ink", alpha: a });
+        g.chip(x0 + 12.05 * sc, y2 + 50, "0.0989 u missing = 92.2 MeV", { tone: "s4", alpha: g.seg(p, 0.6, 0.9) }); } },
+    { how: 4, title: "Nature's mix gives the atomic weight", dur: 5,
+      text: "Of every 100 chlorine atoms, about 76 are chlorine-35 (34.969 u) and 24 are chlorine-37 (36.966 u). The weighted average is 35.453 u: the 35.45 in the periodic table, a mass no single atom has.",
+      draw(g, p) { const n = Math.round(g.seg(p, 0, 0.6) * 100), cols = 20, s = Math.min(g.W * 0.5 / cols, g.H * 0.6 / 5), x0 = g.W * 0.06, y0 = g.H * 0.2;
+        for (let i = 0; i < n; i++) g.dot(x0 + (i % cols) * s + s / 2, y0 + Math.floor(i / cols) * s + s / 2, s * 0.38, { tone: i < 76 ? "s1" : "s2" });
+        g.text(g.W * 0.8, g.H * 0.3, "76 × chlorine-35", { size: 12.5, color: "s1", bold: true }); g.text(g.W * 0.8, g.H * 0.42, "24 × chlorine-37", { size: 12.5, color: "s2", bold: true });
+        g.text(g.W * 0.8, g.H * 0.6, "average 35.453 u", { size: 15, bold: true, color: "s7", alpha: g.seg(p, 0.6, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch an atom being built", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw();
+</script>
+</body></html>

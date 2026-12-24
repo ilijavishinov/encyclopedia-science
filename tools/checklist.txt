@@ -137,7 +137,7 @@ Entanglement and Bell's inequality | measurements on entangled pairs are correla
 Discovering the electron and the nucleus | Thomson's cathode rays and Rutherford's gold foil showed atoms are mostly empty space around a tiny dense nucleus
 Atomic spectra and the Bohr model | electrons in atoms occupy energy levels, and jumps between them emit or absorb light of exact colours | bohr-hydrogen
 The quantum hydrogen atom: orbitals and quantum numbers | the electron is a standing wave cloud labelled by n, l and m, giving s, p, d and f orbitals
-The nucleus: protons, neutrons and the strong force | nuclei are held together by a short-range strong force that beats proton repulsion only for the right neutron mix
+The nucleus: protons, neutrons and the strong force | nuclei are held together by a short-range strong force that beats proton repulsion only for the right neutron mix | nuclear-structure
 Binding energy and mass defect | a nucleus weighs less than its parts; the missing mass is the binding energy, peaking near iron
 Radioactive decay: alpha, beta and gamma | unstable nuclei emit particles or gamma rays, changing into other elements in balanced nuclear equations
 Half-life and exponential decay | each nucleus decays at random, but a large sample halves at a fixed rate | half-life
@@ -155,7 +155,7 @@ The expanding universe and the Big Bang | galaxies recede with speed proportiona
 States and kinds of matter | solids, liquids and gases as particle arrangements, and how elements, compounds and mixtures differ
 Physical and chemical changes, and separating mixtures | a physical change keeps the substances; a chemical change makes new ones, and mixtures can be separated by boiling point, size or solubility
 Dalton's atoms and the laws of combination | fixed mass ratios in compounds led to the idea that matter is made of indivisible atoms that combine in whole numbers
-Protons, neutrons, electrons and isotopes | an atom's proton count fixes the element, neutrons give isotopes, and the atomic mass is an abundance-weighted average
+Protons, neutrons, electrons and isotopes | an atom's proton count fixes the element, neutrons give isotopes, and the atomic mass is an abundance-weighted average | atoms-isotopes
 The periodic table | elements arranged by atomic number fall into periods and groups whose members behave alike | periodic-table
 Electron configuration and the Pauli principle | electrons fill orbitals from low to high energy, at most two per orbital with opposite spins, which explains the table's blocks | electron-configuration
 Periodic trends: size, ionisation energy and electronegativity | across a period the nucleus pulls harder, so atoms shrink and hold electrons tighter; down a group they grow
@@ -206,12 +206,12 @@ Free energy and the equilibrium constant | ΔG° = −RT ln K links thermodynami
 
 ## Acids, bases, redox and electrochemistry
 Acids and bases: proton transfer | a Brønsted–Lowry acid donates a proton and a base accepts it, forming conjugate pairs
-The pH scale and water's self-ionisation | pH is a logarithmic count of hydronium ions, and water itself splits slightly, fixing [H⁺][OH⁻] = Kw
+The pH scale and water's self-ionisation | pH is a logarithmic count of hydronium ions, and water itself splits slightly, fixing [H⁺][OH⁻] = Kw | ph-scale
 Strong and weak acids, Ka and pKa | strong acids ionise completely while weak acids reach an equilibrium measured by Ka
 Buffers | a weak acid with its conjugate base soaks up added acid or base, holding pH steady
 Titration curves and indicators | adding base to acid drop by drop traces an S-shaped pH curve whose jump marks the equivalence point
 Solubility equilibria and precipitation | sparingly soluble salts dissolve until the ion product reaches Ksp, and a common ion pushes it lower
-Oxidation states and redox reactions | in redox reactions electrons move from the substance oxidised to the substance reduced, tracked by oxidation numbers
+Oxidation states and redox reactions | in redox reactions electrons move from the substance oxidised to the substance reduced, tracked by oxidation numbers | redox
 Galvanic cells and electrode potentials | separating the two halves of a redox reaction forces electrons through a wire, with a voltage set by the electrode pair
 The Nernst equation | cell voltage changes with concentrations and falls to zero as the reaction reaches equilibrium
 Batteries and fuel cells | practical cells package redox reactions for portable power, and rechargeable ones run them backwards
@@ -220,7 +220,7 @@ Corrosion | rusting is an electrochemical cell on the metal surface, which paint
 
 ## Organic chemistry, polymers and biochemistry
 Carbon chains, rings and hydrocarbons | carbon's four bonds build endless chains and rings; alkanes, alkenes and alkynes differ by their carbon–carbon bonds
-Functional groups | small groups of atoms such as –OH, C=O, –COOH and –NH₂ give organic molecules their chemistry
+Functional groups | small groups of atoms such as –OH, C=O, –COOH and –NH₂ give organic molecules their chemistry | functional-groups
 Isomers | the same atoms can join in different orders (structural isomers) or rotate into different shapes (conformers)
 Chirality and stereochemistry | molecules with four different groups on a carbon have non-superimposable mirror images that rotate polarised light oppositely
 Curly arrows: nucleophiles and electrophiles | organic reactions move electron pairs from electron-rich sites to electron-poor sites, drawn as curved arrows

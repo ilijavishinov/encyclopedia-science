@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The nucleus: protons, neutrons and the strong force</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="nuclear-structure">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A nucleus should not exist. It packs protons, all positively charged, into a space of a few femtometres (a millionth of a billionth of a metre), where their electric repulsion is enormous. Something stronger must hold them: the strong nuclear force, which pulls protons and neutrons together, but only when they almost touch. Think of a crowd of people holding hands with their neighbours while some of them, the protons, push every other proton in the room away. Neutrons help: they hold hands too, but they do not push. So why not a nucleus made of neutrons only? Because protons and neutrons, like electrons in an atom, each fill their own ladder of energy levels, and piling too many of one kind onto its ladder costs energy. The best nuclei are a compromise: about as many neutrons as protons in light nuclei, and more and more extra neutrons in heavy ones, where the repulsion reaches across a bigger crowd. Nuclei off that balance change one kind into the other by beta decay until they reach it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Protons repel each other. Two protons 1 fm apart push with about 230 newtons, the weight of a 23 kg sack, on a particle that weighs $1.7 \times 10^{-27}\,\mathrm{kg}$.</li>
+    <li>The strong force pulls every pair of neighbouring nucleons (protons and neutrons) together and beats the repulsion, but it fades within a few femtometres: each nucleon is held only by its immediate neighbours.</li>
+    <li>Neutrons add the strong pull without the repulsion; but protons and neutrons each fill their own ladder of energy levels, so an imbalance costs energy. Light stable nuclei have $N \approx Z$.</li>
+    <li>The repulsion reaches across the whole nucleus and grows roughly like $Z^2$, so heavy nuclei need extra neutrons: iron-56 has 30 neutrons for 26 protons, lead-208 has 126 for 82.</li>
+    <li>Off the balance the weak force converts one kind into the other: too many neutrons and a neutron turns into a proton (beta-minus decay); too many protons and a proton turns into a neutron (beta-plus decay or electron capture). Far off, a nucleon simply drips off.</li>
+  </ol>
+</div>
+<h2>From Rutherford's nucleus to the strong force</h2>
+<p>Ernest Rutherford discovered in 1911 that nearly all of an atom's mass sits in a tiny, positive centre (see the <a href="../../09-atoms-nuclei-cosmos/bohr-hydrogen/index.html">Bohr model</a> page). What it was made of stayed unclear for two decades. Nuclei weigh about twice as much as their charge would suggest, and for a while physicists imagined extra protons with electrons squeezed in to cancel their charge, an idea that quantum mechanics made hard to keep. In 1932 James Chadwick discovered the neutron (see <a href="../../10-matter-periodic-table/atoms-isotopes/index.html">protons, neutrons, electrons and isotopes</a>), and within months Dmitri Ivanenko and Werner Heisenberg described the nucleus as protons and neutrons only. That left the question of what holds them. In 1935 Hideki Yukawa proposed that the nuclear force is carried by a new particle with a mass between the electron's and the proton's, which explained its short range; the pion he predicted was found in 1947. The same year Carl Friedrich von Weizsäcker treated the nucleus as a drop of liquid and wrote down a formula for its binding energy, which with a few refinements is still the standard first model and is the one this lab uses.</p>
+$$ R \approx r_0\,A^{1/3}, \qquad r_0 \approx 1.2\,\mathrm{fm}, \qquad \rho \approx \frac{A\,m_u}{\tfrac{4}{3}\pi R^3} \approx 2.3 \times 10^{17}\,\mathrm{kg/m^3} $$
+<span class="fx"><b>In words:</b> the volume of a nucleus grows in proportion to the number of nucleons, like a drop of liquid, so its radius grows only as the cube root: lead-208 is not 208 times wider than hydrogen but about 6 times. Every nucleus therefore has about the same density, $2.3 \times 10^{17}\,\mathrm{kg/m^3}$: a teaspoon of nuclear matter would weigh about a billion tonnes. Measured radii (from scattering electrons off nuclei) scatter around this rule by about 0.2 fm.<span class="sym">$R$ — nuclear radius (fm, $1\,\mathrm{fm} = 10^{-15}\,\mathrm{m}$); $A$ — mass number; $r_0$ — radius constant (fm); $m_u = 1.660\,539 \times 10^{-27}\,\mathrm{kg}$ — atomic mass unit (CODATA 2022); $\rho$ — density</span></span>
+$$ F = \frac{k\,e^2}{r^2} = \frac{(8.988 \times 10^9)(1.602 \times 10^{-19})^2}{(1.0 \times 10^{-15})^2} \approx 231\,\mathrm{N}, \qquad U = \frac{k\,e^2}{r} \approx 1.44\,\mathrm{MeV} $$
+<span class="fx"><b>In words:</b> <a href="../../06-electricity-magnetism/coulombs-law/index.html">Coulomb's law</a> applied to two protons 1 fm apart gives a force of 231 newtons and a repulsion energy of 1.44 MeV per pair. A nucleus with $Z$ protons has about $Z^2/2$ such pairs, all repelling at once, while each nucleon gains only from the strong pull of its few neighbours. That is why the repulsion wins in the end: no nucleus heavier than lead-208 is stable, and none beyond element 118 has been made.<span class="sym">$k = 8.988 \times 10^9\,\mathrm{N\,m^2/C^2}$ — Coulomb constant; $e$ — elementary charge (C); $r$ — distance (m); $U$ — electric potential energy (1 MeV = $1.602 \times 10^{-13}$ J)</span></span>
+<h2>The liquid-drop formula</h2>
+<p>The binding energy $B$ is the energy needed to pull a nucleus apart into free protons and neutrons; it is also the mass the nucleus lacks compared with its parts (see the mass check on the <a href="../../10-matter-periodic-table/atoms-isotopes/index.html">isotopes</a> page). Weizsäcker's formula builds it from five effects, each with a coefficient fitted to measured masses. The lab uses coefficients fitted to the 275 nuclides found in nature with $A \ge 16$, using the NIST masses; the fit reproduces their binding energies to about 2.3 MeV (root-mean-square) out of hundreds to almost two thousand MeV.</p>
+$$ B(Z, N) = a_V A - a_S A^{2/3} - a_C \frac{Z(Z-1)}{A^{1/3}} - a_A \frac{(N - Z)^2}{A} \pm \frac{a_P}{\sqrt{A}} $$
+<span class="fx"><b>In words:</b> every nucleon gains the strong pull of its neighbours, $a_V$ each (the volume term); nucleons on the surface have fewer neighbours, a loss growing with the surface area $A^{2/3}$; every pair of protons repels (the Coulomb term, falling with the size $A^{1/3}$); an imbalance between neutrons and protons costs energy (the asymmetry term, from the two separate energy ladders); and nucleons like to pair up, so even–even nuclei gain a little (+) and odd–odd ones lose a little (−). The fitted values are $a_V = 15.85$, $a_S = 18.43$, $a_C = 0.723$, $a_A = 22.84$ and $a_P = 13.6$, all in MeV.<span class="sym">$B$ — binding energy (MeV); $Z$, $N$, $A$ — protons, neutrons, mass number; $a_V \ldots a_P$ — fitted coefficients (MeV)</span></span>
+<p>For a fixed number of nucleons $A$, the formula has its maximum, the bottom of the "valley of stability", where the Coulomb term and the asymmetry term balance. Ignoring the small difference between $Z(Z-1)$ and $Z^2$ and the neutron–proton mass difference, that is at</p>
+$$ Z_0 \approx \frac{A}{2 + \dfrac{a_C}{2 a_A}\,A^{2/3}} $$
+<span class="fx"><b>In words:</b> for small $A$ the second term in the denominator is tiny and $Z_0 \approx A/2$: equal numbers of protons and neutrons. For heavy nuclei it grows: at $A = 56$ the formula gives $Z_0 \approx 25$ (iron is 26), at $A = 208$ it gives $Z_0 \approx 81$ (lead is 82). The ratio $N/Z$ of stable nuclei therefore rises from 1 for carbon-12 and oxygen-16 to 1.54 for lead-208.<span class="sym">$Z_0$ — the proton number with the lowest mass for a given $A$ (not an integer in general)</span></span>
+<h2>Too many neutrons, too many protons</h2>
+<p>A nucleus that is off the valley can lower its energy by converting a neutron into a proton, or a proton into a neutron. This is the work of the weak force, and it is one of the radioactive decays whose timing the <a href="../../09-atoms-nuclei-cosmos/half-life/index.html">half-life</a> page describes: carbon-14, with 8 neutrons for 6 protons, turns into nitrogen-14 by $\mathrm{n \rightarrow p + e^- + \bar{\nu}}$; oxygen-14, with 6 neutrons for 8 protons, turns into nitrogen-14 by $\mathrm{p \rightarrow n + e^+ + \nu}$ inside the nucleus, or by capturing one of its own electrons. Each step keeps $A$ and moves the nucleus one place along a diagonal of the chart of nuclides, down into the valley. A free neutron is itself unstable and decays into a proton in about 15 minutes on average (mean lifetime 878 s, Particle Data Group); bound in a stable nucleus it lives for ever. Far from the valley the nucleus cannot hold an extra nucleon at all, which falls off at once: the neutron and proton drip lines. Heavy nuclei beyond lead also shed charge in bigger pieces, by emitting alpha particles (helium-4 nuclei).</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Neutrons are just protons with an electron inside."</b> That was the guess before 1932. A neutron is a particle of its own; it can turn into a proton, an electron and an antineutrino, but it does not contain them.</li>
+  <li><b>"More neutrons always make a nucleus more stable."</b> Only up to the valley: carbon-14 has more neutrons than carbon-12 and is radioactive, and oxygen-25 is so neutron-rich that it falls apart at once.</li>
+  <li><b>"The nucleus is held together by gravity, or by the electrons."</b> Gravity between two protons is about $10^{36}$ times weaker than their electric repulsion; the electrons are far outside. Only the strong force can do it.</li>
+  <li><b>"Heavy nuclei are packed tighter."</b> All nuclei have about the same density; heavier ones are just bigger, and their binding energy per nucleon is actually lower than that of iron and nickel.</li>
+</ul></div>
+<p><b>About the model.</b> The chart's grey squares are the 288 nuclides found in nature with their NIST masses (stable ones, and a few with half-lives of millions to billions of years, such as potassium-40, thorium-232 and uranium-238). Everything else is computed from the liquid-drop formula above. The valley and the drip lines are drawn without the pairing term, so they are smooth. The formula is good to a few MeV for medium and heavy nuclei and poor for the lightest ones: for oxygen its neutron drip line falls after oxygen-23, while the real last bound oxygen isotope is oxygen-24, and it misses the extra stability of "magic" nucleon numbers (2, 8, 20, 28, 50, 82, 126), which needs the nuclear shell model. The lab decides "too neutron-rich" or "too proton-rich" by comparing with the nuclides found in nature that have the same number of nucleons, and with the model's valley where there are none (above 209 nucleons). The "Let it decay" button then walks along beta decays and drip-line emission until it reaches a nuclide found in nature. For nuclei heavier than bismuth-209 that sit near the valley it uses alpha decay, as a rough rule: real heavy nuclei choose between alpha and beta decay by their energies, which this model does not resolve. The lab shows no half-lives.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults, cobalt-60 (27 protons, 33 neutrons): too neutron-rich. Press ▶ and it beta-decays once, into nickel-60, which is found in nature (it is the decay used in cobalt radiotherapy).</li>
+  <li>Set 6 protons and 8 neutrons, carbon-14: neutron-rich, one beta-minus decay to nitrogen-14. Now 8 protons and 6 neutrons, oxygen-14: proton-rich, one beta-plus decay to the same nitrogen-14.</li>
+  <li>Set 50 protons and 54 neutrons (tin-104): too proton-rich. ▶ walks it through four beta-plus decays to palladium-104. Compare $N/Z$ along the grey squares: 1.00 for oxygen-16, 1.15 for iron-56, 1.54 for lead-208, 1.59 for uranium-238.</li>
+  <li>Watch the bars: for oxygen-16 the surface term costs 7.31 MeV per nucleon and the Coulomb term 1.00 MeV; for uranium-238 the surface costs 2.97 MeV and the Coulomb term 4.10 MeV. The model's binding per nucleon is 7.60 MeV for uranium-238 against a measured 7.57.</li>
+</ul></div>
+<div class="refs">References: E. Rutherford, "The scattering of α and β particles by matter and the structure of the atom", Philosophical Magazine 21, 669–688 (1911); J. Chadwick, "Possible existence of a neutron", Nature 129, 312 (1932), and "The existence of a neutron", Proceedings of the Royal Society A 136, 692–708 (1932); H. Yukawa, "On the interaction of elementary particles", Proceedings of the Physico-Mathematical Society of Japan 17, 48–57 (1935); C. F. von Weizsäcker, "Zur Theorie der Kernmassen", Zeitschrift für Physik 96, 431–458 (1935); NIST Physical Measurement Laboratory, "Atomic weights and isotopic compositions with relative atomic masses" (data accessed 2026); NIST, CODATA 2022 recommended values (particle masses, Coulomb constant, atomic mass constant); Particle Data Group, "Review of Particle Physics" (neutron mean lifetime); K. S. Krane, "Introductory Nuclear Physics" (Wiley, 1988) (general reference).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const NAMES = "hydrogen,H|helium,He|lithium,Li|beryllium,Be|boron,B|carbon,C|nitrogen,N|oxygen,O|fluorine,F|neon,Ne|sodium,Na|magnesium,Mg|aluminium,Al|silicon,Si|phosphorus,P|sulfur,S|chlorine,Cl|argon,Ar|potassium,K|calcium,Ca|scandium,Sc|titanium,Ti|vanadium,V|chromium,Cr|manganese,Mn|iron,Fe|cobalt,Co|nickel,Ni|copper,Cu|zinc,Zn|gallium,Ga|germanium,Ge|arsenic,As|selenium,Se|bromine,Br|krypton,Kr|rubidium,Rb|strontium,Sr|yttrium,Y|zirconium,Zr|niobium,Nb|molybdenum,Mo|technetium,Tc|ruthenium,Ru|rhodium,Rh|palladium,Pd|silver,Ag|cadmium,Cd|indium,In|tin,Sn|antimony,Sb|tellurium,Te|iodine,I|xenon,Xe|caesium,Cs|barium,Ba|lanthanum,La|cerium,Ce|praseodymium,Pr|neodymium,Nd|promethium,Pm|samarium,Sm|europium,Eu|gadolinium,Gd|terbium,Tb|dysprosium,Dy|holmium,Ho|erbium,Er|thulium,Tm|ytterbium,Yb|lutetium,Lu|hafnium,Hf|tantalum,Ta|tungsten,W|rhenium,Re|osmium,Os|iridium,Ir|platinum,Pt|gold,Au|mercury,Hg|thallium,Tl|lead,Pb|bismuth,Bi|polonium,Po|astatine,At|radon,Rn|francium,Fr|radium,Ra|actinium,Ac|thorium,Th|protactinium,Pa|uranium,U|neptunium,Np|plutonium,Pu|americium,Am|curium,Cm|berkelium,Bk|californium,Cf|einsteinium,Es|fermium,Fm".split("|").map((s) => s.split(","));
+// nuclides found in nature, NIST "Atomic weights and isotopic compositions": Z: A/relative atomic mass, ...
+const NAT_SRC = "1:1/1.007825,2/2.014102|2:3/3.016029,4/4.002603|3:6/6.015123,7/7.016003|4:9/9.012183|5:10/10.012937,11/11.009305|6:12/12.,13/13.003355|7:14/14.003074,15/15.000109|8:16/15.994915,17/16.999132,18/17.99916|9:19/18.998403|10:20/19.99244,21/20.993847,22/21.991385|11:23/22.989769|12:24/23.985042,25/24.985837,26/25.982593|13:27/26.981539|14:28/27.976927,29/28.976495,30/29.97377|15:31/30.973762|16:32/31.972071,33/32.971459,34/33.967867,36/35.967081|17:35/34.968853,37/36.965903|18:36/35.967545,38/37.962732,40/39.962383|19:39/38.963706,40/39.963998,41/40.961825|20:40/39.962591,42/41.958618,43/42.958766,44/43.955482,46/45.953689,48/47.952523|21:45/44.955908|22:46/45.952628,47/46.951759,48/47.947942,49/48.947866,50/49.944787|23:50/49.947156,51/50.943957|24:50/49.946042,52/51.940506,53/52.940648,54/53.938879|25:55/54.938044|26:54/53.939609,56/55.934936,57/56.935393,58/57.933274|27:59/58.933194|28:58/57.935342,60/59.930786,61/60.931056,62/61.928345,64/63.927967|29:63/62.929598,65/64.92779|30:64/63.929142,66/65.926034,67/66.927128,68/67.924845,70/69.925319|31:69/68.925573,71/70.924703|32:70/69.924249,72/71.922076,73/72.923459,74/73.921178,76/75.921403|33:75/74.921595|34:74/73.922476,76/75.919214,77/76.919914,78/77.917309,80/79.916522,82/81.916699|35:79/78.918338,81/80.91629|36:78/77.920365,80/79.916378,82/81.913483,83/82.914127,84/83.911498,86/85.910611|37:85/84.91179,87/86.909181|38:84/83.913419,86/85.909261,87/86.908878,88/87.905613|39:89/88.90584|40:90/89.904698,91/90.90564,92/91.905035,94/93.906311,96/95.908271|41:93/92.906373|42:92/91.906808,94/93.905085,95/94.905839,96/95.904676,97/96.906018,98/97.905405,100/99.907472|44:96/95.90759,98/97.905287,99/98.905934,100/99.904214,101/100.905577,102/101.904344,104/103.905428|45:103/102.905498|46:102/101.905602,104/103.904031,105/104.90508,106/105.90348,108/107.903892,110/109.905172|47:107/106.905092,109/108.904755|48:106/105.90646,108/107.904183,110/109.903007,111/110.904183,112/111.902763,113/112.904408,114/113.903365,116/115.904763|49:113/112.904062,115/114.903879|50:112/111.904824,114/113.902783,115/114.903345,116/115.901743,117/116.902954,118/117.901607,119/118.903311,120/119.902202,122/121.903444,124/123.905277|51:121/120.903812,123/122.904213|52:120/119.904059,122/121.903043,123/122.90427,124/123.902817,125/124.90443,126/125.903311,128/127.904461,130/129.906223|53:127/126.904472|54:124/123.905892,126/125.904298,128/127.903531,129/128.904781,130/129.903509,131/130.905084,132/131.904155,134/133.905395,136/135.907214|55:133/132.905452|56:130/129.906321,132/131.905061,134/133.904508,135/134.905688,136/135.904576,137/136.905827,138/137.905247|57:138/137.907115,139/138.906356|58:136/135.907129,138/137.905991,140/139.905443,142/141.90925|59:141/140.907658|60:142/141.907729,143/142.90982,144/143.910093,145/144.912579,146/145.913123,148/147.916899,150/149.920902|62:144/143.912006,147/146.914904,148/147.914829,149/148.917192,150/149.917283,152/151.91974,154/153.922217|63:151/150.919858,153/152.921238|64:152/151.9198,154/153.920874,155/154.92263,156/155.922131,157/156.923969,158/157.924112,160/159.927062|65:159/158.925355|66:156/155.924285,158/157.924416,160/159.925205,161/160.926941,162/161.926806,163/162.928738,164/163.929182|67:165/164.930329|68:162/161.928788,164/163.929209,166/165.930299,167/166.932055,168/167.932377,170/169.93547|69:169/168.934218|70:168/167.93389,170/169.934766,171/170.93633,172/171.936386,173/172.938215,174/173.938866,176/175.942576|71:175/174.940775,176/175.94269|72:174/173.940046,176/175.941408,177/176.943228,178/177.943706,179/178.945823,180/179.946557|73:180/179.947465,181/180.947996|74:180/179.946711,182/181.948204,183/182.950223,184/183.950931,186/185.954363|75:185/184.952955,187/186.95575|76:184/183.952488,186/185.953835,187/186.955747,188/187.955835,189/188.958144,190/189.958444,192/191.961477|77:191/190.960589,193/192.962922|78:190/189.95993,192/191.961039,194/193.962681,195/194.964792,196/195.964952,198/197.967895|79:197/196.966569|80:196/195.965833,198/197.966769,199/198.968281,200/199.968327,201/200.970303,202/201.970643,204/203.973494|81:203/202.972345,205/204.974428|82:204/203.973044,206/205.974466,207/206.975897,208/207.976653|83:209/208.980399|90:232/232.038056|91:231/231.035884|92:234/234.040952,235/235.04393,238/238.050788";
+const NAT = new Map();   // key Z*1000+N -> atomic mass (u)
+NAT_SRC.split("|").forEach((b) => { const [z, r] = b.split(":"); r.split(",").forEach((t) => { const [a, m] = t.split("/").map(Number); NAT.set(+z * 1000 + (a - z), m); }); });
+const natZ = {}; for (const k of NAT.keys()) { const z = Math.floor(k / 1000), n = k % 1000; (natZ[z] = natZ[z] || []).push(n); }
+const MH = 1.00782503223, MN = 1.00866491606, UMEV = 931.49410372;   // hydrogen-1 atom and neutron (u), MeV per u
+const aV = 15.8539, aS = 18.4262, aC = 0.7231, aA = 22.8354, aP = 13.5751;   // fitted to the natural nuclides with A >= 16 (MeV)
+const terms = (Z, N) => { const A = Z + N; if (A < 2) return null; const par = Z % 2 === 0 && N % 2 === 0 ? 1 : Z % 2 === 1 && N % 2 === 1 ? -1 : 0;
+  return { vol: aV * A, surf: -aS * Math.pow(A, 2 / 3), coul: -aC * Z * (Z - 1) / Math.cbrt(A), asym: -aA * (N - Z) * (N - Z) / A, pair: par * aP / Math.sqrt(A) }; };
+const Bm = (Z, N) => { const t = terms(Z, N); return t ? t.vol + t.surf + t.coul + t.asym + t.pair : 0; };
+const B0 = (Z, N) => { const t = terms(Z, N); return t ? t.vol + t.surf + t.coul + t.asym : 0; };   // without pairing: smooth lines
+const Mmev = (Z, N) => (Z * MH + N * MN) * UMEV - Bm(Z, N);   // atomic mass energy (MeV)
+const Bmeas = (Z, N) => { const m = NAT.get(Z * 1000 + N); return m == null ? null : (Z * MH + N * MN - m) * UMEV; };
+// smooth valley (lowest mass for each A) and drip lines of the formula without pairing
+const VALLEY = [], NDRIP = [], PDRIP = [];
+for (let A = 2; A <= 270; A++) { let best = 1, bm = Infinity; for (let z = 1; z < A && z <= 110; z++) { const m = (z * MH + (A - z) * MN) * UMEV - B0(z, A - z); if (m < bm) { bm = m; best = z; } } VALLEY[A] = best; }
+for (let z = 2; z <= 100; z++) { let n = 1; while (n < 300 && B0(z, n + 1) - B0(z, n) > 0) n++; NDRIP[z] = n; let m = 0; while (m < 300 && B0(z, m) - B0(z - 1, m) <= 0) m++; PDRIP[z] = m; }
+const NATA = {}; for (const k of NAT.keys()) { const z = Math.floor(k / 1000), a = z + (k % 1000); (NATA[a] = NATA[a] || []).push(z); }
+const nm = (z, a) => NAMES[z - 1][0] + "-" + a;
+function status(Z, N) {   // {kind, text}: compare with nature's nuclei of the same mass number, else with the model
+  const A = Z + N;
+  if (NAT.has(Z * 1000 + N)) return { kind: "nat", text: Z > 83 ? "found in nature, but radioactive with a half-life of millions to billions of years" : "found in nature" };
+  if (A === 5 || A === 8) return { kind: "none", text: "no nucleus with " + A + " nucleons holds together: it falls apart into helium-4 and " + (A === 5 ? "a nucleon" : "another helium-4") };
+  if ((Z === 1 && N > 2) || (Z >= 2 && N > NDRIP[Z])) return { kind: "ndrip", text: "beyond the neutron drip line" + (Z > 1 ? " (model)" : "") + ": a neutron falls off at once" };
+  if (Z >= 2 && N < PDRIP[Z]) return { kind: "pdrip", text: "beyond the proton drip line (model): a proton falls off at once" };
+  const zs = NATA[A];
+  if (zs) { const lo = Math.min(...zs), hi = Math.max(...zs), nat = " (nature's nucleus with " + A + " nucleons: " + nm(Z < lo ? lo : hi, A) + ")";
+    if (Z < lo) return { kind: "nrich", text: "too neutron-rich: beta-minus decay" + nat };
+    if (Z > hi) return { kind: "prich", text: "too proton-rich: beta-plus decay or electron capture" + nat };
+    const minus = Mmev(Z, N) - Mmev(Z + 1, N - 1) > Mmev(Z, N) - Mmev(Z - 1, N + 1);
+    return { kind: minus ? "nrich" : "prich", text: "between " + nm(lo, A) + " and " + nm(hi, A) + ": radioactive; the model releases more energy by " + (minus ? "beta-minus decay" : "beta-plus decay or electron capture") }; }
+  const z0 = VALLEY[Math.min(270, A)], w = A > 209 ? 2 : 0;
+  if (Z < z0 - w) return { kind: "nrich", text: "too neutron-rich (model valley): beta-minus decay" };
+  if (Z > z0 + w) return { kind: "prich", text: "too proton-rich (model valley): beta-plus decay or electron capture" };
+  return { kind: "alpha", text: "too heavy for any stable form: alpha decay, a helium-4 nucleus leaves (rough rule)" };
+}
+const KCOL = { nat: "s3", nrich: "s1", prich: "s8", ndrip: "s4", pdrip: "s4", none: "s4", alpha: "s7" };
+const P = new L.Plot("#c", { height: 400, xlim: [0, 160], ylim: [0, 100], pad: { l: 46, r: 10, t: 10, b: 34 } });
+const T = new L.Plot("#c2", { height: 230, xlim: [-12, 20], ylim: [0, 6], pad: { l: 120, r: 50, t: 8, b: 34 } });
+const ui = L.controls("#ctl", {
+  Z: { label: "protons Z", min: 1, max: 100, step: 1, value: 27 },
+  N: { label: "neutrons N", min: 0, max: 160, step: 1, value: 33 },
+  zoom: { type: "check", label: "zoom in around the nucleus", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Let it decay", primary: true, id: "play" }, { label: "Back to the start", onClick: () => { loop.stop(); if (path.length) { ui.set("Z", path[0][0], false); ui.set("N", path[0][1], false); } path = []; draw(); } }, { label: "Onto the valley", onClick: () => { loop.stop(); const A = +ui.v.Z + +ui.v.N, z0 = Math.min(100, VALLEY[Math.min(270, A)]); ui.set("Z", z0, false); ui.set("N", A - z0, false); path = []; draw(); } }] },
+}, (k) => { if (k !== "zoom") { loop.stop(); path = []; } draw(); });
+let path = [];
+function nextStep(Z, N) {   // one decay step towards the valley, or null
+  const s = status(Z, N);
+  if (s.kind === "nat" || s.kind === "none") return null;
+  if (s.kind === "alpha") return [Z - 2, N - 2, "α"];
+  if (s.kind === "ndrip") return [Z, N - 1, "n"];
+  if (s.kind === "pdrip") return [Z - 1, N, "p"];
+  return s.kind === "nrich" ? [Z + 1, N - 1, "β⁻"] : [Z - 1, N + 1, "β⁺"];
+}
+function draw() {
+  const Z = +ui.v.Z, N = +ui.v.N, A = Z + N, st = status(Z, N), c = P.ctx;
+  if (ui.v.zoom) P.setLimits([Math.max(0, N - 16), Math.max(32, N + 16)], [Math.max(0, Z - 10), Math.max(20, Z + 10)]); else P.setLimits([0, 160], [0, 100]);
+  P.clear().axes({ xlabel: "neutrons N", ylabel: "protons Z" });
+  P.clip(true);
+  const sq = Math.max(1.6, Math.min(14, Math.min(P.X(1) - P.X(0), P.Y(0) - P.Y(1)) * 0.9));
+  c.fillStyle = L.col("ink2");
+  for (const k of NAT.keys()) { const z = Math.floor(k / 1000), n = k % 1000; c.fillRect(P.X(n) - sq / 2, P.Y(z) - sq / 2, sq, sq); }
+  const vx = [], vy = []; for (let a = 2; a <= 270; a++) { const z = VALLEY[a]; if (z <= 100) { vx.push(a - z); vy.push(z); } }
+  P.line(vx, vy, { color: L.col("s3"), width: 1.6, dash: [6, 4] });
+  P.line(L.range(2, 101).map((z) => NDRIP[z]), L.range(2, 101), { color: L.col("s1"), width: 1.2 });
+  P.line(L.range(2, 101).map((z) => PDRIP[z]), L.range(2, 101), { color: L.col("s8"), width: 1.2 });
+  P.line([0, 100], [0, 100], { color: L.col("ink2"), width: 1, dash: [2, 4] });
+  for (let i = 1; i < path.length; i++) P.arrow(path[i - 1][1], path[i - 1][0], path[i][1], path[i][0], { color: L.col("s4"), width: 2, head: 7 });
+  P.clip(false);
+  const col = L.col(KCOL[st.kind]);
+  c.strokeStyle = col; c.lineWidth = 3; c.beginPath(); c.arc(P.X(N), P.Y(Z), Math.max(8, sq * 0.9), 0, 6.2832); c.stroke();
+  if (!ui.v.zoom) { P.text("N = Z", 90, 90, { size: 10.5, color: L.col("ink2"), dx: 16 }); P.text("valley (model)", 125, 76, { size: 10.5, color: L.col("s3"), dx: 4 }); }
+  P.text(NAMES[Z - 1][0] + "-" + A, N, Z, { size: 12.5, weight: "bold", color: col, dy: -Math.max(14, sq), align: "center" });
+  // the liquid-drop terms, per nucleon
+  const t = terms(Z, N);
+  let lo = -12; if (t) for (const v of [t.surf, t.coul, t.asym, t.pair]) lo = Math.min(lo, Math.floor(v / A) - 2);
+  T.setLimits([lo, 20]);
+  T.clear().axes({ xlabel: "MeV per nucleon", yticks: [], y: true, x: true });
+  if (t) {
+    const rows = [["volume (strong pull)", t.vol, "s3"], ["surface", t.surf, "s4"], ["Coulomb (repulsion)", t.coul, "s8"], ["asymmetry (N ≠ Z)", t.asym, "s1"], ["pairing", t.pair, "s7"], ["total B / A", Bm(Z, N), "ink"]];
+    rows.forEach(([name, v, tone], i) => { const y = 5.5 - i, per = v / A; T.rect(0, y - 0.32, per, y + 0.32, { fill: L.col(tone), alpha: 0.85 });
+      T.text(name, lo, y, { size: 11, color: L.col("ink"), align: "right", dx: -6 }); T.text((per >= 0 ? "+" : "−") + Math.abs(per).toFixed(2), per, y, { size: 10.5, color: L.col("ink2"), align: per >= 0 ? "left" : "right", dx: per >= 0 ? 4 : -4 }); });
+    T.vline(0, { color: L.col("axis"), width: 1 });
+  }
+  const bm = Bmeas(Z, N), sn = Bm(Z, N) - Bm(Z, N - 1), sp = Bm(Z, N) - Bm(Z - 1, N);
+  L.readout("#ro", {
+    "nuclide": NAMES[Z - 1][0] + "-" + A + " (" + Z + " p, " + N + " n)", "status": st.text, "N / Z": Z ? (N / Z).toFixed(2) : "–",
+    "radius (r₀ = 1.2 fm)": (1.2 * Math.cbrt(A)).toFixed(2) + " fm",
+    "binding per nucleon (model)": A > 1 ? (Bm(Z, N) / A).toFixed(3) + " MeV" : "–", "measured": bm != null && A > 1 ? (bm / A).toFixed(3) + " MeV" : "–",
+    "neutron separation energy (model)": A >= 4 ? sn.toFixed(2) + " MeV" : "–", "proton separation energy (model)": A >= 4 && Z > 1 ? sp.toFixed(2) + " MeV" : "–",
+    "decays so far": path.length > 1 ? path.slice(1).map((p) => p[2]).join(", ") : "–",
+  });
+}
+P.ondraw = draw; T.ondraw = draw;
+L.legend("#leg", [{ label: "found in nature", color: L.col("ink2"), kind: "box" }, { label: "valley of stability (model)", color: L.col("s3"), kind: "dash" }, { label: "neutron drip line (model)", color: L.col("s1"), kind: "line" }, { label: "proton drip line (model)", color: L.col("s8"), kind: "line" }, { label: "N = Z", color: L.col("ink2"), kind: "dash" }, { label: "decay steps", color: L.col("s4"), kind: "line" }]);
+let acc = 0;
+const loop = L.loop((dt) => {
+  if (!path.length) path = [[+ui.v.Z, +ui.v.N, ""]];
+  acc += dt; if (acc < (/drip/.test(status(+ui.v.Z, +ui.v.N).kind) ? 0.15 : 0.7)) return; acc = 0;
+  const nx = nextStep(+ui.v.Z, +ui.v.N);
+  if (!nx || path.length > 200 || nx[0] < 1 || nx[0] > 100 || nx[1] < 0 || nx[1] > 160) { draw(); return false; }
+  path.push(nx); ui.set("Z", nx[0], false); ui.set("N", nx[1], false); draw();
+});
+L.playButton(ui.els.play, loop, ["▶ Let it decay", "⏸ Pause"]);
+function init() { path = []; acc = 0; }
+
+// mechanism flow: why carbon-14 decays and nitrogen-14 does not
+(() => {
+  const ball = (g, x, y, p, o = {}) => g.dot(x, y, o.r || 11, { tone: p ? "s8" : "ink2", alpha: o.alpha == null ? 1 : o.alpha });
+  const pack = (g, cx, cy, Z, N, o = {}) => { const A = Z + N, R = L.Random(31 + Z * 7 + N), k = L.range(A).map((i) => (i < Z ? 1 : 0)); for (let i = A - 1; i > 0; i--) { const j = R.int(i + 1); [k[i], k[j]] = [k[j], k[i]]; } const r = o.r || 10, rd = o.rd || r, out = [];
+    for (let i = 0; i < A; i++) { const rr = r * 1.15 * Math.sqrt(i + 0.5), t = i * 2.39996, x = cx + rr * Math.cos(t), y = cy + rr * Math.sin(t); out.push([x, y, k[i]]); if (!o.nodraw) ball(g, x, y, k[i], { r: rd, alpha: o.alpha }); } return out; };
+  const ladder = (g, x, y, w, n, tone, lab, o = {}) => { const h = 26; for (let i = 0; i < 5; i++) g.line([[x, y - i * h], [x + w, y - i * h]], { color: "axis", lw: 1 });
+    for (let i = 0; i < n; i++) { const lvl = Math.floor(i / 2), side = i % 2; g.dot(x + w * (0.33 + 0.34 * side), y - lvl * h - 8, o.hl === i ? 9 : 7, { tone: o.hl === i ? "s1" : tone }); }
+    g.text(x + w / 2, y + 16, lab, { size: 11, color: tone, bold: true }); };
+  const steps = [
+    { how: 0, title: "Protons push each other apart", dur: 4,
+      text: "Two protons 1 fm apart repel with about 230 N and 1.44 MeV of energy. In carbon-14 there are 6 protons, 15 such pairs, all pushing at once.",
+      draw(g, p) { const cx = g.W / 2, cy = g.H * 0.5, d = g.lerp(30, 60, g.seg(p, 0.2, 0.8)); ball(g, cx - d, cy, 1, { r: 16 }); ball(g, cx + d, cy, 1, { r: 16 });
+        g.arrow(cx - d - 20, cy, cx - d - 60, cy, { color: "s8", lw: 2.5 }); g.arrow(cx + d + 20, cy, cx + d + 60, cy, { color: "s8", lw: 2.5 });
+        g.text(cx, cy - 46, "F ≈ 230 N at 1 fm", { size: 13, bold: true, color: "s8" }); g.text(cx - d, cy + 34, "proton", { size: 12, color: "ink2" }); g.text(cx + d, cy + 34, "proton", { size: 12, color: "ink2" }); } },
+    { how: 1, title: "The strong force holds neighbours together", dur: 4.5,
+      text: "Each nucleon is pulled by the strong force of the ones touching it, protons and neutrons alike. It beats the repulsion at about 1 fm and is gone a few femtometres further: a nucleon feels only its neighbours.",
+      draw(g, p) { const pts = pack(g, g.W * 0.35, g.H * 0.5, 6, 8, { r: 15, nodraw: true }); const a = g.seg(p, 0.2, 0.7);
+        for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) { const d = Math.hypot(pts[i][0] - pts[j][0], pts[i][1] - pts[j][1]); if (d < 38) g.line([[pts[i][0], pts[i][1]], [pts[j][0], pts[j][1]]], { color: "s3", lw: 4, alpha: 0.8 * a }); }
+        pack(g, g.W * 0.35, g.H * 0.5, 6, 8, { r: 15, rd: 10 });
+        g.text(g.W * 0.74, g.H * 0.4, "carbon-14", { size: 15, bold: true }); g.text(g.W * 0.74, g.H * 0.52, "6 protons, 8 neutrons", { size: 12, color: "ink2" }); g.text(g.W * 0.74, g.H * 0.64, "green: strong-force links", { size: 11, color: "s3", alpha: a }); } },
+    { how: 2, title: "Two ladders of energy levels", dur: 5,
+      text: "Protons and neutrons fill separate ladders of levels, two per level. Carbon-14's 8 neutrons reach a level higher than its 6 protons: the top neutron sits 1 level above the highest proton, an imbalance that costs energy.",
+      draw(g, p) { const y = g.H * 0.78, w = g.W * 0.2; ladder(g, g.W * 0.18, y, w, 6, "s8", "6 protons"); ladder(g, g.W * 0.55, y, w, 8, "ink2", "8 neutrons", { hl: 7 });
+        g.chip(g.W * 0.55 + w / 2, y - 4 * 26 - 8, "top neutron: one level too high", { tone: "s1", alpha: g.seg(p, 0.4, 0.8) }); } },
+    { how: 3, title: "Heavy nuclei need extra neutrons", dur: 4.5,
+      text: "The repulsion acts between every pair of protons, about Z²/2 of them, while the strong pull only grows with the number of nucleons. So stable nuclei carry more and more extra neutrons: N/Z is 1.00 for oxygen-16, 1.15 for iron-56 and 1.54 for lead-208.",
+      draw(g, p) { const items = [["oxygen-16", 8, 8], ["iron-56", 26, 30], ["lead-208", 82, 126]], x0 = g.W * 0.12, w = g.W * 0.76, yb = g.H * 0.8, s = (g.H * 0.55) / 126;
+        g.chip(g.W * 0.35, g.H * 0.12, "protons Z", { tone: "s8" }); g.chip(g.W * 0.62, g.H * 0.12, "neutrons N", { tone: "ink2" });
+        items.forEach(([nm, z, n], i) => { const x = x0 + i * w / 3, a = g.seg(p, 0.25 * i, 0.25 * i + 0.4); g.box(x, yb - z * s, w / 9, z * s, { fill: "s8", stroke: "s8", alpha: 0.85 * a, r: 2 }); g.box(x + w / 9 + 6, yb - n * s, w / 9, n * s, { fill: "ink2", stroke: "ink2", alpha: 0.85 * a, r: 2 });
+          g.text(x + w / 9, yb + 14, nm, { size: 11.5, bold: true, alpha: a }); g.text(x + w / 9, yb - n * s - 12, "N/Z = " + (n / z).toFixed(2), { size: 11, color: "ink2", alpha: a }); }); } },
+    { how: 4, title: "Beta decay fixes the balance", dur: 5,
+      text: "In carbon-14 one neutron turns into a proton, an electron and an antineutrino ($\\mathrm{n \\rightarrow p + e^- + \\bar{\\nu}}$). The nucleus becomes nitrogen-14, with 7 protons and 7 neutrons, one of the nuclides found in nature.",
+      draw(g, p) { const u = g.seg(p, 0.25, 0.6); pack(g, g.W * 0.3, g.H * 0.5, u < 0.5 ? 6 : 7, u < 0.5 ? 8 : 7, { r: 15 });
+        if (u > 0) { const x = g.lerp(g.W * 0.36, g.W * 0.62, u), y = g.lerp(g.H * 0.5, g.H * 0.3, u); g.dot(x, y, 8, { tone: "s1" }); g.text(x + 16, y - 10, "e⁻", { size: 15, bold: true, color: "s1" }); g.text(g.lerp(g.W * 0.36, g.W * 0.64, u), g.lerp(g.H * 0.5, g.H * 0.7, u), "ν̄", { size: 18, bold: true, color: "ink2" }); }
+        g.text(g.W * 0.78, g.H * 0.45, u < 0.5 ? "carbon-14" : "nitrogen-14", { size: 16, bold: true, color: u < 0.5 ? "s1" : "s3" }); g.text(g.W * 0.78, g.H * 0.57, u < 0.5 ? "6 p, 8 n" : "7 p, 7 n", { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch a nucleus find its balance", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>

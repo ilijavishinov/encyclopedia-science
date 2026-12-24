@@ -126,6 +126,21 @@ window.TOPICS = [
   { slug: "chemical-equilibrium", cat: "kinetics", year: 1864, title: "Dynamic equilibrium and the equilibrium constant",
     who: "Cato Guldberg and Peter Waage (1864)", paper: "The law of mass action (1864; French version 1867, German 1879)",
     blurb: "In a reversible reaction the forward and reverse reactions never stop; they settle at equal rates, which fixes the ratio of products to reactants, K." },
+  { slug: "ph-scale", cat: "acidredox", year: 1909, title: "The pH scale and water's self-ionisation",
+    who: "S. P. L. Sørensen (1909)", paper: "Über die Messung und die Bedeutung der Wasserstoffionenkonzentration bei enzymatischen Prozessen (1909)",
+    blurb: "Water splits very slightly into hydronium and hydroxide ions with a fixed product; pH counts the powers of ten of hydronium, so each step on the scale is a factor of ten." },
+  { slug: "redox", cat: "acidredox", year: 1789, title: "Oxidation states and redox reactions",
+    who: "Antoine Lavoisier (1789)", paper: "Traité élémentaire de chimie (1789)",
+    blurb: "In a redox reaction electrons move from the substance that is oxidised to the substance that is reduced; oxidation numbers keep the books, and the electrons lost always equal the electrons gained." },
+  { slug: "functional-groups", cat: "organic", year: null, title: "Functional groups",
+    who: "", paper: "",
+    blurb: "Small groups of atoms such as –OH, C=O, –COOH and –NH₂ give organic molecules their chemistry: swap the group on the same carbon chain and the boiling point, the solubility in water and the reactions all change." },
+  { slug: "atoms-isotopes", cat: "atoms", year: 1932, title: "Protons, neutrons, electrons and isotopes",
+    who: "Frederick Soddy (1913), James Chadwick (1932)", paper: "J. Chadwick, Possible existence of a neutron (Nature, 1932)",
+    blurb: "The number of protons fixes the element, the neutrons make its isotopes, the electrons set its charge, and the atomic weight in the periodic table is an abundance-weighted average of the isotopes." },
+  { slug: "nuclear-structure", cat: "nuclear", year: 1932, title: "The nucleus: protons, neutrons and the strong force",
+    who: "James Chadwick, Dmitri Ivanenko, Werner Heisenberg (1932)", paper: "C. F. von Weizsäcker, Zur Theorie der Kernmassen (1935)",
+    blurb: "A nucleus is held together by the short-range strong force, which beats the electric repulsion of the protons only for the right mix of neutrons; off that mix, beta decay turns one kind into the other." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.
