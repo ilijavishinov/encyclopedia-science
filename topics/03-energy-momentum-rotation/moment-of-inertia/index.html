@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moment of inertia and rotational dynamics</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="moment-of-inertia" data-noterms="work, period">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Hold a broomstick in the middle and twist it back and forth: easy. Now tie a full water bottle to each end and try again. The stick hardly wants to turn. Slide the same bottles in next to your hand and it turns easily once more. The mass is the same both times. What changed is its distance from the axis.</p>
+  <p>In a straight line only the <a href="../../02-motion-forces/inertia/index.html">mass</a> decides how hard something is to get moving. For turning, the position of the mass counts as well, and it counts more strongly: twice as far out makes a piece of mass four times as stubborn. The number that adds all this up is the moment of inertia.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Think of a turning object as many small pieces. Turning the object at $\omega$ makes a piece at distance $r$ from the axis move at $v = r\omega$: the further out, the faster.</li>
+    <li>Each piece resists being turned with $m r^2$: its mass times the square of its distance.</li>
+    <li>Add up $m r^2$ for all the pieces. The sum is the moment of inertia $I$ about that axis.</li>
+    <li>A torque $\tau$ then gives the angular acceleration $\alpha = \tau / I$. The same twist spins a small $I$ up quickly and a large $I$ slowly.</li>
+    <li>Something that rolls downhill has to share its energy between moving forward and spinning. With the mass near the axis the spinning takes a smaller share, and the object is faster.</li>
+  </ol>
+</div>
+<h2>Euler gives it a name</h2>
+<p>Christiaan Huygens met the sum of mass times distance squared in 1673, when he worked out how a <a href="../../04-fluids-oscillations-waves/pendulum/index.html">pendulum</a> swings if it is not a small bob on a thread but a solid body. Leonhard Euler gave the quantity its name, <i>momentum inertiae</i>, in his book on the motion of rigid bodies (1765). He explained the choice: when a body speeds up in a straight line, the force is divided by the "inertia", its mass. When it is spun up, the <a href="../../03-energy-momentum-rotation/torque-equilibrium/index.html">torque</a> is divided by this sum. So the sum plays the part of the inertia.</p>
+$$ I = \sum_i m_i\, r_i^2 $$
+<span class="fx"><b>In words:</b> multiply each piece of mass by the square of its distance from the axis, and add. Why the square? One factor $r$ is there because an outer piece has to be brought to a higher speed. The other is there because the force that does it acts on a longer lever arm, and so costs more torque. The result belongs to an object <i>and an axis</i>: the same broomstick has a small $I$ when it spins about its length and a large one when it turns end over end.<span class="sym">$I$ — moment of inertia ($\mathrm{kg\,m^2}$); $m_i$ — mass of piece $i$ (kg); $r_i$ — its distance from the axis (m)</span></span>
+$$ \tau = I\,\alpha $$
+<span class="fx"><b>In words:</b> this is <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a>, $F = ma$, for turning. Torque takes the place of force, moment of inertia the place of mass, and <a href="../../03-energy-momentum-rotation/rotational-kinematics/index.html">angular acceleration</a> the place of acceleration. A net torque of zero means no angular acceleration, which is the balance condition for a seesaw. $\alpha$ must be in radians per second squared.<span class="sym">$\tau$ — net torque about the axis (N m); $\alpha$ — angular acceleration ($\mathrm{rad/s^2}$)</span></span>
+$$ E_{\text{rot}} = \tfrac12 I \omega^2 $$
+<span class="fx"><b>In words:</b> the energy stored in the spinning. It is nothing new: add up $\tfrac12 m v^2$ for all the pieces with $v = r\omega$, and this comes out. An object that rolls has it on top of the <a href="../../03-energy-momentum-rotation/work-energy-theorem/index.html">kinetic energy</a> $\tfrac12 m v^2$ of its forward motion.<span class="sym">$E_{\text{rot}}$ — rotational kinetic energy (J); $\omega$ — angular velocity (rad/s)</span></span>
+<h2>Common shapes</h2>
+<p>For a solid object the sum runs over countless tiny pieces, which is a job for integral calculus. The results for simple shapes all have the form $I = c\,mR^2$. The number $c$ says how far out the mass sits: 1 means that all of it is at the rim.</p>
+<table>
+<tr><th>shape and axis</th><th>$I$</th><th>$c$</th></tr>
+<tr><td>hoop or thin-walled tube, about its axis</td><td>$mR^2$</td><td>1</td></tr>
+<tr><td>thin-walled hollow ball, about a diameter</td><td>$\tfrac23 mR^2$</td><td>0.67</td></tr>
+<tr><td>solid disc or cylinder, about its axis</td><td>$\tfrac12 mR^2$</td><td>0.50</td></tr>
+<tr><td>solid ball, about a diameter</td><td>$\tfrac25 mR^2$</td><td>0.40</td></tr>
+<tr><td>thin rod of length $\ell$, about its middle</td><td>$\tfrac1{12} m\ell^2$</td><td></td></tr>
+<tr><td>the same rod, about one end</td><td>$\tfrac13 m\ell^2$</td><td></td></tr>
+</table>
+<p>The last two rows show how much the axis matters: held at one end, a rod is four times as hard to swing as in the middle. In general, moving the axis a distance $d$ away from the <a href="../../03-energy-momentum-rotation/centre-of-mass/index.html">centre of mass</a> adds $m d^2$ (the parallel-axis rule). For the rod, $d = \ell/2$ adds $\tfrac14 m\ell^2$, and $\tfrac1{12} + \tfrac14 = \tfrac13$.</p>
+<h2>Who wins the race?</h2>
+$$ a = \frac{g\,\sin\theta}{1 + c} $$
+<span class="fx"><b>In words:</b> the acceleration of something round that rolls down a ramp without slipping. A block sliding without friction would have $g\sin\theta$. Rolling divides that by $1 + c$, because part of the energy has to go into the spin: a share $c/(1+c)$, one half for a hoop but only 29% for a solid ball. Mass and radius have cancelled. Only the <i>shape</i> of the mass distribution is left, so a marble beats a steel hoop of any size.<span class="sym">$a$ — acceleration along the ramp ($\mathrm{m/s^2}$); $g$ — $9.81\,\mathrm{m/s^2}$; $\theta$ — angle of the ramp; $c = I/(mR^2)$</span></span>
+<p>The same thinking is behind many designs. A flywheel that has to store energy carries its mass in a heavy rim. A bicycle wheel should do the opposite: mass at the rim costs almost twice as much energy to get up to speed as the same mass on the frame, because it has to move forward and turn. A tightrope walker carries a long pole because a large $I$ makes any tipping start slowly and leaves time to correct it. And the Earth has $I = 0.331\,mR^2$, less than the 0.4 of a uniform ball. This is one of the ways we know that its core is denser than its crust.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The heavier one rolls down faster."</b> Mass cancels, as in <a href="../../02-motion-forces/free-fall/index.html">free fall</a>. Make the hoop ten times as heavy in the lab: it still comes last, at the same time as before.</li>
+  <li><b>"A bigger wheel rolls down faster."</b> The radius cancels too. The big wheel turns fewer times, but its centre moves the same way.</li>
+  <li><b>"The moment of inertia is a property of the object, like its mass."</b> It also depends on the axis. The same rod has $\tfrac1{12}m\ell^2$ or $\tfrac13 m\ell^2$.</li>
+  <li><b>"Friction slows a rolling ball down, so without friction it would spin faster."</b> On an ideal ramp the static friction is what makes the ball turn. Without it the ball would slide without spinning at all. Where the ball touches the ramp it is not sliding, so this friction turns nothing into heat.</li>
+</ul></div>
+<p><b>About the lab.</b> <i>Race:</i> three objects start from rest and roll 2 m down a ramp without slipping, with nothing lost to deformation or air. They use three separate, identical ramps, drawn to scale. The formula above is exact for this model. The grip needed is small: at 20°, the steepest ramp here, the hoop needs a friction coefficient of 0.18. <i>Rod:</i> a stiff rod, 1.2 m long and 1 kg, turns about its middle without friction, seen from above. A steady torque acts from the start. The two sliding weights are treated as points. $g = 9.81\,\mathrm{m/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (ramp at 10°): the ball wins in 1.813 s, the disc needs 1.877 s, and the hoop comes last with 2.167 s. The hoop has put half of its energy into spinning, the ball only 28.6%.</li>
+  <li>Choose the hoop, give it 10 kg and then a radius of 0.20 m. Its time stays at 2.167 s.</li>
+  <li>Switch to "spin a rod". With 1 kg at 0.50 m on each side, $I = 0.620\,\mathrm{kg\,m^2}$ and the torque of 1.0 N m brings the rod to 6.45 rad/s in 4 s.</li>
+  <li>Slide the weights in to 0.25 m. The mass is the same, but $I$ falls to 0.245 $\mathrm{kg\,m^2}$ and the rod reaches 16.33 rad/s.</li>
+  <li>Back at 0.50 m, double the weights to 2 kg: their share of $I$ doubles, from 0.500 to 1.000 $\mathrm{kg\,m^2}$. Halving the distance divided that share by four.</li>
+</ul></div>
+<div class="refs">References: L. Euler, "Theoria motus corporum solidorum seu rigidorum" (1765), chapter 5, English translation by I. Bruce; C. Huygens, "Horologium Oscillatorium" (Paris, 1673), part IV; OpenStax, "University Physics Volume 1", sections 10.4 Moment of inertia and rotational kinetic energy, 10.5 Calculating moments of inertia, 10.7 Newton's second law for rotation and 11.1 Rolling motion (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 10 and 11; NASA Space Science Data Coordinated Archive, Earth Fact Sheet (moment of inertia 0.3308).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, LR = 2, RODL = 1.2, RODM = 1, TROD = 4;
+const OBJ = [{ k: "hoop", name: "hoop", c: 1, tone: "s1" }, { k: "disc", name: "solid disc", c: 0.5, tone: "s2" }, { k: "ball", name: "solid ball", c: 0.4, tone: "s3" }];
+const mass = [1, 1, 1], rad = [0.1, 0.1, 0.1];
+const P = new L.Plot("#c", { height: 350, equal: true, xlim: [-0.6, 2.6], ylim: [-1, 0.6], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, 1], ylim: [0, 3], pad: { l: 56, r: 14, t: 26, b: 38 } });
+const kit = L.flow.kit(P.ctx), kitQ = L.flow.kit(Q.ctx), rad1 = Math.PI / 180;
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "experiment", options: { race: "race down a ramp", rod: "spin a rod with weights" }, value: "race" },
+  ang: { label: "angle of the ramp", min: 2, max: 20, step: 1, value: 10, fmt: (v) => v + "°" },
+  who: { type: "select", label: "object to change", options: { 0: "hoop", 1: "solid disc", 2: "solid ball" }, value: "0" },
+  m: { label: "its mass", min: 0.5, max: 10, step: 0.5, value: 1, fmt: (v) => (+v).toFixed(1) + " kg" },
+  R: { label: "its radius", min: 0.05, max: 0.2, step: 0.01, value: 0.1, fmt: (v) => (+v).toFixed(2) + " m" },
+  tq: { label: "torque on the rod", min: 0.2, max: 2, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " N m" },
+  w: { label: "each sliding weight", min: 0, max: 3, step: 0.25, value: 1, fmt: (v) => (+v).toFixed(2) + " kg" },
+  r: { label: "distance of the weights from the axis", min: 0.05, max: 0.6, step: 0.05, value: 0.5, fmt: (v) => (+v).toFixed(2) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Start", primary: true, id: "play" }, { label: "Back to the start", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (k) => { loop.stop();
+  if (k === "who") { ui.set("m", mass[+ui.v.who], false); ui.set("R", rad[+ui.v.who], false); }
+  if (k === "m") mass[+ui.v.who] = ui.v.m; if (k === "R") rad[+ui.v.who] = ui.v.R;
+  if (k === "mode") show(); init(); draw(); });
+const race = () => ui.v.mode === "race";
+function show() { [["ang", 1], ["who", 1], ["m", 1], ["R", 1], ["tq", 0], ["w", 0], ["r", 0]].forEach(([k, a]) => { ui.els[k].closest(".ctl").style.display = !!a === race() ? "" : "none"; });
+  L.legend("#leg", race() ? OBJ.map((o) => ({ label: o.name + ", I = " + ["", "½ ", "⅖ "][OBJ.indexOf(o)] + "mR²", color: L.col(o.tone), kind: "dot" })) : [{ label: "sliding weights", color: L.col("s2"), kind: "dot" }, { label: "rod", color: L.col("s4"), kind: "line" }, { label: "torque", color: L.col("s8"), kind: "line" }]); }
+let t = 0;
+const acc = (i) => G * Math.sin(ui.v.ang * rad1) / (1 + OBJ[i].c), tEnd = (i) => Math.sqrt(2 * LR / acc(i));
+const inertiaRod = (r = ui.v.r) => RODM * RODL ** 2 / 12 + 2 * ui.v.w * r * r, alphaRod = (r = ui.v.r) => ui.v.tq / inertiaRod(r);
+const tMax = () => (race() ? Math.max(...OBJ.map((o, i) => tEnd(i))) : TROD);
+function init() { t = 0; }
+const state = (i) => { const q = Math.min(t, tEnd(i)), a = acc(i), v = a * q, s = 0.5 * a * q * q, m = mass[i]; return { s, v, done: t >= tEnd(i) - 1e-9, lin: 0.5 * m * v * v, rot: 0.5 * OBJ[i].c * m * v * v, drop: m * G * s * Math.sin(ui.v.ang * rad1) }; };
+function drawBody(i, x, y, s) {   // centre (m), distance rolled: a hoop, a disc and a ball that visibly turn
+  const c = P.ctx, X = P.X(x), Y = P.Y(y), R = P.sx(rad[i]), col = L.col(OBJ[i].tone), a = s / rad[i];
+  c.save(); c.translate(X, Y); c.rotate(a); c.lineWidth = 1.2; c.strokeStyle = L.col("ink"); c.fillStyle = col;
+  if (i === 0) { c.lineWidth = Math.max(4, R * 0.22); c.strokeStyle = col; c.beginPath(); c.arc(0, 0, R - c.lineWidth / 2, 0, 7); c.stroke(); c.fillStyle = L.col("ink"); c.beginPath(); c.arc(0, -(R - c.lineWidth / 2), Math.max(2, c.lineWidth * 0.36), 0, 7); c.fill(); }
+  else { c.beginPath(); c.arc(0, 0, R, 0, 7); c.fill(); c.stroke(); c.strokeStyle = kit.on(col); c.lineWidth = 2; c.beginPath();
+    if (i === 1) { c.moveTo(-R * 0.85, 0); c.lineTo(R * 0.85, 0); c.moveTo(0, -R * 0.85); c.lineTo(0, R * 0.85); } else { c.ellipse(0, 0, R * 0.35, R * 0.97, 0, 0, 7); }
+    c.stroke(); }
+  c.restore();
+}
+function drawRace() {
+  const th = ui.v.ang * rad1, sn = Math.sin(th), cs = Math.cos(th), off = 0.47, col = (n) => L.col(n);
+  P.setLimits([-0.62, 2.62], [-2 * off - LR * sn - 0.14, 0.42]); P.clear();
+  OBJ.forEach((o, i) => { const y0 = -off * i, q = state(i), R = rad[i];
+    P.line([-0.08 * cs, LR * cs + 0.24 * cs], [y0 + 0.08 * sn, y0 - LR * sn - 0.24 * sn], { color: col("ink2"), width: 3 });
+    [0, LR].forEach((s) => { P.line([s * cs, s * cs - 0.05 * sn], [y0 - s * sn, y0 - s * sn - 0.05], { color: col("ink"), width: 2 }); });
+    drawBody(i, q.s * cs + R * sn, y0 - q.s * sn + R * cs, q.s);
+    P.text(o.name, -0.6, y0 + 0.07, { size: 12.5, weight: 700, color: col("ink") }); P.text(mass[i].toFixed(1) + " kg", -0.6, y0 - 0.02, { size: 11.5, color: col("ink2") });
+    if (q.done) { const place = 1 + OBJ.filter((z, j) => tEnd(j) < tEnd(i) - 1e-9).length; P.text(tEnd(i).toFixed(3) + " s", 2.6, y0 - LR * sn + 0.2, { size: 13, weight: 700, align: "right", color: col("ink") }); P.text(["1st", "2nd", "3rd"][place - 1], 2.6, y0 - LR * sn + 0.3, { size: 12, align: "right", color: col("ink2") }); } });
+  P.text("start", 0, 0.05, { size: 11, color: col("ink2"), align: "center", dy: 26 });
+  P.text("2 m", LR * cs, -LR * sn, { size: 11, color: col("ink2"), align: "center", dy: 22 });
+  Q.setLimits([0, 1], [0, 3]); Q.clear();
+  const bx0 = Q.pl + 28, bw = Q.pr - bx0, h = (Q.pb - Q.pt) / 3;
+  Q.text("where the energy of the drop has gone", Q.pl - 50, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  OBJ.forEach((o, i) => { const q = state(i), f = o.c / (1 + o.c), y = Q.pt + h * i + 6, hh = h - 14, c = Q.ctx, wl = bw * (1 - f);
+    c.fillStyle = col(o.tone); c.fillRect(bx0, y, wl, hh); c.fillStyle = L.rgba(col(o.tone), 0.35); c.fillRect(bx0 + wl, y, bw - wl, hh); c.strokeStyle = col("ink2"); c.lineWidth = 1; c.strokeRect(bx0, y, bw, hh);
+    kitQ.text(bx0 + wl / 2, y + hh / 2, "forward " + (100 * (1 - f)).toFixed(1) + "%: " + q.lin.toFixed(2) + " J", { size: 11.5, bold: true, color: kitQ.on(col(o.tone)), max: wl - 6 });
+    kitQ.text(bx0 + wl + (bw - wl) / 2, y + hh / 2, (100 * f).toFixed(1) + "%: " + q.rot.toFixed(2) + " J", { size: 11.5, bold: true, color: "ink", max: bw - wl - 6 });
+    kitQ.text(bx0 - 8, y + hh / 2, o.name, { size: 11.5, align: "right", color: "ink" }); });
+  kitQ.text(bx0, Q.pb + 14, "strong colour: moving forward, ½mv²", { size: 11, align: "left", color: "ink2" }); kitQ.text(Q.pr, Q.pb + 14, "pale: spinning, ½Iω²", { size: 11, align: "right", color: "ink2" });
+  const ro = {}; OBJ.forEach((o, i) => { ro[o.name + ": acceleration"] = acc(i).toFixed(3) + " m/s²"; }); OBJ.forEach((o, i) => { ro[o.name + ": speed now"] = state(i).v.toFixed(3) + " m/s"; });
+  ro["time"] = t.toFixed(2) + " s"; ro["I of the " + OBJ[+ui.v.who].name] = (OBJ[+ui.v.who].c * mass[+ui.v.who] * rad[+ui.v.who] ** 2).toPrecision(3) + " kg m²"; L.readout("#ro", ro);
+}
+function drawRod() {
+  const col = (n) => L.col(n), al = alphaRod(), w = al * t, th = 0.35 + 0.5 * al * t * t, r = ui.v.r, u = [Math.cos(th), Math.sin(th)];
+  P.setLimits([-1.05, 1.05], [-0.78, 0.78]); P.clear();
+  const a = L.linspace(0, 2 * Math.PI, 90); P.line(a.map((q) => r * Math.cos(q)), a.map((q) => r * Math.sin(q)), { color: col("ink2"), width: 1, dash: [3, 4] });
+  P.line([-0.6 * u[0], 0.6 * u[0]], [-0.6 * u[1], 0.6 * u[1]], { color: col("s4"), width: 9 });
+  if (ui.v.w > 0) [1, -1].forEach((s) => { P.dot(s * r * u[0], s * r * u[1], { r: 7 + 7 * Math.sqrt(ui.v.w), color: col("s2") }); });
+  const arc = L.linspace(th + 0.45, th + 0.45 + 0.5 + 0.9 * ui.v.tq, 30), rr = 0.13; P.line(arc.map((q) => rr * Math.cos(q)), arc.map((q) => rr * Math.sin(q)), { color: col("s8"), width: 3 });
+  { const e = arc[29], d = arc[26]; P.arrow(rr * Math.cos(d), rr * Math.sin(d), rr * Math.cos(e + 0.12), rr * Math.sin(e + 0.12), { color: col("s8"), width: 3, head: 11 }); }
+  P.dot(0, 0, { r: 6, color: col("ink") });
+  P.text("t = " + t.toFixed(2) + " s", -1.02, 0.7, { size: 13, weight: 700, color: col("ink") });
+  P.text("seen from above", 1.02, 0.7, { size: 11.5, align: "right", color: col("ink2") });
+  const top = Math.max(alphaRod(0.25), al) * TROD * 1.06; Q.setLimits([0, TROD], [0, top]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "ω (rad/s)" });
+  const ts = [0, TROD]; [[0.25, "weights at 0.25 m"], [0.6, "at 0.60 m"]].forEach(([q, s], k) => { if (Math.abs(q - r) < 1e-9) return; Q.line(ts, ts.map((z) => alphaRod(q) * z), { color: col("ink2"), width: 1.3, dash: [5, 4] }); Q.text(s, k ? 3.96 : 2.5, alphaRod(q) * (k ? 3.96 : 2.5), { size: 11, color: col("ink2"), align: "right", dx: k ? 0 : -8, dy: k ? 13 : -4 }); });
+  Q.line(ts, ts.map((z) => al * z), { color: col("s2"), width: 2.5 }); Q.dot(t, w, { r: 6, color: col("s2") });
+  Q.text("angular velocity: the slope is α = τ / I", Q.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  L.readout("#ro", { "I of the rod alone": (RODM * RODL ** 2 / 12).toFixed(3) + " kg m²", "I of the two weights": (2 * ui.v.w * r * r).toFixed(3) + " kg m²", "total I": inertiaRod().toFixed(3) + " kg m²", "angular acceleration α": al.toFixed(3) + " rad/s²", "angular velocity ω": w.toFixed(2) + " rad/s", "at the end, after 4 s": (al * TROD).toFixed(2) + " rad/s", "rotational energy": (0.5 * inertiaRod() * w * w).toFixed(2) + " J" });
+}
+function draw() { race() ? drawRace() : drawRod(); }
+P.ondraw = () => { show(); draw(); }; Q.ondraw = draw;
+const loop = L.loop((dt) => { if (t >= tMax() - 1e-9) t = 0; t = Math.min(tMax(), t + dt); draw(); if (t >= tMax() - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Start", "⏸ Pause"]);
+
+// mechanism flow: a light stick with two 1 kg weights, 0.5 m or 0.25 m from the axis; then the race
+(() => {
+  const TQ = 1, far = 0.5, near = 0.25, I = (r) => 2 * r * r;   // the stick's own mass is left out here
+  const stick = (g, cx, cy, S, r, th, o = {}) => { const c = Math.cos(th), s = Math.sin(th), e = 0.56 * S; g.line([[cx - e * c, cy + e * s], [cx + e * c, cy - e * s]], { color: "s4", lw: 7, alpha: o.alpha }); const pts = [1, -1].map((q) => [cx + q * r * S * c, cy - q * r * S * s]); pts.forEach(([x, y]) => g.dot(x, y, 13, { tone: o.tone || "s2", stroke: "ink", alpha: o.alpha })); g.dot(cx, cy, 5, { tone: "ink" }); return pts; };
+  const geo = (g) => ({ S: Math.min(g.W * 0.36, g.H * 0.66), l: g.W * 0.27, r: g.W * 0.73, y: g.H * 0.45 });
+  const both = (g, a, b, o = {}) => { const q = geo(g); [[q.l, far, a, "s2"], [q.r, near, b, "s1"]].forEach(([x, r, th, tn], k) => { g.ring(x, q.y, r * q.S, { tone: "ink2", lw: 1, dash: [3, 4] }); stick(g, x, q.y, q.S, r, th, { tone: tn }); }); return q; };
+  const steps = [
+    { how: 0, title: "Further out means faster", dur: 4.5, text: "Two light sticks with two 1 kg weights each, turning at the same 2 rad/s. The weights at 0.50 m move at 1.00 m/s, those at 0.25 m at only 0.50 m/s.",
+      draw(g, p) { const th = 0.3 + 2.2 * p, q = both(g, th, th); [[q.l, far, "s2"], [q.r, near, "s1"]].forEach(([x, r, tn]) => { const px = x + r * q.S * Math.cos(th), py = q.y - r * q.S * Math.sin(th), l = 100 * r; g.arrow(px, py, px - l * Math.sin(th), py - l * Math.cos(th), { color: "ink", lw: 3, head: 10 }); g.text(x, g.H * 0.92, "v = " + (2 * r).toFixed(2) + " m/s", { size: 14, bold: true }); }); } },
+    { how: 1, title: "Each weight counts as m r²", dur: 4, text: "At 0.50 m a weight resists turning with $1 \\times 0.50^2 = 0.250\\ \\mathrm{kg\\,m^2}$. At half the distance it is a quarter of that, 0.0625.",
+      draw(g, p) { const q = both(g, 0, 0), a = g.seg(p, 0.05, 0.4), b = g.seg(p, 0.45, 0.8); [[q.l, far, a, "0.50 m", "1 × 0.50² = 0.250"], [q.r, near, b, "0.25 m", "1 × 0.25² = 0.0625"]].forEach(([x, r, u, s, z]) => { const y = q.y + 24; g.arrow(x, y, x + r * q.S, y, { p: u, color: "ink", lw: 2, head: 8 }); g.text(x + r * q.S / 2, y + 14, s, { size: 12, alpha: u }); g.text(x, g.H * 0.92, z, { size: 14, bold: true, alpha: u }); }); } },
+    { how: 2, title: "Add them up", dur: 3.5, text: "Two weights each: $I = 0.500\\ \\mathrm{kg\\,m^2}$ on the left, $0.125$ on the right. The same mass, but four times the moment of inertia. (The stick's own mass is left out.)",
+      draw(g, p) { const q = both(g, 0, 0); [[q.l, "I = 0.250 + 0.250 = 0.500", "s2"], [q.r, "I = 0.0625 + 0.0625 = 0.125", "s1"]].forEach(([x, s, tn], k) => { const u = g.seg(p, 0.1 + 0.3 * k, 0.5 + 0.3 * k); g.chip(x, g.H * 0.92, s, { tone: tn, size: 12, alpha: u }); }); } },
+    { how: 3, title: "Same twist, different result", dur: 5, text: "Apply the same torque of 1 N m to both. The left one gains $\\alpha = 1/0.500 = 2$ rad/s every second, the right one $1/0.125 = 8$.",
+      draw(g, p) { const t = 1.5 * Math.min(1, p / 0.9), q = both(g, 0.5 * TQ / I(far) * t * t, 0.5 * TQ / I(near) * t * t); [[q.l, far, "s2"], [q.r, near, "s1"]].forEach(([x, r, tn]) => { const al = TQ / I(r); g.text(x, g.H * 0.87, "α = " + al + " rad/s²", { size: 13.5, bold: true }); g.text(x, g.H * 0.95, "ω = " + (al * t).toFixed(1) + " rad/s", { size: 13, color: "ink2" }); }); g.text(g.W / 2, 14, "t = " + t.toFixed(2) + " s", { size: 13, bold: true }); } },
+    { how: 4, title: "Rolling: the energy is shared", dur: 5.5, text: "On a 10° ramp a hoop puts half of its energy into spinning, a solid ball only 2/7. The ball covers the 2 m in 1.81 s; the hoop needs 2.17 s.",
+      draw(g, p) { const T = Math.sqrt(4 * 2 / (G * Math.sin(10 * rad1))), t = T * Math.min(1, p / 0.8), sc = Math.min((g.W - 200) / 2, 230), th = 10 * rad1, x0 = g.W / 2 - sc * Math.cos(th) + 10, Rb = 0.1 * sc;
+        [["hoop", 1, "s1", g.H * 0.24], ["ball", 0.4, "s3", g.H * 0.58]].forEach(([nm, c, tn, y0]) => { const te = Math.sqrt(4 * (1 + c) / (G * Math.sin(th))), q = Math.min(t, te), s = q * q / te / te * 2, X = (d) => x0 + d * sc * Math.cos(th), Y = (d) => y0 + d * sc * Math.sin(th); g.line([[X(-0.08), Y(-0.08)], [X(2.2), Y(2.2)]], { color: "ink2", lw: 3 });
+          g.line([[X(2), Y(2)], [X(2), Y(2) + 10]], { color: "ink", lw: 2 }); const cx = X(s) + Rb * Math.sin(th), cy = Y(s) - Rb * Math.cos(th), a = s / 0.1;
+          if (c === 1) g.ring(cx, cy, Rb - 3, { tone: tn, lw: 6 }); else g.dot(cx, cy, Rb, { tone: tn, stroke: "ink" }); g.dot(cx + (Rb - 3) * Math.sin(a), cy - (Rb - 3) * Math.cos(a), 2.6, { fill: "ink" });
+          g.text(x0 - 26, y0 - 4, nm, { size: 13, bold: true, align: "right" }); if (t >= te) g.text(X(2.24), Y(2.2) - 16, te.toFixed(2) + " s", { size: 13.5, bold: true, align: "left" });
+          const w = Math.min(230, g.W * 0.38), bx = x0 - 10, by = y0 + g.H * 0.16, f = c / (1 + c), u = g.seg(p, 0.1, 0.5); g.box(bx, by, w * (1 - f) * u, 18, { fill: tn, stroke: tn, r: 0 }); g.box(bx + w * (1 - f) * u, by, w * f * u, 18, { tone: tn, r: 0 }); g.text(bx + w * (1 - f) / 2, by + 9.5, "forward", { size: 11, bold: true, color: g.on(g.c(tn)), alpha: u > 0.95 ? 1 : 0 }); g.text(bx + w * (1 - f / 2), by + 9.5, "spin " + (100 * f).toFixed(0) + "%", { size: 11, bold: true, alpha: u > 0.95 ? 1 : 0 }); }); } },
+  ];
+  L.flow({ title: "Watch where the mass sits decide", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+show(); init(); draw();
+</script>
+</body></html>

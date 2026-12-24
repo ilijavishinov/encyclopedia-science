@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buoyancy and Archimedes' principle</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="buoyancy" data-noterms="work, period, reaction">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Push a ball under water and it pushes back. Lift a heavy stone in a lake and it feels lighter, until it breaks the surface. Water holds things up. How strongly? Imagine the block replaced by water, in exactly the same shape. That lump of water would neither rise nor sink, it would just stay there. So the water around it must be carrying its weight. The water around does not know what is inside the shape. It pushes on your block just as hard as it pushed on the lump of water.</p>
+  <p>That is the whole principle: the push upwards equals the weight of the fluid that had to make room. If your block weighs more than that, it sinks. If it weighs less, it rises.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li><a href="../../04-fluids-oscillations-waves/pressure-depth/index.html">Pressure</a> grows with depth, so the fluid pushes harder on the bottom of a block than on its top.</li>
+    <li>The difference is the buoyant force. It is exactly the weight of the fluid the block has displaced.</li>
+    <li>Compare it with the block's own weight. A block denser than the fluid weighs more than the fluid it displaces, and sinks to the bottom.</li>
+    <li>A less dense block is pushed up. When it breaks the surface it displaces less and less, and the push gets weaker.</li>
+    <li>It comes to rest where the push equals its weight. The part under water, as a fraction, is then the density of the block divided by the density of the fluid.</li>
+  </ol>
+</div>
+<h2>The crown and the bath</h2>
+<p>Archimedes of Syracuse worked out the laws of floating in the third century BCE, in a treatise called <i>On Floating Bodies</i>. A solid lighter than a fluid, he proved, sinks in just so far that the displaced fluid weighs as much as the solid. A heavier one goes to the bottom, and weighed in the fluid it is lighter by the weight of the fluid displaced.</p>
+<p>The famous story comes from the Roman architect Vitruvius, writing about two centuries later. King Hiero suspected that a goldsmith had mixed silver into his golden crown. Archimedes noticed in the bath how the water ran over as he got in, and ran home naked shouting "Eureka!", I have found it. He is said to have compared how much water the crown and an equal weight of gold made overflow. As a measurement this would hardly have worked. For a crown of 1 kg with 30% silver, the levels in a vessel 20 cm wide differ by only 0.4 mm. The young Galileo already found the method crude and proposed a better one in 1586: balance the crown against the same weight of gold, then lower both into water. The crown displaces 13 cm³ more, gets 13 grams' worth more push, and its side of the balance goes up.</p>
+<h2>How big is the push?</h2>
+$$ F_b = \rho_f\, g\, V_{\text{disp}} $$
+<span class="fx"><b>In words:</b> Archimedes' principle. The buoyant force is the weight of the displaced fluid: its density times its volume gives its mass, and times $g$ its weight. Only the volume <i>under the surface</i> counts. The weight, material and shape of the object do not appear. Nor does the depth: once something is fully under water, going deeper changes nothing (as long as it is not squeezed smaller).<span class="sym">$F_b$ — buoyant force, upwards (N); $\rho_f$ — density of the fluid ($\mathrm{kg/m^3}$); $g$ — $9.81\,\mathrm{m/s^2}$; $V_{\text{disp}}$ — volume of fluid displaced ($\mathrm{m^3}$)</span></span>
+$$ F_b = (p_2 - p_1)\,A = \rho_f\, g\,(h_2 - h_1)\,A $$
+<span class="fx"><b>In words:</b> where the push comes from, for a block with flat top and bottom. The bottom is deeper than the top, so the <a href="../../04-fluids-oscillations-waves/pressure-depth/index.html">pressure</a> there is larger by $\rho_f g$ times the height of the block. Times the area this is a force, and height times area is the block's volume. The pushes on the sides cancel.<span class="sym">$p_1, p_2$ — pressure at the top and at the bottom (Pa); $h_1, h_2$ — their depths (m); $A$ — area of the block ($\mathrm{m^2}$)</span></span>
+$$ \frac{V_{\text{disp}}}{V} = \frac{\rho}{\rho_f} $$
+<span class="fx"><b>In words:</b> for something that floats, the submerged fraction is the ratio of the densities. It follows from setting the weight $\rho g V$ equal to the push $\rho_f g V_{\text{disp}}$. If the ratio is more than 1, there is no way to float.<span class="sym">$V$ — whole volume of the object ($\mathrm{m^3}$); $\rho$ — its density ($\mathrm{kg/m^3}$)</span></span>
+<table>
+<tr><th>material</th><th>density ($\mathrm{kg/m^3}$)</th><th>under water, in fresh water</th></tr>
+<tr><td>cork</td><td>240</td><td>24%</td></tr>
+<tr><td>oak</td><td>710</td><td>71%</td></tr>
+<tr><td>ice</td><td>917</td><td>92%</td></tr>
+<tr><td>aluminium</td><td>2700</td><td>sinks</td></tr>
+<tr><td>iron</td><td>7860</td><td>sinks (in mercury: 58%)</td></tr>
+</table>
+<h2>Ships, icebergs and balloons</h2>
+<p>An iceberg shows about a tenth of itself: $917/1025 = 0.89$ of it is below the surface of the sea. A person floats with some 97% under in fresh water when the lungs are full of air. In the Dead Sea, whose water has about $1240\ \mathrm{kg/m^3}$, it would be 78%, which is why people can sit there and read the paper.</p>
+<p>A steel ship floats because it is mostly air. What counts is the mass of the whole ship divided by its whole volume. One kilogram of iron as a lump displaces only 0.13 litres of water and sinks. Beaten into a bowl that can push aside a full litre before water runs in, it floats. A submarine lets water into its tanks to become as dense as the sea, and blows it out with compressed air to rise.</p>
+<p>Air is a fluid too. A cubic metre of helium weighs 1.1 kg less than the air it displaces (at 0 °C), and that is what a balloon can lift, including its own skin. The air pushes you up as well, by about a thousandth of your weight.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heavy things sink and light things float."</b> Density decides, not weight. A tree trunk of a tonne floats, a coin of a few grams sinks.</li>
+  <li><b>"The deeper it is, the harder the water pushes it up."</b> The pressure grows, but on top and bottom alike. The difference stays the same.</li>
+  <li><b>"Things that sink are not pushed up."</b> They are, just not enough. An aluminium block weighs 37% less under water.</li>
+  <li><b>"When floating ice melts, the water level rises."</b> Ice floating in fresh water displaces its own weight of water, and that is exactly the water it turns into. The level stays. (Ice sliding off the <i>land</i> into the sea does raise it.)</li>
+</ul></div>
+<p><b>About the lab.</b> The block is twice as wide and deep as it is tall. This is on purpose: such a flat slab floats upright at every density, while a cube of middling density would tip onto an edge. The tank is 1 m by 1 m wide, and the fluid level rises by what the block displaces. The push and the resting position follow the formulas above. How the block bobs before it comes to rest is simplified: the drag of the fluid is chosen so that it settles within a few seconds, and the block has to move some fluid along with it (half of what it displaces). It is computed in steps of 1 ms. The lab ignores the buoyancy of the air.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults: 20 litres of oak in fresh water weigh 139.3 N. The block settles with 71.1% under water, just the density ratio 710/998. It displaces 14.2 litres, and that water weighs 139.3 N as well.</li>
+  <li>Choose ice, then seawater: 91.9% under in fresh water, 89.5% in the sea.</li>
+  <li>Choose aluminium in fresh water. It goes to the bottom. Its weight is 529.7 N and the water still carries 195.8 N of it; the floor has to hold only the rest, 333.9 N.</li>
+  <li>Now pour in mercury. The same aluminium floats, with only 19.9% in the liquid. Even iron floats, 58.0% under.</li>
+  <li>Change the volume from 20 to 50 litres. All forces grow 2.5 times, but the submerged fraction does not change.</li>
+</ul></div>
+<div class="refs">References: Archimedes, "On Floating Bodies", Book I, Propositions 5–7, in T. L. Heath (ed.), "The Works of Archimedes" (Cambridge University Press, 1897); Vitruvius, "The Ten Books on Architecture", Book IX, translated by M. H. Morgan (1914); C. Rorres, "The Golden Crown" (Archimedes home page, New York University), with G. Galilei, "La Bilancetta" (1586); OpenStax, "University Physics Volume 1", sections 14.1 (table of densities) and 14.4 Archimedes' principle and buoyancy (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 14.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, AT = 1, H0 = 0.7, DROP = 0.1, DT = 0.001, TMAX = 12;   // tank area (m²), depth of the fluid without the block (m)
+const MAT = { cork: ["cork", 240], oak: ["oak", 710], ice: ["ice", 917], alu: ["aluminium", 2700], iron: ["iron", 7860], own: ["own choice (slider)", 0] };
+const FLU = { oil: ["sunflower oil", 920], fresh: ["fresh water", 998], sea: ["seawater", 1025], dead: ["Dead Sea water", 1240], hg: ["mercury", 13546], own: ["own choice (slider)", 0] };
+const opts = (o) => Object.fromEntries(Object.entries(o).map(([k, [n, d]]) => [k, d ? n + ", " + d + " kg/m³" : n]));
+const P = new L.Plot("#c", { height: 370, equal: true, xlim: [-0.62, 1.12], ylim: [-0.22, 1.12], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, 0.4], ylim: [0, 200], pad: { l: 60, r: 14, t: 26, b: 38 } });
+const kit = L.flow.kit(P.ctx), dens = (v) => v + " kg/m³";
+const ui = L.controls("#ctl", {
+  mat: { type: "select", label: "block made of", options: opts(MAT), value: "oak" },
+  flu: { type: "select", label: "fluid", options: opts(FLU), value: "fresh" },
+  rho: { label: "density of the block", min: 100, max: 3000, step: 10, value: 710, fmt: dens },
+  rf: { label: "density of the fluid", min: 700, max: 1500, step: 5, value: 998, fmt: dens },
+  V: { label: "volume of the block", min: 1, max: 50, step: 1, value: 20, fmt: (v) => v + " litres" },
+  btns: { type: "buttons", items: [{ label: "▶ Drop the block", primary: true, id: "play" }, { label: "Settle at once", onClick: () => { loop.stop(); settle(); draw(); } }] },
+}, (k) => { loop.stop();
+  if (k === "mat" && ui.v.mat !== "own") ui.set("rho", MAT[ui.v.mat][1], false); if (k === "flu" && ui.v.flu !== "own") ui.set("rf", FLU[ui.v.flu][1], false);
+  if (k === "rho") ui.set("mat", "own", false); if (k === "rf") ui.set("flu", "own", false);
+  init(); settle(); draw(); });
+let yb, v, t;   // height of the block's bottom above the floor (m), its velocity, time since the drop
+const dim = () => { const Vm = ui.v.V / 1000, h = Math.cbrt(Vm / 4); return { Vm, h, w: 2 * h, A: 4 * h * h }; };
+const under = (y, d = dim()) => L.clamp((H0 - y) / (1 - d.A / AT), 0, d.h);   // submerged height; the level rises with the displaced volume
+const forces = (y) => { const d = dim(), s = under(y, d), W = ui.v.rho * d.Vm * G, B = ui.v.rf * G * d.A * s; return { ...d, s, W, B, level: H0 + d.A * s / AT, m: ui.v.rho * d.Vm }; };
+function init() { yb = H0 + DROP; v = 0; t = 0; }
+function step() {
+  const f = forces(yb), part = f.s / f.h, mf = f.m + 0.5 * ui.v.rf * f.A * f.s, kq = 0.5 * ui.v.rf * 1.1 * f.A * part, kl = 0.6 * Math.sqrt(ui.v.rf * G * f.A * f.m) * part;
+  v = (v + DT * (f.B - f.W) / mf) / (1 + DT * (kq * Math.abs(v) + kl) / mf); yb += v * DT; t += DT; if (yb <= 0) { yb = 0; v = 0; }
+}
+const still = () => { const f = forces(yb); return t > 0.05 && Math.abs(v) < 5e-5 && (yb <= 0 || Math.abs(f.B - f.W) < 2e-4 * f.W); };
+function settle() { for (let i = 0; i < 40000 && !still(); i++) step(); rest(); }
+function rest() { const d = dim(); if (still() && yb > 0 && ui.v.rho <= ui.v.rf) { yb = H0 - (1 - d.A / AT) * d.h * ui.v.rho / ui.v.rf; v = 0; } }   // the last fraction of a millimetre
+const pct = (z) => (100 * z).toFixed(1) + "%";
+function draw() {
+  const col = (n) => L.col(n), f = forces(yb), c = P.ctx, onFloor = yb <= 0, Fm = Math.max(f.W, ui.v.rf * G * f.Vm), sc = 0.24 / Fm;
+  P.clear();
+  const ftone = ui.v.rf > 5000 ? "ink2" : ui.v.flu === "oil" ? "s4" : "s1";
+  P.rect(-0.5, 0, 0.5, f.level, { color: col(ftone), alpha: 0.28 }); P.line([-0.5, 0.5], [f.level, f.level], { color: col(ftone), width: 2.5 });
+  P.line([-0.6, -0.5], [H0, H0], { color: col("ink2"), width: 1.5, dash: [3, 3] }); P.line([0.5, 0.56], [H0, H0], { color: col("ink2"), width: 1.5, dash: [3, 3] });
+  P.line([-0.5, -0.5, 0.5, 0.5], [1.0, 0, 0, 1.0], { color: col("ink"), width: 4 });
+  P.rect(-f.w / 2, yb, f.w / 2, yb + f.h, { color: col("s2"), alpha: 1 });
+  c.save(); c.strokeStyle = col("ink"); c.lineWidth = 1.5; c.strokeRect(P.X(-f.w / 2), P.Y(yb + f.h), P.sx(f.w), P.sy(f.h)); c.restore();
+  if (f.s > 0.002 && f.s < f.h - 0.002) P.line([-f.w / 2, f.w / 2], [yb + f.s, yb + f.s], { color: kit.on(col("s2")), width: 1.5, dash: [5, 4] });
+  const x1 = -Math.min(0.05, f.w * 0.22), x2 = -x1; P.dot(x1, yb + f.h / 2, { r: 3.5, color: col("ink") });
+  P.arrow(x1, yb + f.h / 2, x1, yb + f.h / 2 - sc * f.W, { color: col("s8"), width: 4, head: 11 }); if (sc * f.B > 0.012) P.arrow(x2, yb + f.s / 2, x2, yb + f.s / 2 + sc * f.B, { color: col("s3"), width: 4, head: 11 });
+  // the two forces side by side
+  const bx = 0.66, u = 0.4 / Fm, row = (y, s, F, tn) => { P.text(s, bx, y + 0.075, { size: 12, color: col("ink") }); P.rect(bx, y - 0.035, bx + Math.max(0.002, u * F), y + 0.035, { color: col(tn), alpha: 1 }); P.text(F.toFixed(1) + " N", bx, y - 0.07, { size: 12.5, weight: 700, color: col("ink") }); };
+  row(0.9, "weight of the block", f.W, "s8"); row(0.6, "buoyant force", f.B, "s3"); if (onFloor) row(0.3, "push of the floor", Math.max(0, f.W - f.B), "s7");
+  const st = !still() && t > 0 ? "" : t === 0 ? "ready to drop" : onFloor ? "it sinks" : "it floats"; P.text(st, 0.66, 1.06, { size: 14, weight: 700, color: col(onFloor ? "s8" : "s3") });
+  P.text("t = " + t.toFixed(2) + " s", -0.48, 1.06, { size: 12.5, color: col("ink2") });
+  // push against depth
+  const dmax = Math.max(0.45, 2 * f.h), dep = f.level - yb, top = 1.18 * Fm; Q.setLimits([0, dmax], [0, top]); Q.clear().axes({ xlabel: "depth of the block's bottom (m)", ylabel: "force (N)" });
+  const F0 = ui.v.rf * G * f.Vm; Q.line([0, f.h, dmax], [0, F0, F0], { color: col("s3"), width: 2.8 }); Q.line([0, dmax], [f.W, f.W], { color: col("s8"), width: 2.4 });
+  Q.vline(f.h, { color: col("ink2"), dash: [4, 4], width: 1.2 }); Q.text("fully under", f.h, top * 0.07, { size: 11, color: col("ink2"), dx: 6 });
+  if (f.W < F0) { const d0 = f.h * f.W / F0; Q.line([d0, d0], [0, f.W], { color: col("ink"), dash: [4, 3], width: 1.3 }); Q.marker(d0, f.W, { r: 7 }); }
+  Q.dot(L.clamp(dep, 0, dmax), f.B, { r: 6, color: col("s3") });
+  Q.text(f.W < F0 ? "push and weight meet: here it floats" : "the push never reaches the weight: it sinks", Q.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  L.readout("#ro", { "part under the surface": pct(f.s / f.h), "density ratio block / fluid": pct(ui.v.rho / ui.v.rf), "fluid displaced": (1000 * f.A * f.s).toFixed(1) + " litres", "weight of that fluid": f.B.toFixed(1) + " N", "weight of the block": f.W.toFixed(1) + " N", "mass of the block": f.m.toFixed(1) + " kg", "the level rose by": (1000 * (f.level - H0)).toFixed(1) + " mm", "block": (100 * f.w).toFixed(0) + " × " + (100 * f.w).toFixed(0) + " × " + (100 * f.h).toFixed(0) + " cm" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "block", color: L.col("s2"), kind: "box" }, { label: "weight", color: L.col("s8"), kind: "line" }, { label: "buoyant force", color: L.col("s3"), kind: "line" }, { label: "level before the block went in", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (t >= TMAX || still()) init(); for (let i = 0; i < Math.round(dt / DT) && !still(); i++) step(); if (still()) rest(); draw(); if (t >= TMAX || still()) return false; });
+L.playButton(ui.els.play, loop, ["▶ Drop the block", "⏸ Pause"]);
+
+// mechanism flow: a slab of oak, 20 × 20 × 10 cm (4 litres), in fresh water; then the same slab in aluminium
+(() => {
+  const R = 998, A = 0.04, h = 0.1, B = R * G * A * h, W = 710 * A * h * G, Wa = 2700 * A * h * G;
+  const tank = (g, o = {}) => { const S = Math.min(g.W * 0.42 / 0.4, g.H * 0.86 / 0.36), x0 = g.W * 0.05, top = g.H * 0.2, w = 0.42 * S, bot = top + 0.29 * S > g.H - 14 ? g.H - 14 : top + 0.29 * S; g.line([[x0, top], [x0 + w, top], [x0 + w, bot], [x0, bot]], { color: "s1", fill: g.a("s1", 0.2), close: true, lw: 1 }); g.line([[x0, top - 22], [x0, bot], [x0 + w, bot], [x0 + w, top - 22]], { color: "ink", lw: 3 }); return { S, cx: x0 + w / 2, top, bot, tx: x0 + w + g.W * 0.06 }; };
+  const slab = (g, q, d, o = {}) => { const w = 0.2 * q.S, y = q.top + d * q.S; g.box(q.cx - w / 2, y, w, h * q.S, { fill: o.fill || "s2", stroke: "ink", r: 2, alpha: o.alpha, dash: o.dash }); if (o.text) g.text(q.cx, y + h * q.S / 2, o.text, { size: 13, bold: true, color: o.water ? "ink" : g.on(g.c(o.fill || "s2")) }); return { l: q.cx - w / 2, r: q.cx + w / 2, y, b: y + h * q.S, w }; };
+  const N = (z) => z.toFixed(1) + " N";
+  const pair = (g, q, w, b, a = 1, nm = "weight of the block") => { const u = g.W * 0.36 / Math.max(w, b, 40); [[nm, w, "s8"], ["buoyant force", b, "s3"]].forEach(([s, F, tn], i) => { const y = g.H * (0.34 + 0.26 * i); g.text(q.tx, y - 12, s + ": " + N(F), { size: 13, bold: true, align: "left", alpha: a }); g.box(q.tx, y, Math.max(1, u * F), 20, { fill: tn, stroke: tn, r: 2, alpha: a }); }); };
+  const steps = [
+    { how: 0, title: "The bottom is pushed harder", dur: 4.5, text: "A slab of oak, 20 × 20 × 10 cm, held under water with its top 10 cm deep. The water presses with 979 Pa on the top and with 1958 Pa on the bottom, which is twice as deep.",
+      draw(g, p) { const q = tank(g), s = slab(g, q, 0.1, { text: "oak" }), a = g.seg(p, 0.05, 0.4), b = g.seg(p, 0.4, 0.8); for (let k = 0; k < 4; k++) { const x = s.l + s.w * (k + 0.5) / 4; g.arrow(x, s.y - 26, x, s.y - 2, { p: a, color: "ink", lw: 2.5, head: 8 }); g.arrow(x, s.b + 50, x, s.b + 2, { p: b, color: "s3", lw: 2.5, head: 8 }); }
+        g.text(q.tx, g.H * 0.36, "top: 979 Pa × 0.04 m² = 39.2 N down", { size: 12.5, bold: true, align: "left", alpha: a, max: g.W - q.tx - 6 }); g.text(q.tx, g.H * 0.58, "bottom: 1958 Pa × 0.04 m² = 78.3 N up", { size: 12.5, bold: true, align: "left", alpha: b, max: g.W - q.tx - 6 }); } },
+    { how: 1, title: "The difference is the displaced water", dur: 4.5, text: "Together that is $78.32 - 39.16 = 39.16$ N upwards. The slab has pushed aside 4 litres of water, and 4 litres of water weigh $998 \\times 0.004 \\times 9.81 = 39.2$ N.",
+      draw(g, p) { const q = tank(g), u = g.seg(p, 0.1, 0.6), s = slab(g, q, 0.1, { text: "oak" }); g.arrow(q.cx, s.y, q.cx, s.y - 36, { p: u, color: "s3", lw: 5, head: 13 }); const w = 0.2 * q.S, x = q.tx + (g.W - q.tx) * 0.42 - w / 2, y = g.H * 0.3; g.box(x, y, w, h * q.S, { fill: g.a("s1", 0.35), stroke: "s1", dash: [5, 4], r: 2, alpha: u }); g.text(x + w / 2, y + h * q.S / 2, "4 litres of water", { size: 12.5, bold: true, alpha: u, max: w - 6 }); g.text(x + w / 2, y + h * q.S + 20, "weigh 39.2 N", { size: 13.5, bold: true, alpha: u }); g.text(x + w / 2, y + h * q.S + 42, "= the push upwards", { size: 13, color: "s3", bold: true, alpha: g.seg(p, 0.6, 0.85) }); } },
+    { how: 2, title: "Too heavy: it sinks", dur: 4.5, text: "The same slab in aluminium weighs 105.9 N. The water still pushes with only 39.2 N, so it goes down. At the bottom the floor carries the missing 66.8 N.",
+      draw(g, p) { const q = tank(g), dmax = (q.bot - q.top) / q.S - h, u = Math.min(1, p / 0.7), s = slab(g, q, 0.03 + (dmax - 0.03) * u * u, { fill: "s7", text: "aluminium" }); pair(g, q, Wa, B); g.text(q.tx, g.H * 0.86, "floor: " + N(Wa - B), { size: 13, bold: true, align: "left", alpha: g.seg(p, 0.7, 0.9) }); if (p > 0.72) g.arrow(q.cx + s.w * 0.62, q.bot, q.cx + s.w * 0.62, q.bot - 40, { color: "s7", lw: 4, head: 11 }); } },
+    { how: 3, title: "Light enough: it rises", dur: 4.5, text: "The oak slab weighs only 27.9 N, less than the 39.2 N of the push. It is driven upwards. As soon as it breaks the surface it displaces less water, and the push shrinks.",
+      draw(g, p) { const q = tank(g), d = 0.1 - 0.1711 * g.seg(p, 0.1, 0.9) * 0.755, sub = L.clamp(h + d, 0, h); slab(g, q, d, { text: "oak" }); pair(g, q, W, B * sub / h); } },
+    { how: 4, title: "Balance: it floats", dur: 4.5, text: "With 7.1 of its 10 cm under water it displaces 2.85 litres, which weigh 27.9 N, just like the slab. $710/998 = 0.711$: the submerged fraction is the ratio of the densities.",
+      draw(g, p) { const q = tank(g), d = -0.1 * (1 - 710 / 998) + 0.012 * Math.cos(14 * p) * Math.exp(-5 * p) * (1 - p), s = slab(g, q, d, { text: "oak" }); pair(g, q, W, B * (h + d) / h); const u = g.seg(p, 0.5, 0.8); g.arrow(s.r + 14, q.top, s.r + 14, s.b, { p: u, color: "ink", lw: 2, head: 7 }); g.text(s.r + 20, (q.top + s.b) / 2, "7.1 cm", { size: 12, bold: true, align: "left", alpha: u }); g.chip(q.tx, g.H * 0.86, "71% under water", { tone: "s3", size: 12.5, align: "left", alpha: u }); } },
+  ];
+  L.flow({ title: "Watch the water decide", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+L.preview(ui.els.play, settle, init); draw();
+</script>
+</body></html>

@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Angular momentum and its conservation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="angular-momentum" data-noterms="work, period">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A skater turns slowly with her arms stretched out. She folds them in, and suddenly she is a blur. Nobody pushed her, and the ice gave her no twist. She opens her arms again and is as slow as before. It looks as if she had stored something that was there all the time, and she had.</p>
+  <p>That something is angular momentum: the "amount of turning" of an object, its <a href="../../03-energy-momentum-rotation/moment-of-inertia/index.html">moment of inertia</a> times its <a href="../../03-energy-momentum-rotation/rotational-kinematics/index.html">angular velocity</a>. Nothing inside the skater can change it. So if she makes one factor smaller, the other has to grow.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A spinning body has the angular momentum $L = I\omega$: how hard it is to turn, times how fast it turns.</li>
+    <li>Only a torque from outside can change $L$. On the tip of a skate there is hardly any, so $L$ stays what it is.</li>
+    <li>She pulls her arms in. The pull points straight at the axis, so it has no lever arm and makes no torque. But the mass is now closer in, and $I$ gets smaller.</li>
+    <li>$I\omega$ has to stay the same, so $\omega$ goes up. A third of the moment of inertia means three times the spin.</li>
+    <li>The energy does not stay the same. Her arms do work as they pull the mass inwards, and the spinning gains exactly that much.</li>
+    <li>When a torque does act from outside, $L$ changes steadily: by the torque times the time.</li>
+  </ol>
+</div>
+<h2>From Kepler's areas to a law of its own</h2>
+<p>The first trace of the law is in the sky. Johannes Kepler found in 1609 that a planet sweeps out <a href="../../03-energy-momentum-rotation/kepler-orbits/index.html">equal areas in equal times</a>, fast when close to the Sun, slow when far away. Isaac Newton proved in 1687 that this must be so for any force that points at a fixed centre. In 1746 Leonhard Euler and Daniel Bernoulli showed that a body sliding in a turning tube obeys the same rule, and Euler went on to spinning solid bodies. The name "angular momentum" came only in the middle of the 19th century.</p>
+$$ L = I\,\omega $$
+<span class="fx"><b>In words:</b> angular momentum is moment of inertia times angular velocity, just as <a href="../../03-energy-momentum-rotation/momentum-impulse/index.html">momentum</a> is mass times velocity. It has a sign: anticlockwise counts as positive, clockwise as negative.<span class="sym">$L$ — angular momentum ($\mathrm{kg\,m^2/s}$); $I$ — moment of inertia ($\mathrm{kg\,m^2}$); $\omega$ — angular velocity (rad/s)</span></span>
+$$ L = r_\perp\, m v $$
+<span class="fx"><b>In words:</b> the same quantity for a single small body, such as a planet or a ball. Take its momentum and multiply by the lever arm: the distance from the axis to the line along which it moves. The body does not have to go in a circle. Even a ball that flies straight past you has angular momentum about you, and it stays constant as long as nothing pushes the ball.<span class="sym">$r_\perp$ — distance from the axis to the line of motion (m); $m v$ — momentum (kg m/s)</span></span>
+$$ \tau = \frac{\Delta L}{\Delta t} $$
+<span class="fx"><b>In words:</b> a <a href="../../03-energy-momentum-rotation/torque-equilibrium/index.html">torque</a> from outside is what changes angular momentum, at a rate equal to the torque: 1 N m for one second changes $L$ by 1 $\mathrm{kg\,m^2/s}$. If $I$ is constant this is $\tau = I\alpha$ again. But it also holds when the shape changes, and then only this form is right.<span class="sym">$\tau$ — net torque from outside (N m); $\Delta L$ — change of angular momentum; $\Delta t$ — time (s)</span></span>
+$$ I_1\,\omega_1 = I_2\,\omega_2 \quad\Longrightarrow\quad \omega_2 = \omega_1\,\frac{I_1}{I_2} $$
+<span class="fx"><b>In words:</b> with no torque from outside, before equals after. This is the conservation of angular momentum. Forces between the parts of a system come in <a href="../../02-motion-forces/newtons-third-law/index.html">equal and opposite pairs</a>, and their torques cancel too. So whatever the parts do to each other, the total stays the same.<span class="sym">$I_1, \omega_1$ — before; $I_2, \omega_2$ — after</span></span>
+<h2>Where does the extra energy come from?</h2>
+<p>The energy of the spin is $\tfrac12 I\omega^2$, which can also be written $L^2/(2I)$. With $L$ fixed, a smaller $I$ means <i>more</i> energy. The skater pays for it. Her hands "want" to fly straight on, and to bring them inwards she has to pull harder than what keeps them on their circle. A force along a displacement does <a href="../../03-energy-momentum-rotation/work/index.html">work</a>, and that work comes from her muscles. When she stretches her arms out again the energy flows back: her arms are pulled outwards and the spin slows.</p>
+<h2>Skaters, stars and planets</h2>
+<p>Divers and gymnasts tuck in to turn fast and stretch out to land. A helicopter has a tail rotor because its engine twists the main rotor one way and so the cabin the other way. In space, satellites turn themselves by speeding up a small wheel inside: the wheel turns one way, the satellite the other.</p>
+<p>The most violent case is the core of a massive star at the end of its life. It collapses into a neutron star, a ball only 10 to 20 km across, and its spin rises enormously. The neutron star in the Crab Nebula, left behind by an explosion seen in the year 1054, turns 30 times a second. The Earth turns more calmly, but with $L \approx 5.8 \times 10^{33}\ \mathrm{kg\,m^2/s}$. The tides, raised mainly by the Moon, exert a small torque on it. They make the days longer very slowly, and the angular momentum the Earth loses goes into the orbit of the Moon.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Pulling the arms in gives the skater a push that spins her faster."</b> There is no torque. She has the same angular momentum before and after, only packed closer.</li>
+  <li><b>"Angular momentum is conserved, so energy is too."</b> Two different sums. In the lab the energy more than triples while $L$ does not move.</li>
+  <li><b>"Angular momentum is always conserved for the thing I am looking at."</b> Only without a torque from outside. For the skater alone, friction on the ice slowly takes it away; it goes into the Earth.</li>
+  <li><b>"Only spinning things have angular momentum."</b> A planet on its orbit, or a ball flying past, has it too, measured from a chosen point.</li>
+</ul></div>
+<p><b>About the lab.</b> The skater is seen from above. Head, trunk and legs together count as $I = 0.60\ \mathrm{kg\,m^2}$, as for a cylinder of 54 kg with a radius of 15 cm. Each arm is treated as 3 kg concentrated at one distance from the axis, together with the weight in the hand if you add one. That gives 2.42 $\mathrm{kg\,m^2}$ with the arms out, close to the 2.34 that a textbook estimates for a 60 kg skater. Real arms are spread out and real skaters end up even slimmer, so they gain more. The work of the arms is added up separately, step by step, from force times distance; it matches the gain in energy.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults. The skater starts at 1.00 turn per second. When her arms come in, $I$ falls from 2.415 to 0.735 $\mathrm{kg\,m^2}$ and the spin rises to 3.29 turns per second. $L$ stays at 15.17 $\mathrm{kg\,m^2/s}$.</li>
+  <li>Watch the energy in the same run: from 47.7 J up to 156.6 J. The work of the arms reads 109.0 J, just the difference. When the arms go out again it returns to zero.</li>
+  <li>Put 2 kg in each hand and run again. More of the mass can move now, and the spin rises to 4.39 turns per second.</li>
+  <li>Back at 0 kg, set the torque from outside to −0.5 N m and press ▶. Now $L$ falls in a straight line, by 0.5 every second: after 10 s it is 10.17.</li>
+</ul></div>
+<div class="refs">References: OpenStax, "University Physics Volume 1", sections 11.2 Angular momentum and 11.3 Conservation of angular momentum (2016); OpenStax, "College Physics 2e", section 10.5 (example of the skater, tidal friction); A. C. Sparavigna, "A Historical Discussion of Angular Momentum and its Euler Equation", International Journal of Sciences (2015); OpenStax, "Astronomy 2e", section 23.4 (Crab pulsar, neutron stars); NASA Space Science Data Coordinated Archive, Earth Fact Sheet (mass, radius, moment of inertia, rotation period); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 11.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const I0 = 0.6, MARM = 3, ROUT = 0.55, RIN = 0.15, TMAX = 10, DT = 0.005, ARMV = 0.4;   // trunk, mass of one arm, arm distances (m), run time, step, speed of the arms (m/s)
+const P = new L.Plot("#c", { height: 310, equal: true, xlim: [-0.95, 2.15], ylim: [-0.8, 0.8], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, TMAX], ylim: [0, 4], pad: { l: 56, r: 14, t: 26, b: 38 } });
+const ui = L.controls("#ctl", {
+  n0: { label: "spin at the start, arms out", min: 0.5, max: 2, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " turns/s" },
+  w: { label: "weight in each hand", min: 0, max: 5, step: 0.5, value: 0, fmt: (v) => (+v).toFixed(1) + " kg" },
+  r: { label: "distance of the arms from the axis", min: RIN, max: ROUT, step: 0.01, value: ROUT, fmt: (v) => (+v).toFixed(2) + " m" },
+  tq: { label: "torque from outside", min: -1.5, max: 1.5, step: 0.1, value: 0, fmt: (v) => (+v).toFixed(1).replace("-", "−") + " N m" },
+  btns: { type: "buttons", items: [{ label: "▶ Spin", primary: true, id: "play" }, { label: "Arms in", onClick: () => arms(RIN) }, { label: "Arms out", onClick: () => arms(ROUT) }, { label: "Reset", onClick: () => { loop.stop(); ui.set("n0", 1, false); ui.set("w", 0, false); ui.set("tq", 0, false); init(); draw(); } }] },
+}, (k, v) => { if (k === "r") { auto = false; target = ui.v.r; if (!loop.running) moveTo(target); } else if (k === "tq") { if (!loop.running) init(); } else { loop.stop(); init(); } draw(); });
+const inertia = (r) => I0 + 2 * (MARM + ui.v.w) * r * r;
+let t, r, Lz, th, auto, target, armWork, hist, base;
+function init() { t = 0; r = ROUT; th = 0.4; auto = true; target = ROUT; armWork = 0; Lz = inertia(ROUT) * 2 * Math.PI * ui.v.n0; base = { I: inertia(ROUT), w: 2 * Math.PI * ui.v.n0, L: Lz, K: Lz * Lz / 2 / inertia(ROUT) }; hist = [[0, 1, 1, 1, 1]]; ui.set("r", ROUT, false); }
+function shift(dr) {   // move the arms by dr: the pull is m ω² r inwards, so moving in costs work
+  const rm = r + dr / 2, w = Lz / inertia(rm); armWork += -2 * (MARM + ui.v.w) * w * w * rm * dr; r += dr;
+}
+function moveTo(q) { const n = Math.max(1, Math.ceil(Math.abs(q - r) / 0.001)), d = (q - r) / n; for (let i = 0; i < n; i++) shift(d); }
+function arms(q) { auto = false; target = q; if (!loop.running) { moveTo(q); ui.set("r", q, false); draw(); } }
+function step() {
+  if (auto) target = t >= 2 && t < 6.5 ? RIN : ROUT;
+  const d = L.clamp(target - r, -ARMV * DT, ARMV * DT); if (d) shift(d);
+  Lz = Math.max(0, Lz + ui.v.tq * DT); th += Lz / inertia(r) * DT; t += DT;   // a braking torque stops the spin; it does not turn it backwards
+  const k = Math.round(t / DT); if (k % 8 === 0) hist.push([t, ...ratios()]);
+}
+const ratios = () => { const I = inertia(r), w = Lz / I; return [I / base.I, w / base.w, Lz / base.L, 0.5 * I * w * w / base.K]; };
+const NAMES = ["moment of inertia I", "angular velocity ω", "angular momentum L", "energy ½Iω²"], TONES = ["s1", "s2", "s3", "s7"], DASH = [null, null, [7, 4], [4, 4]];
+function draw() {
+  const col = (n) => L.col(n), I = inertia(r), w = Lz / I, q = ratios();
+  P.clear();
+  const circ = (R, o) => { const a = L.linspace(0, 2 * Math.PI, 90); P.line(a.map((z) => R * Math.cos(z)), a.map((z) => R * Math.sin(z)), o); };
+  circ(ROUT, { color: col("ink2"), width: 1, dash: [3, 4], alpha: 0.7 });
+  const u = [Math.cos(th), Math.sin(th)], sweep = Math.min(2.9, w * 0.12);
+  [1, -1].forEach((s) => { const a = L.linspace(th - sweep, th, 24); if (sweep > 0.02) P.line(a.map((z) => s * r * Math.cos(z)), a.map((z) => s * r * Math.sin(z)), { color: col("s2"), width: 7, alpha: 0.3 });
+    P.line([0, s * (r + 0.09) * u[0]], [0, s * (r + 0.09) * u[1]], { color: col("s4"), width: 9 }); });
+  P.dot(0, 0, { r: P.sx(0.15), color: col("s1") });
+  P.dot(0.05 * -u[1], 0.05 * u[0], { r: P.sx(0.075), color: col("s4") });
+  [1, -1].forEach((s) => P.dot(s * r * u[0], s * r * u[1], { r: 6 + 2.6 * Math.sqrt(ui.v.w), color: col("s2") }));
+  P.text("t = " + t.toFixed(1) + " s", -0.92, 0.72, { size: 13, weight: 700, color: col("ink") });
+  P.text((w / 2 / Math.PI).toFixed(2) + " turns per second", -0.92, -0.72, { size: 13, weight: 700, color: col("ink") });
+  if (ui.v.tq) P.text("outside torque " + (+ui.v.tq).toFixed(1).replace("-", "−") + " N m", 0.62, 0.72, { size: 11.5, align: "right", color: col("s8") });
+  const top = Math.max(2, base.I / inertia(RIN) * 1.02, ...q), bx = 0.98, bw = 1.12, unit = bw / top, val = [I.toFixed(3) + " kg m²", w.toFixed(2) + " rad/s", Lz.toFixed(2) + " kg m²/s", (0.5 * I * w * w).toFixed(1) + " J"];
+  NAMES.forEach((nm, i) => { const y = 0.5 - 0.36 * i; P.rect(bx, y - 0.07, bx + Math.max(0.004, q[i] * unit), y + 0.07, { color: col(TONES[i]), alpha: 1 }); P.line([bx + unit, bx + unit], [y - 0.095, y + 0.085], { color: col("ink"), width: 1.5, dash: [4, 3] }); P.text(nm + ": " + val[i], bx, y + 0.13, { size: 11.5, weight: i === 2 ? 700 : 400, color: col("ink") }); });
+  P.text("┊ at the start", bx + unit, -0.73, { size: 11, align: "center", color: col("ink2") });
+  const ym = Math.max(1.5, ...hist.map((h) => Math.max(...h.slice(1)))) * 1.06; Q.setLimits([0, TMAX], [0, ym]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "multiple of the start" });
+  TONES.forEach((c, i) => Q.line(hist.map((h) => h[0]), hist.map((h) => h[i + 1]), { color: col(c), width: [2.4, 6, 3, 2][i], dash: DASH[i] }));
+  if (t > 0) TONES.forEach((c, i) => Q.dot(t, q[i], { r: 4, color: col(c) }));
+  Q.text("history of this run, compared with the start", Q.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  L.readout("#ro", { "spin": (w / 2 / Math.PI).toFixed(2) + " turns/s", "moment of inertia": val[0], "angular momentum L": val[2], "energy of the spin": val[3], "work done by the arms": (Math.abs(armWork) < 0.05 ? 0 : armWork).toFixed(1).replace("-", "−") + " J", "speed of the hands": (w * r).toFixed(2) + " m/s" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "I", color: L.col("s1"), kind: "line" }, { label: "ω", color: L.col("s2"), kind: "line" }, { label: "L", color: L.col("s3"), kind: "dash" }, { label: "energy (grows by the same factor as ω while L is fixed)", color: L.col("s7"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (t >= TMAX - 1e-6) { const a = auto; const q = r; init(); if (!a) { auto = false; target = q; } } for (let i = 0; i < Math.round(dt / DT) && t < TMAX - 1e-6; i++) step(); ui.set("r", r, false); draw(); if (t >= TMAX - 1e-6) return false; });
+L.playButton(ui.els.play, loop, ["▶ Spin", "⏸ Pause"]);
+
+// mechanism flow: the lab's skater, 1 turn per second with the arms out
+(() => {
+  const Iout = I0 + 6 * ROUT ** 2, Iin = I0 + 6 * RIN ** 2, w1 = 2 * Math.PI, L1 = Iout * w1, w2 = L1 / Iin, K1 = L1 * w1 / 2, K2 = L1 * w2 / 2, turn = 2 * Math.PI;
+  const man = (g, r, th, o = {}) => { const S = Math.min(g.W * 0.36, g.H * 0.68), x = g.W * 0.25, y = g.H * 0.5, c = Math.cos(th), s = Math.sin(th); g.ring(x, y, ROUT * S, { tone: "ink2", lw: 1, dash: [3, 4] });
+    const e = (r + 0.09) * S; g.line([[x - e * c, y + e * s], [x + e * c, y - e * s]], { color: "s4", lw: 8 }); g.dot(x, y, 0.15 * S, { tone: "s1", stroke: "ink" }); g.dot(x - 0.05 * S * s, y - 0.05 * S * c, 0.075 * S, { tone: "s4", stroke: "ink" });
+    const h = [1, -1].map((q) => [x + q * r * S * c, y - q * r * S * s]); h.forEach(([a, b]) => g.dot(a, b, 7, { tone: "s2", stroke: "ink" })); return { x, y, S, h }; };
+  const bars = (g, I, w, Lv, o = {}) => { const x = g.W * 0.52, bw = g.W * 0.42, h = 20, u = bw / 3.6, K = 0.5 * I * w * w, rows = [["I = " + I.toFixed(3) + " kg m²", I / Iout, "s1"], ["ω = " + (w / turn).toFixed(2) + " turns/s", w / w1, "s2"], ["L = " + Lv.toFixed(1) + " kg m²/s", Lv / L1, "s3"]]; if (o.K) rows.push(["energy " + K.toFixed(0) + " J", K / K1, "s7"]);
+    const gap = g.H * (o.K ? 0.225 : 0.27), y0 = g.H * (o.K ? 0.17 : 0.23); rows.forEach(([s, f, tn], i) => { const y = y0 + i * gap; g.text(x, y - 11, s, { size: 13, bold: true, align: "left" }); g.box(x, y, Math.max(1, f * u), h, { fill: tn, stroke: tn, r: 2 }); g.line([[x + u, y + 1], [x + u, y + h + 4]], { color: "ink", lw: 1.5, dash: [4, 3] }); });
+    g.text(x + u, y0 + (rows.length - 1) * gap + h + 13, "at the start", { size: 11, color: "ink2" }); };
+  const T = 1.2, prog = (() => { let r = ROUT, th = 0; const n = 400, out = []; for (let i = 0; i <= n; i++) { r = g01(i / n); const I = I0 + 6 * r * r; out.push([r, th]); th += L1 / I * T / n; } return out; function g01(q) { return ROUT + (RIN - ROUT) * (q < 0.5 ? 2 * q * q : 1 - (2 - 2 * q) ** 2 / 2); } })();
+  const steps = [
+    { how: 0, title: "The amount of turning", dur: 4, text: "Arms out: $I = 2.415\\ \\mathrm{kg\\,m^2}$ and one turn per second, 6.28 rad/s. The product is the angular momentum, $L = 15.2\\ \\mathrm{kg\\,m^2/s}$.",
+      draw(g, p) { man(g, ROUT, 0.4 + 2 * turn * p); bars(g, Iout, w1, L1); } },
+    { how: 1, title: "Nothing twists her", dur: 3.5, text: "Gravity and the push of the ice act along the axis she turns about. Their lever arms are zero, the friction at the tip of the skate is tiny, and so $L$ cannot change.",
+      draw(g, p) { const q = man(g, ROUT, 0.4 + 1.5 * turn * p); g.ring(q.x, q.y, 11 + 5 * Math.sin(p * 9), { tone: "s8", lw: 2.5 }); bars(g, Iout, w1, L1); g.chip(g.W * 0.8, g.H * 0.93, "torque from outside: 0", { tone: "s3", size: 12, alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 2, title: "Pulling the arms in", dur: 5, text: "Her arms pull the mass towards the axis (red arrows). A pull straight at the axis makes no torque, but $I$ shrinks from 2.415 to 0.735.",
+      draw(g, p) { const [r, th] = prog[Math.round(400 * Math.min(1, p / 0.85))], I = I0 + 6 * r * r, q = man(g, r, 0.4 + th); if (p < 0.85) q.h.forEach(([a, b]) => { const d = Math.hypot(a - q.x, b - q.y), k = Math.min(38, d - 4) / d; g.arrow(a, b, a + (q.x - a) * k, b + (q.y - b) * k, { color: "s8", lw: 3.5, head: 9 }); }); bars(g, I, L1 / I, L1); } },
+    { how: 3, title: "So the spin goes up", dur: 4.5, text: "$L$ is still 15.2. With $I$ smaller by a factor of 3.29, $\\omega$ is larger by the same factor: 3.29 turns per second.",
+      draw(g, p) { man(g, RIN, 0.4 + 4 * turn * p); bars(g, Iin, w2, L1); g.text(g.W * 0.73, g.H * 0.07, "0.735 × 20.6 = 2.415 × 6.28 = 15.2", { size: 12.5, bold: true, alpha: g.seg(p, 0.3, 0.6) }); } },
+    { how: 4, title: "Her muscles paid for it", dur: 4.5, text: "The energy of the spin rose from " + K1.toFixed(0) + " J to " + K2.toFixed(0) + " J. The difference, " + (K2 - K1).toFixed(0) + " J, is the work her arms did against the outward tug of the turning mass.",
+      draw(g, p) { man(g, RIN, 0.4 + 4 * turn * p); bars(g, Iin, w2, L1, { K: 1 }); } },
+    { how: 5, title: "A torque from outside", dur: 4.5, text: "She sets an edge on the ice, and it brakes her with 3 N m. Now $L$ falls by 3 every second: after 2 s it is 9.2 instead of 15.2, and the spin has slowed to 1.99 turns per second.",
+      draw(g, p) { const t = 2 * Math.min(1, p / 0.85), Lt = L1 - 3 * t, q = man(g, RIN, 0.4 + (L1 * t - 1.5 * t * t) / Iin); const a = L.linspace(2.6, 0.9, 24).map((z) => [q.x + 0.32 * q.S * Math.cos(z), q.y - 0.32 * q.S * Math.sin(z)]); g.line(a, { color: "s8", lw: 4 }); const e = a[23], d = a[21]; g.arrow(d[0], d[1], e[0] + (e[0] - d[0]), e[1] + (e[1] - d[1]), { color: "s8", lw: 4, head: 12 }); bars(g, Iin, Lt / Iin, Lt); g.text(q.x, g.H * 0.95, "t = " + t.toFixed(1) + " s, torque −3 N m", { size: 12.5, bold: true }); } },
+  ];
+  L.flow({ title: "Watch a skater pull in her arms", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+L.preview(ui.els.play, () => { while (t < TMAX - 1e-6) step(); ui.set("r", r, false); }, init); draw();
+</script>
+</body></html>

@@ -97,7 +97,7 @@
   G("hertz", "The SI unit of frequency: one cycle per second (Hz).", "simple-harmonic-motion");
   G("angular frequency", "The rate of an oscillation in radians per second, ω = 2π times the frequency.", "simple-harmonic-motion");
   G("reference circle", "A point moving steadily round a circle whose shadow on a line moves in simple harmonic motion.", "simple-harmonic-motion");
-  G("isochronism|isochronous", "Keeping the same period whatever the size of the swing, the property that makes springs and small pendulum swings good timekeepers.", "simple-harmonic-motion");
+  G("isochronism|isochronous", "Keeping the same period whatever the size of the swing, the property that makes springs and small pendulum swings good timekeepers.", "pendulum");
   G("balance spring|hairspring", "The fine coiled spring that makes the balance wheel of a mechanical watch swing back and forth at a steady rate.", "simple-harmonic-motion");
 
   G("wave|travelling wave|traveling wave", "A disturbance that moves through a material or a field, carrying energy and a pattern from place to place while each part only moves back and forth around its home.", "traveling-waves");
@@ -645,6 +645,31 @@
   G("law of the lever", "Two weights on a lever balance when weight times distance from the pivot is the same on both sides.", "torque-equilibrium");
   G("newton metre|newton metres|newton meter", "The unit of torque: one newton acting on a lever arm of one metre. It is not used for energy, which is measured in joules.", "torque-equilibrium");
   G("pivot|fulcrum", "The point or axis about which something turns, such as the support of a seesaw or the hinge of a door.", "torque-equilibrium");
+
+  G("moment of inertia|moments of inertia|rotational inertia", "How hard an object is to spin up about an axis: the sum of each piece of mass times the square of its distance from the axis, in kg m².", "moment-of-inertia");
+  G("rotational kinetic energy|rotational energy", "The energy of an object's spinning, half its moment of inertia times its angular velocity squared.", "moment-of-inertia");
+  G("parallel-axis rule|parallel-axis theorem", "Moving the axis a distance d away from the centre of mass adds mass times d² to the moment of inertia.", "moment-of-inertia");
+  G("rolling without slipping|roll without slipping|rolls without slipping", "Rolling in which the point touching the ground is at rest for an instant, so the speed is radius times angular velocity.", "moment-of-inertia");
+  G("flywheel|flywheels", "A heavy wheel that stores energy in its spin or smooths out a jerky drive; its mass is placed far from the axis.", "moment-of-inertia");
+  G("angular momentum", "The amount of turning of a body: moment of inertia times angular velocity, or lever arm times momentum, in kg m²/s. Only a torque from outside changes it.", "angular-momentum");
+  G("conservation of angular momentum|angular momentum conservation", "Without a torque from outside, the total angular momentum of a system stays the same, whatever its parts do to each other.", "angular-momentum");
+  G("neutron star|neutron stars", "The collapsed core of a massive star, a ball of neutrons only 10 to 20 km across with more mass than the Sun; it often spins many times a second.", "angular-momentum");
+  G("ellipse|ellipses", "A stretched circle. For every point on it the distances to two fixed points, the foci, add up to the same length.", "kepler-orbits");
+  G("semi-major axis", "Half of the longest diameter of an ellipse; it measures the size of an orbit and alone sets its period.", "kepler-orbits");
+  G("eccentricity", "How stretched an orbit is: 0 for a circle, between 0 and 1 for an ellipse, 1 or more for a path that never closes.", "kepler-orbits");
+  G("Kepler's laws|Kepler's three laws", "Planets move on ellipses with the Sun at one focus; the line to the Sun sweeps equal areas in equal times; the square of the period grows as the cube of the semi-major axis.", "kepler-orbits");
+  G("Kepler's third law", "The square of an orbit's period is proportional to the cube of its semi-major axis, with the same factor for everything that orbits the same body.", "kepler-orbits");
+  G("escape speed|escape velocity", "The speed at which a body without an engine gets away from a planet or star for good: √2 times the circular speed at that distance, 11.2 km/s from the Earth's surface.", "kepler-orbits");
+  G("circular speed", "The speed at which a body moves round a planet or star on a circle at a given distance, √(GM/r).", "kepler-orbits");
+  G("astronomical unit|astronomical units", "The mean distance between the Earth and the Sun, about 149.6 million km (symbol AU).", "kepler-orbits");
+  G("buoyant force|buoyancy", "The upward push of a fluid on anything in it, equal to the weight of the fluid displaced; it arises because the pressure is higher at the bottom than at the top.", "buoyancy");
+  G("Archimedes' principle", "The buoyant force on a body equals the weight of the fluid it displaces.", "buoyancy");
+  G("displaced fluid|fluid displaced|displaced water", "The fluid that had to make room for a body, with the same volume as the part of the body below the surface.", "buoyancy");
+  G("submerged fraction", "The part of a floating body that lies below the surface; it equals the body's density divided by the fluid's.", "buoyancy");
+  G("pendulum|pendulums", "A weight that swings from a fixed point. For small swings its period depends only on its length and on gravity.", "pendulum");
+  G("small-angle approximation|small-angle formula", "Replacing the sine of a small angle by the angle itself in radians; at 10° the error is 0.5%.", "pendulum");
+  G("physical pendulum|compound pendulum", "A swinging rigid body whose mass is spread out; its period follows from its moment of inertia and the distance of its centre of mass from the pivot.", "pendulum");
+  G("cycloid", "The curve traced by a point on the rim of a rolling wheel; a bob moving along an upside-down cycloid keeps the same period for every size of swing.", "pendulum");
 
   window.GLOSSARY = out;
 })();

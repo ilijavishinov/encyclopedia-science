@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The pendulum</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="pendulum" data-noterms="work, slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Sit on a swing. Whether you go a little way or a long way, one swing there and back takes nearly the same time. The long one covers more ground, but it starts higher up, comes down faster and makes up for it. And a grown-up on the swing beside a child keeps pace with it, although she weighs three times as much.</p>
+  <p>So what does set the pace? Only two things: how long the ropes are and how strong gravity is. That makes a pendulum a superb clock, with one small flaw. "Nearly the same time" is not "the same time". The wider the swing, the more it falls behind.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pull the bob aside and it hangs a little higher. The rod carries part of its weight. The rest, $mg\sin\theta$, pulls it back along the arc.</li>
+    <li>It swings down faster and faster. At the bottom the pull along the arc is zero, but the speed is greatest, so it shoots past.</li>
+    <li>On the other side it climbs to the same height, stops, and comes back. One complete there-and-back is the period.</li>
+    <li>For small angles the pull is proportional to the distance from the middle. That is <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a>, whose period does not depend on the size of the swing, only on the length and on $g$.</li>
+    <li>For big angles the pull is weaker than proportional, because $\sin\theta$ falls behind $\theta$. The bob is not hurried back enough, and the swing takes longer.</li>
+  </ol>
+</div>
+<h2>From Galileo's letter to the clock</h2>
+<p>In November 1602 Galileo Galilei wrote to his patron Guidobaldo del Monte about something Guidobaldo did not want to believe: that a pendulum takes the same time for wide swings as for narrow ones. He was right for small swings and wrong for large ones, and never quite admitted it. The idea was still revolutionary. Christiaan Huygens built the first pendulum clock in 1656, and the error of the best clocks fell from about 15 minutes a day to about 15 seconds.</p>
+<p>Huygens also knew the flaw. In his <i>Horologium Oscillatorium</i> (1673) he proved that a bob would keep perfect time if it moved along a cycloid instead of a circle. In practice clockmakers took the easier way out: they keep the swing small. A grandfather clock whose pendulum swings 3° to each side loses about 15 seconds a day compared with an endlessly small swing. This does no harm as long as it is always the same 3°.</p>
+$$ \alpha = -\frac{g}{\ell}\,\sin\theta $$
+<span class="fx"><b>In words:</b> the angular acceleration at each angle. The weight has the <a href="../../03-energy-momentum-rotation/torque-equilibrium/index.html">torque</a> $-mg\ell\sin\theta$ about the pivot, and the bob's <a href="../../03-energy-momentum-rotation/moment-of-inertia/index.html">moment of inertia</a> is $m\ell^2$. Divide one by the other: the mass cancels, as it does in <a href="../../02-motion-forces/free-fall/index.html">free fall</a>, and one $\ell$ is left below. The minus sign says that the pull is always back to the middle.<span class="sym">$\alpha$ — angular acceleration ($\mathrm{rad/s^2}$); $\theta$ — angle from the vertical; $\ell$ — length from the pivot to the centre of the bob (m); $g$ — acceleration of free fall ($\mathrm{m/s^2}$)</span></span>
+$$ T_0 = 2\pi\sqrt{\frac{\ell}{g}} $$
+<span class="fx"><b>In words:</b> the period of small swings. For small angles $\sin\theta \approx \theta$ (in radians), and then the formula above has the same form as for a mass on a spring, with $g/\ell$ in place of $k/m$. Four times the length means twice the period. A pendulum of 1 m takes almost exactly two seconds, one for each direction.<span class="sym">$T_0$ — period of small swings, there and back (s)</span></span>
+$$ T = T_0\left(1 + \frac{\theta_0^2}{16} + \frac{11\,\theta_0^4}{3072} + \dots\right) $$
+<span class="fx"><b>In words:</b> the true period is always a bit longer, and the excess grows with the square of the release angle: 0.05% at 5°, 0.8% at 20°, 7% at 60°, 18% at 90°. (Put the angle in <a href="../../03-energy-momentum-rotation/rotational-kinematics/index.html">radians</a>.) Close to 180°, standing on its head, the bob hardly gets going at all, and the period grows without limit.<span class="sym">$T$ — true period (s); $\theta_0$ — release angle (rad)</span></span>
+$$ T_0 = 2\pi\sqrt{\frac{I}{m g d}} $$
+<span class="fx"><b>In words:</b> for a real swinging body, whose mass is not gathered in one point. The moment of inertia $I$ about the pivot counts, and the distance $d$ from the pivot to the <a href="../../03-energy-momentum-rotation/centre-of-mass/index.html">centre of mass</a>. A uniform stick of 1 m that hangs from one end has $I = \tfrac13 m\ell^2$ and $d = \ell/2$. It swings like a point bob on a thread of only 67 cm.<span class="sym">$I$ — moment of inertia about the pivot ($\mathrm{kg\,m^2}$); $m$ — mass (kg); $d$ — distance from the pivot to the centre of mass (m)</span></span>
+<h2>Weighing the Earth's pull with a clock</h2>
+<p>Since the period depends on $g$, a pendulum measures $g$. In 1672 the astronomer Jean Richer took a good clock from Paris to Cayenne, near the equator, and found that it lost two and a half minutes a day. Gravity was weaker there. Isaac Newton explained it: the Earth spins and bulges at the equator. Later, carefully timed pendulums were used for more than two hundred years to map gravity around the world. You can try it yourself: measure the length, time 20 swings, and calculate $g = 4\pi^2\ell/T^2$. With care you come within one percent.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A heavier bob swings faster."</b> Mass drops out. Gravity pulls it harder, but it is just as much harder to move.</li>
+  <li><b>"A pendulum takes the same time however wide it swings."</b> Nearly true for small swings and clearly wrong for large ones.</li>
+  <li><b>"At the lowest point the bob is pushed the hardest."</b> There is no pull along the arc at all there. The pull is largest where the bob turns round, at least for swings up to 90°.</li>
+  <li><b>"A pendulum clock runs the same everywhere."</b> It runs slower on a mountain and near the equator, and on the Moon at two fifths of its speed.</li>
+</ul></div>
+<p><b>About the lab.</b> A point bob on a light, stiff rod (a string would go slack above 90°), without friction. The solid pendulum follows the exact equation with $\sin\theta$, computed with the velocity Verlet method in 2000 steps per small-swing period; the energy readout shows how exact this is. The hollow one is a make-believe pendulum that obeys the small-angle formula at every angle. The period is measured from the moments at which the solid bob passes the lowest point. The curve in the last chart is the exact theory (an elliptic integral). When a run would last longer than 12 seconds it is played faster.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (1 m, 60°). The solid pendulum needs 2.153 s, the formula says 2.006 s: 7.3% longer. After five swings the two are clearly out of step.</li>
+  <li>Set the angle to 5°. Now they stay together: 2.007 s, only 0.05% longer.</li>
+  <li>Change the mass from 1 kg to 5 kg. All energies are five times as large, but the period does not move.</li>
+  <li>Back at 60°, make the rod 4 m long. The period doubles to 4.306 s. Then choose the Moon with 1 m: 5.298 s.</li>
+  <li>Go to 170°. The bob hangs around near the top, and the period is 4.894 s, 2.44 times the small-swing value.</li>
+</ul></div>
+<div class="refs">References: C. Huygens, "Horologium Oscillatorium" (Paris, 1673); G. Galilei, letter to Guidobaldo del Monte, 29 November 1602, discussed in "The theoretical origins of the pendulum in the work of Galileo", Revista Brasileira de Ensino de Física; J. Richer, "Observations astronomiques et physiques faites en l'isle de Caïenne" (Paris, 1679); "Pendulum" and "Pendulum (mechanics)", Wikipedia (clock accuracy, circular error, series for the period); OpenStax, "University Physics Volume 1", section 15.4 Pendulums (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 15; NASA Space Science Data Coordinated Archive, Planetary Fact Sheets.</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c3"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+const WORLDS = { earth: ["Earth", 9.81], moon: ["Moon", 1.62], mars: ["Mars", 3.73], jupiter: ["Jupiter (cloud tops)", 25.92], own: ["own choice (slider)", 0] }, RAD = Math.PI / 180, NP = 2000, SWINGS = 5;
+const P = new L.Plot("#c", { height: 340, equal: true, xlim: [-1.3, 2.1], ylim: [-1.2, 1.2], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 190, xlim: [0, 10], ylim: [-60, 60], pad: { l: 60, r: 14, t: 26, b: 38 } });
+const R3 = new L.Plot("#c3", { height: 200, xlim: [0, 180], ylim: [1, 3], pad: { l: 60, r: 14, t: 26, b: 38 } });
+const ui = L.controls("#ctl", {
+  a0: { label: "release angle", min: 2, max: 175, step: 1, value: 60, fmt: (v) => v + "°" },
+  len: { label: "length", min: 0.1, max: 5, step: 0.05, value: 1, fmt: (v) => (+v).toFixed(2) + " m" },
+  world: { type: "select", label: "where", options: Object.fromEntries(Object.entries(WORLDS).map(([k, [n, g]]) => [k, g ? n + ", " + g + " m/s²" : n])), value: "earth" },
+  g: { label: "gravity g", min: 1, max: 26, step: 0.05, value: 9.81, fmt: (v) => (+v).toFixed(2) + " m/s²" },
+  m: { label: "mass of the bob", min: 0.1, max: 5, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " kg" },
+  btns: { type: "buttons", items: [{ label: "▶ Let go", primary: true, id: "play" }, { label: "Hold", onClick: () => { loop.stop(); t = 0; draw(); } }] },
+}, (k) => { loop.stop(); if (k === "world" && ui.v.world !== "own") ui.set("g", WORLDS[ui.v.world][1], false); if (k === "g") ui.set("world", "own", false); init(); draw(); });
+const small = (len = ui.v.len, g = ui.v.g) => 2 * Math.PI * Math.sqrt(len / g);
+function ratio(deg) { let a = 1, b = Math.cos(deg * RAD / 2); for (let i = 0; i < 12; i++) [a, b] = [(a + b) / 2, Math.sqrt(a * b)]; return 1 / a; }   // exact T / T0 (arithmetic–geometric mean)
+// velocity Verlet for θ'' = -(g/ℓ) sin θ, released from rest; every 10th step is kept
+function swing(deg, len, g, periods = SWINGS) {
+  const w2 = g / len, T0 = small(len, g), h = T0 / NP, th0 = deg * RAD, E = (th, w) => 0.5 * w * w + w2 * (1 - Math.cos(th)), E0 = E(th0, 0); let th = th0, w = 0, a = -w2 * Math.sin(th), drift = 0; const out = [[th, w]], down = [];
+  for (let n = 1; n <= NP * periods; n++) { const old = th; w += a * h / 2; th += w * h; a = -w2 * Math.sin(th); w += a * h / 2; if (old > 0 && th <= 0) down.push((n - 1 + old / (old - th)) * h); drift = Math.max(drift, Math.abs(E(th, w) / E0 - 1)); if (n % 10 === 0) out.push([th, w]); }
+  return { out, h: 10 * h, T: down.length > 1 ? down[1] - down[0] : null, drift, T0, end: T0 * periods };
+}
+const look = (s, t) => { const q = L.clamp(t / s.h, 0, s.out.length - 1), i = Math.min(s.out.length - 2, Math.floor(q)), f = q - i; return [0, 1].map((k) => s.out[i][k] * (1 - f) + s.out[i + 1][k] * f); };
+let run, t = 0;
+function init() { run = swing(ui.v.a0, ui.v.len, ui.v.g); t = 0; }
+function draw() {
+  const col = (n) => L.col(n), l = ui.v.len, g = ui.v.g, m = ui.v.m, [th, w] = look(run, t), gh = ui.v.a0 * RAD * Math.cos(2 * Math.PI * t / run.T0), S = Math.max(l, 1), at = (a) => [l * Math.sin(a), -l * Math.cos(a)];
+  P.setLimits([-1.3 * S, 2.15 * S], [-1.18 * S, 1.18 * S]); P.clear();
+  const arc = L.linspace(-ui.v.a0 * RAD, ui.v.a0 * RAD, 80); P.line(arc.map((a) => at(a)[0]), arc.map((a) => at(a)[1]), { color: col("ink2"), width: 1, dash: [3, 4] }); P.line([0, 0], [0, -l * 1.12], { color: col("ink2"), width: 1, dash: [3, 4] });
+  const g2 = at(gh), b = at(th); P.line([0, g2[0]], [0, g2[1]], { color: col("s1"), width: 1.6, dash: [5, 4] }); P.marker(g2[0], g2[1], { r: 11 });
+  P.line([0, b[0]], [0, b[1]], { color: col("ink"), width: 3 }); P.dot(b[0], b[1], { r: 8 + 3.2 * Math.sqrt(m), color: col("s2") }); P.dot(0, 0, { r: 5, color: col("ink") });
+  P.text("t = " + t.toFixed(2) + " s", 14, 20, { px: true, size: 13, weight: 700, color: col("ink") }); const rate = Math.max(1, run.end / 12); if (rate > 1.01) P.text("played " + rate.toFixed(1) + " times faster", 14, 38, { px: true, size: 11.5, color: col("ink2") });
+  if (l > 1) { P.line([-1.22 * S, -1.22 * S + 1], [-1.12 * S, -1.12 * S], { color: col("ink2"), width: 3 }); P.text("1 m", -1.22 * S + 0.5, -1.12 * S, { size: 11, align: "center", color: col("ink2"), dy: -9 }); }
+  // energy, on the right
+  const Et = m * g * l * (1 - Math.cos(ui.v.a0 * RAD)), Ep = m * g * l * (1 - Math.cos(th)), Ek = 0.5 * m * (l * w) ** 2, bx = 1.3 * S, bw = 0.8 * S, bar = (y, s, v, tn) => { P.text(s + ": " + v.toFixed(v < 10 ? 2 : 1) + " J", bx, (y + 0.14) * S, { size: 12, color: col("ink") }); P.rect(bx, (y - 0.06) * S, bx + bw * v / Et, (y + 0.06) * S, { color: col(tn), alpha: 1 }); P.ctx.strokeStyle = col("ink2"); P.ctx.lineWidth = 1; P.ctx.strokeRect(P.X(bx), P.Y((y + 0.06) * S), P.sx(bw), P.sy(0.12 * S)); };
+  bar(0.55, "energy of height", Ep, "s7"); bar(0.12, "energy of motion", Ek, "s3"); P.text("speed " + Math.abs(l * w).toFixed(2) + " m/s", bx, -0.25 * S, { size: 12.5, weight: 700, color: col("ink") }); P.text("angle " + String(Math.round(th / RAD) || 0).replace("-", "−") + "°", bx, -0.45 * S, { size: 12.5, weight: 700, color: col("ink") });
+  const ts = run.out.map((q, i) => i * run.h), A = ui.v.a0; Q.setLimits([0, run.end], [-1.12 * A, 1.12 * A]); Q.clear().axes({ xlabel: "time (s)", ylabel: "angle (degrees)", yticks: [-A, 0, A] }); Q.hline(0, { color: col("ink2"), width: 1 });
+  Q.line(ts, ts.map((z) => A * Math.cos(2 * Math.PI * z / run.T0)), { color: col("s1"), width: 1.8, dash: [6, 4] }); Q.line(ts, run.out.map((q) => q[0] / RAD), { color: col("s2"), width: 2.6 }); Q.dot(t, th / RAD, { r: 6, color: col("s2") });
+  Q.text("angle against time: the real swing falls behind", Q.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  R3.clear().axes({ xlabel: "release angle (degrees)", ylabel: "T / T₀", xticks: [0, 30, 60, 90, 120, 150, 180], yticks: [1, 1.5, 2, 2.5, 3] }); R3.hline(1, { color: col("s1"), width: 2, dash: [6, 4] });
+  const as = L.range(178); R3.clip(true); R3.line(as, as.map(ratio), { color: col("ink"), width: 2.4 }); R3.clip(false); R3.dot(A, run.T / run.T0, { r: 7, color: col("s2") }); R3.text("+" + (100 * (run.T / run.T0 - 1)).toFixed(A < 10 ? 2 : 1) + "%", A, run.T / run.T0, { size: 12, weight: 700, color: col("ink"), dx: -12, dy: -12, align: A < 25 ? "left" : "right" });
+  R3.text("the period compared with the small-swing formula (dashed)", R3.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  L.readout("#ro", { "period, measured": run.T.toFixed(3) + " s", "small-swing formula T₀": run.T0.toFixed(3) + " s", "longer by": (100 * (run.T / run.T0 - 1)).toFixed(2) + "%", "top speed": Math.sqrt(2 * g * l * (1 - Math.cos(A * RAD))).toFixed(2) + " m/s", "height at release": (l * (1 - Math.cos(A * RAD))).toFixed(3) + " m", "energy drift of the computation": run.drift < 1e-5 ? "&lt; 0.001%" : (100 * run.drift).toFixed(3) + "%" });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+L.legend("#leg", [{ label: "real pendulum (sin θ)", color: L.col("s2"), kind: "dot" }, { label: "small-angle formula", color: L.col("s1"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (t >= run.end - 1e-9) t = 0; t = Math.min(run.end, t + dt * Math.max(1, run.end / 12)); draw(); if (t >= run.end - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Let go", "⏸ Pause"]);
+
+// mechanism flow: 1 kg on a 1 m rod, released at 30°; then other lengths and angles
+(() => {
+  const g0 = 9.81, a30 = swing(30, 1, g0), short = swing(10, 0.25, g0), long = swing(10, 1, g0), wide = swing(120, 1, g0);
+  const pend = (g, x, y, S, th, o = {}) => { const bx = x + S * Math.sin(th), by = y + S * Math.cos(th); g.line([[x, y], [x, y + S * 1.12]], { color: "ink2", lw: 1, dash: [3, 4] }); if (o.a) g.line(L.linspace(-o.a, o.a, 50).map((z) => [x + S * Math.sin(z), y + S * Math.cos(z)]), { color: "ink2", lw: 1, dash: [3, 4] }); g.line([[x, y], [bx, by]], { color: "ink", lw: 3 }); g.dot(x, y, 4.5, { tone: "ink" }); g.dot(bx, by, o.r || 12, { tone: o.tone || "s2", stroke: "ink" }); return [bx, by]; };
+  const bars = (g, th, w) => { const Et = g0 * (1 - Math.cos(30 * RAD)), Ep = g0 * (1 - Math.cos(th)), Ek = 0.5 * w * w, x = g.W * 0.6, bw = g.W * 0.34; [["energy of height", Ep, "s7"], ["energy of motion", Ek, "s3"]].forEach(([s, v, tn], i) => { const y = g.H * (0.3 + 0.26 * i); g.text(x, y - 12, s + ": " + v.toFixed(2) + " J", { size: 13, bold: true, align: "left" }); g.box(x, y, bw, 18, { fill: "surface", stroke: "ink2", r: 2, lw: 1 }); g.box(x, y, Math.max(0.5, bw * v / Et), 18, { fill: tn, stroke: tn, r: 2 }); }); g.text(x, g.H * 0.84, "speed " + Math.abs(w).toFixed(2) + " m/s", { size: 14, bold: true, align: "left" }); };
+  const steps = [
+    { how: 0, title: "Pulled aside", dur: 4.5, text: "A bob of 1 kg on a 1 m rod, held at 30°. Its weight is 9.81 N. The rod carries the part along itself, 8.50 N. The part along the arc, $9.81 \\times \\sin 30° = 4.91$ N, pulls it back.",
+      draw(g, p) { const S = g.H * 0.6, x = g.W * 0.22, y = g.H * 0.08, th = 30 * RAD, [bx, by] = pend(g, x, y, S, th, { a: th }), k = 9.5, a = g.seg(p, 0.05, 0.35), b = g.seg(p, 0.35, 0.65), c = g.seg(p, 0.6, 0.9); g.arrow(bx, by, bx, by + 9.81 * k, { p: a, color: "s8", lw: 4, head: 11 }); g.arrow(bx, by, bx + 8.5 * k * Math.sin(th), by + 8.5 * k * Math.cos(th), { p: b, color: "ink2", lw: 3, head: 10 }); g.arrow(bx, by, bx - 4.905 * k * Math.cos(th), by + 4.905 * k * Math.sin(th), { p: c, color: "s3", lw: 4, head: 11 });
+        const tx = g.W * 0.6; g.text(tx, g.H * 0.3, "weight 9.81 N", { size: 13.5, bold: true, align: "left", color: "s8", alpha: a }); g.text(tx, g.H * 0.42, "along the rod 8.50 N", { size: 13.5, bold: true, align: "left", color: "ink2", alpha: b }); g.text(tx, g.H * 0.54, "back along the arc 4.91 N", { size: 13.5, bold: true, align: "left", color: "s3", alpha: c }); } },
+    { how: 1, title: "Down it goes", dur: 4, text: "It has 13.4 cm of height to lose, worth 1.31 J. At the bottom all of it is energy of motion: 1.62 m/s. (Shown in slow motion.)",
+      draw(g, p) { const [th, w] = look(a30, a30.T / 4 * Math.min(1, p / 0.9)); pend(g, g.W * 0.28, g.H * 0.08, g.H * 0.72, th, { a: 30 * RAD }); bars(g, th, w); } },
+    { how: 2, title: "Up, and back again", dur: 5.5, text: "It climbs to 30° on the other side, turns, and is back where it started after 2.041 s. That is one period.",
+      draw(g, p) { const t = a30.T * Math.min(1, p / 0.92), [th, w] = look(a30, t); pend(g, g.W * 0.28, g.H * 0.08, g.H * 0.72, th, { a: 30 * RAD }); bars(g, th, w); g.text(g.W * 0.6, g.H * 0.95, "t = " + t.toFixed(2) + " s", { size: 14, bold: true, align: "left" }); } },
+    { how: 3, title: "Length sets the pace", dur: 5.5, text: "Two small swings of 10°. The rod of 0.25 m has a quarter of the length and half of the period: 1.00 s against 2.01 s. A heavier bob would change nothing.",
+      draw(g, p) { const t = long.T * Math.min(1, p / 0.92), S = g.H * 0.68; [[g.W * 0.27, 1, long, "s2"], [g.W * 0.7, 0.25, short, "s1"]].forEach(([x, l, s, tn]) => { const [th] = look(s, t); pend(g, x, g.H * 0.08, S * l, th, { a: 10 * RAD, tone: tn, r: 11 }); g.text(x, g.H * 0.92, l + " m: " + (t / s.T).toFixed(2) + " swings", { size: 14, bold: true }); }); g.text(g.W * 0.485, g.H * 0.5, "t = " + t.toFixed(2) + " s", { size: 13.5, bold: true }); } },
+    { how: 4, title: "Big swings run slow", dur: 6, text: "The same 1 m rod, released at 10° and at 120°. When the small swing is back after 2.01 s, the big one still has more than a quarter of its time to go. It needs 2.75 s.",
+      draw(g, p) { const t = wide.T * Math.min(1, p / 0.92), S = g.H * 0.4, done = t >= long.T; [[g.W * 0.24, 10, long, "s1"], [g.W * 0.72, 120, wide, "s2"]].forEach(([x, a, s, tn]) => { const [th] = look(s, t); pend(g, x, g.H * 0.36, S, th, { a: a * RAD, tone: tn, r: 11 }); g.text(x, g.H * 0.93, a + "°: " + (t / s.T).toFixed(2) + " swings", { size: 14, bold: true }); }); g.text(g.W * 0.47, g.H * 0.08, "t = " + t.toFixed(2) + " s", { size: 13.5, bold: true }); } },
+  ];
+  L.flow({ title: "Watch a pendulum swing", steps, height: (w) => Math.max(290, Math.min(350, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

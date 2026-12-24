@@ -39,19 +39,19 @@ Conservation of momentum and collisions | in a closed system total momentum is c
 Centre of mass | the average position of mass, which moves as if all external forces acted on it | centre-of-mass
 Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius | rotational-kinematics
 Torque and static equilibrium | torque is force times lever arm; balanced objects need zero net force and zero net torque | torque-equilibrium
-Moment of inertia and rotational dynamics | rotational inertia depends on how mass is spread from the axis, and torque = I alpha
-Angular momentum and its conservation | spinning things keep L = I omega unless torqued, so pulling mass inward speeds the spin
+Moment of inertia and rotational dynamics | rotational inertia depends on how mass is spread from the axis, and torque = I alpha | moment-of-inertia
+Angular momentum and its conservation | spinning things keep L = I omega unless torqued, so pulling mass inward speeds the spin | angular-momentum
 Newton's law of universal gravitation | every mass attracts every other with a force proportional to the masses and inverse to the distance squared | universal-gravitation
-Orbits, Kepler's laws and escape velocity | planets move on ellipses, sweep equal areas in equal times, T² grows as a³, and enough launch speed escapes forever
+Orbits, Kepler's laws and escape velocity | planets move on ellipses, sweep equal areas in equal times, T² grows as a³, and enough launch speed escapes forever | kepler-orbits
 Tides | the Moon's pull differs across the Earth, stretching it into two bulges
 
 ## Fluids, oscillations, waves and sound
 Density, pressure and hydraulics | density is mass per volume; pressure is force per area, grows with depth in a fluid, and spreads undiminished through a confined fluid (Pascal) | pressure-depth
-Buoyancy and Archimedes' principle | the upward push equals the weight of displaced fluid, which decides whether things float or sink
+Buoyancy and Archimedes' principle | the upward push equals the weight of displaced fluid, which decides whether things float or sink | buoyancy
 Fluid flow and Bernoulli's equation | faster-flowing fluid has lower pressure, and narrowing a pipe speeds the flow | bernoulli
 Viscosity, laminar flow and turbulence | sticky fluids flow in smooth layers until the Reynolds number gets large and flow becomes chaotic
 Simple harmonic motion | a restoring force proportional to displacement gives a sine-shaped oscillation whose period does not depend on amplitude | simple-harmonic-motion
-The pendulum | small swings are nearly simple harmonic with period set by length and gravity; big swings run slow
+The pendulum | small swings are nearly simple harmonic with period set by length and gravity; big swings run slow | pendulum
 Damped oscillations | friction drains energy so the amplitude shrinks; heavy damping stops oscillation altogether
 Driven oscillations and resonance | pushing at the natural frequency builds huge amplitudes, limited only by damping
 Coupled oscillators and normal modes | linked oscillators trade energy, and every motion is a mix of special patterns called normal modes

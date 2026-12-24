@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Orbits, Kepler's laws and escape velocity</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="kepler-orbits" data-noterms="work, slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Throw a stone sideways and it falls to the ground in a curve. Throw it faster and the curve gets longer. Now imagine a throw so fast that the ground curves away beneath the stone as quickly as the stone falls. It keeps falling and never lands. That is an orbit: not floating, but falling around something.</p>
+  <p>How the path looks depends only on how fast and in which direction the body starts. At one particular speed it goes round in a circle. A little slower or faster and it follows a stretched circle, an ellipse. And above a certain speed gravity can still slow the body down but never stop it: it escapes.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A body moves sideways past a star. Without <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">gravity</a> it would go straight on. Gravity bends its path towards the star all the time.</li>
+    <li>At the circular speed the bending is just enough for a circle. At other speeds below the escape speed the orbit is an ellipse, and the star is not in the middle but at one focus (Kepler's first law).</li>
+    <li>Falling closer, the body speeds up; climbing away, it slows down. Potential energy and kinetic energy change into each other, and their sum stays fixed.</li>
+    <li>Fast when near and slow when far work out so that the line from star to body sweeps equal areas in equal times (second law).</li>
+    <li>A larger orbit takes longer, and by more than the longer way alone: the square of the period grows as the cube of the size (third law).</li>
+    <li>If the total energy is zero or more, no orbit closes. This happens from $\sqrt2 \approx 1.41$ times the circular speed: the escape speed.</li>
+  </ol>
+</div>
+<h2>Eight minutes of arc</h2>
+<p>For two thousand years the paths of the planets had to be built from circles. Around 1600 Johannes Kepler set out to do this for Mars, with the best observations of his time, made with the naked eye by Tycho Brahe. His best circular scheme missed them by eight minutes of arc, a quarter of the width of the full Moon. Others would have shrugged. Kepler trusted Tycho, and later wrote that these eight minutes had pointed the road to a complete reformation of astronomy. In 1609 he published the answer in his <i>Astronomia Nova</i>: the orbit is an ellipse with the Sun at a focus, and the line to the Sun sweeps out equal areas in equal times. The third law came to him on 15 May 1618 and was printed in 1619.</p>
+<p>Kepler described <i>how</i> planets move. Isaac Newton showed in 1687 <i>why</i>: all three laws follow from one force that weakens with the square of the distance. So they hold for moons, comets and satellites as well.</p>
+<h2>The three laws and the energy</h2>
+<p>An ellipse is described by two numbers. The semi-major axis $a$ is half of its longest diameter. The eccentricity $e$ says how stretched it is: 0 is a circle, and close to 1 is a very long, thin ellipse. The closest point to the Sun is at $a(1-e)$, the farthest at $a(1+e)$. Most planets have orbits you could not tell from circles by eye (Earth: $e = 0.017$), but their centres are off the Sun. Halley's comet has $e = 0.967$. It races past the Sun at 0.587 AU with 55 km/s and creeps along at 0.9 km/s at its far end, beyond Neptune. AU stands for astronomical unit, the mean distance from the Earth to the Sun, 149.6 million km.</p>
+$$ \frac{\Delta A}{\Delta t} = \frac{L}{2m} = \text{constant} $$
+<span class="fx"><b>In words:</b> the second law: the area swept per second never changes. It is the conservation of <a href="../../03-energy-momentum-rotation/angular-momentum/index.html">angular momentum</a> in disguise. Gravity pulls straight at the star, has no lever arm, and so exerts no torque. That is why an orbiting body at its closest point, half as far out as at its farthest, is exactly twice as fast there.<span class="sym">$\Delta A$ — area swept by the line star–body in the time $\Delta t$; $L$ — angular momentum of the body; $m$ — its mass</span></span>
+$$ T^2 = \frac{4\pi^2}{G M}\,a^3 $$
+<span class="fx"><b>In words:</b> the third law: four times the size means eight times the period, because $8^2 = 4^3$. The shape does not matter: a circle of radius $a$ and a thin ellipse with the same $a$ take equally long. Nor does the mass of the planet. Only the mass of the central body counts, and this makes the law a pair of scales for the sky: watch a moon, measure $a$ and $T$, and you know the mass of its planet.<span class="sym">$T$ — period, the time for one orbit (s); $a$ — semi-major axis (m); $G$ — gravitational constant; $M$ — mass of the central body (kg)</span></span>
+<table>
+<tr><th>planet</th><th>$a$ (AU)</th><th>$T$ (years)</th><th>$T^2/a^3$</th></tr>
+<tr><td>Mercury</td><td>0.387</td><td>0.241</td><td>1.00</td></tr>
+<tr><td>Venus</td><td>0.723</td><td>0.615</td><td>1.00</td></tr>
+<tr><td>Earth</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>Mars</td><td>1.524</td><td>1.881</td><td>1.00</td></tr>
+<tr><td>Jupiter</td><td>5.204</td><td>11.86</td><td>1.00</td></tr>
+</table>
+$$ E = \tfrac12 m v^2 - \frac{G M m}{r} = -\frac{G M m}{2a} $$
+<span class="fx"><b>In words:</b> the total energy is kinetic energy plus potential energy. Far from a star the potential energy is counted as zero, so closer in it is negative: the body sits in a "well" and would need energy to climb out. The sum stays the same along the whole path. If it is negative, the body is bound and its size $a$ follows from it. If it is zero or positive, the body has enough to climb out.<span class="sym">$E$ — total energy (J); $v$ — speed (m/s); $r$ — distance from the centre of the star (m)</span></span>
+$$ v_{\text{circ}} = \sqrt{\frac{GM}{r}}, \qquad v_{\text{esc}} = \sqrt{\frac{2GM}{r}} = \sqrt2\;v_{\text{circ}} $$
+<span class="fx"><b>In words:</b> the circular speed follows from setting gravity equal to the <a href="../../02-motion-forces/circular-motion/index.html">centripetal force</a>. The escape speed follows from setting the total energy to zero. The mass of the body cancels: a pebble and a spaceship need the same speed. The direction does not appear either, as long as the path does not run into the star. From the surface of the Earth the escape speed is 11.2 km/s, from the Moon 2.4 km/s, and from the Sun's gravity at our distance 42.1 km/s.<span class="sym">$v_{\text{circ}}$ — speed for a circular orbit at distance $r$; $v_{\text{esc}}$ — escape speed at distance $r$</span></span>
+<p>To leave the solar system a spacecraft need not be brought to 42 km/s from nothing. It starts from an Earth that already moves at 29.8 km/s, and launching forwards uses that. The third law also places the satellites that seem to stand still in the sky, used for television and weather pictures. A period of one turn of the Earth, 23.93 hours, requires $a = 42\,164$ km, about 35 800 km above the equator.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"In orbit there is no gravity."</b> Gravity is the only thing that keeps the body in orbit. Astronauts float because they and their ship fall together.</li>
+  <li><b>"Planets need something to push them along."</b> They need no push, only the pull towards the Sun that bends their path.</li>
+  <li><b>"The Sun is at the centre of the ellipse."</b> It is at one focus. The other focus is empty.</li>
+  <li><b>"Summer is when the Earth is closest to the Sun."</b> The Earth is closest in early January, and only 3% closer than in July. The seasons come from the tilt of its axis.</li>
+  <li><b>"A rocket must reach escape speed to get away."</b> Only if its engine then stops. With the engine running, any speed will do, at a great cost in fuel.</li>
+</ul></div>
+<p><b>About the lab.</b> The body starts 1 AU from a star that is held fixed; the mass of the body is taken to be negligible. The path is not drawn from the formulas. It is computed step by step from the inverse-square force (RK4, with steps that get shorter near the star), and the total energy is a check on it: the drift stays below one part in a million. The period is measured from this computed path and compared with Kepler's third law. The shaded slices all take the same time. The star is drawn much larger than to scale. Planets do not disturb the path here, and nothing is slowed by gas. $GM$ of the Sun is $1.32712 \times 10^{11}\ \mathrm{km^3/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (36 km/s, straight sideways): an ellipse with $e = 0.461$ that reaches out to 2.71 AU. The computed period is 2.526 years, the same as from the third law. The body is slowest at the far end, 13.3 km/s.</li>
+  <li>Press "Circular speed" (29.8 km/s): $e = 0$, and the period is 1.000 year. This is almost exactly the Earth.</li>
+  <li>Press "Escape speed" (42.1 km/s): the total energy is 0 and the path never closes. At 41 km/s it still does, but only after 29 years.</li>
+  <li>Keep 36 km/s and turn the direction by 40°. The shape changes ($e$ is now 0.733), but the energy and the period do not: still 2.526 years.</li>
+  <li>With 36 km/s straight sideways, lower the star's mass to 0.7 Suns. The same speed is now enough to escape.</li>
+</ul></div>
+<div class="refs">References: J. Kepler, "Astronomia Nova" (1609) and "Harmonices Mundi" (Linz, 1619); "Johannes Kepler" and "Kepler's planetary laws", MacTutor, University of St Andrews; I. Newton, "Philosophiae Naturalis Principia Mathematica" (1687), Book I; OpenStax, "University Physics Volume 1", sections 13.3 Gravitational potential energy and total energy, 13.4 Satellite orbits and energy and 13.5 Kepler's laws of planetary motion (2016); NASA Space Science Data Coordinated Archive, Planetary, Sun, Earth and Comet Fact Sheets (orbits, periods, escape speeds, GM of the Sun, Halley's comet).</div>
+</article>
+<aside class="lab">
+  <div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+  <div class="viz"><canvas id="c2"></canvas></div>
+  <div class="viz"><canvas id="c3"></canvas></div>
+  <div class="controls" id="ctl"></div>
+  <div id="ro"></div>
+</aside>
+</div>
+<script>
+// units: AU, years, solar masses; speeds shown in km/s, energies per kilogram in MJ/kg (= km²/s²)
+const AU = 1.495979e8, YR = 3.15576e7, GMS = 1.32712e11 * YR * YR / AU ** 3, KMS = AU / YR, RSTAR = 0.00465, SLICES = 12;
+const PLANETS = [["Mercury", 57.9, 88.0], ["Venus", 108.2, 224.7], ["Earth", 149.6, 365.2], ["Mars", 228.0, 687.0], ["Jupiter", 778.5, 4331], ["Saturn", 1432.0, 10747], ["Uranus", 2867.0, 30589], ["Neptune", 4515.0, 59800]];
+const P = new L.Plot("#c", { height: 380, equal: true, xlim: [-3, 1.5], ylim: [-1.5, 1.5], pad: { l: 6, r: 6, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, 1], ylim: [-1, 1], pad: { l: 62, r: 14, t: 26, b: 38 } });
+const R3 = new L.Plot("#c3", { height: 210, xlim: [-0.7, 2.2], ylim: [-1.1, 3.2], pad: { l: 62, r: 14, t: 26, b: 38 } });
+const vCirc = (M) => KMS * Math.sqrt(GMS * M), vEsc = (M) => Math.SQRT2 * vCirc(M);
+const ui = L.controls("#ctl", {
+  v: { label: "launch speed", min: 8, max: 60, step: 0.1, value: 36, fmt: (v) => (+v).toFixed(1) + " km/s" },
+  ph: { label: "direction (0° sideways, + away from the star)", min: -60, max: 60, step: 1, value: 0, fmt: (v) => String(v).replace("-", "−") + "°" },
+  M: { label: "mass of the star", min: 0.2, max: 3, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + (v == 1 ? " Sun" : " Suns") },
+  area: { type: "check", label: "slices swept in equal times", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Launch", primary: true, id: "play" }, { label: "Circular speed", onClick: () => preset(vCirc(ui.v.M)) }, { label: "Escape speed", onClick: () => preset(vEsc(ui.v.M)) }, { label: "Reset", onClick: () => { loop.stop(); ui.set("v", 36, false); ui.set("ph", 0, false); ui.set("M", 1, false); init(); draw(); } }] },
+}, (k) => { if (k !== "area") { loop.stop(); init(); } draw(); });
+function preset(v) { loop.stop(); ui.set("v", v, false); ui.set("ph", 0, false); init(); draw(); }
+// one RK4 step of r'' = -GM r / |r|³
+function rk(s, h, gm) {
+  const f = (q) => { const k = -gm / Math.hypot(q[0], q[1]) ** 3; return [q[2], q[3], k * q[0], k * q[1]]; }, add = (q, d, c) => q.map((z, i) => z + c * d[i]);
+  const a = f(s), b = f(add(s, a, h / 2)), c = f(add(s, b, h / 2)), d = f(add(s, c, h)); return s.map((z, i) => z + h / 6 * (a[i] + 2 * b[i] + 2 * c[i] + d[i]));
+}
+const turned = (p, q) => Math.atan2(p[0] * q[1] - p[1] * q[0], p[0] * q[0] + p[1] * q[1]);
+// follow the body once round the star, or out to 12 AU if it escapes
+function fly(v, deg, M, rOut = 12) {
+  const gm = GMS * M, u = v / KMS, a = deg * Math.PI / 180, E0 = u * u / 2 - gm, bound = E0 < -1e-9 * gm;
+  let s = [1, 0, u * Math.sin(a), u * Math.cos(a)], t = 0, ang = 0, T = null, crash = false, drift = 0; const pts = [[0, ...s]];
+  for (let n = 0; n < 30000; n++) {
+    const r = Math.hypot(s[0], s[1]); if (r < RSTAR) { crash = true; break; } if (!bound && r > rOut) break;
+    let h = Math.min(0.006 * Math.sqrt(r ** 3 / gm), bound ? 1e9 : 0.05), q = rk(s, h, gm), d = turned(s, q);
+    if (bound && ang + d >= 2 * Math.PI) { const left = 2 * Math.PI - ang; let g = h * left / d; for (let i = 0; i < 6; i++) { q = rk(s, g, gm); d = turned(s, q); g *= left / d; } q = rk(s, g, gm); t += g; pts.push([t, ...q]); T = t; break; }
+    ang += d; t += h; s = q; pts.push([t, ...s]); drift = Math.max(drift, Math.abs((s[2] ** 2 + s[3] ** 2) / 2 - gm / Math.hypot(s[0], s[1]) - E0));
+  }
+  const r = pts.map((p) => Math.hypot(p[1], p[2])), sp = pts.map((p) => KMS * Math.hypot(p[3], p[4]));
+  return { pts, r, sp, T, bound, crash, gm, E: E0 * KMS * KMS, drift: drift / Math.max(Math.abs(E0), 1e-3 * gm), a: bound ? -gm / (2 * E0) : Infinity, ecc: Math.sqrt(Math.max(0, 1 + 2 * E0 * (Math.cos(a) * u) ** 2 / gm ** 2)), tEnd: pts[pts.length - 1][0], rMin: r.reduce((x, y) => Math.min(x, y)), rMax: r.reduce((x, y) => Math.max(x, y)), vMin: sp.reduce((x, y) => Math.min(x, y)), vMax: sp.reduce((x, y) => Math.max(x, y)) };
+}
+function at(o, t) {   // state at time t: a short RK4 step from the last stored point
+  const p = o.pts; let lo = 0, hi = p.length - 1; if (t >= p[hi][0]) return p[hi].slice(1); while (hi - lo > 1) { const m = (lo + hi) >> 1; p[m][0] <= t ? (lo = m) : (hi = m); }
+  return rk(p[lo].slice(1), t - p[lo][0], o.gm);
+}
+function slices(o, n = SLICES) {   // polygons star + path, one per equal time interval, with their areas in AU²
+  const out = []; let k = 0; const dt = o.tEnd / n;
+  for (let i = 0; i < n; i++) { const poly = [at(o, i * dt).slice(0, 2)]; while (k < o.pts.length && o.pts[k][0] <= i * dt) k++; while (k < o.pts.length && o.pts[k][0] < (i + 1) * dt) { poly.push(o.pts[k].slice(1, 3)); k++; } poly.push(at(o, (i + 1) * dt).slice(0, 2));
+    let A = 0; for (let j = 1; j < poly.length; j++) A += (poly[j - 1][0] * poly[j][1] - poly[j - 1][1] * poly[j][0]) / 2; out.push({ poly, A }); }
+  return out;
+}
+let orb, sl, t = 0;
+function init() { orb = fly(ui.v.v, ui.v.ph, ui.v.M); sl = slices(orb); t = 0; }
+const yr = (v) => (v < 10 ? v.toFixed(3) : v < 100 ? v.toFixed(1) : v.toFixed(0)) + " years", au = (v) => (v < 0.1 ? v.toFixed(3) : v.toFixed(2)) + " AU", neg = (s) => String(s).replace("-", "−");
+function draw() {
+  const col = (n) => L.col(n), o = orb, s = at(o, t), sp = KMS * Math.hypot(s[2], s[3]), r = Math.hypot(s[0], s[1]);
+  const lim = Math.max(1.25, Math.min(o.rMax, 45)), near = o.pts.filter((p) => Math.hypot(p[1], p[2]) <= lim + 1e-9), xs = near.map((p) => p[1]), ys = near.map((p) => p[2]), ext = (z, g) => { let a = Math.min(...z, -0.25), b = Math.max(...z, 0.25); const m = g * (b - a); return [a - m, b + m]; };
+  P.setLimits(ext([...xs, 1], 0.08), ext(ys, 0.12)); P.clear();
+  if (ui.v.area) sl.forEach((q, i) => { const c = P.ctx; c.beginPath(); c.moveTo(P.X(0), P.Y(0)); q.poly.forEach(([x, y]) => c.lineTo(P.X(x), P.Y(y))); c.closePath(); c.fillStyle = L.rgba(col(i % 2 ? "s1" : "s4"), 0.3); c.fill(); });
+  const a = L.linspace(0, 2 * Math.PI, 120); P.line(a.map(Math.cos), a.map(Math.sin), { color: col("ink2"), width: 1, dash: [3, 4] });
+  P.line(o.pts.map((p) => p[1]), o.pts.map((p) => p[2]), { color: col("ink"), width: 2 });
+  P.line([0, s[0]], [0, s[1]], { color: col("ink2"), width: 1.5 });
+  P.dot(0, 0, { r: 10, color: col("s4") }); P.dot(1, 0, { r: 3.5, color: col("ink2") });
+  const len = 60 * sp / Math.max(30, o.vMax), k = len / P.sx(1) / Math.hypot(s[2], s[3]); P.arrow(s[0], s[1], s[0] + k * s[2], s[1] + k * s[3], { color: col("s2"), width: 3, head: 10 }); P.dot(s[0], s[1], { r: 7, color: col("s2") });
+  const kind = o.crash ? "it falls into the star" : !o.bound ? (Math.abs(o.E) < 1e-6 * vCirc(ui.v.M) ** 2 ? "parabola: it just escapes" : "hyperbola: it escapes") : o.ecc < 0.0005 ? "circle" : "ellipse";
+  P.text(kind, 14, 20, { px: true, size: 14, weight: 700, color: col(o.bound && !o.crash ? "ink" : "s8") }); P.text("t = " + yr(t), 14, 40, { px: true, size: 12, color: col("ink2") });
+  P.text(sp.toFixed(1) + " km/s at " + au(r), 14, 58, { px: true, size: 12, color: col("ink2") });
+  // energies along the way
+  const n = 160, ts = L.linspace(0, o.tEnd, n + 1), st = ts.map((z) => at(o, z)), kin = st.map((z) => KMS * KMS * (z[2] ** 2 + z[3] ** 2) / 2), pot = st.map((z) => -o.gm * KMS * KMS / Math.hypot(z[0], z[1]));
+  const top = 1.1 * Math.min(Math.max(...kin), 4 * kin[0]), bot = 1.1 * Math.max(Math.min(...pot), 4 * pot[0]);
+  Q.setLimits([0, o.tEnd], [bot, top]); Q.clear().axes({ xlabel: "time (years)", ylabel: "MJ per kg", yticks: L.niceTicks(bot, top, 5) }); Q.hline(0, { color: col("ink2"), width: 1.2 }); Q.clip(true);
+  Q.line(ts, kin, { color: col("s2"), width: 2.2 }); Q.line(ts, pot, { color: col("s1"), width: 2.2 }); Q.line(ts, kin.map((z, i) => z + pot[i]), { color: col("s3"), width: 3 });
+  Q.dot(t, sp * sp / 2, { r: 5, color: col("s2") }); Q.dot(t, -o.gm * KMS * KMS / r, { r: 5, color: col("s1") }); Q.dot(t, sp * sp / 2 - o.gm * KMS * KMS / r, { r: 5, color: col("s3") }); Q.clip(false);
+  const tot = neg((Math.abs(o.E) < 1e-3 ? 0 : o.E).toFixed(0)); Q.text("energy per kilogram: the total is " + tot + (o.bound ? ", negative, so it is bound" : ", not negative, so it is free"), Q.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  // Kepler's third law, on logarithmic scales
+  const M = ui.v.M, lg = Math.log10; R3.clear().axes({ xlabel: "semi-major axis a (AU)", ylabel: "period T (years)", xticks: [-0.301, 0, 0.699, 1, 1.699, 2], yticks: [-1, 0, 1, 2, 3], xfmt: (v) => String(Math.round(10 ** v * 10) / 10), yfmt: (v) => String(+(10 ** v).toFixed(1)) });
+  R3.clip(true); if (M !== 1) R3.line([-0.7, 2.2], [-1.05, 3.3], { color: col("ink2"), width: 1.2, dash: [5, 4] }); R3.line([-0.7, 2.2], [-1.05 - lg(M) / 2, 3.3 - lg(M) / 2], { color: col("s3"), width: 2 }); R3.clip(false);
+  PLANETS.forEach(([nm, d, T]) => { const x = lg(d / 149.6), y = lg(T / 365.2); R3.dot(x, y, { r: 4, color: col("ink2") }); if (!["Venus", "Uranus"].includes(nm)) R3.text(nm, x, y, { size: 10.5, color: col("ink2"), dx: 7, dy: 9 }); });
+  if (o.bound && !o.crash) R3.dot(lg(o.a), lg(o.T), { r: 7, color: col("s2") }); else R3.text("no period: this path does not close", 0.1, 2.75, { size: 11.5, align: "center", weight: 700, color: col("s8") });
+  R3.text("T² ∝ a³: this orbit (orange) and the Sun's planets" + (M !== 1 ? "; dashed: line for 1 Sun" : ""), R3.pl, 12, { px: true, size: 12, weight: 700, color: col("ink") });
+  const As = sl.map((q) => q.A), dg = o.rMax > 6 ? 3 : 4, ok = o.bound && !o.crash;
+  L.readout("#ro", { "eccentricity e": o.ecc < 5e-5 ? "0.000" : o.ecc.toFixed(3), "semi-major axis a": ok ? o.a.toFixed(3) + " AU" : "–", "period, measured on the path": ok ? yr(o.T) : "–", "period from T² ∝ a³": ok ? yr(Math.sqrt(o.a ** 3 * 4 * Math.PI ** 2 / o.gm)) : "–", "closest": o.crash ? "the star's surface" : au(o.rMin), "farthest": ok ? au(o.rMax) : o.crash ? "–" : "no limit", "fastest": o.vMax.toFixed(1) + " km/s", "slowest": ok ? o.vMin.toFixed(1) + " km/s" : "–",
+    "area of each slice": L.mean(As).toFixed(dg) + " AU²", "largest difference between slices": o.crash ? "–" : (100 * (Math.max(...As) / Math.min(...As) - 1)).toFixed(3) + "%", "escape speed at the start": vEsc(M).toFixed(1) + " km/s", "energy drift": o.drift < 1e-6 ? "&lt; 1 in a million" : (o.drift * 1e6).toFixed(1) + " in a million" });
+}
+P.ondraw = draw; Q.ondraw = draw; R3.ondraw = draw;
+L.legend("#leg", [{ label: "body and its velocity", color: L.col("s2"), kind: "dot" }, { label: "star", color: L.col("s4"), kind: "dot" }, { label: "circle of 1 AU", color: L.col("ink2"), kind: "dash" }, { label: "below: kinetic energy", color: L.col("s2"), kind: "line" }, { label: "potential energy", color: L.col("s1"), kind: "line" }, { label: "total", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => { if (t >= orb.tEnd - 1e-9) t = 0; t = Math.min(orb.tEnd, t + dt * orb.tEnd / 9); draw(); if (t >= orb.tEnd - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Launch", "⏸ Pause"]);
+
+// mechanism flow: launches from 1 AU around the Sun, computed with the lab's own integrator
+(() => {
+  const V = 36, o = fly(V, 0, 1), circ = fly(vCirc(1), 0, 1), slow = fly(24, 0, 1), esc = fly(vEsc(1), 0, 1, 6), sli = slices(o, 10);
+  const scene = (g, cx, cy, S) => ({ X: (x) => cx + S * x, Y: (y) => cy - S * y, S });
+  const path = (g, q, f, t0, t1, op) => { const n = 90, pts = []; for (let i = 0; i <= n; i++) { const s = at(f, t0 + (t1 - t0) * i / n); pts.push([q.X(s[0]), q.Y(s[1])]); } g.line(pts, op); };
+  const star = (g, q) => g.dot(q.X(0), q.Y(0), 10, { tone: "s4", stroke: "ink" });
+  const wide = (g) => scene(g, g.W * 0.47, g.H * 0.5, Math.min(g.H * 0.27, g.W * 0.13));
+  const steps = [
+    { how: 0, title: "Falling around", dur: 4.5, text: "At 1 AU a body starts sideways at 29.8 km/s. In 58 days (0.16 years) it would go 1 AU straight up along the dashed line. Gravity pulls it off that line, towards the star.",
+      draw(g, p) { const q = scene(g, g.W * 0.36, g.H * 0.86, g.H * 0.66), T = 1 / (2 * Math.PI), u = Math.min(1, p / 0.85) * T, s = at(circ, u), y = u / T; star(g, q); g.line([[q.X(1), q.Y(0)], [q.X(1), q.Y(1.12)]], { color: "ink2", lw: 1.5, dash: [5, 4] }); path(g, q, circ, 0, u, { color: "ink", lw: 2.5 });
+        g.dot(q.X(1), q.Y(y), 6, { fill: "surface", stroke: "ink2" }); if (y > 0.25) g.arrow(q.X(1) - 8, q.Y(y), q.X(s[0]) + 8, q.Y(s[1]), { color: "s1", lw: 3, head: 9 }); g.dot(q.X(s[0]), q.Y(s[1]), 8, { tone: "s2", stroke: "ink" });
+        g.text(q.X(1) + 14, q.Y(1.02), "without gravity", { size: 12, align: "left", color: "ink2" }); g.text(q.X(1) + 14, q.Y(0.5), "fallen towards the star:", { size: 12.5, align: "left" }); g.text(q.X(1) + 14, q.Y(0.5) + 18, Math.hypot(1 - s[0], y - s[1]).toFixed(2) + " AU", { size: 14, bold: true, align: "left" }); g.text(q.X(0.5), q.Y(0) + 16, "1 AU", { size: 11.5, color: "ink2" }); } },
+    { how: 1, title: "Circle or ellipse", dur: 5, text: "Three launches from the same point. At 29.8 km/s: a circle. Slower, 24 km/s: an ellipse that dips closer to the star. Faster, 36 km/s: one that reaches 2.71 AU. The star is always at a focus.",
+      draw(g, p) { const q = wide(g); star(g, q); [[slow, "s1", "24 km/s"], [circ, "s3", "29.8 km/s"], [o, "s2", "36 km/s"]].forEach(([f, c, s], i) => { const u = g.seg(p, 0.28 * i, 0.28 * i + 0.4); if (u > 0) { path(g, q, f, 0, f.tEnd * u, { color: c, lw: 2.5 }); const z = at(f, f.tEnd * u); g.dot(q.X(z[0]), q.Y(z[1]), 6, { tone: c, stroke: "ink" }); g.chip(g.W * 0.82, g.H * (0.3 + 0.17 * i), s, { tone: c, size: 12, alpha: Math.min(1, u * 4) }); } }); } },
+    { how: 2, title: "Fast near, slow far", dur: 5, text: "On the 36 km/s orbit the body slows to 13.3 km/s at the far end and is back at 36 km/s when it returns. What it loses in kinetic energy it gains in potential energy.",
+      draw(g, p) { const q = wide(g), t = o.tEnd * Math.min(1, p / 0.9) * 0.9999, s = at(o, t), v = KMS * Math.hypot(s[2], s[3]), r = Math.hypot(s[0], s[1]); path(g, q, o, 0, o.tEnd, { color: "ink2", lw: 1.5 }); star(g, q); const k = 1.5 * v / Math.hypot(s[2], s[3]); g.arrow(q.X(s[0]), q.Y(s[1]), q.X(s[0]) + k * s[2], q.Y(s[1]) - k * s[3], { color: "s2", lw: 3.5, head: 10 }); g.dot(q.X(s[0]), q.Y(s[1]), 7, { tone: "s2", stroke: "ink" });
+        const x = g.W * 0.72, w = g.W * 0.24; g.text(x, g.H * 0.6, "speed " + v.toFixed(1) + " km/s", { size: 13.5, bold: true, align: "left" }); g.box(x, g.H * 0.6 + 11, w * v / 36, 16, { fill: "s2", stroke: "s2", r: 2 }); g.text(x, g.H * 0.6 + 48, "distance " + r.toFixed(2) + " AU", { size: 13.5, bold: true, align: "left" }); g.box(x, g.H * 0.6 + 59, w * r / 2.72, 16, { fill: "s1", stroke: "s1", r: 2 }); } },
+    { how: 3, title: "Equal areas in equal times", dur: 5, text: "Ten slices, each swept in a tenth of the period. The near ones are short and wide, the far ones long and thin. Every one has an area of " + sli[0].A.toFixed(3) + " AU².",
+      draw(g, p) { const q = wide(g), n = 10 * Math.min(1, p / 0.9); sli.forEach((z, i) => { if (i < Math.floor(n + 1e-9)) g.line([[q.X(0), q.Y(0)], ...z.poly.map(([x, y]) => [q.X(x), q.Y(y)])], { color: "ink2", lw: 1, close: true, fill: g.a(i % 2 ? "s1" : "s4", 0.4) }); }); path(g, q, o, 0, o.tEnd, { color: "ink", lw: 1.8 }); star(g, q); const s = at(o, o.tEnd * n / 10 * 0.99999); g.line([[q.X(0), q.Y(0)], [q.X(s[0]), q.Y(s[1])]], { color: "ink", lw: 2 }); g.dot(q.X(s[0]), q.Y(s[1]), 7, { tone: "s2", stroke: "ink" });
+        const i = Math.max(0, Math.min(9, Math.ceil(n) - 1)); g.text(g.W * 0.73, g.H * 0.8, "slice " + (i + 1) + ": " + sli[i].A.toFixed(3) + " AU²", { size: 13.5, bold: true, align: "left" }); } },
+    { how: 4, title: "Larger orbit, longer year", dur: 5, text: "The circle has $a = 1$ AU and takes 1 year. The ellipse has $a = 1.855$ AU, and $1.855^3 = 6.38 = 2.526^2$: it takes 2.526 years.",
+      draw(g, p) { const q = wide(g), t = 2.526 * Math.min(1, p / 0.92); path(g, q, circ, 0, circ.tEnd, { color: "s3", lw: 2 }); path(g, q, o, 0, o.tEnd, { color: "s2", lw: 2 }); star(g, q); [[circ, "s3"], [o, "s2"]].forEach(([f, c]) => { const s = at(f, t >= 2.5259 && f === o ? f.tEnd : t % f.tEnd); g.dot(q.X(s[0]), q.Y(s[1]), 7, { tone: c, stroke: "ink" }); });
+        const x = g.W * 0.72; g.text(x, g.H * 0.22, "t = " + t.toFixed(2) + " years", { size: 14, bold: true, align: "left" }); g.text(x, g.H * 0.75, "circle: " + (t / circ.tEnd).toFixed(2) + " orbits", { size: 13, align: "left", bold: true }); g.text(x, g.H * 0.75 + 22, "ellipse: " + (t / o.tEnd).toFixed(2) + " orbits", { size: 13, align: "left", bold: true }); } },
+    { how: 5, title: "Escape", dur: 5, text: "At 42.1 km/s, $\\sqrt2$ times the circular speed, kinetic and potential energy add up to exactly zero. The body gets slower and slower but never turns round.",
+      draw(g, p) { const S = Math.min(g.H * 0.13, g.W * 0.07), q = scene(g, g.W * 0.66, g.H * 0.82, S), t = esc.tEnd * Math.min(1, p / 0.92), s = at(esc, t), v = KMS * Math.hypot(s[2], s[3]); path(g, q, circ, 0, circ.tEnd, { color: "ink2", lw: 1.3, dash: [4, 4] }); path(g, q, esc, 0, esc.tEnd, { color: "ink2", lw: 1.3 }); path(g, q, esc, 0, t, { color: "s8", lw: 2.8 }); star(g, q); g.dot(q.X(s[0]), q.Y(s[1]), 7, { tone: "s2", stroke: "ink" });
+        const x = 20, K = v * v / 2; g.text(x, 24, v.toFixed(1) + " km/s at " + Math.hypot(s[0], s[1]).toFixed(2) + " AU", { size: 13.5, bold: true, align: "left" }); g.text(x, g.H * 0.62, "kinetic +" + K.toFixed(0) + " MJ/kg", { size: 12.5, align: "left" }); g.text(x, g.H * 0.62 + 20, "potential −" + K.toFixed(0) + " MJ/kg", { size: 12.5, align: "left" }); g.chip(x, g.H * 0.62 + 46, "total 0: free", { tone: "s8", size: 12.5, align: "left" }); } },
+  ];
+  L.flow({ title: "Watch a body fall around a star", steps, height: (w) => Math.max(290, Math.min(350, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>
