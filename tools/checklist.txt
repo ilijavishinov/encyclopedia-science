@@ -19,8 +19,8 @@ Acceleration and the constant-acceleration equations | what acceleration is and 
 Free fall | every object near Earth falls with the same acceleration when air is negligible | free-fall
 Relative velocity and reference frames | motion looks different from different moving viewpoints, and velocities add as vectors
 Projectile motion | horizontal and vertical motions are independent: constant velocity sideways, free fall up and down | projectile-motion
-Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull
-Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change
+Uniform circular motion and centripetal force | moving in a circle at constant speed means accelerating toward the centre, and some real force (tension, friction, gravity) must supply that pull | circular-motion
+Newton's first law and inertia | without a net force, motion does not change, and mass measures resistance to change | inertia
 Newton's second law: F = ma | net force causes acceleration in proportion to force and inversely to mass | newtons-second-law
 Newton's third law and interaction pairs | forces come in equal and opposite pairs acting on different objects | newtons-third-law
 Weight, normal force and tension | the everyday forces of gravity, surfaces pushing back and ropes pulling, drawn on free-body diagrams | free-body-diagrams
@@ -29,12 +29,12 @@ Drag and terminal velocity | air resistance grows with speed until it balances w
 
 ## Energy, momentum, rotation and gravity
 Work | a force does work when it moves something along its direction, W = F d cos theta | work
-Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv²
+Kinetic energy and the work–energy theorem | the net work done on an object equals its change in kinetic energy, ½mv² | work-energy-theorem
 Potential energy and conservation of energy | stored energy of position converts to motion and back while the total stays constant | energy-conservation
 Springs and elastic potential energy | Hooke's law F = kx and the energy ½kx² stored in a stretched spring
 Potential energy diagrams | reading motion from an energy landscape: turning points, stable and unstable equilibria
 Power and efficiency | power is the rate of doing work; efficiency is the useful fraction of energy delivered
-Momentum and impulse | momentum p = mv changes by the impulse, force times time, so softer impacts mean smaller peak forces
+Momentum and impulse | momentum p = mv changes by the impulse, force times time, so softer impacts mean smaller peak forces | momentum-impulse
 Conservation of momentum and collisions | in a closed system total momentum is conserved; elastic collisions also keep kinetic energy | momentum-collisions
 Centre of mass | the average position of mass, which moves as if all external forces acted on it
 Rotational kinematics | angle, angular velocity and angular acceleration, and how they map to linear motion at a radius
@@ -67,7 +67,7 @@ Doppler effect and shock waves | a moving source bunches waves ahead and stretch
 Temperature and thermal equilibrium | temperature measures the average jiggling energy of particles, and objects in contact drift to the same temperature
 Heat, specific heat and calorimetry | heat is energy flowing because of a temperature difference, and different materials need different amounts to warm up | specific-heat
 Phase changes and latent heat | melting and boiling absorb energy without changing temperature, creating flat steps on a heating curve
-Heat transfer: conduction, convection and radiation | heat moves through contact, through moving fluid, and as light
+Heat transfer: conduction, convection and radiation | heat moves through contact, through moving fluid, and as light | heat-transfer
 Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting walls, and temperature sets their average kinetic energy | kinetic-theory
 The Maxwell–Boltzmann speed distribution | in a gas at a given temperature, molecular speeds spread out in a predictable curve
 Diffusion, random walks and Brownian motion | molecules wander randomly so their spread grows as the square root of time, and visible grains jiggle from molecular kicks, the evidence that atoms are real

@@ -51,27 +51,27 @@
   G("force|forces", "A push or a pull on an object, with a size (in newtons) and a direction. A net force changes how the object moves.", "newtons-second-law");
   G("net force|resultant force", "The vector sum of all the forces acting on an object. It alone decides the acceleration: a = F/m.", "newtons-second-law");
   G("mass", "How much matter an object has and how hard it is to speed up or slow down, in kilograms. It is the same everywhere, unlike weight.", "newtons-second-law");
-  G("inertia", "The tendency of an object to keep its velocity, moving or at rest, unless a net force acts. Mass measures it.", "newtons-second-law");
+  G("inertia", "The tendency of an object to keep its velocity, moving or at rest, unless a net force acts. Mass measures it.", "inertia");
   G("Newton's second law|second law of motion", "The net force on an object equals its mass times its acceleration, F = ma, and the acceleration points along the net force.", "newtons-second-law");
-  G("Newton's first law|first law of motion|law of inertia", "With no net force, an object stays at rest or keeps moving in a straight line at constant speed.", "newtons-second-law");
+  G("Newton's first law|first law of motion|law of inertia", "With no net force, an object stays at rest or keeps moving in a straight line at constant speed.", "inertia");
   G("weight", "The pull of gravity on an object: its mass times g, in newtons. About 9.81 N per kilogram at Earth's surface.", "free-body-diagrams");
   G("free-body diagram", "A sketch of one object with every force acting on it drawn as an arrow, used to find the net force.", "free-body-diagrams");
-  G("inertial frame|inertial frame of reference", "A viewpoint that is not itself accelerating; Newton's laws hold in their simple form only there.", "newtons-second-law");
+  G("inertial frame|inertial frame of reference", "A viewpoint that is not itself accelerating; Newton's laws hold in their simple form only there.", "inertia");
 
   G("energy", "The capacity to make things move or change, in joules. It comes in many forms (motion, height, heat, chemical, electrical) and its total never changes.", "energy-conservation");
   G("potential energy|gravitational potential energy", "Energy stored by position: lifting a mass m by a height h stores m g h. Only changes in it matter, so the zero level is a free choice.", "energy-conservation");
-  G("kinetic energy", "The energy of motion, one half of mass times speed squared. Twice the speed means four times the kinetic energy.", "energy-conservation");
+  G("kinetic energy", "The energy of motion, one half of mass times speed squared. Twice the speed means four times the kinetic energy.", "work-energy-theorem");
   G("thermal energy", "Energy of the random jiggling of atoms and molecules, felt as warmth. Friction turns motion into thermal energy.", "energy-conservation");
   G("conservation of energy|energy conservation|law of conservation of energy", "Energy can change from one form to another but is never created or destroyed: in a closed system the total stays the same.", "energy-conservation");
-  G("vis viva|living force", "Leibniz's name (1686) for mass times speed squared, the forerunner of kinetic energy (which is half of it).", "energy-conservation");
+  G("vis viva|living force", "Leibniz's name (1686) for mass times speed squared, the forerunner of kinetic energy (which is half of it).", "work-energy-theorem");
   G("mechanical equivalent of heat", "How much mechanical work produces a given amount of heat; Joule measured it in the 1840s. Today 1 calorie = 4.184 J.", "energy-conservation");
   G("friction", "A force between touching surfaces that opposes their sliding; it turns kinetic energy into thermal energy.", "friction");
   G("normal force", "The push of a surface on an object, at right angles to the surface. On a curved track it also supplies the force that bends the path.", "free-body-diagrams");
   G("Runge–Kutta method|RK4|Runge-Kutta", "A standard way to step a motion forward in time: it samples the rates of change four times per step and combines them, very accurate for its effort.", "energy-conservation");
 
-  G("momentum|linear momentum", "Mass times velocity, in kg m/s. It has a direction, and in a closed system its total never changes.", "momentum-collisions");
+  G("momentum|linear momentum", "Mass times velocity, in kg m/s. It has a direction, and in a closed system its total never changes.", "momentum-impulse");
   G("conservation of momentum|momentum conservation", "In a closed system, with no outside force, the total momentum stays the same, through any collision or explosion.", "momentum-collisions");
-  G("impulse", "Force times the time it acts, in newton seconds; it equals the change of momentum it causes.", "momentum-collisions");
+  G("impulse", "Force times the time it acts, in newton seconds; it equals the change of momentum it causes.", "momentum-impulse");
   G("elastic collision|perfectly elastic collision", "A collision that keeps the total kinetic energy as well as the momentum; the bodies separate as fast as they approached.", "momentum-collisions");
   G("inelastic collision|perfectly inelastic collision", "A collision in which part of the kinetic energy turns into heat, sound or deformation; in a perfectly inelastic one the bodies stick together.", "momentum-collisions");
   G("coefficient of restitution", "Speed of separation divided by speed of approach in a collision: 1 for perfectly elastic, 0 when the bodies stick together.", "momentum-collisions");
@@ -500,14 +500,14 @@
   G("thermochemistry", "The study of the heat given out or taken in by chemical reactions and changes of state.", "exo-endothermic");
   G("Hess's law|law of constant heat summation", "The enthalpy change of a reaction is the same whether it happens in one step or several, so the enthalpy changes of steps that add up to a reaction add up to its enthalpy change (G. H. Hess, 1840).", "hess-law");
   G("calorimeter|calorimeters|calorimetry", "An insulated vessel in which a reaction or process changes the temperature of a known mass of water or solution, so that its heat can be worked out; calorimetry is the measurement itself.", "specific-heat");
-  G("coffee-cup calorimeter", "A simple calorimeter of nested polystyrene cups with a lid, thermometer and stirrer; it works at constant pressure and so measures enthalpy changes.", "hess-law");
+  G("coffee-cup calorimeter", "A simple calorimeter of nested polystyrene cups with a lid, thermometer and stirrer; it works at constant pressure and so measures enthalpy changes.", "heat-transfer");
   G("bomb calorimeter", "A sealed steel vessel filled with oxygen, standing in a water bath, in which a sample is burnt to measure its heat of combustion (at constant volume).", "hess-law");
   G("state function|state functions", "A property that depends only on the present state of a system, not on how it got there, such as enthalpy, internal energy, entropy or altitude.", "hess-law");
   G("standard enthalpy of formation|standard enthalpies of formation|enthalpy of formation|enthalpies of formation|heat of formation", "The enthalpy change when one mole of a compound is made from its elements in their standard states; zero for the elements themselves.", "hess-law");
   G("enthalpy of solution|enthalpies of solution|heat of solution", "The heat taken in (positive) or given out (negative) when one mole of a substance dissolves in a solvent.", "hess-law");
   G("enthalpy of neutralisation|enthalpy of neutralization|heat of neutralisation|heat of neutralization", "The heat given out when an acid and a base react to form one mole of water; about −55.8 kJ/mol for a strong acid with a strong base.", "hess-law");
   G("specific heat capacity|specific heat", "The heat needed to warm one gram (or one kilogram) of a substance by one kelvin; 4.18 J/(g·K) for liquid water.", "specific-heat");
-  G("Newton's law of cooling", "The rule that a warm object loses heat at a rate proportional to its temperature difference from its surroundings, so the difference decays exponentially.", "hess-law");
+  G("Newton's law of cooling", "The rule that a warm object loses heat at a rate proportional to its temperature difference from its surroundings, so the difference decays exponentially.", "heat-transfer");
 
   G("Nernst potential|equilibrium potential|reversal potential", "The voltage across a membrane at which one kind of ion stops flowing in either direction, given by the Nernst equation from its concentrations inside and outside; about −90 mV for potassium in a nerve cell.", "nernst-equation");
   G("ion-selective electrode|ion-selective electrodes", "An electrode whose voltage responds mainly to one kind of ion, by about 59 mV divided by its charge for every factor of ten in concentration at 25 °C; the glass pH electrode is the best-known example.", "nernst-equation");
@@ -537,6 +537,35 @@
   G("calorie|calories|kilocalorie|thermochemical calorie", "An old unit of heat, about the energy that warms one gram of water by one degree; the thermochemical calorie is exactly 4.184 J, and a food Calorie is a kilocalorie.", "specific-heat");
   G("Dulong–Petit law|Dulong-Petit law|law of Dulong and Petit", "The rule (1819) that most solid elements need about 25 J per mole to warm by one kelvin (three times the gas constant), so specific heat times molar mass is nearly constant.", "specific-heat");
   G("method of mixtures", "Measuring a specific heat by mixing a sample at one temperature with water at another in an insulated cup and reading the final temperature.", "specific-heat");
+
+  G("thermal conduction|heat conduction", "Heat passed on through a material by its particles bumping their neighbours, without the material itself moving.", "heat-transfer");
+  G("convection|convective heat transfer", "Heat carried by a moving fluid: warmed fluid moves off, by itself (natural) or driven by wind, a pump or a fan (forced), and takes its energy along.", "heat-transfer");
+  G("thermal radiation|heat radiation", "Light, mostly infrared, that every body sends out because of its temperature; it needs no material to travel through.", "heat-transfer");
+  G("infrared", "Light with a wavelength longer than visible red, roughly 0.7 micrometres to 1 millimetre; bodies at everyday temperatures radiate mainly infrared.", "heat-transfer");
+  G("thermal conductivity|thermal conductivities", "How well a material conducts heat, in W/(m K): about 390 for copper, 0.84 for brick, 0.023 for still air.", "heat-transfer");
+  G("heat transfer coefficient|heat transfer coefficients", "The watts a surface exchanges with a fluid per square metre and per kelvin of temperature difference.", "heat-transfer");
+  G("Stefan–Boltzmann law|Stefan-Boltzmann law", "The heat a body radiates grows as the fourth power of its absolute temperature: twice as hot in kelvins, sixteen times the radiation.", "heat-transfer");
+  G("Stefan–Boltzmann constant|Stefan-Boltzmann constant", "The constant σ = 5.670 374 × 10⁻⁸ W/(m² K⁴) that gives the power radiated by each square metre of a black body at temperature T, σT⁴.", "heat-transfer");
+  G("emissivity|emissivities", "How well a surface radiates compared with a perfect emitter, from 0 to 1: near 1 for soot and skin, a few hundredths for polished metal.", "heat-transfer");
+  G("black body|blackbody|black bodies", "An ideal surface that absorbs all light falling on it and, when hot, radiates as strongly as any body at that temperature can.", "heat-transfer");
+  G("vacuum flask|Dewar flask", "A double-walled bottle with the air pumped out of the gap and silvered faces, so that hardly any heat gets through.", "heat-transfer");
+
+  G("uniform motion", "Motion in a straight line at constant speed; by Newton's first law it needs no net force.", "inertia");
+  G("inertial mass", "Mass measured by how hard a body is to speed up or slow down: force divided by acceleration.", "inertia");
+
+  G("centripetal force", "The net force towards the centre that keeps a body moving in a circle, mv²/r. It is not a new kind of force: tension, friction or gravity does the job.", "circular-motion");
+  G("centripetal acceleration", "The acceleration towards the centre of a body moving in a circle, v²/r, caused by the constant turning of its velocity.", "circular-motion");
+  G("centrifugal force", "The outward \"force\" that seems to act when you describe things from inside a turning vehicle; nothing exerts it, and it disappears when seen from the ground.", "circular-motion");
+  G("uniform circular motion|circular motion", "Motion around a circle at constant speed; the velocity keeps changing direction, so the body is accelerating all the time.", "circular-motion");
+  G("banked curve|banked road|banking angle", "A curve whose surface is tilted inwards, so that the road's own push supplies part or all of the pull towards the centre.", "circular-motion");
+
+  G("work–energy theorem|work-energy theorem", "The total work done by all the forces on a body equals the change in its kinetic energy.", "work-energy-theorem");
+  G("net work", "The sum of the work done by all the forces on a body, counting work against the motion as negative.", "work-energy-theorem");
+  G("stopping distance|stopping distances", "The distance a moving body needs to come to rest; with the same braking force it grows with the square of the speed.", "work-energy-theorem");
+  G("impulse–momentum theorem|impulse-momentum theorem", "The impulse on a body, force times time added up, equals the change of its momentum.", "momentum-impulse");
+  G("crumple zone|crumple zones", "The front or rear part of a car built to fold up in a crash: it lengthens the stop in time and distance, so the forces on the people inside are smaller.", "momentum-impulse");
+  G("newton second|newton seconds", "The unit of impulse, one newton acting for one second; the same as one kg m/s.", "momentum-impulse");
+  G("peak force", "The largest value a changing force reaches, for example during an impact; it can be many times the average.", "momentum-impulse");
 
   window.GLOSSARY = out;
 })();

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Momentum and impulse</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="momentum-impulse" data-noterms="range, slope, trough">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>Seat belts, airbags and helmets work by the physics on this page, and only when worn and fitted as intended. An airbag is built to work together with the belt, and a helmet that has taken a hard knock must be replaced: its foam can be crushed only once.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Catch a raw egg thrown to you. If you hold your hands stiff, it breaks. If you let your hands move back with it, it survives. In both cases you did the same job: the egg arrived with some motion and ended with none. The amount of motion to be taken away is its momentum, mass times velocity. You can take it away with a big force in a short time or a small force over a long time; what counts is force multiplied by time, the impulse. Stretch the time ten times and the average force drops ten times. Cushions, crumple zones, climbing ropes and bent knees are all ways of buying time.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The egg arrives with momentum $p = m v$. To stop it, all of that must be taken away.</li>
+    <li>On contact the cushion pushes back. Force times time adds up: the area under the force–time curve is the impulse, and it equals the change of momentum.</li>
+    <li>On a hard surface the egg stops within a fraction of a millisecond, so the force must be huge. The curve is a tall, thin spike.</li>
+    <li>On a soft surface the stop takes many milliseconds. The curve is low and wide, with the same area.</li>
+    <li>If the egg bounces back, the area must be bigger: first enough to stop it, then more to send it the other way.</li>
+  </ol>
+</div>
+<h2>Newton's own version of his law</h2>
+<p>Isaac Newton did not write $F = ma$. His second law of 1687 speaks of the "alteration of motion", and by motion he meant mass times velocity, today's momentum. The force he had in mind there was a blow or a push taken as a whole, which is very nearly what is now called impulse. Written this way the law suits hammers, bats and collisions, where the force changes wildly within milliseconds and nobody knows its exact course: the total effect needs only the momentum before and after. It is also the form that leads to the <a href="../../03-energy-momentum-rotation/momentum-collisions/index.html">conservation of momentum</a>, and the one that survives, with a changed formula for $p$, in Einstein's relativity.</p>
+$$ \vec p = m\,\vec v $$
+<span class="fx"><b>In words:</b> momentum is mass times velocity. It has the direction of the velocity. A 60 g egg at 4 m/s carries 0.24 kg m/s; so does a 24 kg cart creeping along at 1 cm/s. Both need the same impulse to stop, although the egg has 400 times more <a href="../../03-energy-momentum-rotation/work-energy-theorem/index.html">kinetic energy</a>.<span class="sym">$\vec p$ — momentum (kg m/s); $m$ — mass (kg); $\vec v$ — velocity (m/s)</span></span>
+$$ J = \int_{t_1}^{t_2} F\,dt = \bar F\,\Delta t = m v_2 - m v_1 $$
+<span class="fx"><b>In words:</b> cut the contact into tiny moments, multiply the force by the length of each, and add up: that is the impulse, the area under the force–time graph. It always equals the change of momentum. This is <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> added up over time. If you do not know the force moment by moment, the average force times the contact time gives the same result. Compare the <a href="../../03-energy-momentum-rotation/work-energy-theorem/index.html">work–energy theorem</a>, which adds up force over <i>distance</i> and gives the change of kinetic energy.<span class="sym">$J$ — impulse (N s, the same unit as kg m/s); $F$ — net force (N); $\bar F$ — average force (N); $\Delta t$ — contact time (s); $v_1, v_2$ — velocity before and after, with sign (m/s)</span></span>
+<h2>The peak force of a landing</h2>
+$$ F_{\text{peak}} = v\sqrt{k\,m}, \qquad x_{\max} = v\sqrt{\frac{m}{k}} $$
+<span class="fx"><b>In words:</b> model the cushion as a spring that pushes back harder the more it is squeezed. Then the largest force grows with the impact speed and with the square root of the stiffness: a cushion a hundred times softer cuts the peak force to a tenth. There is a price. The softer cushion is squeezed ten times as deep, and if it is not that thick, the egg hits the hard floor underneath. This is why a car needs a long crumple zone and a helmet thick foam.<span class="sym">$F_{\text{peak}}$ — largest force (N); $k$ — stiffness of the cushion (N/m); $m$ — mass (kg); $v$ — impact speed (m/s); $x_{\max}$ — deepest squeeze (m)</span></span>
+<p>How much can an egg take? Slowly squeezed between two plates, a hen's egg typically cracks at around 35 to 45 N, though individual eggs vary widely. In drop tests at MIT, published in 2025, eggs were let fall onto a hard surface; from a height of only 8 mm more than half of those landing upright cracked, while fewer than one in ten landing on their side did.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A cushion takes away some of the momentum change."</b> The change is the same: from $mv$ to zero. The cushion only spreads it over a longer time.</li>
+  <li><b>"Momentum is the force something hits with."</b> The same egg with the same momentum can meet 440 N or 10 N. The force depends on how quickly it is stopped.</li>
+  <li><b>"Bouncing is gentler than stopping."</b> A bounce needs up to twice the impulse, because the velocity is not only removed but reversed. That is why crumple zones are made to crush, not to spring back.</li>
+  <li><b>"Impulse and work are the same thing."</b> Force times time changes the momentum; force times distance changes the kinetic energy. Lean on a wall for a minute: plenty of impulse from your side (balanced by other forces), but no work.</li>
+</ul></div>
+<p><b>About the lab.</b> An egg hits a cushion that pushes back like a spring, $F = kx$. To let it bounce less than perfectly, the cushion springs back more stiffly than it was squeezed, so that the egg leaves at the chosen fraction of its impact speed; with 0 % the cushion is simply crushed, like the foam in a helmet, and the force drops to zero at the deepest point. The curves are exact for this model. The egg's weight (0.59 N for 60 g) is left out during the contact, since it is small compared with the impact force, and the cushion is taken to be thick enough. The hardest setting, 200 kN/m, stands for a bare floor: the give is then mostly in the egg itself. We picked this value so that a drop of 8 mm gives a peak near the cracking limit. The limit, 40 N, is a round typical value. The curves are drawn as if the egg held together; when a real egg cracks, the force collapses.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (4 m/s onto soft foam, 1 kN/m): the foam is squeezed 31 mm, the contact lasts 12.2 ms and the peak force is 31.0 N. The egg survives. The dashed curves show surfaces four times softer and harder: half and twice the peak, twice and half the time, the same area.</li>
+  <li>Slide the stiffness up to the bare floor (200 kN/m): the impulse stays at 0.240 N s, but the contact shrinks to 0.86 ms and the peak force jumps to 438.2 N.</li>
+  <li>Stay on the bare floor and reduce the speed to 0.4 m/s, a drop of 8 mm: the peak is still 43.8 N, right at the cracking limit.</li>
+  <li>Back to 4 m/s and 1 kN/m, let the egg bounce back at 50 % of its speed: the peak stays at 31.0 N but the force lasts longer, 18.3 ms, and the impulse grows to 0.360 N s.</li>
+  <li>With no bounce again, find the speed limit of this foam: at 5.0 m/s the peak is 38.7 N, at 5.2 m/s it is 40.3 N and the egg cracks.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Definition II and Law II (English translation by A. Motte, 1729); OpenStax, "University Physics Volume 1", sections 9.1 Linear momentum and 9.2 Impulse and collisions (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 9 (Centre of mass and linear momentum); "Challenging common notions on how eggs break and the role of strength versus toughness", Communications Physics (2025), doi 10.1038/s42005-025-02087-0; "Physical and mechanical characteristics of Hisex Brown hen eggs from three different housing systems", South African Journal of Animal Science 49 (2019).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const FB = 40;   // N, typical force that cracks a hen's egg
+const P = new L.Plot("#c", { height: 210, xlim: [0, 10], ylim: [0, 10], pad: { l: 8, r: 8, t: 8, b: 8 } });
+const Q = new L.Plot("#c2", { height: 240, xlim: [0, 20], ylim: [0, 80], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const K3 = new L.Plot("#c3", { height: 215, xlim: [2, 5.4], ylim: [0, 3.2], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const kOf = (lk) => Number((10 ** lk).toPrecision(2));   // stiffness in N/m, two digits
+const kfmt = (k) => (k >= 9950 ? (k / 1000).toFixed(0) : (k / 1000).toFixed(2)) + " kN/m";
+const ui = L.controls("#ctl", {
+  v: { label: "impact speed", min: 0.4, max: 8, step: 0.1, value: 4, fmt: (v) => v.toFixed(1) + " m/s (a drop of " + (v * v / 19.62 >= 0.095 ? (v * v / 19.62).toFixed(2) + " m" : (v * v / 0.01962).toFixed(0) + " mm") + ")" },
+  lk: { label: "stiffness of the surface", min: 2, max: 5.3, step: 0.1, value: 3, fmt: (v) => kfmt(kOf(v)) + (v < 2.6 ? ", very soft" : v < 3.6 ? ", soft foam" : v < 4.6 ? ", firm mat" : v < 5.25 ? ", hard" : ", bare floor") },
+  e: { label: "bounces back at", min: 0, max: 0.9, step: 0.1, value: 0, fmt: (v) => (v * 100).toFixed(0) + " % of its speed" },
+  m: { label: "mass of the egg", min: 0.04, max: 0.08, step: 0.005, value: 0.06, fmt: (v) => (v * 1000).toFixed(0) + " g" },
+  btns: { type: "buttons", items: [{ label: "▶ Drop in slow motion", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+// loading F = k x, unloading along a stiffer spring k / e^2 from the same peak force; exact quarter waves
+function hit(k, v = ui.v.v, e = ui.v.e, m = ui.v.m) {
+  const w = Math.sqrt(k / m), t1 = Math.PI / 2 / w, t2 = e * t1, Fp = v * Math.sqrt(k * m), xm = v / w;
+  return { k, t1, t2, T: t1 + t2, Fp, xm,
+    F: (t) => (t < 0 || t > t1 + t2 ? 0 : t <= t1 ? Fp * Math.sin(w * t) : Fp * Math.cos((t - t1) * w / e)),
+    x: (t) => (t < 0 ? 0 : t <= t1 ? xm * Math.sin(w * t) : e === 0 ? xm : xm * (1 - e * e) + xm * e * e * Math.cos(Math.min(t - t1, t2) * w / e)),
+    v: (t) => (t < 0 ? v : t <= t1 ? v * Math.cos(w * t) : e === 0 ? 0 : -v * e * Math.sin(Math.min(t - t1, t2) * w / e)),
+    J: m * v * (1 + e) };
+}
+let H = null, tn = 0, tA = 0, tB = 0;
+function init() { H = hit(kOf(ui.v.lk)); const span = H.T; tA = -0.7 * H.t1; tB = 2 * H.t1 + H.t2; tn = tB; H.area = L.integrate(H.F, 0, H.t1, 200) + (H.t2 > 0 ? L.integrate(H.F, H.t1, H.T, 200) : 0); }
+function impulseTo(t) { if (t <= 0) return 0; const m = ui.v.m; return m * (ui.v.v - H.v(t)); }
+const ms = (s) => (s * 1000 >= 9.95 ? (s * 1000).toFixed(1) : (s * 1000).toFixed(2)) + " ms";
+const mm = (x) => (x * 1000 >= 9.95 ? (x * 1000).toFixed(0) : (x * 1000).toFixed(1)) + " mm";
+function draw() {
+  const t = tn, F = H.F(t), cracked = H.Fp > FB && t >= Math.asin(Math.min(1, FB / H.Fp)) * H.t1 * 2 / Math.PI;
+  // scene: depths drawn on a square-root scale so that both 1 mm and 10 cm can be seen
+  P.clear(); const top = 5, dep = (x) => Math.min(4, 4 * Math.sqrt(Math.max(0, x) / 0.1)), sq = dep(H.x(t)), c = P.ctx, X = 3.4;
+  const gap = t < 0 ? -t * ui.v.v : t > H.T ? (t - H.T) * ui.v.v * ui.v.e : 0, ey = t < 0 ? top + 3.2 * (-t / -tA) : t > H.T && ui.v.e > 0 ? top - dep(H.x(H.T)) + 3 * ui.v.e * (t - H.T) / H.t1 : top - sq;
+  P.rect(0, 0, 10, 0.5, { color: L.col("ink2"), alpha: 0.8 });
+  const pts = [[0, 0.5]]; for (let i = 0; i <= 80; i++) { const x = i / 8; pts.push([x, top - sq * Math.exp(-((x - X) ** 2) / 0.8)]); } pts.push([10, 0.5]);
+  c.save(); c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(P.X(x), P.Y(y)) : c.moveTo(P.X(x), P.Y(y)))); c.closePath(); c.fillStyle = L.rgba(L.col("s1"), 0.15 + 0.5 * (ui.v.lk - 2) / 3.4); c.fill(); c.strokeStyle = L.col("s1"); c.lineWidth = 1.5; c.stroke(); c.restore();
+  const px = P.X(X), rx = 17 * Math.cbrt(ui.v.m / 0.06), ry = rx * 1.25, py = P.Y(ey) - ry;
+  c.save(); c.beginPath(); c.ellipse(px, py, rx, ry, 0, 0, 7); c.fillStyle = L.col("s4"); c.globalAlpha = 0.85; c.fill(); c.globalAlpha = 1; c.strokeStyle = L.col("ink"); c.lineWidth = 1.5; c.stroke();
+  if (cracked) { c.beginPath(); [[-1, 0.25], [-0.55, 0.0], [-0.3, 0.4], [0.05, 0.05], [0.35, 0.45], [0.6, 0.1], [0.97, 0.3]].forEach(([a, b], i) => (i ? c.lineTo(px + a * rx, py + b * ry) : c.moveTo(px + a * rx, py + b * ry))); c.lineWidth = 2.5; c.strokeStyle = L.col("s8"); c.stroke(); } c.restore();
+  if (F > 0.01 * H.Fp) { const len = 20 + 55 * Math.min(1, F / 100); c.save(); c.strokeStyle = c.fillStyle = L.col("s8"); c.lineWidth = 4; const ax = px + rx + 20, a0 = py + ry; c.beginPath(); c.moveTo(ax, a0); c.lineTo(ax, a0 - len + 8); c.stroke(); c.beginPath(); c.moveTo(ax, a0 - len); c.lineTo(ax - 7, a0 - len + 11); c.lineTo(ax + 7, a0 - len + 11); c.fill(); c.restore(); P.text(F.toFixed(0) + " N", ax + 14, a0 - len / 2, { px: true, size: 13, weight: 700, color: L.col("s8") }); }
+  P.text(cracked ? "cracked" : t >= H.T ? "still whole" : t < 0 ? "falling" : "in contact", P.X(9.8), 20, { px: true, size: 14, weight: 700, align: "right", color: cracked ? L.col("s8") : L.col("s3") });
+  P.text("squeezed by " + mm(H.x(t)), P.X(9.8), 40, { px: true, size: 12, align: "right", color: L.col("ink2") }); P.text("egg moves at " + (t > H.T ? (ui.v.e === 0 ? 0 : -ui.v.v * ui.v.e) : H.v(t)).toFixed(2) + " m/s", P.X(9.8), 58, { px: true, size: 12, align: "right", color: L.col("ink2") });
+  P.text("depth not to scale", P.X(9.8), P.Y(0.5) - 10, { px: true, size: 10.5, align: "right", color: L.col("ink2") });
+  // force against time: this surface, and one 4 times softer and 4 times harder
+  const soft = hit(H.k / 4), hard = hit(H.k * 4), tm = soft.T * 1.08; Q.setLimits([0, tm * 1000], [0, hard.Fp * 1.12]); Q.clear().axes({ xlabel: "time since contact (ms)", ylabel: "force on the egg (N)" });
+  const curve = (h, upto) => { const xs = [], ys = []; const add = (u) => { if (u <= upto) { xs.push(u * 1000); ys.push(h.F(u)); } }; for (let i = 0; i <= 120; i++) add(h.t1 * i / 120); for (let i = 1; i <= 80 && h.t2 > 0; i++) add(h.t1 + h.t2 * i / 80); if (upto >= h.T) { xs.push(h.T * 1000); ys.push(0); } return [xs, ys]; };
+  [[soft, "s3"], [hard, "s7"]].forEach(([h, col]) => { const [a, b] = curve(h, 9); Q.line(a, b, { color: L.col(col), width: 1.8, dash: [5, 4] }); });
+  const [a, b] = curve(H, Math.max(0, t)); if (a.length > 1) { Q.area(a, b, { base: 0, color: L.col("s2"), alpha: 0.3 }); Q.line(a, b, { color: L.col("s2"), width: 3 }); }
+  if (FB < hard.Fp * 1.1) { Q.hline(FB, { color: L.col("s8"), dash: [3, 4] }); Q.text("egg cracks", tm * 1000, FB, { size: 11.5, align: "right", dy: -9, color: L.col("s8") }); }
+  // peak force against stiffness (logarithmic axes)
+  const pf = (lk) => Math.log10(ui.v.v * Math.sqrt(10 ** lk * ui.v.m)); K3.clear().axes({ xlabel: "stiffness k (kN/m)", ylabel: "peak force (N)", xticks: [2, 3, 4, 5], yticks: [0, 1, 2, 3], xfmt: (v) => String(10 ** (v - 3)), yfmt: (v) => String(10 ** v) });
+  K3.clip(true); K3.rect(2, Math.log10(FB), 5.4, 3.2, { color: L.col("s8"), alpha: 0.1 }); K3.fn(pf, { from: 2, to: 5.4, color: L.col("s2"), width: 2.6 }); K3.hline(Math.log10(FB), { color: L.col("s8"), dash: [3, 4] }); K3.clip(false);
+  K3.dot(Math.log10(H.k), pf(Math.log10(H.k)), { r: 6, color: L.col("s2") }); K3.text("cracks", 2.05, Math.log10(FB), { size: 12, weight: 700, dy: -11, color: L.col("s8") });
+  L.readout("#ro", { "momentum before": (ui.v.m * ui.v.v).toFixed(3) + " kg m/s", "impulse (area)": H.area.toFixed(3) + " N s", "peak force": H.Fp.toFixed(1) + " N", "average force": (H.J / H.T).toFixed(1) + " N", "contact time": ms(H.T), "cushion squeezed by": mm(H.xm), "result": H.Fp > FB ? "cracked" : "whole", "at this moment": F.toFixed(1) + " N, impulse " + impulseTo(t).toFixed(3) + " N s" });
+}
+P.ondraw = draw; Q.ondraw = draw; K3.ondraw = draw;
+L.legend("#leg2", [{ label: "this surface", color: L.col("s2"), kind: "line" }, { label: "4 times softer", color: L.col("s3"), kind: "dash" }, { label: "4 times harder", color: L.col("s7"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "peak force at this speed", color: L.col("s2"), kind: "line" }, { label: "force that cracks an egg (about 40 N)", color: L.col("s8"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (tn >= tB) tn = tA; tn = Math.min(tB, tn + dt * (tB - tA) / 5); draw(); if (tn >= tB) return false; });
+L.playButton(ui.els.play, loop, ["▶ Drop in slow motion", "⏸ Pause"]);
+
+// mechanism flow: 60 g egg at 4 m/s; hard mat (100 kN/m) against foam (1 kN/m)
+(() => {
+  const m = 0.06, v = 4, A = hit(1e5, v, 0, m), B = hit(1e3, v, 0, m), C = hit(1e3, v, 0.5, m);
+  const egg = (g, x, y, bad) => { const c = g.ctx; c.save(); c.beginPath(); c.ellipse(x, y - 25, 20, 25, 0, 0, 7); c.fillStyle = g.c("s4"); c.fill(); c.strokeStyle = g.c("ink"); c.lineWidth = 1.5; c.stroke(); if (bad) { c.beginPath(); [[-19, 5], [-10, -2], [-4, 9], [3, 0], [10, 9], [19, 4]].forEach(([a, b], i) => (i ? c.lineTo(x + a, y - 25 + b) : c.moveTo(x + a, y - 25 + b))); c.strokeStyle = g.c("s8"); c.lineWidth = 3; c.stroke(); } c.restore(); };
+  const axes = (g, x0, y0, x1, y1, lab) => { g.line([[x0, y0], [x0, y1], [x1, y1]], { color: "axis", lw: 1.5 }); g.text((x0 + x1) / 2, y1 + 16, lab, { size: 11.5, color: "ink2" }); g.text(x0 + 4, y0 - 10, "force", { size: 11.5, color: "ink2", align: "left" }); };
+  const curve = (g, h, X, Y, u, col) => { const pts = [[X(0), Y(0)]], T = h.T * u; for (let i = 1; i <= 80; i++) { const t = T * i / 80; pts.push([X(t), Y(h.F(t * 0.99999))]); } pts.push([X(T), Y(0)]); g.line(pts, { color: col, lw: 2, fill: g.a(col, 0.35), close: true }); };
+  const steps = [
+    { how: 0, title: "Momentum arrives", dur: 3.5, text: "An egg of 60 g falls from 0.82 m and lands at 4 m/s. It brings $p = 0.06 \\times 4 = 0.24$ kg m/s, and the surface must take all of it.",
+      draw(g, p) { const y1 = g.H * 0.8, y = g.lerp(g.H * 0.32, y1, p * p); g.box(g.W * 0.2, y1, g.W * 0.6, 24, { tone: "s1", text: "surface" }); egg(g, g.W * 0.42, y); g.arrow(g.W * 0.42 + 34, y - 50, g.W * 0.42 + 34, y - 50 + 14 + 40 * p, { color: "s1", lw: 3.5 }); g.text(g.W * 0.42 + 50, y - 28, "v = " + (4 * p).toFixed(1) + " m/s", { size: 13, bold: true, align: "left", color: "s1" }); g.chip(g.W / 2, g.H * 0.1, "p = " + (0.24 * p).toFixed(2) + " kg m/s", { tone: "s2" }); } },
+    { how: 1, title: "Force times time adds up", dur: 5, text: "Foam pushes back harder the deeper it is squeezed. The area under the force curve grows, and the egg's momentum shrinks by exactly that much: 0.24, 0.12, 0.",
+      draw(g, p) { const x0 = g.W * 0.4, x1 = g.W * 0.92, y0 = g.H * 0.2, y1 = g.H * 0.78, X = (t) => g.lerp(x0, x1, t / 0.0135), Y = (F) => g.lerp(y1, y0, F / 34), t = B.T * p; axes(g, x0, y0, x1, y1, "time"); if (p > 0.01) curve(g, B, X, Y, p, "s2");
+        const J = m * (v - B.v(t)); g.text(X(0.0095), y1 - 24, "area " + J.toFixed(2) + " N s", { size: 13, bold: true, color: "ink" }); const yb = g.H * 0.55, d = 34 * B.x(t) / B.xm, ex = g.W * 0.18; g.line([[ex - 70, g.H * 0.8], [ex - 70, yb], [ex - 34, yb], [ex - 16, yb + d], [ex + 16, yb + d], [ex + 34, yb], [ex + 70, yb], [ex + 70, g.H * 0.8]], { color: "s1", lw: 2, fill: g.a("s1", 0.25), close: true }); egg(g, ex, yb + d); g.text(ex, g.H * 0.8 + 18, "momentum left " + (0.24 - J).toFixed(2), { size: 12.5, bold: true, color: "s2", max: g.W * 0.36 }); } },
+    { how: 2, title: "Hard surface: a spike", dur: 4.5, text: `On a hard mat (100 kN/m) the egg stops in ${(A.T * 1000).toFixed(1)} ms. To collect 0.24 N s in so little time the force must climb to ${A.Fp.toFixed(0)} N. The egg cracks at about 40 N.`,
+      draw(g, p) { const x0 = g.W * 0.36, x1 = g.W * 0.92, y0 = g.H * 0.16, y1 = g.H * 0.8, X = (t) => g.lerp(x0, x1, t / 0.014), Y = (F) => g.lerp(y1, y0, F / 330); axes(g, x0, y0, x1, y1, "time (0 to 14 ms)"); if (p > 0.02) curve(g, A, X, Y, g.seg(p, 0, 0.6) || 0.01, "s8"); g.line([[x0, Y(40)], [x1, Y(40)]], { color: "s8", lw: 1.5, dash: [4, 4] }); g.text(x1, Y(40) - 10, "cracks: 40 N", { size: 12, align: "right", color: "s8" }); if (p > 0.6) g.text(X(A.T) + 12, Y(A.Fp) + 8, A.Fp.toFixed(0) + " N", { size: 14, bold: true, align: "left", color: "ink" });
+        g.box(g.W * 0.06, y1, g.W * 0.22, 14, { tone: "s1", fill: "s1" }); egg(g, g.W * 0.17, y1, p > 0.3); } },
+    { how: 3, title: "Soft surface: low and wide", dur: 5, text: `On foam a hundred times softer (1 kN/m) the stop takes ${(B.T * 1000).toFixed(1)} ms, ten times longer, and the peak is ${B.Fp.toFixed(0)} N, ten times lower. The two areas are equal: 0.24 N s. The egg survives.`,
+      draw(g, p) { const x0 = g.W * 0.36, x1 = g.W * 0.92, y0 = g.H * 0.16, y1 = g.H * 0.8, X = (t) => g.lerp(x0, x1, t / 0.014), Y = (F) => g.lerp(y1, y0, F / 330); axes(g, x0, y0, x1, y1, "time (0 to 14 ms)"); curve(g, A, X, Y, 1, "axis"); if (p > 0.02) curve(g, B, X, Y, g.seg(p, 0, 0.7) || 0.01, "s2"); g.line([[x0, Y(40)], [x1, Y(40)]], { color: "s8", lw: 1.5, dash: [4, 4] }); g.text(x1, Y(40) - 10, "cracks: 40 N", { size: 12, align: "right", color: "s8" }); if (p > 0.7) g.text(X(0.0075), Y(31) - 34, "peak 31 N, same area", { size: 13, bold: true, color: "ink" });
+        const d = 26 * g.seg(p, 0, 0.7), ex = g.W * 0.17, yb = y1 - 46; g.line([[ex - 66, y1 + 14], [ex - 66, yb], [ex - 32, yb], [ex - 15, yb + d], [ex + 15, yb + d], [ex + 32, yb], [ex + 66, yb], [ex + 66, y1 + 14]], { color: "s1", lw: 2, fill: g.a("s1", 0.25), close: true }); egg(g, ex, yb + d); } },
+    { how: 4, title: "A bounce costs extra", dur: 5, text: "If the foam throws the egg back at half its speed, 2 m/s, it must first take 0.24 and then give 0.12 the other way: the impulse is 0.36 N s, half as much again.",
+      draw(g, p) { const x0 = g.W * 0.4, x1 = g.W * 0.92, y0 = g.H * 0.2, y1 = g.H * 0.78, X = (t) => g.lerp(x0, x1, t / 0.0195), Y = (F) => g.lerp(y1, y0, F / 34); axes(g, x0, y0, x1, y1, "time"); const u = g.seg(p, 0, 0.8), t = C.T * u; if (u > 0.01) { curve(g, C, X, Y, u, "s7"); curve(g, { T: Math.min(t, C.t1), F: C.F }, X, Y, 1, "s2"); }
+        if (t > C.t1 * 0.8) g.text(X(C.t1 * 0.66), y1 - 26, "stop 0.24", { size: 12.5, bold: true, color: "ink" }); if (u > 0.95) g.text(X(C.t1 + C.t2 * 0.4), y1 - 26, "+0.12", { size: 12.5, bold: true, color: "ink" });
+        const ex = g.W * 0.18, yb = g.H * 0.58, d = 34 * C.x(t) / C.xm, up = 60 * g.seg(p, 0.8, 1); g.line([[ex - 70, g.H * 0.8], [ex - 70, yb], [ex - 34, yb], [ex - 16, yb + d], [ex + 16, yb + d], [ex + 34, yb], [ex + 70, yb], [ex + 70, g.H * 0.8]], { color: "s1", lw: 2, fill: g.a("s1", 0.25), close: true }); egg(g, ex, yb + d - up); if (up > 5) g.arrow(ex + 34, yb + d - up, ex + 34, yb + d - up - 40, { color: "s1", lw: 3 }); g.text(ex, g.H * 0.8 + 18, up > 5 ? "leaves at 2 m/s" : "", { size: 12.5, bold: true, color: "s1" }); } },
+  ];
+  L.flow({ title: "Watch an egg being stopped", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

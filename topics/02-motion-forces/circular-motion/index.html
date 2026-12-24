@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uniform circular motion and centripetal force</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="circular-motion" data-noterms="range, slope, tension, period">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>The lab is a simplified model, not a guide to how fast a real bend can be driven. Real grip changes within metres (leaves, water, ice, worn tyres), and braking uses up part of it. Slow down before the bend, and never test the limit on a public road.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Whirl a ball on a string around your head. The ball "wants" to fly straight on, as <a href="../../02-motion-forces/inertia/index.html">Newton's first law</a> says; you feel yourself pulling it inwards all the time, bending its path into a circle. Let go, and it flies off in a straight line, along the direction it was just moving. The speed never changed, but the direction did, and changing direction is acceleration too. So everything that goes in a circle is being accelerated towards the centre, and something real has to do the pulling: a string, a rail, the grip of the tyres, gravity. Faster motion or a tighter circle needs a harder pull.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>With no force on it, a moving ball goes straight on at constant speed.</li>
+    <li>A string pulls the ball towards the centre. The pull is at right angles to the motion, so it turns the ball without speeding it up or slowing it down.</li>
+    <li>Compare the velocity now and a moment later: same length, new direction. The difference between the two arrows points to the centre. That is the centripetal acceleration, $a = v^2/r$.</li>
+    <li>The pull needed is $F = m v^2/r$: twice the speed needs four times the force, half the radius needs twice the force.</li>
+    <li>If the string breaks, or the grip gives out, the pull is gone and the ball leaves along the tangent, straight on.</li>
+  </ol>
+</div>
+<h2>From a pendulum clock to the Moon</h2>
+<p>Christiaan Huygens worked out the strength of the pull in 1659, while studying pendulums. He published thirteen propositions about it, without proofs, at the end of his book on the pendulum clock, <i>Horologium Oscillatorium</i> (1673); the proofs appeared only after his death, in 1703. Huygens took the viewpoint of the whirling body and called the outward tug it feels <i>vis centrifuga</i>, "centre-fleeing force". Isaac Newton turned the picture round in 1684: what acts on the body is a pull <i>inwards</i>, which he named <i>vis centripeta</i>, "centre-seeking force". With it he could ask what pulls the Moon round the Earth, and the answer became the <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">law of gravitation</a>.</p>
+<p>The same rule sizes motorway bends and railway curves, tells how fast a washing machine must spin, sets the orbits of satellites and keeps particles on track in accelerators.</p>
+$$ a_c = \frac{v^2}{r} = \frac{4\pi^2 r}{T^2} $$
+<span class="fx"><b>In words:</b> the acceleration towards the centre is the speed squared divided by the radius. Why squared? Going twice as fast, the velocity arrow has to be turned twice as quickly, and the arrow being turned is twice as long. The second form uses the time $T$ of one lap instead of the speed, since $v = 2\pi r/T$. The size of the acceleration stays the same all the way round, but its direction keeps changing, so the formulas for <a href="../../02-motion-forces/constant-acceleration/index.html">constant acceleration</a> do not apply.<span class="sym">$a_c$ — centripetal acceleration ($\mathrm{m/s^2}$); $v$ — speed (m/s); $r$ — radius of the circle (m); $T$ — time for one lap (s)</span></span>
+$$ F_c = m\,\frac{v^2}{r} $$
+<span class="fx"><b>In words:</b> by <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> the net force towards the centre must be the mass times that acceleration. "Centripetal force" is not a new kind of force. It is a job, and an ordinary force does it: the string's tension for the ball, <a href="../../02-motion-forces/friction/index.html">static friction</a> for a car, gravity for the Moon, the wall's push in a spin dryer. The pull is always at right angles to the motion, so it does no <a href="../../03-energy-momentum-rotation/work/index.html">work</a> and the speed stays the same.<span class="sym">$F_c$ — net force towards the centre (N); $m$ — mass (kg)</span></span>
+$$ m\,\frac{v^2}{r} \le \mu_s m g \quad\Longrightarrow\quad v_{\max} = \sqrt{\mu_s\,g\,r} $$
+<span class="fx"><b>In words:</b> on a flat bend only the friction of the tyres can pull the car inwards, and friction has a ceiling. Setting the two equal gives the highest speed at which the car can still follow the bend. The mass cancels: a loaded lorry needs more pull, but its weight also gives it more friction. The radius counts only as a square root, so a bend four times as wide allows only twice the speed.<span class="sym">$\mu_s$ — coefficient of static friction (no unit); $g = 9.81\,\mathrm{m/s^2}$; $v_{\max}$ — highest speed for the bend (m/s)</span></span>
+$$ \tan\theta = \frac{v^2}{r\,g} $$
+<span class="fx"><b>In words:</b> tilt the road by this angle and a car at speed $v$ needs no friction at all: the road's push, at right angles to the surface, now leans inwards and supplies the pull by itself. This is why fast curves, railway tracks and cycling tracks are banked, and why aircraft and cyclists lean into a turn. At 25 m/s on a 200 m curve it comes to 17.7°.<span class="sym">$\theta$ — banking angle of the road; $v$ — the speed for which the curve is designed</span></span>
+<h2>Is there a centrifugal force?</h2>
+<p>In a car on a left-hand bend you feel pressed against the right-hand door. Seen from the roadside, nothing pushes you outwards: your body tries to go straight on, the car turns left, and the door comes in your way and pushes you <i>inwards</i>. If you insist on describing everything from inside the turning car, which is not an <a href="../../02-motion-forces/inertia/index.html">inertial frame</a>, you must add an outward "centrifugal force" $mv^2/r$ to make the sums work. It is a bookkeeping force: nothing exerts it, and it vanishes as soon as you look from the roadside.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Steady speed means no acceleration."</b> Velocity has a direction. Turning it is acceleration, even if the speedometer does not move.</li>
+  <li><b>"When the string breaks, the ball flies straight outwards."</b> It flies off along the tangent, in the direction it was moving at that moment. Tick "black ice" and watch the car.</li>
+  <li><b>"Centripetal force is one more force to draw."</b> In a <a href="../../02-motion-forces/free-body-diagrams/index.html">free-body diagram</a> draw only real forces, such as tension, friction and gravity. Their sum must come out as $mv^2/r$ towards the centre.</li>
+  <li><b>"Satellites stay up because centrifugal force balances gravity."</b> If the forces balanced, the satellite would go straight on. Gravity alone acts, unbalanced, and it is what bends the path. At the space station's height (about 400 km, $r = 6771$ km) the pull gives 8.69 $\mathrm{m/s^2}$, and $\sqrt{a_c r} = 7.67$ km/s is indeed its speed.</li>
+</ul></div>
+<p><b>About the lab.</b> A car seen from above tries to follow a circular lane on level ground at constant speed. The only sideways force is tyre friction, at most $\mu m g$, always at right angles to the motion. If the lane needs more than that, the car turns as tightly as the friction allows and drifts wide, on a circle of radius $v^2/(\mu g)$. Real cars also lose speed when they slide, and may spin; the lab leaves that out. The path is exact for this model: circular arcs and straight lines. Rough values of $\mu$: 1.0 for rubber on dry concrete, 0.7 on wet concrete (0.7 is also the sliding value on dry concrete), and 0.1 or less on ice.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (50 m bend, 15 m/s, μ = 0.7): the lane needs 5.40 kN towards the centre and the tyres could give up to 8.24 kN, so the car holds. Raise the speed: at 18.5 m/s it still holds, at 19.0 m/s it does not. The limit is 18.53 m/s.</li>
+  <li>Set 30 m/s, twice the default speed. The pull needed is four times as large, 21.60 kN. The friction still gives only 8.24 kN, enough for a circle of 131 m, and the car sails off the road.</li>
+  <li>Make the car 3000 kg: it needs 13.50 kN at 15 m/s, but its friction limit has risen to 20.60 kN too. The highest speed is still 18.53 m/s.</li>
+  <li>Lower the grip to 0.10 (ice): the limit drops to 7.00 m/s, 25 km/h. A bend of 200 m radius, four times wider, allows 14.01 m/s, only twice as much.</li>
+  <li>Back to the defaults, tick "black ice" and press ▶: after a quarter turn the pull vanishes, and the car goes straight on along the tangent at an unchanged 15 m/s. It does not fly outwards from the centre.</li>
+</ul></div>
+<div class="refs">References: C. Huygens, "Horologium Oscillatorium" (Paris, 1673), part V, and "De vi centrifuga" (written 1659, published 1703); I. Newton, "De motu corporum in gyrum" (manuscript, 1684) and "Philosophiae Naturalis Principia Mathematica" (1687), Definition V and Book I, Proposition 4; OpenStax, "University Physics Volume 1", sections 4.4 Uniform circular motion, 6.2 Friction and 6.3 Centripetal force (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 4 and 6.</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81;
+const P = new L.Plot("#c", { height: 380, xlim: [-1.7, 1.7], ylim: [-1.3, 1.3], pad: { l: 8, r: 8, t: 8, b: 8 }, equal: true });
+const Q = new L.Plot("#c2", { height: 240, xlim: [0, 40], ylim: [0, 20], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  r: { label: "radius of the bend r", min: 10, max: 200, step: 5, value: 50, fmt: (v) => v + " m" },
+  v: { label: "speed v", min: 2, max: 40, step: 0.5, value: 15, fmt: (v) => v.toFixed(1) + " m/s (" + (v * 3.6).toFixed(0) + " km/h)" },
+  mu: { label: "grip: friction coefficient μ", min: 0.05, max: 1.2, step: 0.05, value: 0.7, fmt: (v) => v.toFixed(2) },
+  m: { label: "mass of the car", min: 800, max: 3000, step: 100, value: 1200, fmt: (v) => v + " kg" },
+  ice: { type: "check", label: "black ice after a quarter turn (no grip at all)", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Drive", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let S = null, idx = 0;
+// path in small exact arcs: turning rate = (sideways acceleration)/v, at most mu g / v
+function init() {
+  const { r, v, mu, m, ice } = ui.v, need = v * v / r, have = mu * G, T = 2 * Math.PI * r / v, n = 720, dt = T / n;
+  const holds = need <= have * (1 + 1e-9); let x = 0, y = -r, h = 0; const path = [{ x, y, h, a: Math.min(need, have), t: 0 }];
+  for (let i = 1; i <= n; i++) {
+    const onIce = ice && i > n / 4, a = onIce ? 0 : Math.min(need, have), w = a / v;
+    if (w > 0) { x += v / w * (Math.sin(h + w * dt) - Math.sin(h)); y -= v / w * (Math.cos(h + w * dt) - Math.cos(h)); h += w * dt; } else { x += v * dt * Math.cos(h); y += v * dt * Math.sin(h); }
+    path.push({ x, y, h, a, t: i * dt });
+    if ((holds && !ice && i >= n) || Math.abs(x) > 1.75 * r || Math.abs(y) > 1.75 * r) break;
+  }
+  S = { r, v, mu, m, need, have, T, holds, ice, path }; idx = holds && !ice ? Math.round(n * 0.1) : path.length - 1;
+  if (!(holds && !ice)) { let k = path.findIndex((q) => Math.abs(q.x) > 1.3 * r || Math.abs(q.y) > 1.1 * r); if (k > 0) idx = k; }
+}
+function draw() {
+  const { r, v, need, have, path, m, mu } = S, q = path[Math.min(path.length - 1, Math.floor(idx))], c = P.ctx;
+  P.setLimits([-1.7 * r, 1.7 * r], [-1.3 * r, 1.3 * r]); P.clear();
+  const cx = P.X(0), cy = P.Y(0), R = Math.abs(P.X(r) - cx), lane = Math.max(16, R * 0.17);
+  c.save(); c.strokeStyle = L.col("neutral"); c.lineWidth = lane; c.beginPath(); c.arc(cx, cy, R, 0, 7); c.stroke();
+  c.strokeStyle = L.col("ink2"); c.lineWidth = 1; [-1, 1].forEach((s) => { c.beginPath(); c.arc(cx, cy, R + s * lane / 2, 0, 7); c.stroke(); }); c.restore();
+  P.dot(0, 0, { r: 3, color: L.col("ink2") }); P.text("centre", 0, 0, { size: 11, dx: 8, color: L.col("ink2") });
+  P.clip(true);
+  P.polyline(path.slice(0, Math.floor(idx) + 1).map((p) => [p.x, p.y]), { color: L.col("s2"), width: 2.5 });
+  const ch = Math.cos(q.h), sh = Math.sin(q.h), lenV = r * (0.18 + 0.5 * v / 40), kA = r * 0.75 / Math.max(need, have);
+  P.arrow(q.x, q.y, q.x + ch * lenV, q.y + sh * lenV, { color: L.col("s1"), width: 3.5, head: 11 });
+  if (need > q.a * 1.001) { P.line([q.x, q.x - sh * need * kA], [q.y, q.y + ch * need * kA], { color: L.col("s8"), width: 2, dash: [5, 4] }); }
+  if (q.a > 0) P.arrow(q.x, q.y, q.x - sh * q.a * kA, q.y + ch * q.a * kA, { color: L.col("s3"), width: 3.5, head: 11 });
+  c.save(); c.translate(P.X(q.x), P.Y(q.y)); c.rotate(-q.h); const w = lane * 0.42, l = lane * 0.85; c.fillStyle = L.col("s2"); c.strokeStyle = L.col("ink"); c.lineWidth = 1.2; c.fillRect(-l / 2, -w / 2, l, w); c.strokeRect(-l / 2, -w / 2, l, w); c.restore();
+  P.clip(false);
+  const gone = q.a < need * 0.999, msg = !gone ? "friction supplies the pull: the car stays on the circle" : q.a === 0 ? "no pull: straight on along the tangent" : "too little grip: the car drifts wide";
+  P.text(msg, 14, 20, { px: true, size: 12.5, weight: 700, color: gone ? L.col("s8") : L.col("s3") });
+  // needed and available force against speed
+  const vmax = Math.sqrt(mu * G * r), top = Math.max(1.5 * mu * m * G, 1.15 * m * need) / 1000, vx = Math.min(45, Math.max(vmax, v) * 1.3);
+  Q.setLimits([0, vx], [0, top]); Q.clear().axes({ xlabel: "speed (m/s)", ylabel: "force (kN)" }); Q.clip(true);
+  Q.fn((u) => m * u * u / r / 1000, { from: 0, to: vx, color: L.col("s8"), width: 2.6 }); Q.hline(mu * m * G / 1000, { color: L.col("s3"), dash: [6, 4], width: 2 }); Q.vline(vmax, { color: L.col("ink2"), dash: [3, 4] }); Q.clip(false);
+  Q.text("limit " + vmax.toFixed(1) + " m/s", vmax, 0, { size: 11.5, dx: vmax > vx * 0.75 ? -6 : 6, align: vmax > vx * 0.75 ? "right" : "left", dy: -12, color: L.col("ink2") });
+  Q.dot(v, m * need / 1000, { r: 6, color: L.col("s8") });
+  L.readout("#ro", { "acceleration needed v²/r": need.toFixed(2) + " m/s² (" + (need / G).toFixed(2) + " g)", "pull needed mv²/r": (m * need / 1000).toFixed(2) + " kN", "friction can give μmg": (m * have / 1000).toFixed(2) + " kN",
+    "highest speed √(μgr)": vmax.toFixed(2) + " m/s (" + (vmax * 3.6).toFixed(0) + " km/h)", "time for one lap": S.T.toFixed(1) + " s", "tightest circle at this speed": (v * v / have).toFixed(1) + " m" });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "velocity", color: L.col("s1"), kind: "line" }, { label: "pull of the friction", color: L.col("s3"), kind: "line" }, { label: "pull the lane would need", color: L.col("s8"), kind: "dash" }, { label: "path", color: L.col("s2"), kind: "line" }]);
+L.legend("#leg2", [{ label: "pull needed, mv²/r", color: L.col("s8"), kind: "line" }, { label: "most the friction can give, μmg", color: L.col("s3"), kind: "dash" }]);
+let fresh = true;
+const loop = L.loop((dt) => { if (fresh || idx >= S.path.length - 1) { idx = 0; fresh = false; } idx = Math.min(S.path.length - 1, idx + dt * 720 / 7); draw(); if (idx >= S.path.length - 1) { fresh = true; return false; } });
+L.playButton(ui.els.play, loop, ["▶ Drive", "⏸ Pause"]);
+
+// mechanism flow: 0.2 kg ball on a 0.5 m string at 4 m/s
+(() => {
+  const geo = (g) => ({ cx: g.W / 2, cy: g.H * 0.52, R: Math.min(g.H * 0.36, g.W * 0.22) });
+  const at = (o, a) => [o.cx + o.R * Math.cos(a), o.cy - o.R * Math.sin(a)];
+  const circ = (g, o, col = "axis") => g.ring(o.cx, o.cy, o.R, { tone: col, lw: 1.5, dash: [4, 5] });
+  const ball = (g, x, y) => g.dot(x, y, 11, { tone: "s2" });
+  const steps = [
+    { how: 0, title: "No pull: straight on", dur: 3.5, text: "A ball of 0.2 kg moves at 4 m/s with no force on it. It goes straight on at constant speed: Newton's first law.",
+      draw(g, p) { const o = geo(g), y = o.cy, x0 = g.W * 0.12, x1 = g.W * 0.75, x = g.lerp(x0, x1, p); for (let k = 0; k <= 5; k++) if (k / 5 <= p + 1e-6) g.dot(g.lerp(x0, x1, k / 5), y, 6, { tone: "s2", alpha: 0.35 }); ball(g, x, y); g.arrow(x + 13, y, x + 85, y, { color: "s1", lw: 3.5 }); g.text(x + 50, y - 18, "4 m/s", { size: 12.5, bold: true, color: "s1" }); } },
+    { how: 1, title: "The string pulls inwards", dur: 5, text: "Now a 0.5 m string holds it. The pull is always towards the centre and at right angles to the motion: it turns the ball but never changes its speed.",
+      draw(g, p) { const o = geo(g), a = -Math.PI / 2 + 2 * Math.PI * 0.85 * p, [x, y] = at(o, a); circ(g, o); g.dot(o.cx, o.cy, 4, { tone: "ink2" }); g.line([[o.cx, o.cy], [x, y]], { color: "ink2", lw: 1.5 });
+        g.arrow(x, y, g.lerp(x, o.cx, 0.6), g.lerp(y, o.cy, 0.6), { color: "s3", lw: 4 }); g.arrow(x, y, x - 70 * Math.sin(a), y - 70 * Math.cos(a), { color: "s1", lw: 3.5 }); ball(g, x, y);
+        g.text(o.cx - o.R - 26, o.cy - 10, "pull", { size: 12.5, bold: true, color: "s3", align: "right" }); g.text(o.cx - o.R - 26, o.cy + 10, "velocity", { size: 12.5, bold: true, color: "s1", align: "right" }); } },
+    { how: 2, title: "Same length, new direction", dur: 5, text: "Take the velocity now and a moment later and draw both arrows from one point. The change, from tip to tip, points to the centre. Per second it is $a = v^2/r = 16/0.5 = 32\\,\\mathrm{m/s^2}$.",
+      draw(g, p) { const o = geo(g); o.cx = g.W * 0.28; circ(g, o); g.dot(o.cx, o.cy, 4, { tone: "ink2" }); const a1 = 0.25, a2 = 0.95, len = 62;
+        [[a1, "s1"], [a2, "s7"]].forEach(([a, col], i) => { const s = g.seg(p, i * 0.2, 0.2 + i * 0.2); if (s <= 0) return; const [x, y] = at(o, a); g.arrow(x, y, x - len * s * Math.sin(a), y - len * s * Math.cos(a), { color: col, lw: 3.5 }); ball(g, x, y); });
+        const ox = g.W * 0.8, oy = g.H * 0.74, L2 = Math.min(130, g.H * 0.45), tip = (a) => [ox - L2 * Math.sin(a), oy - L2 * Math.cos(a)], s = g.seg(p, 0.45, 0.65), d = g.seg(p, 0.7, 0.95);
+        if (s > 0) { const A = tip(a1), B = tip(a2); g.arrow(ox, oy, A[0], A[1], { color: "s1", lw: 3.5, p: s }); g.arrow(ox, oy, B[0], B[1], { color: "s7", lw: 3.5, p: s }); g.text(A[0] + 14, A[1], "now", { size: 12, bold: true, color: "s1", align: "left" }); g.text(B[0] - 6, B[1] + 18, "later", { size: 12, bold: true, color: "s7", align: "right" });
+          if (d > 0) { g.arrow(A[0], A[1], B[0], B[1], { color: "s3", lw: 4, p: d }); g.text((A[0] + B[0]) / 2 - 8, (A[1] + B[1]) / 2 - 16, "change", { size: 12.5, bold: true, color: "s3", align: "right" });
+            const am = (a1 + a2) / 2, [mx, my] = at(o, am); g.arrow(mx, my, g.lerp(mx, o.cx, 0.55 * d), g.lerp(my, o.cy, 0.55 * d), { color: "s3", lw: 4 }); } } } },
+    { how: 3, title: "How hard a pull?", dur: 5, text: "At 4 m/s the string pulls with $mv^2/r = 0.2 \\times 32 = 6.4$ N. At 8 m/s it needs four times as much, 25.6 N. With half the string, twice as much, 12.8 N.",
+      draw(g, p) { const rows = [["4 m/s, 0.5 m", 6.4, "s3"], ["8 m/s, 0.5 m", 25.6, "s8"], ["4 m/s, 0.25 m", 12.8, "s4"]], x0 = g.W * 0.3, w = g.W * 0.52; rows.forEach(([lab, F, col], i) => { const y = g.H * (0.2 + 0.24 * i), s = g.seg(p, i * 0.25, i * 0.25 + 0.35);
+          g.text(x0 - 14, y + 14, lab, { size: 13, align: "right", color: "ink", bold: true }); g.box(x0, y, Math.max(2, w * F / 25.6 * s), 28, { tone: col, fill: col, r: 4 }); if (s > 0.9) g.text(x0 + w * F / 25.6 + 10, y + 14, F.toFixed(1) + " N", { size: 13, bold: true, align: "left", color: "ink" }); }); } },
+    { how: 4, title: "The string snaps", dur: 5, text: "The pull is gone in an instant. The ball keeps the velocity it has right then and leaves along the tangent, not straight outwards.",
+      draw(g, p) { const o = geo(g); o.cx = g.W * 0.42; circ(g, o); g.dot(o.cx, o.cy, 4, { tone: "ink2" }); const cut = 0.45, aC = -0.6; const s = Math.min(p, cut) / cut, a = aC - (1 - s) * 2; let [x, y] = at(o, a); const [xc, yc] = at(o, aC);
+        if (p > cut) { const d = (p - cut) / cut * 2.2 * o.R * 0.55; x = xc - d * Math.sin(aC); y = yc - d * Math.cos(aC); g.line([[xc, yc], [xc - 1.3 * o.R * Math.sin(aC), yc - 1.3 * o.R * Math.cos(aC)]], { color: "s2", lw: 1.5, dash: [4, 4] });
+          g.arrow(xc + 6, yc + 4, xc + 62, yc + 42, { color: "axis", lw: 2 }); g.text(xc + 70, yc + 44, "not this way", { size: 12, align: "left", color: "ink2" }); g.line([[o.cx, o.cy], [o.cx + o.R * 0.45, o.cy + 14]], { color: "ink2", lw: 1.5 }); }
+        else { g.line([[o.cx, o.cy], [x, y]], { color: "ink2", lw: 1.5 }); g.arrow(x, y, g.lerp(x, o.cx, 0.6), g.lerp(y, o.cy, 0.6), { color: "s3", lw: 4 }); }
+        const aa = Math.min(a, aC); g.arrow(x, y, x - 60 * Math.sin(aa), y - 60 * Math.cos(aa), { color: "s1", lw: 3.5 }); ball(g, x, y); if (p > cut) g.text(x + 22, y + 8, "along the tangent, 4 m/s", { size: 12.5, bold: true, color: "s1", align: "left", max: g.W - x - 26 }); } },
+  ];
+  L.flow({ title: "Watch a pull bend the path", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

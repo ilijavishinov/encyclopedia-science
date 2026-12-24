@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kinetic energy and the work–energy theorem</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="work-energy-theorem" data-noterms="range, slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Think of a cart's motion as a bank account in joules. Push it forwards along the track and you pay in: every newton of push, over every metre, adds one joule. Pull against its motion and you withdraw. The balance of the account is the kinetic energy, and it can be read straight off the mass and the speed: $\tfrac12 m v^2$. It does not matter whether the money came in as one big payment (a hard push over a short distance) or many small ones (a gentle push over a long one). Same total work, same final speed. The one surprise is the square: the balance grows with the speed <i>squared</i>, so going twice as fast takes four times the deposit, and stopping takes four times the withdrawal.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A net force pushes the cart along. Force times distance is the work done: the area under the force–distance graph.</li>
+    <li>The cart speeds up, and its kinetic energy $\tfrac12 m v^2$ grows by exactly the work done, joule for joule.</li>
+    <li>Do the same work on a cart that is already moving: the energy rises by the same amount, but the speed rises by less.</li>
+    <li>A force against the motion does negative work. The cart stops when the whole account has been emptied: from twice the speed, after four times the distance.</li>
+    <li>Only the <i>net</i> work counts. If friction takes back part of what you put in, only the rest becomes motion.</li>
+  </ol>
+</div>
+<h2>A quarrel settled by clay</h2>
+<p>How should one measure the "amount" of motion? Descartes said mass times speed. Gottfried Wilhelm Leibniz argued in 1686 for mass times speed <i>squared</i>, which he called <i>vis viva</i>, "living force". In 1722 the Dutch physicist Willem 's Gravesande let weights fall into soft clay and measured the dents: at twice the impact speed the dent was four times as deep. Émilie du Châtelet explained the importance of these experiments and defended Leibniz's measure in her <i>Institutions de physique</i> (1740). Both sides were right about something: mass times velocity is <a href="../../03-energy-momentum-rotation/momentum-impulse/index.html">momentum</a>, which counts force times <i>time</i>, while the squared quantity counts force times <i>distance</i>.</p>
+<p>The factor ½ came last. Gaspard-Gustave Coriolis put it in in 1829, because with it the work done on a body equals the change exactly, with no stray factor of two. William Thomson, later Lord Kelvin, introduced the name "kinetic energy" around 1850. The theorem is a daily tool wherever only the start and the end matter: braking distances, crash tests, bullets, roller coasters, particle accelerators.</p>
+$$ E_k = \tfrac12\,m\,v^2 $$
+<span class="fx"><b>In words:</b> the kinetic energy is half the mass times the speed squared. It is never negative and has no direction: a cart rolling left at 3 m/s has as much as one rolling right at 3 m/s. A 1000 kg car at 50 km/h (13.9 m/s) carries 96 kJ; at 100 km/h it carries 386 kJ, four times as much.<span class="sym">$E_k$ — kinetic energy (J); $m$ — mass (kg); $v$ — speed (m/s)</span></span>
+$$ W_{\text{net}} = \tfrac12 m v_2^2 - \tfrac12 m v_1^2 $$
+<span class="fx"><b>In words:</b> the total <a href="../../03-energy-momentum-rotation/work/index.html">work</a> done by all the forces on a body equals the change in its kinetic energy. This is the work–energy theorem. It says nothing new about nature beyond <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a>; it is the same law, added up along the path instead of moment by moment. What it saves you is the journey: neither the time taken nor the details in between are needed.<span class="sym">$W_{\text{net}}$ — sum of the work of all forces (J); $v_1, v_2$ — speed at the start and at the end (m/s)</span></span>
+<h2>Where it comes from</h2>
+$$ F\,d = m\,a\,d = m\,\frac{v_2^2 - v_1^2}{2} $$
+<span class="fx"><b>In words:</b> for a constant net force, replace $F$ by $ma$. The <a href="../../02-motion-forces/constant-acceleration/index.html">constant-acceleration</a> formula $v_2^2 = v_1^2 + 2ad$ says that $a\,d$ is half the change in the speed squared, and the theorem is there. The ½ and the square both come from the fact that a faster cart covers each metre in less time, so the force has less time to act on it. If the force varies along the way, cut the path into short pieces: each piece obeys the formula, and in the sum all the speeds in between cancel.<span class="sym">$F$ — net force along the path (N); $d$ — distance (m); $a$ — acceleration ($\mathrm{m/s^2}$)</span></span>
+<h2>Stopping: the square bites back</h2>
+$$ d_{\text{stop}} = \frac{\tfrac12 m v^2}{F} $$
+<span class="fx"><b>In words:</b> a braking force must do enough negative work to remove all the kinetic energy, so the stopping distance is that energy divided by the force. Twice the speed, four times the distance with the same brakes. The same sum explains why a car's crumple zone and a climber's stretchy rope help: a longer stopping distance means a smaller force for the same energy.<span class="sym">$d_{\text{stop}}$ — distance needed to stop (m); $F$ — size of the braking force (N)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Twice the speed, twice the energy."</b> Four times. At three times the speed it is nine times.</li>
+  <li><b>"The same push always gives the same extra speed."</b> The same <i>work</i> gives the same extra energy. The faster the cart already goes, the smaller the gain in speed.</li>
+  <li><b>"Any work I do becomes kinetic energy."</b> Only the net work does. Lift a box slowly and your work is cancelled by gravity's negative work: the kinetic energy does not change, and yours is stored as <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">potential energy</a>.</li>
+  <li><b>"A heavier cart ends up with more energy after the same push."</b> Same force over the same distance gives the same energy. The heavier cart has it at a lower speed.</li>
+</ul></div>
+<p><b>About the lab.</b> A cart rolls without friction on a level track, so the push is the net force. The motion is computed step by step from Newton's second law with the fourth-order Runge–Kutta method. The work is added up separately, as force times distance along the way, so the lab really tests the theorem: the solid curve uses only the cart's speed, the dashed one only the force and the distance. If a backward force brings the cart to rest, the run ends there.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (20 kg, 40 N, 5 m, from rest): the area is 200.0 J, the cart reaches 4.47 m/s, and $\tfrac12 m v^2$ is also 200.0 J. The solid and the dashed curve lie on top of each other all the way.</li>
+  <li>Double the mass to 40 kg: the energy is still 200.0 J, but the speed is only 3.16 m/s, and the trip takes 3.16 s instead of 2.24 s.</li>
+  <li>Back to 20 kg, push four times as far, 20 m: four times the work (800.0 J), but only twice the speed, 8.94 m/s.</li>
+  <li>Set the distance back to 5 m and start at 4 m/s: the same 200.0 J now bring the cart from 160.0 to 360.0 J, which is 6.00 m/s.</li>
+  <li>Brake: force −60 N, distance 10 m. From 3 m/s the cart stops after 1.50 m, from 6 m/s after 6.00 m.</li>
+  <li>With 40 N, 5 m and a start from rest, let the force fade to zero: the area is a triangle, half as big, so 100.0 J and 3.16 m/s. Choose "forwards, then equally hard backwards" with a start at 3 m/s: the two areas cancel and the cart leaves at the 3.00 m/s it came with.</li>
+</ul></div>
+<div class="refs">References: G.-G. Coriolis, "Du calcul de l'effet des machines" (Paris, Carilian-Goeury, 1829); G. W. Leibniz, "Brevis demonstratio erroris memorabilis Cartesii", Acta Eruditorum (1686); É. du Châtelet, "Institutions de physique" (Paris, 1740); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 7 (Kinetic energy and work); OpenStax, "University Physics Volume 1", sections 7.2 Kinetic energy and 7.3 Work–energy theorem (2016).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const P = new L.Plot("#c", { height: 150, xlim: [0, 5], ylim: [0, 2], pad: { l: 52, r: 14, t: 8, b: 14 } });
+const Q = new L.Plot("#c2", { height: 215, xlim: [0, 5], ylim: [0, 50], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const E = new L.Plot("#c3", { height: 230, xlim: [0, 5], ylim: [0, 250], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  m: { label: "mass of the cart", min: 5, max: 100, step: 5, value: 20, fmt: (v) => v + " kg" },
+  F: { label: "force F (negative: against the motion)", min: -100, max: 100, step: 5, value: 40, fmt: (v) => v + " N" },
+  d: { label: "distance d", min: 1, max: 20, step: 0.5, value: 5, fmt: (v) => v.toFixed(1) + " m" },
+  v0: { label: "speed at the start", min: 0, max: 8, step: 0.5, value: 0, fmt: (v) => v.toFixed(1) + " m/s" },
+  shape: { type: "select", label: "the force along the way", options: { const: "constant", fade: "fades to zero, like a spring", half: "forwards, then equally hard backwards" }, value: "const" },
+  btns: { type: "buttons", items: [{ label: "▶ Push", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+const force = (x) => { const { F, d, shape } = ui.v; return shape === "fade" ? F * Math.max(0, 1 - x / d) : shape === "half" ? (x < d / 2 ? F : -F) : F; };
+const f1 = (v) => (Math.abs(v) < 0.05 ? "0.0" : v.toFixed(1));
+let S = null, idx = 0;
+function init() {
+  const { m, d, v0 } = ui.v, a = (x) => force(x) / m; let x = 0, v = v0, t = 0, W = 0; const tr = [{ x, v, t, W }];
+  // time step: a small fraction of the shortest crossing time
+  const vTop = Math.sqrt(v0 * v0 + 2 * Math.abs(ui.v.F) * d / m) || 1, dt = d / vTop / 1500;
+  const mid = d / 2, step = (x, v, h) => { const k1 = a(x), v2 = v + h / 2 * k1, k2 = a(x + h / 2 * v), v3 = v + h / 2 * k2, k3 = a(x + h / 2 * v2), v4 = v + h * k3, k4 = a(x + h * v3);
+    return [x + h / 6 * (v + 2 * v2 + 2 * v3 + v4), v + h / 6 * (k1 + 2 * k2 + 2 * k3 + k4)]; };
+  let why = "d";
+  for (let i = 0; i < 40000; i++) {
+    let h = dt, [xn, vn] = step(x, v, h), end = null;
+    if (ui.v.shape === "half" && x < mid - 1e-12 && xn > mid) { h *= (mid - x) / (xn - x); const y = step(x, v, h); xn = mid; vn = v + a(x) * h; }   // land on the switch
+    if (vn < 0) { h = v / -a((x + xn) / 2) || 0; xn = x + v * h / 2; vn = 0; end = "stop"; }
+    if (xn >= d) { let lo = 0, hi = h; for (let k = 0; k < 50; k++) { const q = (lo + hi) / 2; if (step(x, v, q)[0] < d) lo = q; else hi = q; } h = hi; vn = step(x, v, h)[1]; xn = d; end = "d"; }
+    W += (xn - x) / 6 * (force(x) + 4 * force((x + xn) / 2) + force(ui.v.shape === "half" && xn === mid ? x : xn)); x = xn; v = vn; t += h; tr.push({ x, v, t, W }); if (end) { why = end; break; }
+    if (v === 0 && force(x) <= 0) { why = "stop"; break; }
+  }
+  S = { tr, m, d, why, K: (q) => 0.5 * m * q.v * q.v, tEnd: t }; idx = tr.length - 1;
+}
+function draw() {
+  const { tr, m, d, K } = S, q = tr[Math.floor(idx)], n = Math.floor(idx), F = force(Math.min(q.x, d * 0.999999)), col = F >= 0 ? L.col("s1") : L.col("s8"), xr = d * 1.18;
+  P.setLimits([0, xr], [0, 2]); P.clear(); P.line([0, xr], [0.3, 0.3], { color: L.col("ink2"), width: 2 }); P.vline(d, { color: L.col("ink2"), dash: [4, 4] });
+  const w = xr * 0.11, c = P.ctx, x = q.x, h = 0.55; P.rect(x - w / 2, 0.5, x + w / 2, 0.5 + h, { color: L.col("s4"), alpha: 0.8, stroke: L.col("ink"), width: 1.3 });
+  [-0.28, 0.28].forEach((f) => P.dot(x + w * f, 0.42, { r: 6, color: L.col("ink2") }));
+  if (F !== 0) { const len = xr * 0.17 * Math.min(1, Math.abs(F) / 100) + xr * 0.03, s = Math.sign(F); if (s > 0) P.arrow(x, 1.3, x + len, 1.3, { color: col, width: 4, head: 12 }); else P.arrow(x, 1.3, x - len, 1.3, { color: col, width: 4, head: 12 }); }
+  const tx = L.clamp(x + (F >= 0 ? 0.06 : -0.06) * xr, xr * 0.05, xr * 0.94); P.text(F.toFixed(0) + " N", tx, 1.72, { size: 12.5, weight: 700, color: col, align: "center" });
+  P.text(q.v.toFixed(2) + " m/s", x, 0.78, { size: 11.5, weight: 700, color: L.col("ink"), align: "center" });
+  // force against distance, with the work as the area
+  const xs = L.linspace(0, d, 401), fs = xs.map((u, i) => force(i === 400 ? d * 0.999999 : u)), Fm = Math.max(10, Math.abs(ui.v.F)) * 1.35, neg = Math.min(...fs) < 0, pos = Math.max(...fs) > 0;
+  Q.setLimits([0, xr], [neg ? -Fm : 0, pos || !neg ? Fm : 0]); Q.clear().axes({ xlabel: "distance (m)", ylabel: "force (N)" });
+  const xa = L.linspace(0, q.x, 300), fa = xa.map((u) => force(Math.min(u, d * 0.999999))); Q.area(xa.map((u) => u), fa.map((f) => Math.max(0, f)), { base: 0, color: L.col("s1"), alpha: 0.35 }); Q.area(xa, fa.map((f) => Math.min(0, f)), { base: 0, color: L.col("s8"), alpha: 0.35 });
+  Q.hline(0, { color: L.col("axis") }); Q.line(xs, fs, { color: L.col("ink"), width: 2.4 }); Q.dot(q.x, F, { r: 5, color: L.col("ink") });
+  Q.text("area = " + f1(q.W) + " J", xr * 0.98, (neg && !pos ? -1 : 1) * Fm * 0.9, { size: 12.5, weight: 700, align: "right", color: q.W >= 0 ? L.col("s1") : L.col("s8") });
+  // energy against distance: from the speed (solid), and from the work (dashed)
+  const K0 = K(tr[0]), top = Math.max(10, ...tr.map((r) => K(r))) * 1.12; E.setLimits([0, xr], [0, top]); E.clear().axes({ xlabel: "distance (m)", ylabel: "energy (J)" });
+  const st = Math.max(1, Math.floor(tr.length / 400)), T = tr.slice(0, n + 1).filter((r, i) => i % st === 0 || i === n);
+  E.area(T.map((r) => r.x), T.map((r) => K(r)), { base: 0, color: L.col("s2"), alpha: 0.18 });
+  E.line(T.map((r) => r.x), T.map((r) => K(r)), { color: L.col("s2"), width: 5 }); E.line(T.map((r) => r.x), T.map((r) => K0 + r.W), { color: L.col("ink"), width: 1.8, dash: [6, 5] });
+  E.hline(K0, { color: L.col("ink2"), dash: [2, 4] }); E.dot(q.x, K(q), { r: 6, color: L.col("s2") });
+  L.readout("#ro", { "work done so far": f1(q.W) + " J", "kinetic energy at the start": K0.toFixed(1) + " J", "kinetic energy now ½mv²": K(q).toFixed(1) + " J", "change ½mv² − ½mv₀²": f1(K(q) - K0) + " J",
+    "speed now": q.v.toFixed(2) + " m/s", "distance, time": q.x.toFixed(2) + " m, " + q.t.toFixed(2) + " s", "result": n < tr.length - 1 ? "moving" : S.why === "stop" ? (q.x < 1e-9 ? "does not move" : "stopped after " + q.x.toFixed(2) + " m") : "reached " + d.toFixed(1) + " m" });
+}
+P.ondraw = draw; Q.ondraw = draw; E.ondraw = draw;
+L.legend("#leg2", [{ label: "force along the way", color: L.col("ink"), kind: "line" }, { label: "work put in", color: L.col("s1"), kind: "box" }, { label: "work taken out", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg3", [{ label: "½mv² from the cart's speed", color: L.col("s2"), kind: "line" }, { label: "start energy + work (area above)", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => { const n = S.tr.length - 1; if (idx >= n) idx = 0; idx = Math.min(n, idx + dt * n / 5); draw(); if (idx >= n) return false; });
+L.playButton(ui.els.play, loop, ["▶ Push", "⏸ Pause"]);
+
+// mechanism flow: 20 kg cart, 40 N
+(() => {
+  const cart = (g, x, y, lab) => { g.box(x - 34, y - 38, 68, 28, { tone: "s4", fill: "s4", text: lab, size: 12.5, r: 4 }); g.dot(x - 18, y - 7, 7, { tone: "ink2" }); g.dot(x + 18, y - 7, 7, { tone: "ink2" }); };
+  const track = (g, y) => g.line([[g.W * 0.06, y], [g.W * 0.94, y]], { color: "ink2", lw: 2 });
+  const bar = (g, x, y, w, J, max, col, lab, sub) => { const h = g.H * 0.4 * J / max; g.box(x, y - h, w, Math.max(1.5, h), { tone: col, fill: col, r: 3 }); g.text(x + w / 2, y - h - 12, J.toFixed(0) + " J", { size: 12.5, bold: true, color: "ink" }); g.text(x + w / 2, y + 15, lab, { size: 12, color: "ink" }); if (sub) g.text(x + w / 2, y + 31, sub, { size: 11.5, color: "ink2" }); };
+  const steps = [
+    { how: 0, title: "Force times distance", dur: 4.5, text: "A net force of 40 N pushes a cart of 20 kg over 5 m. The work is the area of the rectangle: $40\\,\\mathrm{N} \\times 5\\,\\mathrm{m} = 200$ J.",
+      draw(g, p) { const y = g.H * 0.3, x0 = g.W * 0.2, x1 = g.W * 0.8, q = p * p, x = g.lerp(x0, x1, q); track(g, y); cart(g, x, y, "20 kg"); g.arrow(x - 92, y - 24, x - 38, y - 24, { color: "s1", lw: 4 }); g.text(x - 66, y - 42, "40 N", { size: 12.5, bold: true, color: "s1" });
+        const b = g.H * 0.86, h = g.H * 0.36; g.line([[x0, b - h - 14], [x0, b], [x1 + 20, b]], { color: "axis", lw: 1.5 }); if (q > 0.005) g.line([[x0, b], [x0, b - h], [x, b - h], [x, b]], { color: "s1", lw: 1.5, fill: g.a("s1", 0.35), close: true });
+        g.text(x0 - 10, b - h, "40 N", { size: 12, align: "right", color: "ink" }); g.text(x1, b + 14, "5 m", { size: 12, color: "ink" }); if (q > 0.35) g.text((x0 + x) / 2, b - h / 2, (200 * q).toFixed(0) + " J", { size: 15, bold: true, color: "ink" }); } },
+    { how: 1, title: "It turns up as ½mv²", dur: 5, text: "The cart now rolls at 4.47 m/s. Its kinetic energy is $\\tfrac12 \\times 20 \\times 4.47^2 = 200$ J: exactly the work, no more and no less.",
+      draw(g, p) { const b = g.H * 0.82, s = g.seg(p, 0.1, 0.8); bar(g, g.W * 0.2, b, 90, 200, 220, "s1", "work done"); bar(g, g.W * 0.62, b, 90, 200 * s, 220, "s2", "kinetic energy", "v = " + Math.sqrt(2 * 200 * s / 20).toFixed(2) + " m/s");
+        g.arrow(g.W * 0.2 + 104, b - 60, g.W * 0.62 - 14, b - 60, { color: "ink2", lw: 2.5, p: g.seg(p, 0, 0.3) }); for (let k = 0; k < 5; k++) { const u = (p * 2 + k / 5) % 1; if (p < 0.8) g.dot(g.lerp(g.W * 0.2 + 104, g.W * 0.62 - 18, u), b - 60, 5, { tone: "s1" }); } } },
+    { how: 2, title: "Same work, less extra speed", dur: 5, text: "Now the cart already rolls at 4 m/s (160 J) when the same 200 J are added. The total is 360 J, which is 6 m/s: a gain of only 2 m/s, against 4.47 m/s from rest.",
+      draw(g, p) { const b = g.H * 0.82, s = g.seg(p, 0.2, 0.8), k = g.H * 0.55 / 380; const col = (x, base, add, l1, v) => { const h0 = base * k, h1 = add * k; if (base) { g.box(x, b - h0, 100, h0, { tone: "s4", fill: "s4", r: 2, text: "160 J" }); } g.box(x, b - h0 - h1, 100, Math.max(1.5, h1), { tone: "s2", fill: "s2", r: 2, text: s > 0.4 ? "+" + add.toFixed(0) + " J" : "" }); g.text(x + 50, b + 15, l1, { size: 12, color: "ink" }); g.text(x + 50, b - h0 - h1 - 13, v.toFixed(2) + " m/s", { size: 13, bold: true, color: "ink" }); };
+        col(g.W * 0.2, 0, 200 * s, "started at rest", Math.sqrt(20 * s)); col(g.W * 0.62, 160, 200 * s, "started at 4 m/s", Math.sqrt(16 + 20 * s)); } },
+    { how: 3, title: "Braking empties the account", dur: 5.5, text: "A 60 N brake takes 60 J per metre. From 3 m/s (90 J) the cart stops after 1.5 m, from 6 m/s (360 J) after 6 m. Twice the speed, four times the distance.",
+      draw(g, p) { const x0 = g.W * 0.16, sc = g.W * 0.7 / 6; [[3, 1.5, 0.36], [6, 6, 0.76]].forEach(([v, D, f]) => { const y = g.H * f, a = 3, T = 2, t = T * p, ts = Math.min(t, v / a), x = v * ts - a * ts * ts / 2, vv = Math.max(0, v - a * t); track(g, y); g.line([[x0, y + 6], [x0 + x * sc, y + 6]], { color: "s8", lw: 5 });
+          cart(g, x0 + x * sc, y, vv > 0.01 ? vv.toFixed(1) + " m/s" : "stopped"); g.text(x0 + 4, y + 24, "from " + v + " m/s", { size: 12, align: "left", color: "ink2" }); if (vv < 0.01) g.text(x0 + D * sc + (D > 3 ? 0 : 60), y + 24, D + " m", { size: 13, bold: true, color: "s8" }); if (vv > 0.01) g.text(x0 + x * sc, y - 52, (10 * vv * vv).toFixed(0) + " J left", { size: 12, bold: true, color: "ink" }); }); } },
+    { how: 4, title: "Only the net work counts", dur: 5, text: "Add 15 N of friction to the 40 N push. Over 5 m you put in 200 J, friction takes 75 J, and the net 125 J become motion: 3.54 m/s.",
+      draw(g, p) { const b = g.H * 0.82; bar(g, g.W * 0.1, b, 80, 200 * g.seg(p, 0, 0.3), 220, "s1", "your push", "40 N × 5 m"); const s = g.seg(p, 0.35, 0.6), k = g.H * 0.4 / 220, x = g.W * 0.41; g.text(x - 22, b - 60, "−", { size: 20, bold: true }); if (s > 0) { bar(g, x, b, 80, 75 * s, 220, "s8", "friction takes", "15 N × 5 m"); }
+        const q = g.seg(p, 0.65, 0.95), x2 = g.W * 0.72; g.text(x2 - 22, b - 60, "=", { size: 20, bold: true }); if (q > 0) bar(g, x2, b, 80, 125 * q, 220, "s2", "kinetic energy", "v = " + Math.sqrt(12.5 * q).toFixed(2) + " m/s"); } },
+  ];
+  L.flow({ title: "Watch work become motion", steps, height: (w) => Math.max(300, Math.min(350, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>

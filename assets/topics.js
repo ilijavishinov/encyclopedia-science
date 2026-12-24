@@ -201,6 +201,21 @@ window.TOPICS = [
   { slug: "specific-heat", cat: "thermo", year: 1760, title: "Heat, specific heat and calorimetry",
     who: "Joseph Black (1760), Johan Carl Wilcke (1781)", paper: "J. Black, \"Lectures on the Elements of Chemistry\" (published 1803)",
     blurb: "Heat is energy flowing because of a temperature difference; the same heat warms water far less than metal, and mixing them shows by how much." },
+  { slug: "heat-transfer", cat: "thermo", year: 1879, title: "Heat transfer: conduction, convection and radiation",
+    who: "Joseph Fourier (1822), Josef Stefan (1879)", paper: "Über die Beziehung zwischen der Wärmestrahlung und der Temperatur (1879)",
+    blurb: "Heat travels in three ways: handed on through contact, carried by moving fluid, and beamed out as light. Follow all three through a wall and out of a glowing ball." },
+  { slug: "inertia", cat: "motion", year: 1687, title: "Newton's first law and inertia",
+    who: "Galileo Galilei (1632), René Descartes (1644), Isaac Newton (1687)", paper: "Philosophiae Naturalis Principia Mathematica (1687)",
+    blurb: "Left alone, a moving thing keeps moving, straight on and at the same speed. What needs a cause is a change, and mass says how hard that change is." },
+  { slug: "circular-motion", cat: "motion", year: 1673, title: "Uniform circular motion and centripetal force",
+    who: "Christiaan Huygens (1673)", paper: "Horologium Oscillatorium (1673)",
+    blurb: "Going round in a circle at steady speed is accelerating all the time, towards the centre. Some real force must supply the pull, and when it gives out, you leave along the tangent." },
+  { slug: "work-energy-theorem", cat: "mech", year: 1829, title: "Kinetic energy and the work–energy theorem",
+    who: "Émilie du Châtelet (1740), Gaspard-Gustave Coriolis (1829)", paper: "Du calcul de l'effet des machines (1829)",
+    blurb: "Push something along and your work turns up, joule for joule, as energy of motion, ½mv². That is why double the speed needs four times the braking distance." },
+  { slug: "momentum-impulse", cat: "mech", year: 1687, title: "Momentum and impulse",
+    who: "Isaac Newton (1687)", paper: "Philosophiae Naturalis Principia Mathematica (1687)",
+    blurb: "To stop a moving egg you must take away its momentum, force times time. Take more time and the force can be small: that is all a cushion does." },
 ];
 
 // The learning path follows the area order above; within an area, the order written here.

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Newton's first law and inertia</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="inertia" data-noterms="range, slope">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Slide a book across a table and it stops within a metre. Slide it on ice and it goes much further. On an air-hockey table a puck hardly slows at all. So stopping is not what things do by themselves: something stops them, and the smoother the surface, the longer that takes. Imagine the last step, no friction whatever, and the puck would never stop. That is Newton's first law: with no net force, motion does not change. Rest is just the case where the speed happens to be zero. The stubbornness with which things keep the motion they have is called inertia, and mass is its measure: give an empty and a loaded shopping trolley the same shove, and the loaded one hardly budges.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A puck at rest with no net force on it stays at rest. Forces may act (gravity down, the table up), but they cancel.</li>
+    <li>A push changes the velocity while it lasts. The same push for the same time changes a 4 kg puck's speed only a quarter as much as a 1 kg puck's.</li>
+    <li>The push ends. With no friction the net force is zero again, and both pucks glide on at constant speed in a straight line. Nothing is needed to keep them going.</li>
+    <li>With friction there is a net force, pointing backwards: the speed falls steadily until the puck stops. Friction is the cause of the stopping.</li>
+    <li>The same goes for you: when a bus brakes, your body keeps its forward motion until a seat belt, a handrail or the seat in front changes it.</li>
+  </ol>
+</div>
+<h2>The idea that took two thousand years</h2>
+<p>Aristotle taught that a moving body needs a mover: a cart rolls only while the ox pulls. Everyday life agrees, because friction is everywhere. Galileo Galilei saw through it with a thought experiment. In his <i>Dialogue</i> (1632) and <i>Two New Sciences</i> (1638) he argued that a ball rolling downhill speeds up and one rolling uphill slows down, so on a perfectly smooth level surface it should do neither, and go on without end. His level surface followed the round Earth; René Descartes (1644) stated that undisturbed motion is in a straight line. The word inertia, from the Latin for laziness, comes from Johannes Kepler, who used it for matter's resistance to being set moving. Isaac Newton gave it today's sense and put the idea first among his three laws in 1687:</p>
+<p><i>"Every body perseveres in its state of rest, or of uniform motion in a right line, unless it is compelled to change that state by forces impressed thereon."</i> (A "right line" is a straight line; translation by Andrew Motte, 1729.)</p>
+<p>The best demonstration is far from any table. The space probe Voyager 1, launched in 1977, was still moving at 17.0 km/s relative to the Sun in 2024, with no engine driving it. Only the Sun's weak and distant <a href="../../03-energy-momentum-rotation/universal-gravitation/index.html">gravity</a> still slows it a little.</p>
+$$ \vec F_{\text{net}} = 0 \quad\Longleftrightarrow\quad \vec v = \text{constant} $$
+<span class="fx"><b>In words:</b> if all the forces on a body cancel, its velocity stays the same, in size and in direction; and if you see a velocity that stays the same, you know the forces cancel. Constant velocity includes zero. Turning a corner at steady speed is <i>not</i> constant velocity, so it needs a net force: see <a href="../../02-motion-forces/circular-motion/index.html">circular motion</a>.<span class="sym">$\vec F_{\text{net}}$ — <a href="../../02-motion-forces/free-body-diagrams/index.html">sum of all forces</a> on the body (N); $\vec v$ — velocity (m/s)</span></span>
+<h2>Mass measures inertia</h2>
+$$ \Delta v = \frac{F\,\Delta t}{m} \qquad\Longrightarrow\qquad \frac{m_B}{m_A} = \frac{\Delta v_A}{\Delta v_B} $$
+<span class="fx"><b>In words:</b> give two bodies the same push for the same time; the one with more mass changes its speed less, in exact inverse proportion. This is <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> read as a definition of mass: a body has four times the mass of another if the same push changes its speed a quarter as much. It works without any weighing, and so also in orbit, where scales are useless: astronauts are "weighed" by how fast a known force speeds them up.<span class="sym">$\Delta v$ — change of speed (m/s); $F$ — net force (N); $\Delta t$ — how long it acts (s); $m$ — mass (kg)</span></span>
+<h2>Galileo's step to zero friction</h2>
+$$ d = \frac{v^2}{2\,\mu\,g} $$
+<span class="fx"><b>In words:</b> a puck sliding at speed $v$ is slowed by <a href="../../02-motion-forces/friction/index.html">friction</a> and stops after this distance. Halve the friction coefficient and it goes twice as far; make it a hundred times smaller and it goes a hundred times as far. There is no friction so small that it stops the puck for a reason of its own; as $\mu$ goes to zero, $d$ grows without limit. The first law is what is left at the end of that road.<span class="sym">$d$ — sliding distance (m); $v$ — speed at the start of the slide (m/s); $\mu$ — friction coefficient (no unit); $g = 9.81\,\mathrm{m/s^2}$</span></span>
+<h2>Where the law holds: inertial frames</h2>
+<p>Put a ball on the floor of a bus. When the bus brakes, the ball rolls forward, although nothing pushes it. Seen from the street there is no mystery: the ball simply kept its velocity while the bus lost some. Viewpoints from which the first law holds are called inertial frames; the braking bus is not one. The first law is therefore more than a special case of the second with $F = 0$: it tells you from which viewpoints Newton's laws may be used at all. Any frame that moves at constant velocity relative to an inertial frame is just as good, which is why you can pour coffee in a smoothly cruising aircraft, and why Galileo said that nothing done below the decks of a steadily sailing ship can reveal that it moves. The ground is not perfectly inertial, since the Earth turns, but for pucks and cars the error is tiny.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Motion needs a force to keep it going."</b> Only a <i>change</i> of motion needs a force. An engine on a level road at steady speed pushes just enough to cancel friction and air resistance.</li>
+  <li><b>"The puck carries the force of the push with it."</b> The push ends when contact ends. What the puck keeps is its velocity.</li>
+  <li><b>"Inertia is a force that throws you forward when the bus brakes."</b> Nothing throws you. You keep moving; it is the bus that slows down around you.</li>
+  <li><b>"Things without weight have no inertia."</b> In orbit a heavy crate floats, yet it is just as hard to get moving and just as dangerous to stop with your hand against a wall. Inertia belongs to mass, not weight.</li>
+</ul></div>
+<p><b>About the lab.</b> Two pucks start at rest on the same level surface, and each gets the same horizontal push for the same time. Puck A always has a mass of 1 kg. Friction is the textbook kind, $\mu m g$, the same whether the puck is at rest or sliding, and there is no air resistance. The motion follows from the exact constant-force formulas. The pale dots mark every second. $g = 9.81\,\mathrm{m/s^2}$.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Set the friction to 0. After the push puck A glides at 2.00 m/s and puck B (4 kg) at 0.50 m/s, a ratio of exactly 4.00, and both lines on the speed graph stay flat for good. After 10 s puck A is at 19.50 m and nothing is slowing it.</li>
+  <li>Still without friction, make puck B 8 kg: the same push gives it 0.25 m/s, an eighth of A's speed.</li>
+  <li>Back to 4 kg with friction 0.020: A slides on for 9.22 m after the push and stops at 10.19 s. Halve the friction to 0.010 and it slides 19.40 m. (Slightly more than double, because less of the push is lost to friction as well.)</li>
+  <li>Raise the friction to 0.105: puck B no longer moves at all. Friction can now hold it with up to 4.12 N, more than the 4 N push, so its net force stays zero.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Definition III and Law I (English translation by A. Motte, 1729); G. Galilei, "Dialogue Concerning the Two Chief World Systems" (1632) and "Two New Sciences" (1638); R. Descartes, "Principia philosophiae" (Amsterdam, 1644), part II; J. Kepler, "Epitome Astronomiae Copernicanae" (1617–1621); NASA Science, "Voyager 1" mission page (speed on 21 August 2024); OpenStax, "University Physics Volume 1", section 5.2 Newton's first law (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 5 (Force and motion I).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = 9.81, T_END = 10, MA = 1;
+const P = new L.Plot("#c", { height: 200, xlim: [0, 10], ylim: [0, 2], pad: { l: 14, r: 14, t: 8, b: 36 } });
+const Q = new L.Plot("#c2", { height: 210, xlim: [0, T_END], ylim: [0, 2.2], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const D = new L.Plot("#c3", { height: 210, xlim: [0, 0.3], ylim: [0, 60], pad: { l: 52, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  mu: { label: "friction coefficient μ", min: 0, max: 0.3, step: 0.005, value: 0.02, fmt: (v) => (v === 0 ? "0 (no friction)" : v.toFixed(3)) },
+  m: { label: "mass of puck B", min: 0.5, max: 10, step: 0.5, value: 4, fmt: (v) => v.toFixed(1) + " kg" },
+  F: { label: "push on each puck", min: 1, max: 10, step: 0.5, value: 4, fmt: (v) => v.toFixed(1) + " N" },
+  tp: { label: "the push lasts", min: 0.1, max: 1, step: 0.1, value: 0.5, fmt: (v) => v.toFixed(1) + " s" },
+  btns: { type: "buttons", items: [{ label: "▶ Push both pucks", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, () => { init(); draw(); });
+let A = null, B = null, tNow = T_END;
+// exact motion: push F for tp seconds against friction mu m g, then friction alone until the puck stops
+function puck(m) {
+  const { mu, F, tp } = ui.v, a1 = Math.max(0, (F - mu * m * G) / m), v1 = a1 * tp, x1 = a1 * tp * tp / 2, dec = mu * G;
+  const tStop = v1 === 0 ? tp : dec > 0 ? tp + v1 / dec : Infinity;
+  const v = (t) => (t <= tp ? a1 * t : Math.max(0, v1 - dec * (t - tp)));
+  const x = (t) => { if (t <= tp) return a1 * t * t / 2; const s = Math.min(t, tStop) - tp; return x1 + v1 * s - dec * s * s / 2; };
+  return { m, a1, v1, x1, tStop, v, x, slide: dec > 0 ? v1 * v1 / 2 / dec : Infinity };
+}
+function init() { A = puck(MA); B = puck(ui.v.m); tNow = T_END; }
+function draw() {
+  const t = tNow, sA = L.col("s1"), sB = L.col("s2"), xm = Math.max(A.x(T_END), B.x(T_END), 0.5) * 1.12;
+  P.setLimits([-0.06 * xm, xm], [0, 2]); P.clear().axes({ xlabel: "position (m)", yticks: [], grid: false });
+  [[A, sA, 1.35, "A: 1 kg"], [B, sB, 0.35, "B: " + ui.v.m + " kg"]].forEach(([b, col, y, lab]) => {
+    P.line([-0.06 * xm, xm], [y - 0.2, y - 0.2], { color: L.col("ink2"), width: 1.5 });
+    for (let k = 0; k <= Math.floor(t + 1e-9); k++) P.dot(b.x(k), y, { r: 4, color: col, alpha: 0.35 });
+    const r = 7 + 3.2 * Math.cbrt(b.m) * 1.6, X = P.X(b.x(t)), Y = P.Y(y), c = P.ctx;
+    c.save(); c.fillStyle = col; c.strokeStyle = L.col("ink"); c.lineWidth = 1.2; c.beginPath(); c.ellipse(X, Y, r, r * 0.6, 0, 0, 7); c.fill(); c.stroke(); c.restore();
+    const v = b.v(t), len = v / Math.max(A.v1, B.v1, 1e-9) * xm * 0.16;
+    if (len > xm * 0.004) P.arrow(b.x(t), y, b.x(t) + len, y, { color: L.col("ink"), width: 2.5, head: 9 });
+    P.text(lab + " · " + v.toFixed(2) + " m/s" + (t < ui.v.tp - 1e-9 ? " · being pushed" : v > 0 && ui.v.mu === 0 ? " · gliding, net force 0" : v > 0 ? " · friction slows it" : ""), -0.05 * xm, y + 0.45, { size: 12, weight: 700, color: col });
+  });
+  const vm = Math.max(A.v1, B.v1, 0.1) * 1.15; Q.setLimits([0, T_END], [0, vm]);
+  Q.clear().axes({ xlabel: "time (s)", ylabel: "speed (m/s)" });
+  Q.rect(0, 0, ui.v.tp, vm, { color: L.col("s4"), alpha: 0.2 }); Q.text("push", ui.v.tp, vm, { size: 11, dx: 5, dy: 10, color: L.col("ink2") });
+  const ts = L.linspace(0, t, 400); Q.line(ts, ts.map(A.v), { color: sA, width: 2.6 }); Q.line(ts, ts.map(B.v), { color: sB, width: 2.6 });
+  Q.dot(t, A.v(t), { r: 5, color: sA }); Q.dot(t, B.v(t), { r: 5, color: sB });
+  // sliding distance against friction, for a puck launched at the speed each puck has when the push ends
+  const f = (v) => (mu) => v * v / (2 * mu * G), ym = Math.max(1, f(A.v1 || B.v1 || 1)(0.01)); D.setLimits([0, 0.3], [0, ym]);
+  D.clear().axes({ xlabel: "friction coefficient μ", ylabel: "slides on for (m)" }); D.clip(true);
+  if (A.v1 > 0) D.fn(f(A.v1), { from: 0.002, to: 0.3, n: 400, color: sA, width: 2.4 }); if (B.v1 > 0) D.fn(f(B.v1), { from: 0.0005, to: 0.3, n: 600, color: sB, width: 2.4 });
+  D.clip(false);
+  if (ui.v.mu > 0) [[A, sA], [B, sB]].forEach(([b, col]) => { if (b.v1 > 0 && b.slide <= ym) D.dot(ui.v.mu, b.slide, { r: 6, color: col }); });
+  D.text("no friction: it never stops", 0.02, ym * 0.9, { size: 11.5, color: L.col("ink2"), dx: 6 });
+  const st = (b) => (b.v1 === 0 ? "does not move" : b.tStop === Infinity ? "never" : b.tStop.toFixed(2) + " s, at " + b.x(b.tStop).toFixed(2) + " m");
+  L.readout("#ro", { "A when the push ends": A.v1.toFixed(2) + " m/s", "B when the push ends": B.v1.toFixed(2) + " m/s", "speed ratio A : B": B.v1 > 0 ? (A.v1 / B.v1).toFixed(2) : "–",
+    "A stops after": st(A), "B stops after": st(B), "at t =": t.toFixed(1) + " s", "A is at": A.x(t).toFixed(2) + " m", "B is at": B.x(t).toFixed(2) + " m" });
+}
+P.ondraw = draw; Q.ondraw = draw; D.ondraw = draw;
+L.legend("#leg", [{ label: "puck A (1 kg)", color: L.col("s1"), kind: "dot" }, { label: "puck B", color: L.col("s2"), kind: "dot" }, { label: "velocity", color: L.col("ink"), kind: "line" }]);
+L.legend("#leg3", [{ label: "A, from its speed after the push", color: L.col("s1"), kind: "line" }, { label: "B, from its speed after the push", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop((dt) => { if (tNow >= T_END) tNow = 0; tNow = Math.min(T_END, tNow + dt * 1.25); draw(); if (tNow >= T_END) return false; });
+L.playButton(ui.els.play, loop, ["▶ Push both pucks", "⏸ Pause"]);
+
+// mechanism flow: 1 kg and 4 kg pucks, 4 N for 0.5 s
+(() => {
+  const lane = (g, y) => g.line([[24, y], [g.W - 24, y]], { color: "ink2", lw: 2 });
+  const puckAt = (g, x, y, m) => { const w = m === 1 ? 44 : 70, h = m === 1 ? 24 : 36; g.box(x - w / 2, y - h, w, h, { tone: m === 1 ? "s1" : "s2", fill: m === 1 ? "s1" : "s2", text: m + " kg", size: 12, r: 6 }); return [w, h]; };
+  const Y = (g) => [g.H * 0.4, g.H * 0.8];
+  const steps = [
+    { how: 0, title: "At rest, and staying so", dur: 3.5, text: "Gravity pulls each puck down, the table pushes up equally hard. The two cancel: the net force is zero and nothing changes.",
+      draw(g, p) { Y(g).forEach((y, i) => { const m = i ? 4 : 1, x = g.W * 0.3, len = (i ? 48 : 28) * g.seg(p, 0, 0.5); lane(g, y); const [w, h] = puckAt(g, x, y, m);
+        g.arrow(x + w / 2 + 16, y - h / 2, x + w / 2 + 16, y - h / 2 + len * 0.8, { color: "s7", lw: 3 }); g.arrow(x + w / 2 + 32, y - h / 2, x + w / 2 + 32, y - h / 2 - len * 0.8, { color: "s3", lw: 3 });
+        g.text(x + w / 2 + 52, y - h / 2, "weight and table cancel", { size: 12, align: "left", color: "ink", max: g.W * 0.6 }); }); } },
+    { how: 1, title: "The same push for both", dur: 4, text: "4 N for half a second. The 1 kg puck reaches 2 m/s, the 4 kg puck only 0.5 m/s: four times the mass, a quarter of the change.",
+      draw(g, p) { Y(g).forEach((y, i) => { const m = i ? 4 : 1, v = 2 / m, x = g.W * 0.22 + g.W * 0.18 * p * p / m; lane(g, y); const [w, h] = puckAt(g, x, y, m);
+        g.arrow(x - w / 2 - 60, y - h / 2, x - w / 2 - 4, y - h / 2, { color: "s8", lw: 4, head: 11 }); g.text(x - w / 2 - 34, y - h / 2 - 16, "4 N", { size: 12, bold: true, color: "s8" });
+        const l = 70 * v / 2 * 1.4 * p; if (l > 5) g.arrow(x + w / 2 + 4, y - h / 2, x + w / 2 + 4 + l, y - h / 2, { color: "ink", lw: 3 }); g.text(x + w / 2 + 116, y - h / 2, (v * p).toFixed(2) + " m/s", { size: 13, bold: true, align: "left", color: "ink" }); }); } },
+    { how: 2, title: "No push, no change", dur: 5, text: "The push has ended and there is no friction. Net force zero: each puck covers the same distance in every second, 2 m or 0.5 m, on and on.",
+      draw(g, p) { const sc = (g.W * 0.7) / 8, x0 = g.W * 0.12, t = 4 * p; Y(g).forEach((y, i) => { const m = i ? 4 : 1, v = 2 / m; lane(g, y);
+        for (let k = 0; k <= Math.floor(t + 1e-6); k++) { g.line([[x0 + v * k * sc, y + 3], [x0 + v * k * sc, y + 12]], { color: m === 1 ? "s1" : "s2", lw: 2 }); if (m === 1 || k === 4) g.text(x0 + v * k * sc, y + 22, k + " s", { size: 11, color: "ink2" }); }
+        const [w, h] = puckAt(g, x0 + v * t * sc, y, m); g.text(x0 + v * t * sc, y - h - 14, v + " m/s", { size: 12.5, bold: true, color: "ink" }); }); } },
+    { how: 3, title: "Friction is a force too", dur: 5, text: "On a surface with μ = 0.05 friction points backwards. Both pucks lose 0.49 m/s every second: the first, from 2 m/s, stops after 4.1 s, the second, from 0.5 m/s, after 1.0 s.",
+      draw(g, p) { const a = 0.05 * 9.81, sc = (g.W * 0.62) / 4.1, x0 = g.W * 0.18, t = 4.1 * p; Y(g).forEach((y, i) => { const m = i ? 4 : 1, v0 = 2 / m, ts = Math.min(t, v0 / a), v = Math.max(0, v0 - a * t), x = x0 + (v0 * ts - a * ts * ts / 2) * sc; lane(g, y);
+        const [w, h] = puckAt(g, x, y, m); if (v > 0.03) { g.arrow(x - w / 2, y - 4, x - w / 2 - 34, y - 4, { color: "s8", lw: 3 }); if (i === 0) g.text(x - w / 2 - 6, y + 14, "friction", { size: 11.5, color: "s8", align: "right" }); }
+        g.text(x, y - h - 14, v > 0.01 ? v.toFixed(2) + " m/s" : "stopped", { size: 12.5, bold: true, color: "ink" }); }); } },
+    { how: 4, title: "You in the braking bus", dur: 5, text: "The bus brakes; its passenger is not braked with it. The body keeps its speed and moves forward relative to the bus until the belt pulls it back. No force threw it forward.",
+      draw(g, p) { const y = g.H * 0.72, W = Math.min(300, g.W * 0.5), H = g.H * 0.36, q = g.seg(p, 0, 1), xb = g.W * 0.06 + g.W * 0.3 * (1 - (1 - q) ** 2), slip = 40 * g.seg(p, 0.3, 0.85); lane(g, y + 14);
+        g.box(xb, y - H, W, H, { tone: "s1", alpha: 0.9 }); [0.2, 0.8].forEach((f) => g.dot(xb + W * f, y + 2, 12, { tone: "ink2" })); g.text(xb + W / 2, y - H + 16, "bus: slowing down", { size: 12, bold: true, color: "ink" });
+        const sx = xb + W * 0.35; g.line([[sx - 14, y - H * 0.6], [sx - 14, y - 14], [sx + 22, y - 14]], { color: "ink2", lw: 4 });
+        const px = sx + 4 + slip; g.line([[sx + 6, y - 16], [px, y - H * 0.5]], { color: "s2", lw: 9 }); g.dot(px + 3, y - H * 0.5 - 14, 10, { tone: "s2" });
+        g.line([[sx - 12, y - H * 0.55], [(px + sx) / 2 + 8, y - H * 0.3], [sx + 4, y - 14]], { color: "s8", lw: 3 });
+        g.arrow(px + 18, y - H * 0.5 - 14, px + 66, y - H * 0.5 - 14, { color: "ink", lw: 3 }); g.text(px + 20, y - H * 0.5 + 6, "keeps its speed", { size: 11.5, align: "left", color: "ink" });
+        g.arrow(xb - 2 + W * 0.2, y + 32, xb - 52 + W * 0.2, y + 32, { color: "s8", lw: 3, p: g.seg(p, 0, 0.3) }); g.text(xb + W * 0.2 + 8, y + 32, "brakes", { size: 12, color: "s8", align: "left", bold: true }); } },
+  ];
+  L.flow({ title: "Watch a push end and the motion stay", steps, height: (w) => Math.max(290, Math.min(350, w * 0.53)) });
+})();
+init(); draw();
+</script>
+</body></html>

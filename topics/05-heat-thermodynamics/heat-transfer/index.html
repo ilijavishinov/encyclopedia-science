@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat transfer: conduction, convection and radiation</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="heat-transfer" data-noterms="component, wave, range, force">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>The lab's steel ball is virtual. A real piece of metal at 400 °C does not glow in daylight and looks exactly like a cold one, but it causes a deep burn the moment you touch it. Never judge hot metal by its colour; feel for its radiation with the back of your hand from a distance.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>Stand by a campfire with a metal poker in the flames. The poker's handle slowly gets hot although it never touched the fire: heat has been handed along the metal from atom to atom. That is conduction. Hold your hand above the fire and hot air streams past it: the air itself moved and took its heat with it. That is convection. Now stand to the side: your face glows with warmth although the air there is cold. The fire is sending you light, most of it infrared that you cannot see. That is radiation, the only one of the three that also works through empty space. In all three, heat goes from hot to cold, and a bigger temperature difference drives more of it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Conduction: fast-jiggling particles at the hot end bump their neighbours and pass energy on. The material stays where it is; only the energy moves.</li>
+    <li>Convection: fluid touching a hot surface warms, becomes lighter and rises; cool fluid takes its place. The moving fluid carries the heat.</li>
+    <li>Radiation: every body sends out light because of its temperature, and takes in light from its surroundings. The amount sent grows as $T^4$.</li>
+    <li>In real life the three work in a chain. Through a house wall: air and radiation bring heat to the inner surface, conduction takes it through, air and radiation take it away outside. In the steady state the same number of watts passes every link.</li>
+    <li>As a hot body cools, the difference that drives the heat shrinks, so the cooling slows down: quick at first, then ever more slowly.</li>
+  </ol>
+</div>
+<h2>Four laws, two centuries</h2>
+<p>In 1701 Isaac Newton published, anonymously, a scale of temperatures reaching up to red-hot iron. He worked out the highest ones by timing how a block of iron cooled in a draught of air, assuming that it lost heat in proportion to how much hotter than the air it was. That assumption is now called Newton's law of cooling. Joseph Fourier's <i>Théorie analytique de la chaleur</i> (1822) gave the law of conduction, and with it the mathematics (Fourier series) used today for everything from sound to image compression.</p>
+<p>Radiation took longest. In 1879 Josef Stefan in Vienna looked at John Tyndall's measurements on a glowing platinum wire: heated from about 798 K to 1473 K, it radiated 11.7 times as strongly. The ratio of the temperatures is 1.846, and $1.846^4 = 11.6$. Stefan proposed that radiation grows as the fourth power of the absolute temperature. Five years later his former student Ludwig Boltzmann derived the law from thermodynamics; it holds exactly only for a perfect emitter, a "black body".</p>
+<h2>Conduction: through a wall</h2>
+$$ \frac{P}{A} = k\,\frac{T_1 - T_2}{d} $$
+<span class="fx"><b>In words:</b> the heat passing through each square metre every second is the material's thermal conductivity, times the temperature difference between its two faces, divided by the thickness. The fraction is the steepness of the temperature inside the wall. Twice the difference drives twice the heat; twice the thickness halves it. (This is the steady state, when the temperatures no longer change.)<span class="sym">$P$ — heat per second (W); $A$ — area ($\mathrm{m^2}$); $k$ — thermal conductivity ($\mathrm{W/(m\,K)}$); $T_1, T_2$ — temperatures of the two faces (K or °C); $d$ — thickness (m)</span></span>
+<p>Conductivities span a huge range: copper 390, stainless steel 14, glass and brick about 0.84, wood 0.08 to 0.16, glass wool 0.042 and still air 0.023 $\mathrm{W/(m\,K)}$. Metals lead because their <a href="../../06-electricity-magnetism/ohms-law/index.html">free electrons</a> carry energy as well as charge. Wool, down and foam are poor conductors because they are mostly air, chopped into pockets too small to circulate.</p>
+<h2>Convection: carried by the fluid</h2>
+$$ \frac{P}{A} = h\,(T_{\text{surface}} - T_{\text{fluid}}) $$
+<span class="fx"><b>In words:</b> a surface loses heat to a moving fluid roughly in proportion to how much hotter it is than the fluid. All the complicated flow is packed into one number, the heat transfer coefficient $h$, which has to be measured or simulated. Typical values for air are 2 to 25 $\mathrm{W/(m^2\,K)}$ when it moves by itself (natural convection) and 25 to 250 when a fan or the wind drives it (forced convection). That is why blowing on soup works.<span class="sym">$h$ — heat transfer coefficient ($\mathrm{W/(m^2\,K)}$); $T_{\text{fluid}}$ — temperature of the fluid away from the surface</span></span>
+<h2>Radiation: heat as light</h2>
+$$ P_{\text{net}} = \varepsilon\,\sigma\,A\,\big(T^4 - T_0^4\big) $$
+<span class="fx"><b>In words:</b> a body at absolute temperature $T$ sends out $\varepsilon\sigma A T^4$ watts of light and soaks up $\varepsilon\sigma A T_0^4$ from surroundings at $T_0$; the difference is what it really loses. The fourth power is fierce: double the absolute temperature and the glow is 16 times as strong. Temperatures must be in kelvins here. The emissivity says how good an emitter the surface is: near 1 for soot, skin and most paints, a few hundredths for polished metal. A good emitter is always an equally good absorber.<span class="sym">$\varepsilon$ — emissivity, 0 to 1 (no unit); $\sigma = 5.670\,374 \times 10^{-8}\,\mathrm{W/(m^2\,K^4)}$ — Stefan–Boltzmann constant; $T, T_0$ — absolute temperatures of the body and its surroundings (K)</span></span>
+<h2>Newton's law of cooling</h2>
+$$ T(t) = T_0 + (T_{\text{start}} - T_0)\,e^{-t/\tau}, \qquad \tau = \frac{m c}{h A} $$
+<span class="fx"><b>In words:</b> if the loss is proportional to the temperature difference, the difference shrinks by the same factor in equal times, just like a <a href="../../09-atoms-nuclei-cosmos/half-life/index.html">radioactive sample</a>. After one time constant $\tau$, 37 % of the difference is left. A body with a large <a href="../../05-heat-thermodynamics/specific-heat/index.html">heat capacity</a> $mc$ and a small, well-insulated surface cools slowly. The law is an approximation: it holds while the body is not much hotter than its surroundings, because then even the $T^4$ of radiation is nearly a straight line. For a red-hot body it fails badly, as the lab shows.<span class="sym">$\tau$ — time constant (s); $m$ — mass (kg); $c$ — specific heat capacity ($\mathrm{J/(kg\,K)}$); $h$ — here for convection and radiation together</span></span>
+<h2>Keeping heat in</h2>
+<p>Good insulation blocks all three routes. A vacuum flask (James Dewar, 1892) has a double wall with the air pumped out, so nothing can conduct or convect across the gap, and silvered faces that hardly radiate. A coffee-cup calorimeter, used to measure the heat of reactions (see <a href="../../13-thermochem-kinetics-equilibrium/hess-law/index.html">Hess's law</a>), is the cheap version: polystyrene foam ($k = 0.035\,\mathrm{W/(m\,K)}$) stops conduction and a lid stops the warm, moist air from rising away. What still leaks out follows Newton's law of cooling, so chemists can correct for it.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Metal is colder than wood."</b> In the same room both are at the same temperature. Metal feels colder because it conducts heat out of your finger much faster.</li>
+  <li><b>"A blanket gives warmth."</b> It gives none; it slows the loss of yours. Wrap ice in a blanket and it stays frozen longer.</li>
+  <li><b>"Heat rises."</b> Warm <i>fluid</i> rises, because it is less dense than the cool fluid around it. Conduction and radiation go in every direction equally.</li>
+  <li><b>"Only glowing things radiate."</b> Everything does. At room temperature the light is infrared; visible glow begins only at roughly 500 °C.</li>
+</ul></div>
+<p><b>About the lab.</b> <i>Top:</i> one square metre of wall between a room at 20 °C and the outdoors. The surface coefficients follow the building standard ISO 6946: inside $h = 2.5$ (convection) $+\,5.1$ (radiation), outside $h = 4 + 4v + 4.6$ with the wind speed $v$ in m/s, all in $\mathrm{W/(m^2\,K)}$. ▶ starts with the whole wall at the outdoor temperature and the heating just switched on; heat conduction in the wall is then solved step by step (41 points, implicit method). The drawn wall is not to scale and the thin layers of air at its faces are sketched. <i>Below:</i> a blackened steel ball, 5 cm across (0.515 kg, $c = 452\,\mathrm{J/(kg\,K)}$, $\varepsilon = 0.9$), hangs in still air at 20 °C and loses heat by convection ($h = 10\,\mathrm{W/(m^2\,K)}$) and radiation. We assume that $c$ and $h$ stay constant and that the ball has the same temperature throughout; real steel's $c$ rises with temperature, so a real ball would cool somewhat more slowly from high temperatures.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (22 cm of brick, 0 °C outdoors, wind 4 m/s): 46.1 W leave through every square metre, and the inner surface is only 14.0 °C, which is why old brick walls feel chilly to sit beside. Press ▶: the heat needs about 7 hours before even half of the final flow comes out on the other side.</li>
+  <li>Choose glass wool (20 cm): the loss drops to 4.1 W/m², eleven times less, and the inner surface is nearly at room temperature, 19.5 °C.</li>
+  <li>Choose window glass, 0.4 cm: 113.3 W/m². Now double the thickness to 0.8 cm: still 110.3 W/m². The resistance readout shows why: the glass itself is almost nothing (0.005), the thin layers of air at its faces do nearly all the insulating. That is why better windows trap a second layer of gas instead of using thicker glass.</li>
+  <li>With that single pane (0.4 cm), turn the wind from 0 up to 15 m/s: the loss climbs from 79.3 to 133.0 W/m² because moving air strips away the outer layer.</li>
+  <li>The steel ball at 800 °C radiates 529 W but convects only 61 W. At 60 °C it is the other way round: 2.0 W and 3.1 W; with these values the two are equal at about 156 °C.</li>
+  <li>From 800 °C the ball falls below 100 °C after about 41 minutes, while Newton's law of cooling (dashed) predicts 75. Start it at 60 °C instead: the two curves agree within 0.8 degrees.</li>
+</ul></div>
+<div class="refs">References: J. Fourier, "Théorie analytique de la chaleur" (Paris, 1822); I. Newton (anonymous), "Scala graduum caloris", Philosophical Transactions 22, 824–829 (1701); J. Stefan, "Über die Beziehung zwischen der Wärmestrahlung und der Temperatur", Sitzungsberichte der Akademie der Wissenschaften in Wien 79, 391–428 (1879); L. Boltzmann, Annalen der Physik 258, 291–294 (1884); NIST, CODATA 2022 value of the Stefan–Boltzmann constant; OpenStax, "University Physics Volume 2", section 1.6 Mechanisms of heat transfer, table 1.5 (2016); F. P. Incropera et al., "Fundamentals of Heat and Mass Transfer" (Wiley), typical convection coefficients; ISO 6946:2017, "Building components and building elements: Thermal resistance and thermal transmittance".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const SIG = 5.670374419e-8, TIN = 20, K0 = 273.15;
+// k in W/(m K), density in kg/m3, specific heat in J/(kg K), typical thickness in cm
+const MAT = { brick: ["brick", 0.84, 1900, 840, 22], glass: ["window glass", 0.84, 2500, 840, 0.4], wood: ["wood (pine)", 0.12, 500, 1700, 10],
+  wool: ["glass wool", 0.042, 25, 840, 20], steel: ["stainless steel", 14, 8000, 500, 1], copper: ["copper", 390, 8960, 387, 1] };
+const mopts = {}; for (const k in MAT) mopts[k] = MAT[k][0] + " (k = " + MAT[k][1] + ")";
+const HI_C = 2.5, HI_R = 5.13, HE_R = 4.6;
+const BALL = { r: 0.025, rho: 7870, c: 452, eps: 0.9, h: 10 };
+BALL.A = 4 * Math.PI * BALL.r ** 2; BALL.m = BALL.rho * 4 / 3 * Math.PI * BALL.r ** 3;
+const P = new L.Plot("#c", { height: 270, xlim: [0, 10], ylim: [-3, 25], pad: { l: 48, r: 10, t: 10, b: 14 } });
+const Q = new L.Plot("#c2", { height: 215, xlim: [20, 1000], ylim: [0, 1200], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const C3 = new L.Plot("#c3", { height: 215, xlim: [0, 90], ylim: [0, 1000], pad: { l: 56, r: 14, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  mat: { type: "select", label: "wall material", options: mopts, value: "brick" },
+  d: { label: "wall thickness d", min: 0.4, max: 40, step: 0.2, value: 22, fmt: (v) => v.toFixed(1) + " cm" },
+  Tout: { label: "temperature outdoors", min: -20, max: 15, step: 1, value: 0, fmt: (v) => v + " °C" },
+  wind: { label: "wind outdoors", min: 0, max: 15, step: 1, value: 4, fmt: (v) => v + " m/s" },
+  Tb: { label: "steel ball starts at", min: 60, max: 1000, step: 10, value: 800, fmt: (v) => v + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Heating on, ball out of the furnace", primary: true, id: "play" }, { label: "Reset", onClick: () => { init(); draw(); } }] },
+}, (key) => { if (key === "mat") ui.set("d", MAT[ui.v.mat][4], false); init(); draw(); });
+
+const N = 41, FR = 240;           // points in the wall; stored frames
+let S = null, B = null, fr = FR;
+function wallSim() {
+  const [, k, rho, c] = MAT[ui.v.mat], d = ui.v.d / 100, To = ui.v.Tout, hi = HI_C + HI_R, he = 4 + 4 * ui.v.wind + HE_R;
+  const R = 1 / hi + d / k + 1 / he, q = (TIN - To) / R, tau = rho * c * d / (1 / (1 / hi + d / k / 4) + 1 / (1 / he + d / k / 4));
+  const tEnd = 10 * tau, dt = tEnd / FR, dx = d / (N - 1), g = k / dx;
+  // backward Euler with half cells at the two faces: tridiagonal system solved by the Thomas algorithm
+  const cap = L.range(N).map((i) => rho * c * dx * (i === 0 || i === N - 1 ? 0.5 : 1) / dt);
+  let T = Array(N).fill(To); const frames = [T.slice()];
+  for (let n = 0; n < FR; n++) {
+    const cp = Array(N), dp = Array(N);
+    for (let i = 0; i < N; i++) {
+      const lo = i ? g : 0, up = i < N - 1 ? g : 0, diag = cap[i] + lo + up + (i === 0 ? hi : 0) + (i === N - 1 ? he : 0);
+      const rhs = cap[i] * T[i] + (i === 0 ? hi * TIN : 0) + (i === N - 1 ? he * To : 0);
+      const den = diag - (i ? lo * cp[i - 1] : 0) * 1; cp[i] = up / den; dp[i] = (rhs + (i ? lo * dp[i - 1] : 0)) / den;
+    }
+    T = Array(N); T[N - 1] = dp[N - 1]; for (let i = N - 2; i >= 0; i--) T[i] = dp[i] + cp[i] * T[i + 1];
+    frames.push(T.slice());
+  }
+  return { k, d, To, hi, he, R, q, tEnd, frames, T1: TIN - q / hi, T2: To + q / he };
+}
+const radP = (Tc) => BALL.eps * SIG * BALL.A * ((Tc + K0) ** 4 - (TIN + K0) ** 4);
+const conP = (Tc) => BALL.h * BALL.A * (Tc - TIN);
+function ballSim() {
+  const mc = BALL.m * BALL.c, hr = 4 * BALL.eps * SIG * (TIN + K0) ** 3, tau = mc / ((BALL.h + hr) * BALL.A), tEnd = 5400, dt = tEnd / FR / 10;
+  const f = (T) => -(radP(T) + conP(T)) / mc; let T = ui.v.Tb; const Ts = [T], ts = [0];
+  for (let n = 1; n <= FR * 10; n++) { const a = f(T), b = f(T + a * dt / 2), c = f(T + b * dt / 2), d = f(T + c * dt); T += dt / 6 * (a + 2 * b + 2 * c + d);
+    if (n % 10 === 0) { Ts.push(T); ts.push(n * dt / 60); } }
+  return { mc, hr, tau, Ts, ts, newton: ts.map((t) => TIN + (ui.v.Tb - TIN) * Math.exp(-t * 60 / tau)) };
+}
+function init() { S = wallSim(); B = ballSim(); fr = FR; }
+const wallNow = () => { const T = S.frames[Math.round(fr)]; return { T1: T[0], T2: T[N - 1], qin: S.hi * (TIN - T[0]), qout: S.he * (T[N - 1] - S.To), t: S.tEnd * Math.round(fr) / FR }; };
+const tstr = (s) => (s < 90 ? s.toFixed(0) + " s" : s < 5400 ? (s / 60).toFixed(0) + " min" : (s / 3600).toFixed(1) + " h");
+function heatCol(T) { return L.rgbStr(L.mix(L.hex2rgb(L.col("s1")), L.hex2rgb(L.col("s8")), L.clamp((T - S.To) / Math.max(1, TIN - S.To), 0, 1)), 1); }
+function drawWall() {
+  const T = S.frames[Math.round(fr)], w = wallNow(), x0 = 4.2, x1 = x0 + 0.5 + 2.7 * Math.sqrt(S.d / 0.4), lo = Math.min(S.To, 14) - 4, hi = 27;
+  P.setLimits([0, 10], [lo, hi]); P.clear().axes({ ylabel: "temperature (°C)", xticks: [] });
+  for (let i = 0; i < N - 1; i++) { const a = L.lerp(x0, x1, i / (N - 1)), b = L.lerp(x0, x1, (i + 1) / (N - 1)); P.rect(a, lo, b, hi, { color: heatCol((T[i] + T[i + 1]) / 2), alpha: 0.22 }); }
+  P.rect(x0, lo, x1, hi, { stroke: L.col("ink2"), width: 1.5, alpha: 0, color: L.col("ink2") });
+  // profile: sketched air layers + computed wall
+  const xs = [], ys = [];
+  for (let i = 0; i <= 40; i++) { const x = x0 * i / 40; xs.push(x); ys.push(TIN - (TIN - w.T1) * Math.exp(-(x0 - x) / 0.35)); }
+  T.forEach((v, i) => { xs.push(L.lerp(x0, x1, i / (N - 1))); ys.push(v); });
+  for (let i = 1; i <= 40; i++) { const x = L.lerp(x1, 10, i / 40); xs.push(x); ys.push(S.To + (w.T2 - S.To) * Math.exp(-(x - x1) / 0.35)); }
+  // convection roll in the room (cooled air sinks along the wall)
+  const ph = (fr / FR * 6) % 1, cx = 2.0, rx = 0.95, yc = (lo + hi) / 2 - 2, ry = (hi - lo) * 0.27;
+  for (let k = 0; k < 14; k++) { const a = 2 * Math.PI * (k / 14 - ph); P.dot(cx + rx * Math.cos(a), yc + ry * Math.sin(a), { r: 3.5, color: heatCol(TIN - 8 * (0.5 + 0.5 * Math.cos(a)) * (Math.sin(a) < 0 ? 1 : 0.5)), alpha: 0.75 }); }
+  P.arrow(cx + rx, yc + ry * 0.25, cx + rx, yc - ry * 0.35, { color: L.col("ink2"), width: 1.5, head: 7 });
+  P.arrow(cx - rx, yc - ry * 0.35, cx - rx, yc + ry * 0.25, { color: L.col("ink2"), width: 1.5, head: 7 });
+  // infrared from the room's warm surfaces to the wall
+  const wav = [], yw = lo + (hi - lo) * 0.09; for (let i = 0; i <= 60; i++) wav.push([0.4 + 3.2 * i / 60, yw + (hi - lo) * 0.018 * Math.sin(i * 0.9 - ph * 12.57)]);
+  P.polyline(wav, { color: L.col("s4"), width: 2 }); P.arrow(3.62, yw, 4.12, yw, { color: L.col("s4"), width: 2, head: 8 });
+  P.line(xs, ys, { color: L.col("ink"), width: 3 });
+  P.text("room", 0.2, hi, { size: 12, weight: 700, dy: 12, color: L.col("ink2") }); P.text(MAT[ui.v.mat][0], (x0 + x1) / 2, hi, { size: 12, weight: 700, dy: 12, align: "center", color: L.col("ink") });
+  P.text("outdoors", 9.9, hi, { size: 12, weight: 700, dy: 12, align: "right", color: L.col("ink2") });
+  P.text(w.T1.toFixed(1) + " °C", x0, w.T1, { size: 12, weight: 700, align: "right", dx: -8, dy: 12, color: L.col("ink") });
+  P.text(w.T2.toFixed(1) + " °C", x1, w.T2, { size: 12, weight: 700, dx: 8, dy: -10, color: L.col("ink") });
+  if (Math.round(fr) < FR) P.text("after " + tstr(w.t), 9.9, hi, { size: 12, align: "right", dy: 30, color: L.col("ink2") });
+}
+function draw() {
+  drawWall();
+  const w = wallNow(), i = Math.round(fr), Tb = B.Ts[i], Tmax = Math.max(100, ui.v.Tb * 1.04);
+  Q.setLimits([20, Tmax], [0, Math.max(5, radP(Tmax), conP(Tmax)) * 1.05]);
+  Q.clear().axes({ xlabel: "temperature of the ball (°C)", ylabel: "heat lost (W)" });
+  Q.fn(radP, { from: 20, to: Tmax, color: L.col("s8"), width: 2.5 }); Q.fn(conP, { from: 20, to: Tmax, color: L.col("s1"), width: 2.5 });
+  Q.dot(Tb, radP(Tb), { r: 6, color: L.col("s8") }); Q.dot(Tb, conP(Tb), { r: 6, color: L.col("s1") });
+  C3.setLimits([0, 90], [0, ui.v.Tb * 1.05]);
+  C3.clear().axes({ xlabel: "time (minutes)", ylabel: "temperature (°C)" });
+  C3.hline(TIN, { color: L.col("ink2"), dash: [3, 4] });
+  C3.line(B.ts, B.newton, { color: L.col("s7"), width: 2, dash: [6, 4] });
+  C3.line(B.ts.slice(0, i + 1), B.Ts.slice(0, i + 1), { color: L.col("s2"), width: 2.8 }); C3.dot(B.ts[i], Tb, { r: 5, color: L.col("s2") });
+  L.readout("#ro", { "heat through the wall": w.qout.toFixed(1) + " W/m²", "heat into the wall": w.qin.toFixed(1) + " W/m²", "inner surface": w.T1.toFixed(1) + " °C", "outer surface": w.T2.toFixed(1) + " °C",
+    "resistance: air + wall + air": (1 / S.hi).toFixed(3) + " + " + (S.d / S.k).toFixed(3) + " + " + (1 / S.he).toFixed(3) + " m²K/W",
+    "ball now": Tb.toFixed(0) + " °C at " + B.ts[i].toFixed(0) + " min", "ball radiates (net)": L.fmt(radP(Tb), 1) + " W", "ball convects": L.fmt(conP(Tb), 1) + " W" });
+}
+P.ondraw = draw; Q.ondraw = draw; C3.ondraw = draw;
+L.legend("#leg", [{ label: "temperature along the way", color: L.col("ink"), kind: "line" }, { label: "circulating air (convection)", color: L.col("s8"), kind: "dot" }, { label: "infrared (radiation)", color: L.col("s4"), kind: "line" }]);
+L.legend("#leg2", [{ label: "ball: radiation (net)", color: L.col("s8"), kind: "line" }, { label: "ball: convection", color: L.col("s1"), kind: "line" }]);
+L.legend("#leg3", [{ label: "ball with T⁴ radiation", color: L.col("s2"), kind: "line" }, { label: "Newton's law of cooling", color: L.col("s7"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (fr >= FR) fr = 0; fr = Math.min(FR, fr + dt * FR / 9); draw(); if (fr >= FR) return false; });
+L.playButton(ui.els.play, loop, ["▶ Heating on, ball out of the furnace", "⏸ Pause"]);
+
+// mechanism flow
+(() => {
+  const mixc = (t) => L.rgbStr(L.mix(L.hex2rgb(L.col("s1")), L.hex2rgb(L.col("s8")), L.clamp(t, 0, 1)), 1);
+  const hi = 7.63, he = 24.6, k = 0.84, d = 0.22, q = 20 / (1 / hi + d / k + 1 / he), T1 = 20 - q / hi, T2 = q / he;
+  const steps = [
+    { how: 0, title: "Conduction: handed on by contact", dur: 4.5, text: "A metal bar with its left end in a flame. The hot atoms jiggle hard, bump their neighbours and pass energy along. Every atom stays at its place; only the jiggling travels.",
+      draw(g, p) { const n = Math.max(9, Math.floor(g.W / 58)), rows = 3, x0 = g.W * 0.1, dx = g.W * 0.8 / (n - 1), y0 = g.H * 0.36, dy = 38;
+        for (let r = 0; r < rows; r++) for (let i = 0; i < n; i++) { const reach = 0.15 + 1.1 * p, t = Math.max(0, 1 - (i / (n - 1)) / reach), a = 7 * t, w = p * 60 + i * 2.1 + r * 1.3;
+          g.dot(x0 + i * dx + a * Math.sin(w), y0 + r * dy + a * Math.cos(w * 1.3), 10, { tone: mixc(t) }); }
+        g.text(x0, y0 - 34, "hot end", { size: 13, bold: true, color: "s8", align: "left" }); g.text(x0 + dx * (n - 1), y0 - 34, "cold end", { size: 13, bold: true, color: "s1", align: "right" });
+        g.arrow(g.W * 0.25, y0 + rows * dy + 14, g.W * 0.75, y0 + rows * dy + 14, { p, color: "s2", lw: 3 }); g.text(g.W / 2, y0 + rows * dy + 36, "energy moves, atoms stay", { size: 12.5, color: "ink" }); } },
+    { how: 1, title: "Convection: carried by the fluid", dur: 5, text: "Water in a pot: at the hot bottom it warms, expands and rises; at the cooler top it gives off heat and sinks at the sides. The water itself makes the journey, with its heat.",
+      draw(g, p) { const cx = g.W / 2, cy = g.H * 0.47, W = Math.min(150, g.W * 0.26), H = g.H * 0.28;
+        g.line([[cx - W - 26, cy - H - 24], [cx - W - 26, cy + H + 20], [cx + W + 26, cy + H + 20], [cx + W + 26, cy - H - 24]], { color: "ink2", lw: 4 });
+        for (const s of [-1, 1]) for (let i = 0; i < 12; i++) { const u = (i / 12 + p) % 1, a = 2 * Math.PI * u; // up in the middle, down at the sides
+          const x = cx + s * (W / 2 - W / 2 * Math.cos(a)), y = cy - H * Math.sin(a) * 0.85, t = 0.5 + 0.5 * Math.cos(a + 0.8); // hottest just after the bottom, coolest just after the top
+          g.dot(x, y, 7, { tone: mixc(t) }); }
+        g.arrow(cx, cy + H * 0.35, cx, cy - H * 0.35, { color: "s8", lw: 3 }); g.arrow(cx - W - 6, cy - H * 0.3, cx - W - 6, cy + H * 0.35, { color: "s1", lw: 3 }); g.arrow(cx + W + 6, cy - H * 0.3, cx + W + 6, cy + H * 0.35, { color: "s1", lw: 3 });
+        g.box(cx - W * 0.7, cy + H + 28, W * 1.4, 24, { tone: "s8", text: "burner", glow: 1 }); g.text(cx + W + 38, cy, "cooler: sinks", { size: 12, align: "left", color: "s1", max: g.W - (cx + W + 44) }); g.text(cx - W - 38, cy, "cooler: sinks", { size: 12, align: "right", color: "s1", max: cx - W - 44 }); } },
+    { how: 2, title: "Radiation: heat as light", dur: 4.5, text: "A black body at 800 K (527 °C) radiates 23.2 kW from each square metre. At 400 K (127 °C), half the absolute temperature, it is 1.45 kW: a sixteenth. No material is needed in between.",
+      draw(g, p) { [[0.3, 800, "23.2 kW/m²", 1], [0.72, 400, "1.45 kW/m²", 0.35]].forEach(([fx, T, lab, s]) => { const x = g.W * fx, y = g.H * 0.45, r = 30;
+          for (let k = 0; k < 8; k++) { const a = k * Math.PI / 4 + 0.39, len = r + 12 + 56 * p, pts = []; for (let i = 0; i <= 30; i++) { const l = r + 6 + (len - r - 6) * i / 30, w = 5 * s * Math.sin(i * 0.9 - p * 14); pts.push([x + Math.cos(a) * l - Math.sin(a) * w, y + Math.sin(a) * l + Math.cos(a) * w]); } g.line(pts, { color: "s4", lw: 0.8 + 2.4 * s }); }
+          g.dot(x, y, r, { tone: T > 600 ? "s8" : "ink2" }); g.text(x, g.H * 0.45 + 108, T + " K", { size: 13, bold: true, color: "ink" }); g.text(x, g.H * 0.45 + 127, lab, { size: 12.5, color: "ink" }); });
+        g.chip(g.W / 2, 22, "twice T → 2⁴ = 16 times the light", { tone: "s2", alpha: g.seg(p, 0.5, 0.8) }); } },
+    { how: 3, title: "A wall: the three in a chain", dur: 5.5, text: `Brick wall, 22 cm, room 20 °C, outdoors 0 °C. Each link takes its share of the 20 degrees; the same ${q.toFixed(1)} W per square metre passes through all three.`,
+      draw(g, p) { const xs = [0.08, 0.34, 0.66, 0.92].map((f) => f * g.W), Ts = [20, T1, T2, 0], y0 = g.H * 0.24, y1 = g.H * 0.68, Y = (T) => g.lerp(y1, y0, T / 20);
+        g.box(xs[1], y0 - 18, xs[2] - xs[1], y1 - y0 + 36, { tone: "s2", alpha: 0.5 });
+        g.text((xs[0] + xs[1]) / 2, y0 - 34, "air + infrared", { size: 12, bold: true, color: "s1" }); g.text((xs[1] + xs[2]) / 2, y0 - 34, "conduction in brick", { size: 12, bold: true, color: "s2" }); g.text((xs[2] + xs[3]) / 2, y0 - 34, "air + infrared", { size: 12, bold: true, color: "s1" });
+        const pts = xs.map((x, i) => [x, Y(Ts[i])]), n = g.seg(p, 0, 0.6) * 3; g.line(pts.slice(0, Math.floor(n) + 1).concat(n < 3 ? [[g.lerp(pts[Math.floor(n)][0], pts[Math.floor(n) + 1][0], n % 1), g.lerp(pts[Math.floor(n)][1], pts[Math.floor(n) + 1][1], n % 1)]] : []), { color: "ink", lw: 3 });
+        Ts.forEach((T, i) => { if (n >= i) g.text(xs[i] + (i === 3 ? 4 : 0), Y(T) - 14, T.toFixed(1) + " °C", { size: 12, bold: true, color: "ink" }); });
+        for (let k = 0; k < 9; k++) g.dot(g.lerp(xs[0], xs[3], (k / 9 + p * 0.8) % 1), y1 + 42, 5, { tone: "s8" }); g.text(g.W / 2, y1 + 66, q.toFixed(1) + " W through every square metre, every link", { size: 12.5, color: "ink" }); } },
+    { how: 4, title: "Cooling slows down", dur: 5, text: "A mug starts 60 degrees above the room, and every 30 minutes the difference halves: 60, 30, 15, 7.5. The loss is proportional to what is left, so the curve flattens (Newton's law of cooling).",
+      draw(g, p) { const x0 = g.W * 0.16, x1 = g.W * 0.9, y0 = g.H * 0.14, y1 = g.H * 0.8, X = (t) => g.lerp(x0, x1, t / 100), Y = (d) => g.lerp(y1, y0, d / 65), f = (t) => 60 * 2 ** (-t / 30);
+        g.line([[x0, y0], [x0, y1], [x1, y1]], { color: "axis", lw: 1.5 }); const pts = []; for (let i = 0; i <= 60; i++) { const t = 95 * p * i / 60; pts.push([X(t), Y(f(t))]); } g.line(pts, { color: "s2", lw: 3 });
+        for (let k = 0; k < 4; k++) { const t = 30 * k; if (95 * p >= t) { g.line([[X(t), Y(f(t))], [X(t), y1]], { color: "ink2", lw: 1, dash: [3, 4] }); g.dot(X(t), Y(f(t)), 5, { tone: "s2" }); g.text(X(t) + 10, Y(f(t)) - 12, "+" + (60 / 2 ** k) + " °C", { size: 12, bold: true, align: "left", color: "ink" }); } g.text(X(t), y1 + 16, t + " min", { size: 11.5, color: "ink2" }); }
+        g.text((x0 + x1) / 2, y1 + 38, "degrees above the room, against time", { size: 12, color: "ink2" }); } },
+  ];
+  L.flow({ title: "Watch heat travel in three ways", steps, height: (w) => Math.max(300, Math.min(360, w * 0.54)) });
+})();
+init(); draw();
+</script>
+</body></html>
