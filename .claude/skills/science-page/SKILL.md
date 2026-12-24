@@ -65,7 +65,7 @@ directory can reset between commands: always `cd REPO && …` in the same comman
    EOF
    ```
    Format: `name|alias | plain-language definition (1–2 sentences) | slug that explains it`. Existing names are skipped; re-point with
-   `python3 tools/edit_glossary.py repoint "term" your-slug`, drop an over-matching alias with `drop-alias "entry first name" "alias"`.
+   `python3 tools/edit_glossary.py repoint "term" your-slug`, drop an over-matching alias with `drop-alias "entry first name" "alias"`, rename a generic one-word entry with `rename "entry first name" "longer name|alias"`, fix a definition with `define "term" "new text"`, or remove an entry with `delete "entry first name"`. Never hand-edit glossary.js.
    Never add generic one-word aliases ("load", "head", "stroke") that would underline everyday words.
 5. **Test** (gently: the tools run one Chrome at a time under `nice -n 19`; never start several test commands in parallel):
    `python3 tools/smoke_test.py slug1 slug2 --autoplay --shots /tmp/<dir>` must print `ok` for each. Then
