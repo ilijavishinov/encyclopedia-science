@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sound waves and the speed of sound</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="sound-waves">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Stand in a long queue and let someone at the back give a push. Each person bumps into the next, sways and steps back into place. The bump runs all the way to the front, though nobody has walked there. Sound is this bump, travelling through air. A loudspeaker pushes the air in front of it together, that air pushes the next, and so on, until the push reaches your eardrum and moves it.</p>
+  <p>So no air travels from the loudspeaker to your ear. What arrives is a pattern of slightly higher and slightly lower pressure, hundreds of times a second. The changes are tiny. In the very loud tone of the lab the pressure rises and falls by one part in a hundred thousand, and the air moves back and forth by about a thousandth of a millimetre.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The cone of the loudspeaker moves forward and squeezes the air in front of it: a <i>compression</i>, where the pressure is a little higher than normal.</li>
+    <li>The squeezed air pushes the next layer, and that one the next. The cone has long moved back, leaving thinned-out air behind it, a <i>rarefaction</i>. Both run on at the speed of sound.</li>
+    <li>Each bit of air only shuffles back and forth around its place. The movement is along the direction of travel, so sound is a <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">longitudinal wave</a>.</li>
+    <li>From one compression to the next is one wavelength: $\lambda = v/f$.</li>
+    <li>In warm air the molecules fly faster and pass the push on more quickly. That makes sound faster, by about 0.6 m/s for every degree.</li>
+  </ol>
+</div>
+<h2>A bell in a vacuum and a famous wrong answer</h2>
+<p>Does sound need air at all? In 1660 Robert Boyle published an experiment with his new air pump. He put a bell in a glass vessel and pumped the air out, and the sound faded away. Then came the question how fast it is. In 1709 William Derham stood on a church tower with a telescope and a pendulum that beat half-seconds, and timed distant gunshots, from the flash to the bang.</p>
+<p>Isaac Newton had already calculated the answer in his <i>Principia</i> (1687): 979 feet per second, or 298 m/s. The method was brilliant and the result 15% too low, and he patched it up with doubtful arguments. The mistake was found by Pierre-Simon Laplace, who explained it in a short note of 1816. Newton had assumed that the air keeps its temperature while it is squeezed. But a squeeze this quick leaves no time for the heat to escape. The compressed air warms up a little, becomes springier, and the sound runs faster.</p>
+<h2>What sets the speed</h2>
+$$ v = \sqrt{\frac{K}{\rho}}, \qquad K = \gamma\,p $$
+<span class="fx"><b>In words:</b> speed is a contest between stiffness and <a href="../../02-motion-forces/inertia/index.html">inertia</a>, as for a rope. A stiff material springs back quickly and passes the push on fast. A dense one is slow to get going. For a gas the stiffness is simply its pressure times a number $\gamma$, which is 1.4 for air. This is Laplace's correction. Newton had it without the $\gamma$, and that made his speed too small by the factor $\sqrt{1.4} = 1.18$.<span class="sym">$v$ — speed of sound (m/s); $K$ — bulk modulus, the resistance to squeezing (Pa); $\rho$ — density ($\mathrm{kg/m^3}$); $\gamma$ — ratio of the two <a href="../../05-heat-thermodynamics/specific-heat/index.html">specific heats</a> of the gas (no unit); $p$ — pressure (Pa)</span></span>
+$$ v = \sqrt{\frac{\gamma R T}{M}} $$
+<span class="fx"><b>In words:</b> the same formula for a gas, rewritten with the <a href="../../12-reactions-mole-solutions/gas-laws/index.html">gas law</a>. The pressure has dropped out. If you pump more air into a room, it becomes stiffer and denser in the same proportion, and the speed stays the same. What counts is the temperature and how heavy the molecules are. In dry air it gives 331.3 m/s at 0 °C and 343.2 m/s at 20 °C.<span class="sym">$R = 8.314\,\mathrm{J/(mol\,K)}$ — gas constant; $T$ — absolute temperature in kelvin (K), Celsius plus 273.15; $M$ — mass of one <a href="../../12-reactions-mole-solutions/mole/index.html">mole</a> of the gas (kg/mol), 0.02896 for air</span></span>
+<p>It is no accident that this looks like the formula for the speed of the molecules themselves in <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>, $\sqrt{3RT/M}$. The molecules are the messengers. In air at 20 °C they fly at about 500 m/s, criss-cross, and the message gets through at about two thirds of that.</p>
+<p>In liquids and solids the stiffness wins by far. Water is some 800 times denser than air, but so hard to squeeze that sound runs at about 1480 m/s in it. Jean-Daniel Colladon and Charles Sturm measured this in Lake Geneva in 1826, with a bell under water and a flash of gunpowder: 1435 m/s in water of 8 °C. In steel it is almost 6000 m/s.</p>
+<h2>How far does the air move?</h2>
+$$ p_0 = \rho\,v\,\omega\,s_0 $$
+<span class="fx"><b>In words:</b> the swing of the pressure is proportional to the speed with which the air shuffles, $\omega s_0$. A high tone needs less movement for the same pressure, because it moves faster. This is why bass loudspeakers have large cones and tweeters are tiny.<span class="sym">$p_0$ — largest pressure change (Pa); $\omega = 2\pi f$ — angular frequency (rad/s); $s_0$ — largest displacement of the air (m)</span></span>
+<p>Young people hear tones from about 20 Hz to 20,000 Hz. That is wavelengths from 17 m down to 1.7 cm. The upper limit falls with age.</p>
+<div class="callout safety"><b>Safety first</b>Never breathe in helium to change your voice, least of all straight from a cylinder. It takes the place of the oxygen in your lungs, and people have died of it. And if you count the seconds between lightning and thunder (about three for each kilometre), do it indoors: whoever hears thunder is close enough to be struck.</div>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Sound carries the air along, like wind."</b> Watch the red bits of air. They stay where they are and only tremble.</li>
+  <li><b>"Loud or high tones are faster."</b> All of them travel at the same speed. Otherwise a band would sound out of time from the back row.</li>
+  <li><b>"Sound is faster in dense materials."</b> Density alone slows it down. Solids are fast because they are so stiff.</li>
+  <li><b>"Helium makes the voice higher because the vocal cords vibrate faster."</b> They keep their rhythm. The <a href="../../04-fluids-oscillations-waves/standing-waves/index.html">standing waves</a> in the throat and mouth move to higher frequencies, and that changes the colour of the voice.</li>
+</ul></div>
+<p><b>About the lab.</b> A tube of 4 m, filled with dry gas at 101,325 Pa. The lab solves the wave equation for the displacement of the air step by step (leapfrog scheme, pieces of 1 cm). The pressure follows from how much each piece is squeezed. The far end lets the sound pass out. The tone swells up during its first cycle, and it has a pressure swing of 1 Pa, which is about 91 decibels: very loud. The speed is <i>measured</i> from the time the sound needs from microphone A to microphone B. The dots are not molecules but small parcels of air, each holding a vast number of them. Their movement is drawn many thousand times larger than it is; the axis says by how much. Everything runs 300 times slower than in reality. $\gamma$ is taken as constant: 1.40 for air, 1.667 for helium, 1.30 for carbon dioxide.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (340 Hz, dry air at 20 °C). Microphone B hears the tone 5.10 ms after microphone A, 1.75 m nearer to the loudspeaker. That makes 343.2 m/s. Follow the red air: it never gets more than 1.13 µm away from home.</li>
+  <li>Double the frequency to 680 Hz. The compressions stand twice as close (0.505 m instead of 1.010 m), and the air moves only half as far, 0.57 µm. The formula for the speed does not contain the frequency, and the measured speed stays at 343 m/s.</li>
+  <li>Cool the air to −20 °C: 319 m/s. Heat it to 40 °C: 355 m/s. On a frosty day thunder needs 3.14 s for a kilometre, on a hot one 2.82 s.</li>
+  <li>Back at 20 °C, fill the tube with helium: 1007 m/s, almost three times as fast, because its atoms are so light. In carbon dioxide it is only 268 m/s.</li>
+  <li>Tick "show the displacement of the air". The two curves are shifted by a quarter of a wave: the pressure is highest where the air is just passing its place at home, because there it has crowded in from both sides.</li>
+</ul></div>
+<div class="refs">References: I. Newton, "Philosophiae Naturalis Principia Mathematica" (London, 1687), Book II; R. Boyle, "New Experiments Physico-Mechanicall, Touching the Spring of the Air and its Effects" (Oxford, 1660); P.-S. Laplace, "Sur la vitesse du son dans l'air et dans l'eau", Annales de chimie et de physique 3, 238–241 (1816); "Speed of sound", Wikipedia (Newton's and Derham's values, constants for dry air); "The First Studies of Underwater Acoustics", Discovery of Sound in the Sea (dosits.org; Colladon and Sturm); OpenStax, "University Physics Volume 1", sections 17.1 Sound waves and 17.2 Speed of sound (2016); Compressed Gas Association, "Inhaling Helium: Party Fun or Deadly Menace?"; U.S. National Weather Service, "Understanding Lightning: Thunder"; D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 17 (Waves II).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c1"></canvas><div id="leg1"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RGAS = 8.314462618, PATM = 101325, P0 = 1, LT = 4, DX = 0.01, NX = Math.round(LT / DX) + 1, SLOW = 1 / 300, TMAX = 0.06, XA = 1, XB = 2.75, XR = 2, TW = 0.03;
+const GAS = { air: ["dry air", 1.4, 0.0289647], he: ["helium", 5 / 3, 0.0040026], co2: ["carbon dioxide", 1.3, 0.0440095] };
+const A = new L.Plot("#c", { height: 170, xlim: [-0.35, LT], ylim: [0, 1], pad: { l: 52, r: 12, t: 24, b: 34 } });
+const B = new L.Plot("#c1", { height: 180, xlim: [-0.35, LT], ylim: [-1.4, 1.4], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const C = new L.Plot("#c2", { height: 160, xlim: [0, 30], ylim: [-1.4, 1.4], pad: { l: 52, r: 12, t: 10, b: 34 } });
+let st = null;
+const ui = L.controls("#ctl", {
+  f: { label: "frequency f of the tone", min: 100, max: 1000, step: 10, value: 340, fmt: (v) => v + " Hz" },
+  T: { label: "temperature", min: -30, max: 40, step: 1, value: 20, fmt: (v) => String(v).replace("-", "−") + " °C" },
+  gas: { type: "select", label: "gas in the tube", options: { air: "dry air", he: "helium", co2: "carbon dioxide" }, value: "air" },
+  sh: { type: "check", label: "show the displacement of the air", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Play the tone", primary: true, id: "play" }, { label: "Reset", id: "reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { if (key === "sh") return draw(); const run = loop.running; init(); if (!run) { advance(0.03); draw(); } });
+const gam = () => GAS[ui.v.gas][1], mol = () => GAS[ui.v.gas][2], kelvin = () => ui.v.T + 273.15;
+const speed = () => Math.sqrt(gam() * RGAS * kelvin() / mol()), dens = () => PATM * mol() / (RGAS * kelvin());
+const s0 = () => P0 / (dens() * speed() * 2 * Math.PI * ui.v.f);          // displacement of the cone and of the air (m)
+const R = L.Random(4), parcels = L.range(1040).map((i) => [(Math.floor(i / 10) + 0.5 + 0.7 * (R.u() - 0.5)) * 0.04 - 0.12, (i % 10 + 0.5 + 0.8 * (R.u() - 0.5)) / 10]).filter((q) => Math.abs(q[0] - XR) > 0.03);
+const swell = (t) => { const T = 1 / ui.v.f; return t >= T ? 1 : t <= 0 ? 0 : Math.sin(0.5 * Math.PI * t / T) ** 2; };
+const cone = (t) => s0() * swell(t) * Math.sin(2 * Math.PI * ui.v.f * t);
+function init() {
+  const z = () => new Float64Array(NX);
+  st = { a: z(), b: z(), c: z(), t: 0, v: speed(), dt: 0.8 * DX / speed(), s0: s0(), stiff: gam() * PATM, hist: [[0, 0, 0]], seen: [false, false], tc: [NaN, NaN], last: [0, 0], far: 0 };
+}
+const press = (i) => -st.stiff * (i === 0 ? (st.b[1] - st.b[0]) / DX : i === NX - 1 ? (st.b[i] - st.b[i - 1]) / DX : (st.b[i + 1] - st.b[i - 1]) / (2 * DX));   // extra pressure = - K ds/dx
+function step() {   // leapfrog step of the wave equation for the displacement s(x, t)
+  const u0 = st.a, u1 = st.b, u2 = st.c, C2 = 0.64, r = (0.8 - 1) / (0.8 + 1);
+  for (let i = 1; i < NX - 1; i++) u2[i] = 2 * u1[i] - u0[i] + C2 * (u1[i + 1] - 2 * u1[i] + u1[i - 1]);
+  st.t += st.dt; u2[0] = cone(st.t);
+  u2[NX - 1] = u1[NX - 2] + r * (u2[NX - 2] - u1[NX - 1]);                 // open end: the sound passes out
+  st.a = u1; st.b = u2; st.c = u0;
+  const pa = press(XA / DX), pb = press(XB / DX);
+  [pa, pb].forEach((q, j) => {                                              // arrival: first upward zero crossing after a clear low
+    if (q < -0.5) st.seen[j] = true;
+    if (st.seen[j] && isNaN(st.tc[j]) && st.last[j] < 0 && q >= 0) st.tc[j] = st.t - st.dt + st.dt * -st.last[j] / (q - st.last[j]);
+    st.last[j] = q;
+  });
+  st.far = Math.max(st.far, Math.abs(u2[XR / DX])); st.hist.push([st.t * 1000, pa, pb]);
+}
+function advance(T) { while (st.t < T - 1e-12 && st.t < TMAX) step(); }
+const sAt = (x) => { const u = L.clamp(x / DX, 0, NX - 1.0001), i = Math.floor(u); return st.b[i] * (1 - u + i) + st.b[i + 1] * (u - i); };
+const minus = (s) => String(s).replace("-", "−");
+const round2 = (v) => { const p = 10 ** (Math.floor(Math.log10(v)) - 1); return Math.floor(v / p) * p; };
+function draw() {
+  const f = ui.v.f, v = st.v, lam = v / f, EX = round2(0.6 * Math.min(lam, 3) / (2 * Math.PI * st.s0)), xs = Array.from({ length: NX }, (_, i) => i * DX), front = v * st.t;
+  A.clear().axes({ xlabel: "position x (m), movement drawn " + Math.round(EX).toLocaleString("en-US") + "× larger", yticks: [], grid: false });
+  const big = parcels.map(([x, y]) => [x + EX * sAt(x), y]).filter((q) => q[0] > EX * st.b[0] - 0.005 && q[0] < LT);
+  A.points(big, { r: 1.9, color: L.col("s1"), ring: false });
+  A.line([XR, XR], [0, 1], { color: L.col("ink2"), dash: [3, 4], width: 1 });
+  A.points([0.14, 0.38, 0.62, 0.86].map((y) => [XR + EX * sAt(XR), y]), { r: 5.5, color: L.col("s8") });
+  const c = EX * st.b[0]; A.rect(c - 0.05, 0.03, c, 0.97, { fill: L.col("ink2"), alpha: 1 }); A.rect(c - 0.17, 0.36, c - 0.05, 0.64, { fill: L.col("ink2"), alpha: 0.6 });
+  [[XA, "microphone A", "s2"], [XB, "microphone B", "s3"]].forEach(([x, s, q]) => { A.text(s, x, 1, { size: 11.5, color: L.col(q), weight: "bold", align: "center", dy: -10 }); A.line([x, x], [0, 1], { color: L.col(q), width: 1.6 }); });
+  B.clear().axes({ xlabel: "position x (m)", ylabel: "extra pressure (Pa)" });
+  B.hline(0, { color: L.col("ink2"), width: 0.8 });
+  if (ui.v.sh) B.line(xs, Array.from(st.b, (q) => q / st.s0), { color: L.col("s7"), width: 1.8, dash: [6, 4] });
+  B.line(xs, xs.map((_, i) => press(i)), { color: L.col("s1"), width: 2.4 });
+  B.dot(XA, press(XA / DX), { r: 5, color: L.col("s2") }); B.dot(XB, press(XB / DX), { r: 5, color: L.col("s3") });
+  const t1 = Math.max(TW * 1000, st.t * 1000), H = st.hist.filter((h) => h[0] >= t1 - TW * 1000);
+  C.setLimits([t1 - TW * 1000, t1], [-1.4, 1.4]);
+  C.clear().axes({ xlabel: "time t (milliseconds)", ylabel: "extra pressure (Pa)" });
+  C.hline(0, { color: L.col("ink2"), width: 0.8 });
+  C.line(H.map((h) => h[0]), H.map((h) => h[1]), { color: L.col("s2"), width: 2 }); C.line(H.map((h) => h[0]), H.map((h) => h[2]), { color: L.col("s3"), width: 2 });
+  const dl = st.tc[1] - st.tc[0];
+  L.readout("#ro", {
+    "speed of sound √(γRT/M)": v.toFixed(1) + " m/s",
+    "measured, A → B": isNaN(dl) ? "– (wait for the sound)" : ((XB - XA) / dl).toFixed(1) + " m/s",
+    "time from A to B": isNaN(dl) ? "–" : (dl * 1000).toFixed(2) + " ms",
+    "wavelength v/f": lam.toFixed(3) + " m",
+    "density of the gas": dens().toFixed(3) + " kg/m³",
+    "red air: farthest from home": (st.far * 1e6).toFixed(2) + " µm",
+    "its top speed ω·s₀": (2 * Math.PI * f * st.s0 * 1000).toFixed(2) + " mm/s",
+    "time for 1 km": (1000 / v).toFixed(2) + " s",
+    "time (real)": (st.t * 1000).toFixed(1) + " ms",
+  });
+  L.legend("#leg1", [{ label: "extra pressure in the tube", color: L.col("s1"), kind: "line" }, ...(ui.v.sh ? [{ label: "displacement, as a share of the largest (" + (st.s0 * 1e6).toFixed(2) + " µm)", color: L.col("s7"), kind: "dash" }] : [])]);
+}
+[A, B, C].forEach((p) => { p.ondraw = draw; });
+L.legend("#leg", [{ label: "parcels of gas", color: L.col("s1"), kind: "dot" }, { label: "marked parcels, home at 2 m", color: L.col("s8"), kind: "dot" }, { label: "loudspeaker", color: L.col("ink2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "microphone A (1 m)", color: L.col("s2"), kind: "line" }, { label: "microphone B (2.75 m)", color: L.col("s3"), kind: "line" }]);
+const loop = L.loop((dt) => { if (st.t >= TMAX) init(); advance(st.t + dt * SLOW); draw(); if (st.t >= TMAX) return false; });
+L.playButton(ui.els.play, loop, ["▶ Play the tone", "⏸ Pause"]);
+
+// mechanism flow: 340 Hz in air at 20 °C, drawn from the exact travelling wave
+(() => {
+  const v = Math.sqrt(1.4 * RGAS * 293.15 / 0.0289647), f = 340, w = 2 * Math.PI * f, lam = v / f, D = 0.6 / (2 * Math.PI), LL = 2.6;   // D: drawn displacement in wavelengths
+  const sw = (t) => (t >= 1 / f ? 1 : t <= 0 ? 0 : Math.sin(0.5 * Math.PI * t * f) ** 2);
+  const s = (x, t) => { const q = t - x / v; return sw(q) * Math.sin(w * q); }, pr = (x, t) => -(s(x + 1e-4, t) - s(x - 1e-4, t)) / 2e-4 * v / w;   // pressure as a share of p0
+  const RR = L.Random(9), dots = L.range(680).map((i) => [(Math.floor(i / 10) + 0.5 + 0.7 * (RR.u() - 0.5)) * LL / 68, (i % 10 + 0.5 + 0.8 * (RR.u() - 0.5)) / 10]);
+  const lay = (g) => ({ X: (x) => 46 + (g.W - 62) * x / LL });
+  const tube = (g, t, y0, h, o = {}) => { const { X } = lay(g), d = D * lam;
+    g.line([[X(0) - 30, y0], [X(LL), y0]], { color: "axis", lw: 1.4 }); g.line([[X(0) - 30, y0 + h], [X(LL), y0 + h]], { color: "axis", lw: 1.4 });
+    for (const [x, y] of dots) { if (o.red && Math.abs(x - 1.5) < 0.03) continue; const px = X(x + d * s(x, t)); if (px < X(LL)) g.dot(px, y0 + 6 + (h - 12) * y, 1.9, { tone: "s1", alpha: o.dim ? 0.35 : 0.9 }); }
+    const c = X(d * s(0, t)); g.box(c - 6, y0 + 3, 6, h - 6, { fill: "ink2", stroke: "ink2", r: 1 }); g.box(c - 22, y0 + h * 0.35, 16, h * 0.3, { fill: "ink2", stroke: "ink2", r: 1 });
+    if (o.red) [0.2, 0.5, 0.8].forEach((q) => g.dot(X(1.5 + d * s(1.5, t)), y0 + h * q, 5.5, { tone: "s8" })); return X; };
+  const wave = (g, t, y0, h, fn = pr, c = "s1", dash) => { const { X } = lay(g), pts = []; for (let i = 0; i <= 300; i++) { const x = LL * i / 300; pts.push([X(x), y0 - h * fn(x, t)]); } g.line(pts, { color: c, lw: 2.4, dash }); };
+  const axisP = (g, y0, h) => { const { X } = lay(g); g.line([[X(0), y0], [X(LL), y0]], { color: "axis", lw: 1 }); g.text(X(0) - 8, y0 - h, "+1 Pa", { size: 10.5, color: "ink2", align: "right" }); g.text(X(0) - 8, y0 + h, "−1 Pa", { size: 10.5, color: "ink2", align: "right" }); g.text(X(0) - 8, y0, "0", { size: 10.5, color: "ink2", align: "right" }); };
+  const head = (g, q) => g.text(g.W - 14, 14, q, { size: 12.5, align: "right", bold: true });
+  const peak = (t, n) => v * (t - (n + 1) / f);   // place of the n-th full compression (pressure ~ cos)
+  const steps = [
+    { how: 0, title: "The cone squeezes the air", dur: 4,
+      text: "The cone jumps forward and pushes the air in front of it together. There the pressure rises above normal. Farther along, the air has noticed nothing yet.",
+      draw(g, p) { const t = 0.0042 * p, X = tube(g, t, 28, g.H * 0.4), y = g.H * 0.76, h = g.H * 0.15; axisP(g, y, h); wave(g, t, y, h); head(g, "t = " + (t * 1000).toFixed(1) + " ms"); if (peak(t, 0) > 0.3) g.chip(X(peak(t, 0)), g.H * 0.58 - 12, "compression", { tone: "s2" }); } },
+    { how: 1, title: "The squeeze travels on", dur: 5,
+      text: "The squeezed air pushes its neighbour, and so on: the compression runs off at 343 m/s. Meanwhile the cone has gone back and left thin air behind it, a rarefaction.",
+      draw(g, p) { const t = g.lerp(0.0042, 0.0078, p), X = tube(g, t, 28, g.H * 0.4), y = g.H * 0.76, h = g.H * 0.15; axisP(g, y, h); wave(g, t, y, h); head(g, "t = " + (t * 1000).toFixed(1) + " ms"); const x = peak(t, 0); if (x > 0.2) { g.chip(X(x), g.H * 0.58 - 12, "compression", { tone: "s2" }); if (x < 2) g.arrow(X(x) + 46, g.H * 0.58 - 12, X(x) + 84, g.H * 0.58 - 12, { color: "s2", lw: 2 }); } if (x - lam / 2 > 0.25) g.text(X(x - lam / 2), g.H * 0.58 - 12, "rarefaction", { size: 11.5, color: "ink2", bold: true }); } },
+    { how: 2, title: "The air stays home", dur: 5.5,
+      text: "The red parcels swing around their place at 1.5 m while one compression after another passes. In reality they move by only 1.13 thousandths of a millimetre; here that is drawn enormously enlarged.",
+      draw(g, p) { const t = 0.008 + 2 * p / f, X = tube(g, t, 28, g.H * 0.4, { dim: true, red: true }), y = g.H * 0.76, h = g.H * 0.15; g.line([[X(1.5), 28], [X(1.5), 28 + g.H * 0.4]], { color: "s8", lw: 1.2, dash: [3, 4] }); axisP(g, y, h); wave(g, t, y, h); g.dot(X(1.5), y - h * pr(1.5, t), 5, { tone: "s8" });
+        head(g, "red air: " + (1.13 * s(1.5, t)).toFixed(2).replace("-", "−").replace("−0.00", "0.00") + " µm from home"); } },
+    { how: 3, title: "One wavelength", dur: 4,
+      text: "In one period, 1/340 of a second, the sound moves on by the distance from one compression to the next: $\\lambda = v/f = 343.2/340 = 1.01$ m.",
+      draw(g, p) { const t = 0.0095, X = tube(g, t, 28, g.H * 0.4), y = g.H * 0.76, h = g.H * 0.15; axisP(g, y, h); wave(g, t, y, h); const x1 = peak(t, 1), x0 = peak(t, 2), u = g.seg(p, 0.1, 0.8), yy = g.H * 0.58 - 12;
+        [x0, x1].forEach((x) => g.line([[X(x), yy - 8], [X(x), y - h]], { color: "s2", lw: 1.2 })); g.arrow(X(x0), yy, X(x0 + (x1 - x0) * u), yy, { color: "s2", lw: 2.2 }); if (u > 0.9) g.chip(X((x0 + x1) / 2), yy, "λ = 1.01 m", { tone: "s2" }); head(g, "340 Hz in air at 20 °C"); } },
+    { how: 4, title: "Warm air is quicker", dur: 5,
+      text: "In two tubes the cone jumps forward at the same moment, once. In cold air at −20 °C sound runs at 319 m/s, in warm air at 40 °C at 355 m/s. The molecules of the warm air fly faster and pass the push on sooner.",
+      draw(g, p) { const tt = 0.0065 * p, { X } = lay(g), u0 = 0.12, push = (a, x) => u0 * 0.5 * (Math.tanh((x - 0.13) / 0.08) - Math.tanh((a - x + 0.13) / 0.08)) * (x > 0.13 ? 1 : 0); [[-20, 0.27, "s1"], [40, 0.72, "s2"]].forEach(([T, q, c]) => { const vv = v * Math.sqrt((T + 273.15) / 293.15), y0 = g.H * q - 44, h = 88, x = vv * tt;
+          g.line([[X(0) - 30, y0], [X(LL), y0]], { color: "axis", lw: 1.4 }); g.line([[X(0) - 30, y0 + h], [X(LL), y0 + h]], { color: "axis", lw: 1.4 });
+          for (const [a, b] of dots) { const e = push(a, x); if (a + e < LL) g.dot(X(a + e), y0 + 6 + (h - 12) * b, 1.8, { tone: c, alpha: 0.85 }); }
+          const cx = X(push(0, x)); g.box(cx - 6, y0 + 3, 6, h - 6, { fill: "ink2", stroke: "ink2", r: 1 }); g.line([[X(x), y0 - 4], [X(x), y0 + h + 4]], { color: "ink", lw: 1.6 }); g.text(X(0), y0 - 13, (T < 0 ? "−20" : "40") + " °C: " + vv.toFixed(0) + " m/s", { size: 12.5, bold: true, align: "left", color: c }); if (p > 0.15) g.text(X(x), y0 - 13, x.toFixed(2) + " m", { size: 12, bold: true, align: x > 2.3 ? "right" : "center" }); }); g.text(g.W - 14, g.H - 10, "t = " + (tt * 1000).toFixed(1) + " ms", { size: 12.5, align: "right", bold: true }); } },
+  ];
+  L.flow({ title: "Watch the squeeze travel", steps, height: (w) => Math.max(300, Math.min(350, w * 0.55)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(0.03); draw(); }, init);
+</script>
+</body></html>

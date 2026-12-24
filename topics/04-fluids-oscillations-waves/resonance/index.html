@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Driven oscillations and resonance</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="resonance">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>You can get a heavy grown-up on a swing going with one finger. Not with one push, of course. The trick is to push a little every time the swing starts to move away from you. Each push adds a bit of energy, and the bits pile up. Push at some other rhythm and many of your pushes meet the swing coming towards you: they take away what the others gave.</p>
+  <p>That is <i>resonance</i>. Everything that can swing has a rhythm of its own. A small force that keeps to this rhythm builds up a motion far larger than the same force could cause by simply pushing and holding. It goes on growing until <a href="../../04-fluids-oscillations-waves/damped-oscillations/index.html">friction</a> eats up as much energy per swing as the pushes bring in.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Left alone, the block swings at its natural frequency $f_0$. A steady force would only shift it a little, by $F_0/k$.</li>
+    <li>Now the force swings back and forth at a frequency $f$ of your choice. At first the block's own rhythm and the forced one mix, and the motion is uneven.</li>
+    <li>The block's own rhythm dies away. What remains is a steady swing at the frequency of the <i>push</i>, whatever the natural frequency is.</li>
+    <li>If you push slowly, the block simply follows. If you push much too fast, it hardly moves, and it moves against the push.</li>
+    <li>Push at $f \approx f_0$, and the force always points the way the block is moving. Every push adds energy, and the swing grows.</li>
+    <li>A bigger swing is faster, so the damper takes more. When it takes as much as the push gives, the growth stops. Less damping means a higher and narrower peak.</li>
+  </ol>
+</div>
+<h2>Church bells, tides and a rule for soldiers</h2>
+<p>Bell-ringers have always known it. In his <i>Two New Sciences</i> (1638) Galileo described how one man, pulling in time, sets a great bell swinging so strongly that it lifts six men off the floor when they try to stop it by the rope. The word itself comes from music: strings that <i>re-sound</i> when another one is played. But Galileo also claimed that a pendulum can never be made to swing at any other rhythm than its own, and there he was wrong. Leonhard Euler found the equation of the driven oscillator in 1739 while thinking about tides, and saw with surprise that its solution grows without end at the natural frequency. Thomas Young gave the first right account of the physics in 1807, again because of the tides, and later added friction.</p>
+<p>On 12 April 1831 the Broughton suspension bridge near Manchester collapsed under 74 marching soldiers. The inquiry found a badly made bolt, but the steady tramp had finished it off, and the British Army ordered its troops to "break step" on bridges. Since then engineers check the natural frequencies of everything that is shaken: bridges, aircraft wings, turbine blades, tall buildings in the wind.</p>
+<h2>The steady swing</h2>
+$$ m\,a = -k\,x - b\,v + F_0\cos(\omega t) $$
+<span class="fx"><b>In words:</b> <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> for the block with three forces on it: the spring, the damper, and a push that swings back and forth between $+F_0$ and $-F_0$. You choose how strong it is and how fast it swings.<span class="sym">$m$ — mass (kg); $a$ — acceleration ($\mathrm{m/s^2}$); $k$ — spring constant (N/m); $x$ — displacement (m); $b$ — damping coefficient (kg/s); $v$ — velocity (m/s); $F_0$ — largest value of the push (N); $\omega = 2\pi f$ — angular frequency of the push (rad/s)</span></span>
+$$ A = \frac{F_0}{\sqrt{\left(k - m\omega^2\right)^2 + (b\,\omega)^2}} $$
+<span class="fx"><b>In words:</b> the size of the steady swing. Under the root two things stand in the way of the push. The first is the mismatch between the spring $k$ and the inertia $m\omega^2$. The second is the brake $b\omega$. When the push is very slow only the spring counts, and $A = F_0/k$, as for a force that does not move. When it is very fast the inertia wins and $A$ becomes small. In between, where $m\omega^2 = k$, spring and inertia cancel each other exactly, and only the brake is left.<span class="sym">$A$ — amplitude of the steady swing (m)</span></span>
+$$ \omega_0 = \sqrt{\frac{k}{m}}, \qquad A_{\text{res}} = \frac{F_0}{b\,\omega_0} = Q\,\frac{F_0}{k}, \qquad Q = \frac{\sqrt{k\,m}}{b} $$
+<span class="fx"><b>In words:</b> the cancelling happens at the natural frequency, the one from <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a>. There the swing is $Q$ times larger than the shift a steady force would cause. $Q$ is the same quality factor that says how long the free swing rings. A good ringer is a sharp resonator, and the two cannot be had separately. Without any damping the formula gives infinity: the swing would grow for as long as you push, or until something breaks.<span class="sym">$\omega_0$ — natural angular frequency (rad/s), $f_0 = \omega_0/2\pi$; $A_{\text{res}}$ — amplitude at resonance (m); $Q$ — quality factor (no unit)</span></span>
+<p>The width of the peak is tied to $Q$ as well. The band of frequencies in which the block takes up at least half of the greatest possible power is about $f_0/Q$ wide, 0.127 Hz with the lab's default settings. (With damping the very top of the curve lies a hair below $f_0$: at 1.003 instead of 1.007 Hz.) That is how a radio picks one station out of many: its tuning circuit is an electrical oscillator with a high $Q$, set to resonate at the frequency you want.</p>
+<h2>The lag that makes it work</h2>
+$$ \tan\varphi = \frac{b\,\omega}{k - m\omega^2} $$
+<span class="fx"><b>In words:</b> the block lags behind the push by the angle $\varphi$, from 0° to 180°. A slow push drags the block along with it (almost 0°). A fast push finds the block always on the wrong side (almost 180°). Exactly at the natural frequency the bottom of the fraction is zero and the lag is 90°, a quarter of a swing. Then the <i>velocity</i> is in step with the force, and force times velocity, the <a href="../../03-energy-momentum-rotation/power-efficiency/index.html">power</a>, is positive all the time. This is the secret of the parent at the swing.<span class="sym">$\varphi$ — phase lag of the block behind the push (degrees or radians)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A driven object swings at its natural frequency."</b> Only while it is settling. In the steady state it swings at the frequency of the push. The natural frequency decides how <i>far</i> it swings.</li>
+  <li><b>"Resonance creates energy."</b> It collects it. Many small pushes add up, and in the steady state the push delivers exactly what friction turns into heat.</li>
+  <li><b>"At resonance the block moves in step with the force."</b> It lags by a quarter of a swing. It is the velocity that is in step.</li>
+  <li><b>"The Tacoma Narrows Bridge (7 November 1940) is the textbook case of resonance."</b> The wind did not push in the rhythm of the bridge. The twisting deck itself shaped the air flow so that it fed the twisting, which is called flutter. K. Y. Billah and R. H. Scanlan set this right in 1991.</li>
+</ul></div>
+<p><b>About the lab.</b> The block and spring are those of the page on damped oscillations (0.5 kg, 20 N/m, so $f_0 = 1.007$ Hz), with an ideal damper. The push acts directly on the block and starts at its full strength on the block at rest. The motion is computed with the fourth-order Runge–Kutta method (RK4) in steps of 1 ms, and you may turn the knobs while it runs. "Measured" amplitude and lag are taken from the last full cycle of the push in the computed motion, not from the formula. The orange dots are such measurements after the motion has settled. Real springs would stop obeying <a href="../../03-energy-momentum-rotation/springs-hookes-law/index.html">Hooke's law</a> long before the largest swings shown here.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (0.20 N at 1.00 Hz). The swing builds up to 7.9 cm, and is within 5% of that after 8 s. That is 7.9 times the 1 cm that the same force causes when it stands still. The lag is 84°, close to a quarter of a swing.</li>
+  <li>Set the push to 2.00 Hz. The block now reaches only 0.34 cm and lags by 175°: it moves left while you push right. At 0.20 Hz it reaches 1.04 cm, almost in step with the push (1.5°).</li>
+  <li>Back at 1.00 Hz, halve the damping to 0.20 kg/s. The steady swing doubles, to 15.6 cm, and takes about twice as long to build up. With 3.00 kg/s nothing is left of the resonance: 1.06 cm.</li>
+  <li>Press "Sweep all frequencies". The lab runs the block at 47 frequencies from 0.2 to 2.5 Hz and marks each measured amplitude and lag. The dots land on the curves of the two formulas.</li>
+  <li>Compare the two power readouts once the swing is steady: at 1.00 Hz the push delivers 49.5 mW, and the damper turns the same 49.5 mW into heat.</li>
+</ul></div>
+<div class="refs">References: G. Galilei, "Discorsi e dimostrazioni matematiche intorno a due nuove scienze" (Leiden, 1638); L. Euler, "De novo genere oscillationum" (E126, written 1739, published 1750); J. Bleck-Neuhaus, "Mechanical resonance: 300 years from discovery to the full understanding of its importance", arXiv:1811.08353 (2018); K. Y. Billah and R. H. Scanlan, "Resonance, Tacoma Narrows bridge failure, and undergraduate physics textbooks", American Journal of Physics 59, 118 (1991); "Broughton Suspension Bridge", Wikipedia; OpenStax, "University Physics Volume 1", section 15.6 Forced oscillations (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 15 (Oscillations).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><canvas id="c4"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const S = new L.Plot("#c", { height: 170, equal: true, xlim: [-0.6, 0.3], ylim: [-0.03, 0.17], pad: { l: 14, r: 10, t: 8, b: 34 } });
+const Q = new L.Plot("#c2", { height: 180, xlim: [0, 10], ylim: [-0.12, 0.12], pad: { l: 56, r: 10, t: 10, b: 34 } });
+const RA = new L.Plot("#c3", { height: 190, xlim: [0, 2.5], ylim: [0, 0.1], pad: { l: 56, r: 10, t: 12, b: 34 } });
+const RP = new L.Plot("#c4", { height: 130, xlim: [0, 2.5], ylim: [0, 180], pad: { l: 56, r: 10, t: 8, b: 34 } });
+const M = 0.5, K = 20, DT = 0.001, TWIN = 10, TMAX = 120, WALL = -0.55, BW = 0.06, BH = 0.09, W0 = Math.sqrt(K / M), FN = W0 / (2 * Math.PI);
+let st = null, hist = [], dots = [], sweeping = false;
+const ui = L.controls("#ctl", {
+  f: { label: "frequency f of the push", min: 0.2, max: 2.5, step: 0.01, value: 1, fmt: (v) => (+v).toFixed(2) + " Hz" },
+  F0: { label: "strength F₀ of the push", min: 0.05, max: 0.3, step: 0.01, value: 0.2, fmt: (v) => (+v).toFixed(2) + " N" },
+  b: { label: "damping b", min: 0.2, max: 3, step: 0.05, value: 0.4, fmt: (v) => (+v).toFixed(2) + " kg/s" },
+  btns: { type: "buttons", items: [{ label: "▶ Push", primary: true, id: "play" }, { label: "Sweep all frequencies", id: "sweep", onClick: () => { loop.stop(); dots = []; sweeping = true; sw.k = 0; swLoop.start(); } }, { label: "Reset", id: "reset", onClick: () => { loop.stop(); swLoop.stop(); dots = []; init(); draw(); } }] },
+}, (key) => { swLoop.stop(); if (key !== "f") dots = []; if (!loop.running) { init(); advance(40); } draw(); });
+
+const ampl = (f, F0, b) => { const w = 2 * Math.PI * f; return F0 / Math.hypot(K - M * w * w, b * w); };
+const lag = (f, b) => { const w = 2 * Math.PI * f; return Math.atan2(b * w, K - M * w * w) * 180 / Math.PI; };   // 0..180 degrees
+function fresh() { return { x: 0, v: 0, t: 0, th: 0, cyc: [], win: [], win0: 0, meas: null, prev: null }; }
+function init() { st = fresh(); hist = [[0, 0, ui.v.F0]]; }
+// one RK4 step of 1 ms; th = phase of the push, so the frequency may change while it runs
+function rk4(s, f, F0, b) {
+  const h = DT, w = 2 * Math.PI * f, x = s.x, v = s.v, F1 = F0 * Math.cos(s.th), F2 = F0 * Math.cos(s.th + 0.5 * w * h), F4 = F0 * Math.cos(s.th + w * h), ac = (x, v, F) => (F - K * x - b * v) / M;
+  const a1 = ac(x, v, F1), v2 = v + 0.5 * h * a1, a2 = ac(x + 0.5 * h * v, v2, F2), v3 = v + 0.5 * h * a2, a3 = ac(x + 0.5 * h * v2, v3, F2), v4 = v + h * a3, a4 = ac(x + h * v3, v4, F4);
+  s.x = x + h * (v + 2 * v2 + 2 * v3 + v4) / 6; s.v = v + h * (a1 + 2 * a2 + 2 * a3 + a4) / 6;
+  s.th += w * h; s.t += h;
+  // measuring: over one cycle of the push, compare x with cos and sin of the push (Fourier), and add up the work done
+  s.win.push([s.th, s.x, F0 * Math.cos(s.th) * s.v, b * s.v * s.v]);
+  if (s.th - s.win0 >= 2 * Math.PI) {
+    let c = 0, q = 0, W = 0, D = 0; const n = s.win.length;
+    for (const [th, xx, pw, d] of s.win) { c += xx * Math.cos(th); q += xx * Math.sin(th); W += pw; D += d; }
+    s.prev = s.meas; s.meas = { A: 2 * Math.hypot(c, q) / n, phi: Math.atan2(q, c) * 180 / Math.PI, W: W / n, D: D / n };
+    s.win = []; s.win0 = s.th;
+  }
+}
+function step() { rk4(st, ui.v.f, ui.v.F0, ui.v.b); if (Math.round(st.t / DT) % 10 === 0) hist.push([st.t, st.x, ui.v.F0 * Math.cos(st.th)]); }
+function advance(T) { while (st.t < T - 1e-9 && st.t < TMAX - 1e-6) step(); settled(); }
+const isSteady = () => st.meas && st.prev && Math.abs(st.meas.A - st.prev.A) < 0.002 * st.meas.A && Math.abs(st.meas.phi - st.prev.phi) < 0.3 && Math.abs(st.meas.W - st.meas.D) < 0.06 * st.meas.D;
+function settled() { if (isSteady() && !dots.some((d) => Math.abs(d[0] - ui.v.f) < 1e-9)) dots.push([ui.v.f, st.meas.A, st.meas.phi]); }
+// the sweep: for each frequency run the oscillator from rest until its own rhythm has died away, then measure
+const sw = { k: 0, fs: L.range(47).map((i) => Math.round(20 + 5 * i) / 100) };
+function sweepOne(f) { const s = fresh(), T = 9 * 2 * M / ui.v.b + 2 / f; while (s.t < T) rk4(s, f, ui.v.F0, ui.v.b); return [f, s.meas.A, s.meas.phi]; }
+function sweepStep() { dots.push(sweepOne(sw.fs[sw.k])); sw.k++; return sw.k < sw.fs.length; }
+const swLoop = L.loop(() => { const more = sweepStep(); draw(); return more ? undefined : false; });
+swLoop.onstop = () => { sweeping = false; };
+
+function zigzag(x0, x1, y, n = 16, amp = 0.014) {
+  const lead = 0.02, pts = [[x0, y], [x0 + lead, y]];
+  for (let i = 1; i < n; i++) pts.push([x0 + lead + (x1 - x0 - 2 * lead) * i / n, y + (i % 2 ? amp : -amp)]);
+  pts.push([x1 - lead, y], [x1, y]); return pts;
+}
+const ticks = (ym, both) => { const p = 10 ** Math.floor(Math.log10(ym / 2.2)), s = [1, 2, 5, 10].map((q) => q * p).find((q) => ym / q <= 4.2), n = Math.floor(ym / s); return L.range(both ? -n : 0, n + 1).map((i) => i * s); };
+const minus = (s) => String(s).replace("-", "−");
+function draw() {
+  const { f, F0, b } = ui.v, x = st.x, F = F0 * Math.cos(st.th), A = ampl(f, F0, b), Ar = F0 / (b * W0);
+  S.clear().axes({ xlabel: "position x (m)", yticks: [], grid: false });
+  S.rect(WALL - 0.03, -0.03, WALL, 0.12, { fill: L.col("ink2"), alpha: 0.6 });
+  S.hline(0, { color: L.col("ink2"), width: 1.5 });
+  S.line([0, 0], [0.095, 0.15], { color: L.col("ink2"), dash: [6, 4], width: 1 });
+  S.rect(-A, -0.012, A, 0, { fill: L.col("s7"), alpha: 0.5 });
+  S.polyline(zigzag(WALL, x - BW / 2, 0.05), { color: L.col("ink"), width: 1.8 });
+  S.rect(x - BW / 2, 0.002, x + BW / 2, BH, { fill: L.col("s1"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  if (Math.abs(F) > 0.02 * F0) S.arrow(x, 0.115, x + 0.12 * F / F0, 0.115, { color: L.col("s2"), width: 3, head: 9 });
+  const vt = Math.max(A * 2 * Math.PI * f, 1e-9); if (Math.abs(st.v) / vt > 0.04) S.arrow(x, 0.14, x + 0.1 * L.clamp(st.v / vt, -1.2, 1.2), 0.14, { color: L.col("s3"), width: 2.5, head: 8 });
+  const t0 = Math.max(0, st.t - TWIN), H = hist.filter((h) => h[0] >= t0 - 1e-9), ts = H.map((h) => h[0]), ym = 1.15 * Math.max(A, F0 / K, ...H.map((h) => Math.abs(h[1])));
+  Q.setLimits([t0, t0 + TWIN], [-ym, ym]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "position x (cm)", yticks: ticks(ym, true), yfmt: (v) => minus(+(v * 100).toFixed(2)) });
+  Q.hline(0, { color: L.col("ink2"), width: 0.8 });
+  Q.line(ts, H.map((h) => h[2] / K), { color: L.col("s2"), width: 1.6 });
+  Q.line(ts, H.map((h) => h[1]), { color: L.col("s1"), width: 2.2 });
+  const fs = L.linspace(0.01, 2.5, 500), top = 1.3 * Math.max(Ar, F0 / K);
+  RA.setLimits([0, 2.5], [0, top]);
+  RA.clear().axes({ xlabel: "frequency of the push f (Hz)", ylabel: "amplitude (cm)", yticks: ticks(top), yfmt: (v) => +(v * 100).toFixed(2) });
+  RA.line([FN, FN], [0, top * 0.85], { color: L.col("ink2"), dash: [4, 4], width: 1 }); RA.text("f₀", FN, top * 0.95, { size: 12, color: L.col("ink2"), align: "center" });
+  RA.line(fs, fs.map((q) => ampl(q, F0, b)), { color: L.col("s1"), width: 2 });
+  RP.clear().axes({ xlabel: "frequency of the push f (Hz)", ylabel: "lag (degrees)", yticks: [0, 90, 180] });
+  RP.line([FN, FN], [0, 180], { color: L.col("ink2"), dash: [4, 4], width: 1 });
+  RP.line(fs, fs.map((q) => lag(q, b)), { color: L.col("s1"), width: 2 });
+  if (dots.length) { RA.points(dots.map((d) => [d[0], d[1]]), { r: 3.6, color: L.col("s2") }); RP.points(dots.map((d) => [d[0], d[2]]), { r: 3.2, color: L.col("s2") }); }
+  if (!sweeping) { RA.marker(f, A, { r: 7 }); RP.marker(f, lag(f, b), { r: 7 }); }
+  const me = st.meas, ok = isSteady();
+  L.readout("#ro", {
+    "natural frequency f₀": FN.toFixed(3) + " Hz",
+    "steady amplitude, formula": (A * 100).toFixed(2) + " cm",
+    "amplitude, measured": me ? (me.A * 100).toFixed(2) + " cm" + (ok ? "" : " (settling)") : "– (press ▶)",
+    "times the still-force shift F₀/k": (A / (F0 / K)).toFixed(2) + " ×",
+    "lag, formula": lag(f, b).toFixed(1) + "°",
+    "lag, measured": me ? me.phi.toFixed(1) + "°" : "–",
+    "quality factor Q": (Math.sqrt(K * M) / b).toFixed(2),
+    "power from the push, last cycle": me ? minus((me.W * 1000).toFixed(2)) + " mW" : "–",
+    "power lost in the damper": me ? (me.D * 1000).toFixed(2) + " mW" : "–",
+    "time": st.t.toFixed(1) + " s",
+  });
+}
+[S, Q, RA, RP].forEach((p) => { p.ondraw = draw; });
+L.legend("#leg", [{ label: "block", color: L.col("s1"), kind: "box" }, { label: "push", color: L.col("s2"), kind: "line" }, { label: "velocity", color: L.col("s3"), kind: "line" }, { label: "reach of the steady swing", color: L.col("s7"), kind: "box" }]);
+L.legend("#leg2", [{ label: "position", color: L.col("s1"), kind: "line" }, { label: "push, drawn as the shift F/k it would cause if it stood still", color: L.col("s2"), kind: "line" }]);
+L.legend("#leg3", [{ label: "formula", color: L.col("s1"), kind: "line" }, { label: "measured in the simulation", color: L.col("s2"), kind: "dot" }, { label: "natural frequency", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { swLoop.stop(); if (st.t >= TMAX - 1e-3) init(); advance(st.t + dt); draw(); if (st.t >= TMAX - 1e-3) return false; });
+L.playButton(ui.els.play, loop, ["▶ Push", "⏸ Pause"]);
+
+// mechanism flow: the lab's block, pushed with 0.2 N, damper 0.4 kg/s; runs are computed once at the start
+(() => {
+  const run = (f, T, b = 0.4, F0 = 0.2) => { const s = fresh(), out = [[0, 0, F0, 0]]; let n = 0; while (s.t < T - 1e-9) { rk4(s, f, F0, b); if (++n % 10 === 0) out.push([s.t, s.x, F0 * Math.cos(s.th), s.v]); } out.end = s.meas; return out; };
+  const R0 = run(0.3, 40), RR = run(FN, 14), RF = run(2, 40), LOW = run(FN, 14, 0.2), late = (R, T) => R.slice(-Math.round(T * 100) - 1).map((r) => [r[0] - R[R.length - 1][0] + T, r[1], r[2], r[3]]);
+  const fm = (v, d) => minus((Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d));
+  const scene = (g, y, x, F, o = {}) => {
+    const s = Math.min(g.W * 0.64, 470) / 0.78, X0 = 20 + 0.52 * s, px = X0 + x * s, bw = 0.06 * s, bh = 44, xl = 20, x1 = px - bw / 2, ys = y - 22, n = 14, pts = [[xl, ys], [xl + 8, ys]];
+    g.box(xl - 10, y - bh - 8, 10, bh + 8, { fill: "ink2", stroke: "ink2", r: 2 }); g.line([[xl - 10, y], [X0 + 0.24 * s, y]], { color: "axis", lw: 1.5 });
+    for (let i = 1; i < n; i++) pts.push([xl + 8 + (x1 - xl - 16) * i / n, ys + (i % 2 ? -7 : 7)]); pts.push([x1 - 8, ys], [x1, ys]); g.line(pts, { color: "ink", lw: 1.6 });
+    g.box(px - bw / 2, y - bh, bw, bh, { tone: "s1" });
+    g.line([[X0, y + 4], [X0, y + 9]], { color: "ink2", lw: 1.2 }); g.text(X0, y + 18, "x = 0", { size: 10.5, color: "ink2" });
+    const ar = (u, yy, c, lb) => { if (Math.abs(u) < 0.05) return; const e = px + u * 0.13 * s; g.arrow(px, yy, e, yy, { color: c, lw: 2.6 }); g.text(e + (u > 0 ? 6 : -6), yy, lb, { size: 11, color: c, bold: true, align: u > 0 ? "left" : "right" }); };
+    if (F != null) ar(F / 0.2, y - bh - 12, "s2", "push"); if (o.v != null) ar(o.v, y - bh - 28, "s3", "velocity");
+  };
+  const rows = (g, rs) => rs.forEach(([s, c], i) => g.text(g.W * 0.71, 24 + 21 * i, s, { size: 12.5, color: c || "ink", align: "left", bold: i === 0, max: g.W * 0.28 }));
+  const chart = (g, T, ym, curves, o = {}) => {
+    const x0 = 52, w = g.W - 72, y0 = 150, h = g.H - 172, PX = (t) => x0 + w * t / T, PY = (x) => y0 + h / 2 - x / ym * h / 2;
+    g.line([[x0, y0], [x0, y0 + h]], { color: "axis", lw: 1.2 }); g.line([[x0, PY(0)], [x0 + w, PY(0)]], { color: "axis", lw: 1.2 });
+    [ym, 0, -ym].forEach((c) => g.text(x0 - 6, PY(c * 0.96), minus(+(c * 100).toFixed(1)) + (c ? " cm" : ""), { size: 10.5, color: "ink2", align: "right" }));
+    for (let t = o.dt || 1; t <= T + 1e-9; t += o.dt || 1) { g.line([[PX(t), PY(0) - 3], [PX(t), PY(0) + 3]], { color: "axis", lw: 1.2 }); g.text(PX(t), y0 + h + 9, t + " s", { size: 10.5, color: "ink2" }); }
+    curves.forEach(([R, col, t, c, lw]) => { const pts = []; for (const r of R) { if (r[0] > t + 1e-9) break; pts.push([PX(r[0]), PY(col === 2 ? r[2] / K : r[1])]); } g.line(pts, { color: c, lw }); });
+    g.text(x0 + w, y0 - 10, "position", { size: 11, color: "s1", bold: true, align: "right" }); g.text(x0 + w - 62, y0 - 10, "push (as F/k)", { size: 11, color: "s2", bold: true, align: "right" });
+    return { PX, PY };
+  };
+  const at = (R, t) => R[Math.min(R.length - 1, Math.max(0, Math.round(t * 100)))];
+  const aR = ampl(FN, 0.2, 0.4);
+  const steps = [
+    { how: 0, title: "A steady force does little", dur: 3,
+      text: "Hold a steady 0.2 N against the block and it shifts by only $F_0/k = 0.2/20 = 1$ cm. Its own rhythm, if you let it swing, would be 1.007 swings per second.",
+      draw(g, p) { const u = g.seg(p, 0.1, 0.8); scene(g, 108, 0.01 * u, 0.2 * u); rows(g, [["steady push"], ["F = " + fm(0.2 * u, 2) + " N", "s2"], ["x = " + fm(1.0 * u, 1) + " cm", "s1"]]);
+        g.text(g.W / 2, 190, "own rhythm: f₀ = (1/2π)√(k/m)", { size: 14, bold: true }); g.text(g.W / 2, 216, "= (1/2π)√(20/0.5) = 1.007 Hz", { size: 14, color: "ink2" }); } },
+    { how: 1, title: "An uneven start", dur: 4.5,
+      text: "Now the push swings back and forth twice a second, too fast for the block. Its own rhythm and the forced one mix, and the first swings come out uneven.",
+      draw(g, p) { const t = 5 * p, r = at(RF, t); scene(g, 108, r[1], r[2]); rows(g, [["push at 2 Hz"], ["t = " + t.toFixed(1) + " s"], ["x = " + fm(r[1] * 100, 1) + " cm", "s1"]]); chart(g, 5, 0.012, [[RF, 2, t, "s2", 1.4], [RF, 1, t, "s1", 2.4]]); } },
+    { how: 2, title: "The push takes over", dur: 4.5,
+      text: "Later its own rhythm has died away. The block now swings twice a second, exactly like the push, but only 0.34 cm to each side.",
+      draw(g, p) { const R = late(RF, 5), t = 5 * p, r = at(R, t); scene(g, 108, r[1], r[2]); rows(g, [["push at 2 Hz"], ["35 s later", "ink2"], ["reach: " + (RF.end.A * 100).toFixed(2) + " cm", "s1"], ["lag: " + RF.end.phi.toFixed(0) + "°"]]); const c = chart(g, 5, 0.012, [[R, 2, t, "s2", 1.4], [R, 1, t, "s1", 2.4]]); } },
+    { how: 3, title: "Slow push: it follows", dur: 4.5,
+      text: "At 0.3 Hz, much slower than its own rhythm, the block simply goes along with the push (lag 2°). It reaches 1.10 cm, hardly more than a steady force would do. Compare the fast push before: there the block was always on the wrong side.",
+      draw(g, p) { const R = late(R0, 7), t = 7 * p, r = at(R, t); scene(g, 108, r[1], r[2]); rows(g, [["push at 0.3 Hz"], ["reach: " + (R0.end.A * 100).toFixed(2) + " cm", "s1"], ["lag: " + R0.end.phi.toFixed(0) + "°"]]); chart(g, 7, 0.012, [[R, 2, t, "s2", 1.4], [R, 1, t, "s1", 2.4]]); } },
+    { how: 4, title: "In rhythm: every push counts", dur: 5.5,
+      text: "At 1.007 Hz the push always points the way the block is moving, so each one adds energy. The same 0.2 N now builds up a swing of several centimetres.",
+      draw(g, p) { const t = 4.97 * p, r = at(RR, t); scene(g, 108, r[1], r[2], { v: L.clamp(r[3] / 0.45, -1.1, 1.1) }); rows(g, [["push at 1.007 Hz"], ["t = " + t.toFixed(1) + " s"], ["force × velocity", "ink2"], ["= " + fm(r[2] * r[3] * 1000, 0) + " mW", "s3"]]); chart(g, 14, 0.09, [[RR, 2, t, "s2", 1.4], [RR, 1, t, "s1", 2.2]], { dt: 2 }); } },
+    { how: 5, title: "Damping sets the limit", dur: 5,
+      text: "At 7.9 cm the damper takes 50 mW, exactly what the push brings in, and the growth stops. With half the damping (dotted line: its final height) the same push would reach 15.8 cm.",
+      draw(g, p) { const t = 4.97 + 9.03 * p, r = at(RR, t); scene(g, 108, r[1], r[2]); const E = 0.4 * (aR * W0) ** 2 / 2; rows(g, [["t = " + t.toFixed(1) + " s"], ["limit: " + (aR * 100).toFixed(1) + " cm", "s1"], ["damper: " + (E * 1000).toFixed(0) + " mW", "s2"], ["b/2: " + (2 * aR * 100).toFixed(1) + " cm", "s7"]]);
+        const c = chart(g, 14, 0.17, [[RR, 2, t, "s2", 1.4], [RR, 1, t, "s1", 2.2]], { dt: 2 }); [1, -1].forEach((q) => { g.line([[c.PX(0), c.PY(q * aR)], [c.PX(14), c.PY(q * aR)]], { color: "s1", lw: 1.2, dash: [6, 4] }); g.line([[c.PX(0), c.PY(q * 2 * aR)], [c.PX(14), c.PY(q * 2 * aR)]], { color: "s7", lw: 1.6, dash: [2, 4] }); }); } },
+  ];
+  L.flow({ title: "Watch the swing build up", steps, height: (w) => Math.max(320, Math.min(380, w * 0.58)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { dots = sw.fs.map(sweepOne); advance(20); draw(); }, () => { dots = []; init(); });
+</script>
+</body></html>

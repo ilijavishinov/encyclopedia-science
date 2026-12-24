@@ -109,7 +109,7 @@
   G("mass per unit length|linear density", "The mass of one metre of a rope or string, in kilograms per metre (symbol μ).", "traveling-waves");
   G("crest|wave crest", "A highest point of a wave.", "traveling-waves");
   G("trough", "A lowest point of a wave.", "traveling-waves");
-  G("rarefaction", "In a longitudinal wave, a region where the material is squeezed together (compression) or spread apart (rarefaction).", "traveling-waves");
+  G("rarefaction", "In a longitudinal wave, a region where the material is squeezed together (compression) or spread apart (rarefaction).", "sound-waves");
   G("wave equation", "The equation, written down by d'Alembert in 1747, whose solutions are shapes that travel unchanged at a fixed speed.", "traveling-waves");
   G("P wave|primary wave", "The fastest seismic wave: a longitudinal push-pull wave that travels through solids and liquids.", "traveling-waves");
   G("S wave|secondary wave", "A slower, transverse seismic wave; it cannot travel through liquids such as the Earth's outer core.", "traveling-waves");
@@ -187,13 +187,13 @@
   G("magnetic moment|magnetic dipole moment", "A measure of a magnet's strength and direction, in A·m²; a small magnet acts like a tiny current loop with this moment.", "faradays-law");
   G("vacuum permeability|magnetic constant", "The constant μ₀ ≈ 1.2566 × 10⁻⁶ N/A² that sets the strength of magnetic forces in empty space.", "faradays-law");
 
-  G("interference", "The adding up of two or more overlapping waves: where crests meet crests they reinforce, where crests meet troughs they cancel.", "double-slit");
+  G("interference", "The adding up of two or more overlapping waves: where crests meet crests they reinforce, where crests meet troughs they cancel.", "superposition");
   G("interference fringe|fringe|fringes", "One of the alternating bright and dark bands produced where two waves interfere.", "double-slit");
   G("path difference", "The difference in the distances two waves travel to reach the same point; it decides whether they arrive in step or out of step.", "double-slit");
   G("diffraction", "The spreading of a wave as it passes through an opening or around an edge, strongest when the opening is close to the wavelength in size.", "double-slit");
   G("coherent|coherence", "Describes waves that keep a fixed phase relation, such as light from one laser split in two; only coherent waves make steady fringes.", "double-slit");
-  G("constructive interference", "Overlapping waves arriving in step, so their crests add up to a larger wave.", "double-slit");
-  G("destructive interference", "Overlapping waves arriving half a wavelength out of step, so they cancel.", "double-slit");
+  G("constructive interference", "Overlapping waves arriving in step, so their crests add up to a larger wave.", "superposition");
+  G("destructive interference", "Overlapping waves arriving half a wavelength out of step, so they cancel.", "superposition");
   G("order of a fringe|interference order", "The whole number m that counts bright fringes out from the central one: the path difference there is m wavelengths.", "double-slit");
 
   G("time dilation", "The slowing of a moving clock, as measured by an observer it moves past, by the Lorentz factor γ.", "time-dilation");
@@ -670,6 +670,32 @@
   G("small-angle approximation|small-angle formula", "Replacing the sine of a small angle by the angle itself in radians; at 10° the error is 0.5%.", "pendulum");
   G("physical pendulum|compound pendulum", "A swinging rigid body whose mass is spread out; its period follows from its moment of inertia and the distance of its centre of mass from the pivot.", "pendulum");
   G("cycloid", "The curve traced by a point on the rim of a rolling wheel; a bob moving along an upside-down cycloid keeps the same period for every size of swing.", "pendulum");
+
+  G("damping|damped", "The draining of energy from a swinging thing, by friction or a brake, so that each swing is smaller than the last.", "damped-oscillations");
+  G("damper|shock absorber|shock absorbers", "A device that brakes a motion, usually a piston pushed through oil; its force grows with the speed.", "damped-oscillations");
+  G("damping ratio", "How strong the damping is compared with critical damping: below 1 the thing swings, at 1 or above it does not.", "damped-oscillations");
+  G("critical damping|critically damped", "The damping at which a displaced mass comes back as quickly as it can without crossing the middle.", "damped-oscillations");
+  G("underdamped", "Damped so lightly that it still swings back and forth while it fades.", "damped-oscillations");
+  G("overdamped", "Damped so strongly that it creeps back to rest without swinging.", "damped-oscillations");
+  G("quality factor|Q factor", "A number that tells how little energy an oscillator loses: 2π times the energy stored divided by the energy lost per cycle. A high value means a long ring and a sharp resonance.", "damped-oscillations");
+  G("natural frequency|natural frequencies", "The frequency at which something swings when it is left alone after a push.", "resonance");
+  G("resonance|resonances|resonant frequency", "The strong response of a thing that can swing when it is pushed at, or very near, its natural frequency.", "resonance");
+  G("driven oscillation|driven oscillations|forced oscillation|forced oscillations", "An oscillation kept going by a push that itself swings back and forth; once settled, it has the frequency of the push.", "resonance");
+  G("phase lag", "How far a motion runs behind the force that drives it, as an angle; a full cycle is 360 degrees.", "resonance");
+  G("flutter", "A swinging of a wing or bridge deck that the wind feeds because the motion itself steers the air flow.", "resonance");
+  G("superposition of waves|wave superposition", "The rule that overlapping waves simply add at every point, and then go on unchanged.", "superposition");
+  G("phase difference|phase shift", "How far one wave is ahead of or behind another, as an angle; 360 degrees is a full cycle and 180 degrees is exactly out of step.", "superposition");
+  G("beat frequency", "The number of times per second that two tones of slightly different pitch swell and fade together; it is the difference of their frequencies.", "superposition");
+  G("standing wave|standing waves", "A wave pattern that swings in place, made by two equal waves running against each other.", "standing-waves");
+  G("node|nodes", "A point of a standing wave that never moves.", "standing-waves");
+  G("antinode|antinodes", "A point of a standing wave that swings the most, halfway between two nodes.", "standing-waves");
+  G("harmonics|overtone|overtones", "The evenly spaced frequencies at which a string or an air column vibrates; the lowest is the fundamental, the higher ones are its overtones.", "standing-waves");
+  G("fundamental frequency", "The lowest frequency at which a string or an air column vibrates by itself; it gives a note its pitch.", "standing-waves");
+  G("wave number", "How tightly a wave is packed: 2π divided by the wavelength, in radians per metre.", "standing-waves");
+  G("sound wave|sound waves", "A travelling pattern of slightly higher and lower pressure in a gas, a liquid or a solid.", "sound-waves");
+  G("speed of sound", "How fast sound travels: about 343 m/s in air at 20 °C, some 1480 m/s in water and almost 6000 m/s in steel.", "sound-waves");
+  G("bulk modulus", "The resistance of a material to being squeezed: the extra pressure divided by the fraction by which the volume shrinks, in pascals.", "sound-waves");
+  G("decibel|decibels", "The unit of sound level. Every 20 decibels more means a pressure swing ten times as large.", "sound-waves");
 
   window.GLOSSARY = out;
 })();

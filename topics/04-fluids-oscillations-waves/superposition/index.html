@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Superposition and interference</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="superposition">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Throw two stones into a pond. The rings spread, meet and cross, and then go on as if the other ring had never been there. Waves do not bounce off each other the way balls do. At a party you can follow one voice through a dozen others, because the sound waves of all of them pass through the same air without damaging one another.</p>
+  <p>While they overlap, though, something happens. The water at each point has to follow both waves at once. It does the simplest thing possible: it adds them. Where both want it up by a centimetre it goes up by two. Where one wants it up and the other wants it down by the same amount it stays level. This adding is called <i>superposition</i>, and the patterns it makes are called <i>interference</i>.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Each <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">wave travels</a> along the rope as if it were alone.</li>
+    <li>Where two waves overlap, the rope's displacement is the sum $y_1 + y_2$ at every point, with the signs counted.</li>
+    <li>If both push to the same side, the sum is bigger than either: <i>constructive</i> interference.</li>
+    <li>If they push to opposite sides, they weaken or cancel each other: <i>destructive</i> interference. The energy is not gone. The rope may be flat, but it is moving.</li>
+    <li>After the crossing each wave carries on with its old shape, size and speed.</li>
+    <li>For long, regular waves the <i>phase</i> decides: in step they double, half a wavelength out of step they cancel. If the frequencies differ slightly, the sum swells and fades: beats.</li>
+  </ol>
+</div>
+<h2>An idea that took time to be believed</h2>
+<p>In 1753 Daniel Bernoulli claimed that a string can vibrate in several ways at once, and that its motion is simply the sum of them. Leonhard Euler and Joseph-Louis Lagrange, the best mathematicians of the time, did not accept that this covers every possible motion. It took Joseph Fourier's work on heat, half a century later, to win people over. Around 1800 Thomas Young applied the same thought to sound, where two tones of nearly equal pitch make a slow throbbing, and then to light. His <a href="../../07-light-optics/double-slit/index.html">double slit</a> showed that light added to light can give darkness.</p>
+<p>Today you can buy the idea in a shop. Noise-cancelling headphones listen to the noise outside and play the same wave upside down, so that the two cancel at your ear. Paul Lueg was granted a patent on this in 1936. It works best for deep, steady sounds such as the drone of an aircraft cabin. At high pitch the waves are so short that a tiny error in timing spoils the match.</p>
+<h2>Adding, point by point</h2>
+$$ y(x, t) = y_1(x, t) + y_2(x, t) $$
+<span class="fx"><b>In words:</b> at every place and every moment, the displacement of the rope is what the first wave alone would give plus what the second alone would give. Downward counts as negative, so the sum can be smaller than its parts, or zero. The rule works because the forces in the rope are proportional to its bending: twice the shape gives twice the force. For the same reason it holds for sound, for light and for small water waves.<span class="sym">$y$ — displacement of the rope (m); $y_1, y_2$ — displacements that each wave alone would cause (m); $x$ — position along the rope (m); $t$ — time (s)</span></span>
+<p>The rule has a limit. When waves get so big that the material no longer answers in proportion, they do disturb each other. Breaking surf and the bang of an explosion are examples.</p>
+<h2>In step, out of step</h2>
+$$ A_{\text{sum}} = 2A\,\left|\cos\frac{\varphi}{2}\right| $$
+<span class="fx"><b>In words:</b> two equal waves run in the same direction, one shifted against the other by the phase $\varphi$. Their sum is again a wave with the same wavelength. Its size depends only on the shift. In step (0°) it is twice as big as one wave, and at 180° it vanishes. A third of a cycle out of step (120°) the sum is just as big as one wave alone, as if the second were not there.<span class="sym">$A$ — amplitude of each wave (m); $A_{\text{sum}}$ — amplitude of the sum (m); $\varphi$ — phase difference (a full cycle is 360° or $2\pi$)</span></span>
+<p>In practice the shift often comes from the way the waves have travelled. A detour of half a wavelength puts two waves exactly out of step. That is how the dark fringes of the double slit come about, and also the "dead spots" of a radio signal between buildings.</p>
+$$ f_{\text{beat}} = |f_1 - f_2| $$
+<span class="fx"><b>In words:</b> two waves of slightly different frequency drift slowly in and out of step. The sum swells when they agree and fades when they oppose, as many times per second as the difference of the two frequencies. Musicians tune with it. If two strings throb twice a second they are 2 Hz apart, and when the throbbing stops they agree.<span class="sym">$f_{\text{beat}}$ — number of swells per second (Hz); $f_1, f_2$ — the two frequencies (Hz)</span></span>
+<p>If the two waves run <i>against</i> each other, their sum does not travel at all. It swings up and down on the spot. That case has <a href="../../04-fluids-oscillations-waves/standing-waves/index.html">a page of its own</a>.</p>
+<h2>Where does the energy go when waves cancel?</h2>
+<p>A rope wave holds two kinds of energy in equal parts: energy of motion, and energy stored in the stretched, slanting rope. Let an upward and an equal downward pulse meet. At the moment of full overlap the rope is straight, so no stretch energy is left. But the two pulses move it in the <i>same</i> direction, so its speed is doubled there. All the energy sits in the motion, and a moment later that motion builds both pulses up again. With two upward pulses it is the other way round: the rope stands still for an instant, twice as high, and everything is stored in the stretch.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Waves collide and bounce off each other."</b> They pass through. Two equal pulses cannot show the difference, but take unequal ones and you will see the big one come out on the other side.</li>
+  <li><b>"When waves cancel, the energy is destroyed."</b> It is still there, as motion of the rope or, in a steady pattern, moved to the places where the waves add.</li>
+  <li><b>"The sum of two waves is always bigger."</b> It can be anything between the difference and the sum of the two amplitudes.</li>
+  <li><b>"Interference means a disturbance."</b> In everyday speech, yes. In physics it simply means that waves add, for better or worse.</li>
+</ul></div>
+<p><b>About the lab.</b> The rope is the one from the page on travelling waves (10 N, 0.1 kg/m, so waves run at 10 m/s), 12 m long and without losses. The blue rope is <i>not</i> drawn by adding: the lab gives it the starting shape and speed and then solves the wave equation step by step (leapfrog scheme, pieces of 1.25 cm, steps of 1 ms). The rope beyond the two ends is taken to carry on in the same way. The readout "largest difference" compares this rope with the sum of the two separate waves, so you can check the rule instead of believing it. The height is drawn much enlarged. Pulses are shown at one sixth of real speed, long waves at one quarter.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (10 cm meets 5 cm). At 0.30 s the rope stands 15 cm high at the marked point, and at 0.60 s both pulses have come out unchanged. The computed rope never differs from the sum by more than 0.04 mm.</li>
+  <li>Set wave 2 to −10 cm and press "Jump to the crossing". The rope is flat, yet all 502 mJ are there, as energy of motion. With +10 cm it is the opposite: 20 cm high, and all 501 mJ in the stretch. (The rounding of the grid costs the missing millijoule.)</li>
+  <li>Choose "two long waves, same direction" and set both amplitudes to 5 cm. In step the sum reaches 10 cm, at 90° 7.1 cm, at 120° 5 cm, and at 180° the rope lies still.</li>
+  <li>Set the phase back to 0° and wave 2 to a wavelength of 1.6 m (6.25 Hz against 5 Hz). Press ▶: the marked point swells to nearly 10 cm and dies down again every 0.80 s. These are beats.</li>
+  <li>With 2 m again, let the two waves run head-on. The marked point at 6 m does not move at all, although both waves pass through it. Click on the rope at 6.5 m: there it swings by the full 10 cm.</li>
+</ul></div>
+<div class="refs">References: OpenStax, "University Physics Volume 1", sections 16.5 Interference of waves and 17.6 Beats (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapters 16 and 17 (Waves); T. Young, "On the theory of light and colours", Philosophical Transactions of the Royal Society 92, 12–48 (1802); P. Lueg, "Process of silencing sound oscillations", U.S. patent 2,043,416 (1936); "Superposition principle" and "Active noise control", Wikipedia (Bernoulli, Euler and Lagrange; range in which noise cancelling works); A. P. French, "Vibrations and Waves" (MIT Introductory Physics Series, 1971).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c0"></canvas><div id="leg0"></div></div>
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const MU = 0.1, TEN = 10, V = 10, LR = 12, DX = 0.0125, DT = 0.001, NX = Math.round(LR / DX) + 1, LAM1 = 2, PW = 0.5, X10 = 3, X20 = 9, TWIN = 2;
+const cm = (v) => String(Math.round(v * 100)).replace("-", "−");
+const P0 = new L.Plot("#c0", { height: 160, xlim: [0, LR], ylim: [-0.15, 0.15], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const P = new L.Plot("#c", { height: 210, xlim: [0, LR], ylim: [-0.23, 0.23], pad: { l: 52, r: 12, t: 10, b: 34 } });
+const Q = new L.Plot("#c2", { height: 160, xlim: [0, 0.6], ylim: [-0.23, 0.23], pad: { l: 52, r: 12, t: 10, b: 34 } });
+let st = null, xm = 6;
+const ui = L.controls("#ctl", {
+  mode: { type: "select", label: "waves", options: { pulse: "two pulses, head-on", same: "two long waves, same direction", opp: "two long waves, head-on" }, value: "pulse" },
+  A1: { label: "wave 1: amplitude", min: 0, max: 0.1, step: 0.01, value: 0.1, fmt: (v) => cm(v) + " cm" },
+  A2: { label: "wave 2: amplitude (minus = downwards)", min: -0.1, max: 0.1, step: 0.01, value: 0.05, fmt: (v) => cm(v) + " cm" },
+  phi: { label: "wave 2: phase φ", min: 0, max: 360, step: 5, value: 0, fmt: (v) => v + "°" },
+  lam: { label: "wave 2: wavelength (wave 1 has 2 m)", min: 1.5, max: 4, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) + " m" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Jump to the crossing", id: "jump", onClick: () => { loop.stop(); init(); advance(0.3); draw(); } }, { label: "Reset", id: "reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { const run = loop.running; if (key === "mode") loop.stop(); show(); init(); if (pulses()) advance(key === "mode" ? 0 : 0.3); if (!run) draw(); });
+const pulses = () => ui.v.mode === "pulse";
+function show() {   // only the knobs that matter for the chosen kind of wave
+  const row = (el, on) => { const d = el.closest(".ctl"); if (d) d.style.display = on ? "" : "none"; };
+  row(ui.els.phi, !pulses()); row(ui.els.lam, !pulses()); ui.els.jump.style.display = pulses() ? "" : "none";
+}
+const xs = Float64Array.from({ length: NX }, (_, i) => i * DX), hump = (u) => Math.exp(-u * u / (PW * PW));
+// the two waves, each as if it were alone on the rope
+function y1(x, t) { return pulses() ? ui.v.A1 * hump(x - X10 - V * t) : ui.v.A1 * Math.sin(2 * Math.PI / LAM1 * (x - V * t)); }
+function y2(x, t) {
+  const { A2, lam, phi, mode } = ui.v; if (pulses()) return A2 * hump(x - X20 + V * t);
+  return A2 * Math.sin(2 * Math.PI / lam * (mode === "same" ? x - V * t : x + V * t) - phi * Math.PI / 180);
+}
+const sum = (x, t) => y1(x, t) + y2(x, t), tmax = () => (pulses() ? 0.6 : 12);
+function init() {
+  st = { a: xs.map((x) => sum(x, -DT)), b: xs.map((x) => sum(x, 0)), c: xs.map((x) => sum(x, -2 * DT)), t: 0, n: 0, diff: 0, top: 0, hist: [] };
+  note();
+}
+const rope = (x) => { const u = L.clamp(x / DX, 0, NX - 1.0001), i = Math.floor(u); return st.b[i] * (1 - u + i) + st.b[i + 1] * (u - i); };
+function note() { st.hist.push([st.t, y1(xm, st.t), y2(xm, st.t), rope(xm)]); for (let i = 0; i < NX; i++) { st.diff = Math.max(st.diff, Math.abs(st.b[i] - sum(xs[i], st.t))); } }
+function step() {   // leapfrog step of the wave equation; the ends follow the rope beyond them
+  const C2 = (V * DT / DX) ** 2, u0 = st.a, u1 = st.b, u2 = st.c;
+  for (let i = 1; i < NX - 1; i++) u2[i] = 2 * u1[i] - u0[i] + C2 * (u1[i + 1] - 2 * u1[i] + u1[i - 1]);
+  st.n++; st.t = st.n * DT; u2[0] = sum(0, st.t); u2[NX - 1] = sum(LR, st.t);
+  st.a = u1; st.b = u2; st.c = u0;
+  if (st.n % 10 === 0) { note(); st.top = 0; for (const v of st.b) st.top = Math.max(st.top, Math.abs(v)); }
+}
+function advance(T) { while (st.t < T - 1e-9 && st.t < tmax() - 1e-9) step(); }
+function energies() {   // energy of motion and of stretch in the whole rope, from the computed rope
+  let K = 0, U = 0; for (let i = 1; i < NX - 1; i++) { const v = (3 * st.b[i] - 4 * st.a[i] + st.c[i]) / (2 * DT), s = (st.b[i + 1] - st.b[i - 1]) / (2 * DX); K += 0.5 * MU * v * v * DX; U += 0.5 * TEN * s * s * DX; }
+  return [K, U];
+}
+function draw() {
+  const t = st.t, X = Array.from(xs), a = y1(xm, t), b = y2(xm, t), r = rope(xm), A = ui.v.A1, B = ui.v.A2;
+  P0.clear().axes({ xlabel: "position along the rope x (m)", ylabel: "each alone (cm)", yfmt: cm });
+  P0.vline(xm, { color: L.col("ink2"), dash: [2, 4], width: 1 });
+  P0.line(X, X.map((x) => y1(x, t)), { color: L.col("s2"), width: 2 }); P0.line(X, X.map((x) => y2(x, t)), { color: L.col("s3"), width: 2 });
+  P.clear().axes({ xlabel: "position along the rope x (m)", ylabel: "rope (cm)", yfmt: cm });
+  P.line(X, X.map((x) => y1(x, t)), { color: L.col("s2"), width: 1.2, dash: [5, 4] }); P.line(X, X.map((x) => y2(x, t)), { color: L.col("s3"), width: 1.2, dash: [5, 4] });
+  P.line(X, Array.from(st.b), { color: L.col("s1"), width: 2.8 });
+  P.vline(xm, { color: L.col("ink2"), dash: [2, 4], width: 1 });
+  if (Math.abs(a) > 0.004) P.arrow(xm - 0.12, 0, xm - 0.12, a, { color: L.col("s2"), width: 2.4, head: 7 });   // point by point: y1, then y2 on top of it
+  if (Math.abs(b) > 0.004) P.arrow(xm + 0.12, a, xm + 0.12, a + b, { color: L.col("s3"), width: 2.4, head: 7 });
+  P.dot(xm, r, { r: 6, color: L.col("s8") });
+  const t0 = pulses() ? 0 : Math.max(0, t - TWIN), w = pulses() ? 0.6 : TWIN, H = st.hist.filter((h) => h[0] >= t0 - 1e-9), ts = H.map((h) => h[0]);
+  Q.setLimits([t0, t0 + w], [-0.23, 0.23]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "marked point (cm)", yfmt: cm });
+  Q.hline(0, { color: L.col("ink2"), width: 0.8 });
+  Q.line(ts, H.map((h) => h[1]), { color: L.col("s2"), width: 1.4 }); Q.line(ts, H.map((h) => h[2]), { color: L.col("s3"), width: 1.4 }); Q.line(ts, H.map((h) => h[3]), { color: L.col("s8"), width: 2.4 });
+  const [K, U] = energies(), f = (v) => (Math.abs(v) < 5e-5 ? 0 : v * 100).toFixed(2).replace("-", "−") + " cm", eq = Math.abs(ui.v.lam - LAM1) < 1e-9, ro = {
+    "wave 1 at the marked point": f(a), "wave 2 at the marked point": f(b), "rope there": f(r) };
+  if (pulses()) Object.assign(ro, { "highest or lowest point of the rope": f(Math.max(...st.b.map(Math.abs))), "energy of motion": (K * 1000).toFixed(0) + " mJ", "energy of stretch": (U * 1000).toFixed(0) + " mJ", "both together": ((K + U) * 1000).toFixed(0) + " mJ" });
+  else {
+    const f1 = V / LAM1, f2 = V / ui.v.lam;
+    Object.assign(ro, { "frequency of wave 1": f1.toFixed(2) + " Hz", "frequency of wave 2": f2.toFixed(2) + " Hz" });
+    if (ui.v.mode === "same") Object.assign(ro, eq ? { "amplitude of the sum, formula": f(Math.sqrt(Math.max(0, A * A + B * B + 2 * A * B * Math.cos(ui.v.phi * Math.PI / 180)))), "highest point of the rope now": f(Math.max(...st.b.map(Math.abs))) } : { "beats |f₁ − f₂|": Math.abs(f1 - f2).toFixed(2) + " Hz", "one swell every": (1 / Math.abs(f1 - f2)).toFixed(2) + " s" });
+  }
+  ro["largest difference rope − sum"] = (st.diff * 1000).toFixed(2) + " mm"; ro["time (real)"] = t.toFixed(2) + " s";
+  L.readout("#ro", ro);
+}
+[P0, P, Q].forEach((p) => { p.ondraw = draw; });
+const mark = (x) => { xm = L.clamp(x, 0.2, LR - 0.2); const t = st.t; init(); advance(t); draw(); return true; };
+P.interact({ down: mark, drag: mark });
+L.legend("#leg0", [{ label: "wave 1 alone", color: L.col("s2"), kind: "line" }, { label: "wave 2 alone", color: L.col("s3"), kind: "line" }]);
+L.legend("#leg", [{ label: "the rope with both waves (computed)", color: L.col("s1"), kind: "line" }, { label: "wave 1 and wave 2", color: L.col("s2"), kind: "dash" }, { label: "marked point (click or drag to move it)", color: L.col("s8"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "wave 1", color: L.col("s2"), kind: "line" }, { label: "wave 2", color: L.col("s3"), kind: "line" }, { label: "rope at the marked point", color: L.col("s8"), kind: "line" }]);
+const loop = L.loop((dt) => { if (st.t >= tmax() - 1e-6) init(); advance(st.t + dt / (pulses() ? 6 : 4)); draw(); if (st.t >= tmax() - 1e-6) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: two pulses crossing on the lab's rope, then two long waves
+(() => {
+  const A = 0.1, h = (u) => Math.exp(-u * u / (PW * PW)), sm = (v) => String(v).replace("-", "−");
+  const p1 = (x, t) => A * h(x - X10 - V * t), p2 = (B) => (x, t) => B * h(x - X20 + V * t);
+  const lay = (g, y0, sc) => ({ X: (x) => 34 + (g.W - 54) * x / LR, Y: (y) => y0 - y * sc, y0 });
+  const curve = (g, Lo, fn, c, lw = 2, dash) => { const pts = []; for (let i = 0; i <= 260; i++) { const x = LR * i / 260; pts.push([Lo.X(x), Lo.Y(fn(x))]); } g.line(pts, { color: c, lw, dash }); };
+  const base = (g, Lo) => g.line([[Lo.X(0), Lo.y0], [Lo.X(LR), Lo.y0]], { color: "axis", lw: 1 });
+  const axis = (g) => { const Lo = lay(g, 0, 1); for (let x = 0; x <= LR; x += 2) g.text(Lo.X(x), g.H - 12, x + " m", { size: 10.5, color: "ink2" }); };
+  const cross = (B, t0, t1, extra) => (g, p) => {   // ingredients on top, the rope below
+    const t = g.lerp(t0, t1, p), top = lay(g, g.H * 0.27, g.H * 0.95), bot = lay(g, g.H * 0.74, g.H * 1.05), w2 = p2(B);
+    g.text(14, 16, "each alone", { size: 12, color: "ink2", align: "left", bold: true }); g.text(14, g.H * 0.45, "the rope", { size: 12, color: "s1", align: "left", bold: true });
+    base(g, top); base(g, bot); curve(g, top, (x) => p1(x, t), "s2", 2.2); curve(g, top, (x) => w2(x, t), "s3", 2.2); curve(g, bot, (x) => p1(x, t) + w2(x, t), "s1", 3); axis(g);
+    g.text(g.W - 14, 16, "t = " + t.toFixed(2) + " s", { size: 12.5, align: "right", bold: true }); if (extra) extra(g, p, t, top, bot);
+  };
+  const arrow = (g, Lo, x, d, y, c) => g.arrow(Lo.X(x) - 22 * d, y, Lo.X(x) + 22 * d, y, { color: c, lw: 2.2 });
+  const K1 = 2 * Math.PI / LAM1;
+  const steps = [
+    { how: 0, title: "Two pulses, each on its own way", dur: 3.5,
+      text: "A 10 cm pulse runs to the right and a 5 cm pulse to the left, each at 10 m/s. So far neither knows about the other.",
+      draw: cross(0.05, 0, 0.17, (g, p, t, top) => { arrow(g, top, X10 + V * t, 1, top.Y(0.1) - 10, "s2"); arrow(g, top, X20 - V * t, -1, top.Y(0.05) - 10, "s3"); }) },
+    { how: 1, title: "Adding at every point", dur: 4.5,
+      text: "At 0.26 s they overlap. Take any point and put the two heights on top of each other. At 5.8 m, wave 1 gives 8.5 cm and wave 2 gives 1.2 cm, so the rope stands at 9.7 cm.",
+      draw(g, p) { const t = 0.26, w2 = p2(0.05), x0 = g.lerp(4.8, 5.8, g.seg(p, 0, 0.7)); cross(0.05, t, t, (g, q, tt, top, bot) => {
+        g.line([[bot.X(x0), 26], [bot.X(x0), bot.y0]], { color: "ink2", lw: 1, dash: [2, 4] }); const a = p1(x0, t), b = w2(x0, t);
+        g.dot(top.X(x0), top.Y(a), 5, { tone: "s2" }); g.dot(top.X(x0), top.Y(b), 5, { tone: "s3" }); g.dot(bot.X(x0), bot.Y(a + b), 6, { tone: "s8" });
+        g.text(g.W * 0.7, g.H * 0.5, (a * 100).toFixed(1) + " + " + (b * 100).toFixed(1) + " = " + ((a + b) * 100).toFixed(1) + " cm", { size: 14, bold: true, align: "left", max: g.W * 0.29 }); })(g, p); } },
+    { how: 2, title: "Same side: building up", dur: 3.5,
+      text: "At 0.30 s the two peaks sit exactly on top of each other: 10 cm + 5 cm = 15 cm.",
+      draw: cross(0.05, 0.26, 0.3, (g, p, t, top, bot) => g.chip(bot.X(6), bot.Y(0.15) - 14, ((p1(6, t) + p2(0.05)(6, t)) * 100).toFixed(1) + " cm", { tone: "s1" })) },
+    { how: 3, title: "Opposite sides: cancelling", dur: 5,
+      text: "Now a 10 cm pulse meets an equal one pointing down. For one instant the rope is perfectly straight. But it is not at rest: the arrows show how fast each bit is moving, and from this motion both pulses grow again.",
+      draw: cross(-0.1, 0.15, 0.3, (g, p, t, top, bot) => { const vel = (x) => { const e = 1e-4, w = p2(-0.1); return (p1(x, t + e) + w(x, t + e) - p1(x, t - e) - w(x, t - e)) / (2 * e); };
+        for (let x = 4.6; x <= 7.41; x += 0.2) { const v = vel(x), y = bot.Y(p1(x, t) + p2(-0.1)(x, t)); if (Math.abs(v) > 0.25) g.arrow(bot.X(x), y, bot.X(x), y - v * 14, { color: "s8", lw: 1.7, head: 5 }); }
+        if (p > 0.95) g.chip(bot.X(9.6), bot.y0 - 26, "straight, but moving", { tone: "s8" }); }) },
+    { how: 4, title: "Out on the other side", dur: 4,
+      text: "A quarter of a second later both pulses are back, with their old shape, size and speed. The upward one still runs to the right: they did not bounce, they passed through each other.",
+      draw: cross(-0.1, 0.3, 0.55, (g, p, t, top, bot) => { arrow(g, bot, X10 + V * t, 1, bot.Y(0.1) - 10, "s2"); arrow(g, bot, X20 - V * t, -1, bot.Y(-0.1) + 10, "s3"); }) },
+    { how: 5, title: "Long waves: the phase decides", dur: 6,
+      text: "Two equal 5 cm waves run to the right. In step they add up to 10 cm. Now the second one is held back more and more. At 120° the sum has shrunk to 5 cm, and at 180° nothing is left.",
+      draw(g, p) { const phi = Math.PI * g.seg(p, 0.1, 0.9), t = 0.35 * p, top = lay(g, g.H * 0.27, g.H * 1.4), bot = lay(g, g.H * 0.74, g.H * 1.4), a = (x) => 0.05 * Math.sin(K1 * (x - V * t)), b = (x) => 0.05 * Math.sin(K1 * (x - V * t) - phi);
+        g.text(14, 16, "each alone", { size: 12, color: "ink2", align: "left", bold: true }); g.text(14, g.H * 0.49, "the rope", { size: 12, color: "s1", align: "left", bold: true });
+        base(g, top); base(g, bot); curve(g, top, a, "s2", 2); curve(g, top, b, "s3", 2, [6, 4]); curve(g, bot, (x) => a(x) + b(x), "s1", 3); axis(g);
+        g.text(g.W - 14, 16, "phase " + Math.round(phi * 180 / Math.PI) + "°,  sum " + sm((10 * Math.abs(Math.cos(phi / 2))).toFixed(1)) + " cm", { size: 12.5, align: "right", bold: true }); } },
+  ];
+  L.flow({ title: "Watch two waves meet", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+show(); init(); draw(); L.preview(ui.els.play, () => { advance(0.6); draw(); }, init);
+</script>
+</body></html>

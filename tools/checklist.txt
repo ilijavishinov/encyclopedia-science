@@ -52,15 +52,15 @@ Fluid flow and Bernoulli's equation | faster-flowing fluid has lower pressure, a
 Viscosity, laminar flow and turbulence | sticky fluids flow in smooth layers until the Reynolds number gets large and flow becomes chaotic
 Simple harmonic motion | a restoring force proportional to displacement gives a sine-shaped oscillation whose period does not depend on amplitude | simple-harmonic-motion
 The pendulum | small swings are nearly simple harmonic with period set by length and gravity; big swings run slow | pendulum
-Damped oscillations | friction drains energy so the amplitude shrinks; heavy damping stops oscillation altogether
-Driven oscillations and resonance | pushing at the natural frequency builds huge amplitudes, limited only by damping
+Damped oscillations | friction drains energy so the amplitude shrinks; heavy damping stops oscillation altogether | damped-oscillations
+Driven oscillations and resonance | pushing at the natural frequency builds huge amplitudes, limited only by damping | resonance
 Coupled oscillators and normal modes | linked oscillators trade energy, and every motion is a mix of special patterns called normal modes
 Chaos: the double pendulum | simple deterministic systems can be so sensitive to their starting point that prediction fails
 Travelling waves | a wave carries energy and a pattern, not matter; speed equals frequency times wavelength | traveling-waves
-Superposition and interference | overlapping waves add point by point, building up or cancelling
-Reflection and standing waves | waves reflecting from ends create fixed nodes and antinodes at special frequencies
+Superposition and interference | overlapping waves add point by point, building up or cancelling | superposition
+Reflection and standing waves | waves reflecting from ends create fixed nodes and antinodes at special frequencies | standing-waves
 Fourier: building waves from sines | any periodic shape is a sum of sine waves, and the recipe of amplitudes is its spectrum
-Sound waves and the speed of sound | sound is a pressure wave whose speed depends on the medium and temperature
+Sound waves and the speed of sound | sound is a pressure wave whose speed depends on the medium and temperature | sound-waves
 Doppler effect and shock waves | a moving source bunches waves ahead and stretches them behind; faster than the wave speed makes a shock cone
 
 ## Heat, thermodynamics and statistical physics

@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Damped oscillations</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="damped-oscillations">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Push a child on a swing and then stop pushing. The swing goes on for a while, each time a little less high, until it hangs still. Nothing dramatic happens at any moment; air and the ropes simply take a small share of the energy on every pass. Now imagine the same swing under water. It would hardly make it past the middle. In thick honey it would not swing at all: it would sink back slowly to the lowest point and stay there.</p>
+  <p>These are the three faces of <i>damping</i>: a long, fading swing; a quick return without overshooting; and a slow creep. Engineers choose between them on purpose. A bell should ring for a long time, a door should close without slamming, and a car should not go on bouncing after a bump.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Pull the mass aside and let go. The spring pulls it back, exactly as in <a href="../../04-fluids-oscillations-waves/simple-harmonic-motion/index.html">simple harmonic motion</a>. The damper does nothing yet, because nothing moves.</li>
+    <li>As soon as the mass moves, the damper pushes against the motion with a force $-bv$, proportional to the speed. It is always a brake, never a motor: energy leaves the swing and becomes heat.</li>
+    <li>So the mass does not quite reach the mirror point. Every full swing keeps the same <i>fraction</i> of the one before, and the peaks follow an exponential curve, the envelope.</li>
+    <li>The beat stays steady while the swing fades. Damping makes each cycle a little longer than without it, but the last tiny swings take as long as the first big ones.</li>
+    <li>Turn the damping up to the critical value $b_c = 2\sqrt{km}$ and the mass comes back without crossing the middle. Turn it up further and it only creeps back, more slowly the thicker the oil.</li>
+  </ol>
+</div>
+<h2>Why no pendulum swings for ever</h2>
+<p>A frictionless oscillator is an idealisation. Every real one loses energy: to the air, to rubbing at the pivot, to the slight warming of a spring that is bent back and forth. For a long time this was mostly a nuisance to people who timed <a href="../../04-fluids-oscillations-waves/pendulum/index.html">pendulums</a> to measure gravity, and who had to correct for the air. In December 1850 George Gabriel Stokes read a paper to the Cambridge Philosophical Society that treated the problem from the ground up. He worked out how the internal friction of air or water, its viscosity, acts on a swinging pendulum, and compared the result with the experiments of Coulomb, Bessel and Baily.</p>
+<p>Today damping is something one designs. A shock absorber is a piston pushed through oil. The London Millennium Bridge swayed so much under its first crowds in June 2000 that it was closed two days after it opened. It came back in February 2002 with 37 oil-filled dampers and 52 tuned masses that soak up the motion.</p>
+<h2>A brake that depends on speed</h2>
+$$ m\,a = -k\,x - b\,v $$
+<span class="fx"><b>In words:</b> <a href="../../02-motion-forces/newtons-second-law/index.html">Newton's second law</a> with two forces. The spring pulls back towards the middle, in proportion to the stretch (<a href="../../03-energy-momentum-rotation/springs-hookes-law/index.html">Hooke's law</a>). The damper pushes against the motion, in proportion to the speed. When the mass stops for an instant at a turning point only the spring acts; when it rushes through the middle only the damper does.<span class="sym">$m$ — mass (kg); $a$ — acceleration ($\mathrm{m/s^2}$); $k$ — spring constant (N/m); $x$ — displacement from the resting position (m); $b$ — damping coefficient (kg/s, the same as N per m/s); $v$ — velocity (m/s)</span></span>
+$$ x(t) = C\,e^{-\gamma t}\cos(\omega_d t - \varphi), \qquad \gamma = \frac{b}{2m}, \qquad \omega_d = \sqrt{\omega_0^2 - \gamma^2} $$
+<span class="fx"><b>In words:</b> for light damping the motion is a cosine inside a shrinking envelope $C e^{-\gamma t}$. An exponential loses the same fraction in every equal stretch of time, so if one swing keeps 67% of its height, so does the next, and the next. The frequency inside is a little lower than the undamped $\omega_0 = \sqrt{k/m}$. The $\gamma^2$ under the root is tiny when the damping is light, which is why the beat hardly changes. A heavy mass has a small $\gamma$: the same damper needs longer to stop it.<span class="sym">$C$ — starting height of the envelope (m); $\gamma$ — decay rate (1/s); $\omega_d$ — angular frequency with damping (rad/s); $\omega_0$ — angular frequency without damping (rad/s); $\varphi$ — small starting angle, needed because the mass is released from rest</span></span>
+<h2>Three kinds of return</h2>
+$$ \zeta = \frac{b}{b_c}, \qquad b_c = 2\sqrt{k\,m} $$
+<span class="fx"><b>In words:</b> the damping ratio compares the damper with the critical one, the value at which $\gamma$ has grown to equal $\omega_0$ and nothing is left under the root. Below 1 the mass swings (<i>underdamped</i>). At 1 it returns as fast as it can without crossing the middle (<i>critically damped</i>). Above 1 it creeps back (<i>overdamped</i>). A stiffer spring or a heavier mass needs a stronger damper to reach the critical point.<span class="sym">$\zeta$ — damping ratio (no unit), the Greek letter zeta; $b_c$ — critical damping coefficient (kg/s)</span></span>
+<p>Why does more damping make the return <i>slower</i> once you are past critical? Because the brake now rules the motion. The mass moves only as fast as the oil lets it, at the speed where the damper just balances the spring, $v \approx kx/b$. Twice the $b$, half the speed. It is the same balance that gives a falling body its <a href="../../02-motion-forces/drag-terminal-velocity/index.html">terminal velocity</a>.</p>
+<h2>Where the energy goes</h2>
+$$ E(t) \approx E_0\,e^{-2\gamma t}, \qquad Q = \frac{\omega_0}{2\gamma} = \frac{1}{2\zeta} $$
+<span class="fx"><b>In words:</b> the energy grows with the square of the amplitude, so it fades at twice the rate. A swing that keeps 67% of its height keeps only 45% of its energy. The <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">total energy</a> is still conserved: what the swing loses, the oil gains as heat. The quality factor $Q$ sums this up in one number. For light damping it is $2\pi$ times the energy stored divided by the energy lost per cycle, so a high $Q$ means a long ring.<span class="sym">$E$ — energy of the swing (J); $E_0$ — its value at release (J); $Q$ — quality factor (no unit)</span></span>
+<p>A tuning fork has a $Q$ of around 1000 and sings for many seconds. The suspension of an ordinary car sits near $\zeta = 0.3$, which is a $Q$ of about 1.7. That is well short of critical: stiffer damping would hold the wheels to the road better but pass every bump on to the passengers. The symbol $Q$ goes back to K. S. Johnson, an engineer at Western Electric, who used it for coils in 1914.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"As the swing dies down it gets slower and slower."</b> The top speed falls, but the beat does not. Each cycle takes the same time, because the smaller swing also has less far to go.</li>
+  <li><b>"The more damping, the sooner it is at rest."</b> Only up to a point. Far above critical damping the mass creeps, and needs longer than a lightly damped one.</li>
+  <li><b>"Damping destroys energy."</b> It turns the energy of motion into heat. The lab adds up both, and the sum stays put.</li>
+  <li><b>"All friction works this way."</b> A block dragging over a dry table feels nearly the same <a href="../../02-motion-forces/friction/index.html">friction</a> at every speed. Its swings shrink by equal <i>steps</i> instead of equal fractions, and it can stop for good a little off centre.</li>
+</ul></div>
+<p><b>About the lab.</b> It uses the same block and spring as the page on simple harmonic motion (0.5 kg, 20 N/m, pulled 10 cm), now with an ideal damper whose force is exactly $-bv$. The motion is computed with the fourth-order Runge–Kutta method (RK4) in steps of 1 ms. The heat is added up separately, as damper force times speed, so the readout "energy unaccounted for" is a real check. Period, peaks and settling time are <i>measured</i> on the computed motion. "Settled" means that the block stays within 2% of the starting distance (2 mm). A run lasts 12 s.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Start with the defaults (0.40 kg/s). Each peak keeps 67.2% of the last, and a swing takes 0.995 s, against 0.993 s without damping. The block has settled after 9.54 s, and the 100 mJ you put in have become heat.</li>
+  <li>Double the damping to 0.80 kg/s. Each peak now keeps only 44.9%, and the block has settled in half the time, 4.63 s. The beat hardly notices: 1.002 s.</li>
+  <li>Press "Set critical damping" (6.32 kg/s). No overshoot, and settled after 0.92 s. Then go on to 20 kg/s: the return now takes 3.84 s, about four times as long.</li>
+  <li>Set 5.00 kg/s, a little below critical. The block overshoots by only 1.7 mm, which is inside the 2 mm band, so it counts as settled after only 0.58 s. Where a tiny overshoot does no harm, a touch below critical is the quickest choice of all.</li>
+  <li>Back at 0.40 kg/s, make the block 2 kg. The same damper now has more work to do: each peak keeps 82.0%, and critical damping has moved up to 12.65 kg/s.</li>
+</ul></div>
+<div class="refs">References: G. G. Stokes, "On the effect of the internal friction of fluids on the motion of pendulums", Transactions of the Cambridge Philosophical Society IX (read 9 December 1850, published 1851); OpenStax, "University Physics Volume 1", section 15.5 Damped oscillations (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 15 (Oscillations); A. P. French, "Vibrations and Waves" (MIT Introductory Physics Series, 1971); "Q factor", "Damping" and "Millennium Bridge, London", Wikipedia (origin of the symbol Q, tuning fork, dates and dampers of the bridge).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const S = new L.Plot("#c", { height: 190, equal: true, xlim: [-0.6, 0.22], ylim: [-0.03, 0.2], pad: { l: 14, r: 10, t: 8, b: 34 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 12], ylim: [-0.12, 0.12], pad: { l: 56, r: 10, t: 10, b: 34 } });
+const W = new L.Plot("#c3", { height: 160, xlim: [0, 12], ylim: [0, 0.12], pad: { l: 56, r: 10, t: 10, b: 34 } });
+const DT = 0.001, A = 0.1, TMAX = 12, WALL = -0.55, BW = 0.06, BH = 0.11, YS = 0.082, YD = 0.032;
+let st = null, hist = [];
+const ui = L.controls("#ctl", {
+  b: { label: "damping b", min: 0, max: 20, step: 0.01, value: 0.4, fmt: (v) => (+v).toFixed(2) + " kg/s" },
+  m: { label: "mass m", min: 0.1, max: 2, step: 0.05, value: 0.5, fmt: (v) => (+v).toFixed(2) + " kg" },
+  k: { label: "spring constant k", min: 5, max: 80, step: 1, value: 20, fmt: (v) => v + " N/m" },
+  cmp: { type: "check", label: "compare with critical damping", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Release", primary: true, id: "play" }, { label: "Set critical damping", id: "crit", onClick: () => { loop.stop(); ui.set("b", Math.round(200 * Math.sqrt(ui.v.k * ui.v.m)) / 100, false); again(); } }, { label: "Reset", id: "reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { if (key === "cmp") return draw(); loop.stop(); again(); });
+const again = () => { init(); advance(TMAX); draw(); };   // a changed knob shows the whole new run at once
+
+// exact solution for a mass released from rest at x = a (used for the envelope, the comparison curve and the flow)
+function exact(t, m, k, b, a = A) {
+  const g = b / (2 * m), w0 = Math.sqrt(k / m), d = w0 * w0 - g * g;
+  if (Math.abs(d) < 1e-9 * w0 * w0) return a * Math.exp(-g * t) * (1 + g * t);
+  if (d > 0) { const w = Math.sqrt(d); return a * Math.exp(-g * t) * (Math.cos(w * t) + g / w * Math.sin(w * t)); }
+  const s = Math.sqrt(-d), p = s - g, q = -s - g;       // two decaying exponentials
+  return a * (q * Math.exp(p * t) - p * Math.exp(q * t)) / (q - p);
+}
+const acc = (x, v) => (-ui.v.k * x - ui.v.b * v) / ui.v.m;
+function init() {
+  st = { x: A, v: 0, t: 0, heat: 0, ups: [], peaks: [A], out: 0, E0: 0.5 * ui.v.k * A * A, over: 0, bad: 0 };
+  hist = [[0, A, st.E0, 0]];
+}
+function step() {   // one RK4 step of 1 ms for position, velocity and the heat made in the damper
+  const h = DT, b = ui.v.b, x = st.x, v = st.v;
+  const a1 = acc(x, v), v2 = v + 0.5 * h * a1, a2 = acc(x + 0.5 * h * v, v2), v3 = v + 0.5 * h * a2, a3 = acc(x + 0.5 * h * v2, v3), v4 = v + h * a3, a4 = acc(x + h * v3, v4);
+  st.x = x + h * (v + 2 * v2 + 2 * v3 + v4) / 6;
+  st.v = v + h * (a1 + 2 * a2 + 2 * a3 + a4) / 6;
+  st.heat += h * b * (v * v + 2 * v2 * v2 + 2 * v3 * v3 + v4 * v4) / 6;
+  st.t += h;
+  if (x < 0 && st.x >= 0) st.ups.push(st.t - h + h * (-x) / (st.x - x));       // passing the middle moving right
+  st.over = Math.max(st.over, -st.x);
+  if (v > 0 && st.v <= 0 && st.x > 0) st.peaks.push(Math.max(x, st.x));        // a new farthest point on the right
+  if (Math.abs(st.x) > 0.02 * A) st.out = st.t;
+  st.bad = Math.max(st.bad, Math.abs(energy() + st.heat - st.E0) / st.E0);
+  if (Math.round(st.t / DT) % 10 === 0) hist.push([st.t, st.x, energy(), st.heat]);
+}
+const energy = () => 0.5 * ui.v.k * st.x * st.x + 0.5 * ui.v.m * st.v * st.v;
+function advance(T) { while (st.t < T - 1e-9 && st.t < TMAX - 1e-9) step(); }
+const zeta = () => ui.v.b / (2 * Math.sqrt(ui.v.k * ui.v.m));
+const kind = (z) => z === 0 ? "no damping" : z < 0.995 ? "underdamped" : z <= 1.005 ? "critically damped" : "overdamped";
+function zigzag(x0, x1, y, n = 16, amp = 0.014) {
+  const lead = 0.02, pts = [[x0, y], [x0 + lead, y]];
+  for (let i = 1; i < n; i++) pts.push([x0 + lead + (x1 - x0 - 2 * lead) * i / n, y + (i % 2 ? amp : -amp)]);
+  pts.push([x1 - lead, y], [x1, y]);
+  return pts;
+}
+function draw() {
+  const { m, k, b } = ui.v, x = st.x, z = zeta(), g = b / (2 * m), w0 = Math.sqrt(k / m), vtop = A * w0;
+  S.clear().axes({ xlabel: "position x (m)", yticks: [], grid: false });
+  S.rect(WALL - 0.03, -0.03, WALL, 0.15, { fill: L.col("ink2"), alpha: 0.6 });
+  S.hline(0, { color: L.col("ink2"), width: 1.5 });
+  S.line([0, 0], [0, 0.17], { color: L.col("ink2"), dash: [6, 4], width: 1 });
+  S.polyline(zigzag(WALL, x - BW / 2, YS), { color: L.col("ink"), width: 1.8 });
+  // the damper: a cylinder of oil fixed to the wall and a piston on the block's rod
+  S.rect(-0.5, YD - 0.022, -0.16, YD + 0.022, { fill: L.col("s4"), alpha: 0.12 + 0.5 * Math.min(1, b / 20), stroke: L.col("ink2"), width: 1.4 });
+  S.line([WALL, -0.5], [YD, YD], { color: L.col("ink"), width: 2 });
+  S.line([x - BW / 2 - 0.27, x - BW / 2], [YD, YD], { color: L.col("ink"), width: 2 });
+  S.rect(x - BW / 2 - 0.277, YD - 0.019, x - BW / 2 - 0.265, YD + 0.019, { fill: L.col("ink"), alpha: 1 });
+  S.rect(x - BW / 2, 0.002, x + BW / 2, BH, { fill: L.col("s1"), alpha: 0.85, stroke: L.col("ink"), width: 1 });
+  const sc = 0.12 / (k * A), Fs = -k * x, Fd = -b * st.v;
+  if (Math.abs(Fs) * sc > 0.004) S.arrow(x, 0.135, x + Fs * sc, 0.135, { color: L.col("s8"), width: 2.5, head: 8 });
+  if (Math.abs(Fd) * sc > 0.004) S.arrow(x, 0.158, x + Fd * sc, 0.158, { color: L.col("s2"), width: 2.5, head: 8 });
+  if (Math.abs(st.v) / vtop > 0.03) S.arrow(x, 0.182, x + 0.12 * st.v / vtop, 0.182, { color: L.col("s3"), width: 2.5, head: 8 });
+  const ts = hist.map((h) => h[0]), tt = L.linspace(0, TMAX, 401);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "position x (cm)", yfmt: (v) => String(Math.round(v * 100)).replace("-", "−") });
+  Q.hline(0, { color: L.col("ink2"), width: 0.8 });
+  if (z < 0.995 && b > 0) {
+    const C = A * w0 / Math.sqrt(w0 * w0 - g * g), env = tt.map((t) => C * Math.exp(-g * t)), vis = tt.map((t, i) => i).filter((i) => env[i] < 0.125);
+    [1, -1].forEach((s) => Q.line(vis.map((i) => tt[i]), vis.map((i) => s * env[i]), { color: L.col("s2"), width: 1.5, dash: [6, 4] }));
+  }
+  if (ui.v.cmp) Q.line(tt, tt.map((t) => exact(t, m, k, 2 * Math.sqrt(k * m))), { color: L.col("s3"), width: 2, dash: [2, 3] });
+  Q.line(ts, hist.map((h) => h[1]), { color: L.col("s1"), width: 2.2 });
+  Q.dot(st.t, x, { r: 4.5, color: L.col("s1") });
+  W.setLimits([0, TMAX], [0, st.E0 * 1.15]);
+  W.clear().axes({ xlabel: "time t (s)", ylabel: "energy (J)" });
+  W.line(ts, hist.map((h) => h[2]), { color: L.col("s1"), width: 2 });
+  W.line(ts, hist.map((h) => h[3]), { color: L.col("s2"), width: 2 });
+  W.line(ts, hist.map((h) => h[2] + h[3]), { color: L.col("ink"), width: 1.5, dash: [6, 4] });
+  const T0 = 2 * Math.PI / w0, U = st.ups, Td = U.length >= 2 ? (U[U.length - 1] - U[0]) / (U.length - 1) : NaN, pk = st.peaks;
+  L.readout("#ro", {
+    "damping ratio ζ = b/b_c": z.toFixed(3) + " (" + kind(z) + ")",
+    "critical damping b_c = 2√(km)": (2 * Math.sqrt(k * m)).toFixed(2) + " kg/s",
+    "one swing, measured": isNaN(Td) ? (z >= 0.995 ? "no swing" : "– (too few swings)") : Td.toFixed(3) + " s",
+    "one swing without damping": T0.toFixed(3) + " s",
+    "each peak keeps": pk.length >= 2 ? (pk[1] < 0.001 * pk[0] ? "less than 0.1" : (100 * pk[1] / pk[0]).toFixed(1)) + " % of the last" : "–",
+    "overshoot past the middle": st.over < 5e-6 ? "none" : (st.over * 100).toFixed(2) + " cm",
+    "settled within 2 mm after": st.t < TMAX - 1e-6 ? "– (still running)" : st.out > TMAX - 0.5 * T0 ? "more than 12 s" : st.out.toFixed(2) + " s",
+    "quality factor Q": b > 0 ? (1 / (2 * z)).toFixed(2) : "∞",
+    "energy left in the swing": (energy() * 1000).toFixed(1) + " mJ",
+    "heat made so far": (st.heat * 1000).toFixed(1) + " mJ",
+    "energy unaccounted for": st.bad < 1e-8 ? "below 0.000001 %" : L.fmt(st.bad * 100, 6) + " %",
+    "time": st.t.toFixed(2) + " s",
+  });
+  L.legend("#leg2", [{ label: "position", color: L.col("s1"), kind: "line" }, ...(z < 0.995 && b > 0 ? [{ label: "envelope ±C e^(−γt)", color: L.col("s2"), kind: "dash" }] : []), ...(ui.v.cmp ? [{ label: "critical damping, same m and k", color: L.col("s3"), kind: "dash" }] : [])]);
+}
+S.ondraw = draw; Q.ondraw = draw; W.ondraw = draw;
+L.legend("#leg", [{ label: "block", color: L.col("s1"), kind: "box" }, { label: "oil in the damper", color: L.col("s4"), kind: "box" }, { label: "spring force", color: L.col("s8"), kind: "line" }, { label: "damper force", color: L.col("s2"), kind: "line" }, { label: "velocity", color: L.col("s3"), kind: "line" }]);
+L.legend("#leg3", [{ label: "energy left in the swing", color: L.col("s1"), kind: "line" }, { label: "heat in the damper", color: L.col("s2"), kind: "line" }, { label: "sum", color: L.col("ink"), kind: "dash" }]);
+const loop = L.loop((dt) => { if (st.t >= TMAX - 1e-6) init(); advance(st.t + dt); draw(); if (st.t >= TMAX - 1e-6) return false; });
+L.playButton(ui.els.play, loop, ["▶ Release", "⏸ Pause"]);
+
+// mechanism flow: 0.5 kg on 20 N/m, pulled 10 cm, damper 0.4 kg/s (then stronger ones)
+(() => {
+  const m = 0.5, k = 20, b0 = 0.4, w0 = Math.sqrt(k / m), g0 = b0 / (2 * m), wd = Math.sqrt(w0 * w0 - g0 * g0), T = 2 * Math.PI / wd, bc = 2 * Math.sqrt(k * m), C = A * w0 / wd;
+  const X = (t, b = b0) => exact(t, m, k, b), V = (t, b = b0) => (X(t + 1e-5, b) - X(Math.max(0, t - 1e-5), b)) / (t > 1e-5 ? 2e-5 : t + 1e-5);
+  const f = (v, d) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d).replace("-", "−");
+  const scene = (g, y, x, o = {}) => {   // block, spring and damper; returns px position of the block
+    const s = Math.min(g.W * 0.62, 460) / 0.7, X0 = 20 + 0.55 * s, px = X0 + x * s, bw = 0.06 * s, bh = 56, xl = 20;
+    g.box(xl - 10, y - bh - 8, 10, bh + 8, { fill: "ink2", stroke: "ink2", r: 2 });
+    g.line([[xl - 10, y], [X0 + 0.16 * s, y]], { color: "axis", lw: 1.5 });
+    const x1 = px - bw / 2, ys = y - 41, yd = y - 17, n = 14, pts = [[xl, ys], [xl + 8, ys]];
+    for (let i = 1; i < n; i++) pts.push([xl + 8 + (x1 - xl - 16) * i / n, ys + (i % 2 ? -7 : 7)]); pts.push([x1 - 8, ys], [x1, ys]);
+    g.line(pts, { color: o.dimSpring ? "axis" : "ink", lw: 1.6 });
+    g.box(X0 - 0.5 * s, yd - 11, 0.34 * s, 22, { fill: g.a("s4", o.oil ?? 0.2), stroke: "ink2", r: 3, glow: o.glow || 0, tone: "s4" });
+    g.line([[xl, yd], [X0 - 0.5 * s, yd]], { color: "ink", lw: 2 });
+    g.line([[x1 - 0.27 * s, yd], [x1, yd]], { color: "ink", lw: 2 }); g.box(x1 - 0.275 * s, yd - 9, 5, 18, { fill: "ink", stroke: "ink", r: 1 });
+    g.box(px - bw / 2, y - bh, bw, bh, { tone: "s1" });
+    g.line([[X0, y + 4], [X0, y + 10]], { color: "ink2", lw: 1.2 }); g.text(X0, y + 19, "x = 0", { size: 10.5, color: "ink2" });
+    return { px, top: y - bh, s, X0 };
+  };
+  const forces = (g, sc, x, v, b) => {
+    const q = 0.11 * sc.s / (k * A), put = (F, yy, c, lb) => { if (Math.abs(F * q) < 3) return; g.arrow(sc.px, yy, sc.px + F * q, yy, { color: c, lw: 2.5 }); g.text(sc.px + F * q + (F > 0 ? 6 : -6), yy, lb, { size: 11, color: c, bold: true, align: F > 0 ? "left" : "right" }); };
+    put(-k * x, sc.top - 12, "s8", "spring"); put(-b * v, sc.top - 28, "s2", "damper");
+  };
+  const chart = (g, x0, y0, w, h, tm, curves) => {   // x(t) in cm; curves: [fn, t, color, lw, dash]
+    const PX = (t) => x0 + w * t / tm, PY = (x) => y0 + h / 2 - x / 0.11 * h / 2;
+    g.line([[x0, y0], [x0, y0 + h]], { color: "axis", lw: 1.2 }); g.line([[x0, PY(0)], [x0 + w, PY(0)]], { color: "axis", lw: 1.2 });
+    [10, 0, -10].forEach((c) => g.text(x0 - 6, PY(c / 100), String(c).replace("-", "−") + (c ? " cm" : ""), { size: 10.5, color: "ink2", align: "right" }));
+    for (let t = 1; t <= tm; t++) { g.line([[PX(t), PY(0) - 3], [PX(t), PY(0) + 3]], { color: "axis", lw: 1.2 }); g.text(PX(t), y0 + h + 9, t + " s", { size: 10.5, color: "ink2" }); }
+    curves.forEach(([fn, t, c, lw = 2, dash]) => { const n = Math.max(2, Math.ceil(220 * t / tm)), pts = []; for (let i = 0; i <= n; i++) pts.push([PX(t * i / n), PY(fn(t * i / n))]); g.line(pts, { color: c, lw, dash }); });
+    return { PX, PY };
+  };
+  const rows = (g, rs) => rs.forEach(([s, c], i) => g.text(g.W * 0.7, 26 + 21 * i, s, { size: 12.5, color: c || "ink", align: "left", bold: i === 0, max: g.W * 0.29 }));
+  const env = (t) => C * Math.exp(-g0 * t);
+  const steps = [
+    { how: 0, title: "Pull and let go", dur: 3,
+      text: "A 0.5 kg block is pulled 10 cm and held. The spring pulls back with $kx = 2.0$ N. The damper, a piston in a cylinder of oil, does not push at all while nothing moves.",
+      draw(g, p) { const x = A * g.seg(p, 0, 0.6), sc = scene(g, 130, x); forces(g, sc, x, 0, 0); rows(g, [["at rest, held"], ["x = " + f(x * 100, 1) + " cm", "s1"], ["spring: " + f(-k * x, 2) + " N", "s8"], ["damper: 0 N", "s2"]]); chart(g, 56, 172, g.W - 80, g.H - 196, 5, []); } },
+    { how: 1, title: "The damper brakes", dur: 4.5,
+      text: "The block rushes to the left and the piston squeezes through the oil, which pushes back to the right. Near the middle, at 0.57 m/s, that is $bv = 0.4 \\times 0.57 = 0.23$ N. The work of this force becomes heat.",
+      draw(g, p) { const t = 0.27 * p, x = X(t), v = V(t), sc = scene(g, 130, x, { glow: Math.min(1, Math.abs(v) / 0.6), oil: 0.35 }); forces(g, sc, x, v, b0);
+        const E = 0.5 * k * x * x + 0.5 * m * v * v; rows(g, [["t = " + t.toFixed(2) + " s"], ["v = " + f(v, 2) + " m/s", "s3"], ["damper: " + f(-b0 * v, 2) + " N", "s2"], ["heat: " + ((0.1 - E) * 1000).toFixed(0) + " of 100 mJ", "s2"]]); chart(g, 56, 172, g.W - 80, g.H - 196, 5, [[X, t, "s1", 2.4]]); } },
+    { how: 2, title: "Equal fractions", dur: 5,
+      text: "After one full swing the block comes back to 6.7 cm instead of 10 cm. The next peak is again 67% of that: 4.5 cm, then 3.0 cm. The dashed envelope joins them.",
+      draw(g, p) { const t = 0.5 * T + (4.5 * T - 0.5 * T) * p, x = X(t), sc = scene(g, 130, x); forces(g, sc, x, V(t), b0);
+        const ch = chart(g, 56, 172, g.W - 80, g.H - 196, 5, [[env, 5, "s2", 1.5, [6, 4]], [(q) => -env(q), 5, "s2", 1.5, [6, 4]], [X, t, "s1", 2.4]]);
+        const r = [["peaks on the right"]]; for (let n = 0; n < 4; n++) if (t >= n * T) { const h = X(n * T); g.dot(ch.PX(n * T), ch.PY(h), 5, { tone: "s1" }); r.push([(h * 100).toFixed(1) + " cm", "s1"]); } rows(g, r); } },
+    { how: 3, title: "The beat stays steady", dur: 5,
+      text: "Every swing takes 0.995 s, whether it is the first or the fifth. Without the damper (green, dotted) it would be 0.993 s: after five swings the two are only a hundredth of a second apart.",
+      draw(g, p) { const t = 5 * p, x = X(t), sc = scene(g, 130, x); forces(g, sc, x, V(t), b0);
+        const ch = chart(g, 56, 172, g.W - 80, g.H - 196, 5, [[(q) => A * Math.cos(w0 * q), t, "s3", 1.6, [2, 3]], [X, t, "s1", 2.4]]), r = [["t = " + t.toFixed(2) + " s"], ["swings done: " + Math.floor(t / T + 1e-6), "s1"], ["each 0.995 s", "s1"], ["undamped 0.993 s", "s3"]]; rows(g, r);
+        for (let n = 1; n <= 4; n++) if (t >= n * T) g.line([[ch.PX(n * T), ch.PY(X(n * T)) - 4], [ch.PX(n * T), ch.PY(-0.1)]], { color: "ink2", lw: 1, dash: [3, 3] }); } },
+    { how: 4, title: "Critical damping", dur: 4.5,
+      text: "Thicker oil: $b_c = 2\\sqrt{km} = 2\\sqrt{20 \\times 0.5} = 6.32$ kg/s. The block slides home without crossing the middle, and is within 2 mm of it after about 0.9 s.",
+      draw(g, p) { const t = 2 * p, x = X(t, bc), sc = scene(g, 130, x, { oil: 0.5 }); forces(g, sc, x, V(t, bc), bc); rows(g, [["b = 6.32 kg/s"], ["t = " + t.toFixed(2) + " s"], ["x = " + f(x * 100, 1) + " cm", "s1"], ["crossings: 0", "ink2"]]);
+        chart(g, 56, 172, g.W - 80, g.H - 196, 5, [[X, 5, "axis", 1.4], [(q) => X(q, bc), t, "s1", 2.6]]); } },
+    { how: 4, title: "Too much of a good thing", dur: 4.5,
+      text: "Three times as thick, $b = 19$ kg/s: now the oil rules. The block creeps back and after 1 s it is still 3.5 cm away, while the critically damped one (dotted) has long arrived.",
+      draw(g, p) { const b = 19, t = 5 * p, x = X(t, b), sc = scene(g, 130, x, { oil: 0.75 }); forces(g, sc, x, V(t, b), b); rows(g, [["b = 19 kg/s"], ["t = " + t.toFixed(2) + " s"], ["x = " + f(x * 100, 1) + " cm", "s1"], ["overdamped", "ink2"]]);
+        chart(g, 56, 172, g.W - 80, g.H - 196, 5, [[(q) => X(q, bc), 5, "s3", 1.8, [2, 3]], [(q) => X(q, b), t, "s1", 2.6]]); } },
+  ];
+  L.flow({ title: "Watch the swing fade", steps, height: (w) => Math.max(330, Math.min(390, w * 0.58)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(TMAX); draw(); }, init);
+</script>
+</body></html>

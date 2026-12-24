@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflection and standing waves</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="standing-waves">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Tie a rope to a door handle and shake the free end. At most speeds you get a confused wobble. But at certain speeds the rope suddenly falls into a clear pattern: one big belly, or two halves swinging against each other, or three. Shake a little faster and the pattern is gone; faster still, and the next one snaps into place. You are not making the pattern with your hand. The rope chooses the speeds at which it will play along.</p>
+  <p>The reason is the echo. Every wave you send runs to the door, turns round and comes back. The rope then carries two waves at once, one going and one coming. At the right speeds the returning waves arrive just in time to strengthen the new ones. Every guitar string, flute and organ pipe picks its notes in this way.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A wave runs along the rope to its end. A <i>fixed</i> end cannot move, and the wave comes back upside down. A <i>loose</i> end, free to slide up and down, sends it back the right way up.</li>
+    <li>Keep shaking, and the outgoing and the returning wave lie on top of each other. They add, point by point (<a href="../../04-fluids-oscillations-waves/superposition/index.html">superposition</a>).</li>
+    <li>At some points the two always cancel: the <i>nodes</i>. Halfway between them they always work together: the <i>antinodes</i>. The rope swings there, but the pattern does not travel.</li>
+    <li>The returning wave is reflected again at your hand. Only if the way there and back, $2L$, holds a whole number of wavelengths do all the round trips fall in step and build up.</li>
+    <li>So only certain frequencies work: $f_n = n\,v/2L$, the harmonics. With a loose end it is the odd multiples of $v/4L$ instead.</li>
+  </ol>
+</div>
+<h2>Strings, sand and a name</h2>
+<p>That a string can swing in several parts was known in the 17th century. In 1677 John Wallis reported how to show it: put little paper riders on the string, and those at the still points stay on while the others jump off. In 1701 Joseph Sauveur explained the overtones of strings to the Paris Academy in this way. The words <i>node</i> (nœud) and <i>harmonic</i> come from him. Ernst Chladni made the still lines of a vibrating plate visible in 1787 by strewing sand on it. Franz Melde, who drove threads with a tuning fork around 1860, gave the thing its name: <i>stehende Welle</i>, standing wave.</p>
+<p>The idea reaches much further than music. An electron in an atom can be pictured as a standing wave too. Its energy levels are the few patterns that fit, just as only a few notes fit on a string. The simplest case is the <a href="../../08-relativity-quantum/particle-in-a-box/index.html">particle in a box</a>.</p>
+<h2>Two waves make one that stands</h2>
+$$ y(x, t) = \underbrace{A\sin(kx - \omega t)}_{\text{going}} + \underbrace{A\sin(kx + \omega t)}_{\text{coming}} = 2A\,\sin(kx)\,\cos(\omega t) $$
+<span class="fx"><b>In words:</b> two equal waves that run against each other. On the right, place and time have come apart: $\sin(kx)$ says how far each point swings, and $\cos(\omega t)$ says when. All points swing in the same beat, only with different widths. Where $\sin(kx) = 0$ nothing ever moves. These nodes lie half a wavelength apart.<span class="sym">$y$ — displacement (m); $A$ — amplitude of each of the two waves (m); $k = 2\pi/\lambda$ — wave number (1/m), not a spring constant here; $\omega = 2\pi f$ — angular frequency (rad/s); $x$ — place along the rope (m); $t$ — time (s)</span></span>
+<h2>The notes of a string</h2>
+$$ f_n = n\,\frac{v}{2L}, \qquad v = \sqrt{\frac{T}{\mu}}, \qquad n = 1, 2, 3, \dots $$
+<span class="fx"><b>In words:</b> a string held at both ends has a node at each end, so its length must be a whole number of half wavelengths. With $f = v/\lambda$ this gives a ladder of evenly spaced frequencies. The lowest, $f_1$, is the fundamental and gives the note its name. The others are the overtones and give it its colour. A shorter, tighter or lighter string sounds higher.<span class="sym">$f_n$ — frequency of the $n$-th harmonic (Hz); $n$ — number of bellies; $v$ — <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">wave speed</a> (m/s); $L$ — length (m); $T$ — tension (N); $\mu$ — mass per metre (kg/m)</span></span>
+<p>Take the thinnest string of a guitar. It is tuned to 329.6 Hz and is 0.648 m long between nut and bridge. So the waves on it run at $v = 2Lf_1 = 427$ m/s, faster than sound in air. If it is a steel wire 0.254 mm thick, the second formula asks for a tension of about 73 N, the weight of seven kilograms. Press the string down at half its length and $f_1$ doubles: an octave higher.</p>
+$$ f_n = (2n - 1)\,\frac{v}{4L} $$
+<span class="fx"><b>In words:</b> now one end is fixed and the other loose. The loose end is not held back by anything, so it swings the most: it is an antinode. The shortest pattern that fits is a quarter of a wave, from node to antinode. After that you can only add half waves, which gives 1, 3, 5, … quarters. The fundamental is an octave lower than with two fixed ends, and every even multiple is missing. Pipes that are closed at one end behave like this.<span class="sym">$f_n$ — frequency of the $n$-th pattern (Hz); the other symbols as above</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"In a standing wave nothing moves."</b> The rope swings hard. Only the pattern stays in place.</li>
+  <li><b>"No wave passes through a node."</b> Both waves pass through it all the time. They just always cancel there.</li>
+  <li><b>"A wave simply stops at a wall."</b> The wall takes hardly any energy, because it does not move. So the wave has to come back.</li>
+  <li><b>"A string has one frequency."</b> It has a whole ladder, and a plucked string sounds with many of them at once. This differs from a mass on a spring, which has just <a href="../../04-fluids-oscillations-waves/resonance/index.html">one resonance</a>.</li>
+</ul></div>
+<p><b>About the lab.</b> The rope is the one from the page on travelling waves (0.1 kg/m; at 10 N the waves run at 10 m/s), but short, with a hand that moves its left end up and down by just 0.5 cm. New here is a little damping by the air, which makes waves fade by a factor $e$ in 2 s; without it the rope would never settle. The lab solves the wave equation step by step (leapfrog scheme, 200 pieces) and knows nothing of harmonics or nodes. These come out by themselves, and the lab measures them on the computed motion. The curve in the second chart is the exact formula for the steady swing with this damping. Heights are drawn much enlarged. Shaking is shown at half speed, the single pulse at one eighth. Strictly speaking, a rope that is shaken steadily has nodes at <i>every</i> frequency, but away from the harmonics the pattern is hardly bigger than the movement of the hand.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults (6.00 Hz, fixed end). The hand moves by only 0.5 cm, but the rope builds up three bellies of 4.0 cm, eight times as much. The nodes sit at 0.83 m and 1.67 m.</li>
+  <li>Set 5.00 Hz, halfway between two harmonics. After the first jumble the rope settles down to a swing of 0.50 cm, no more than the hand itself. "Next harmonic" takes you back to 6 Hz, then to 8 Hz and 10 Hz, each time with one belly more.</li>
+  <li>Press "Send one pulse". It passes the middle at +2.8 cm and comes back at −2.5 cm, upside down (and a little smaller, because of the air). With the loose end it comes back at +2.5 cm.</li>
+  <li>Keep the loose end and shake at 6 Hz: hardly anything. At 5 Hz the swing is 4.0 cm again. The peaks have moved to 1, 3, 5, 7 and 9 Hz.</li>
+  <li>With the fixed end, raise the tension from 10 N to 22.5 N. The waves run 1.5 times as fast (15 m/s), and all harmonics move up by the same factor: $f_1$ goes from 2 Hz to 3 Hz. This is how you tune a guitar.</li>
+</ul></div>
+<div class="refs">References: "Sauveur, Joseph", Encyclopedia.com (from the Dictionary of Scientific Biography; nodes, harmonics, the paper riders of Wallis); E. F. F. Chladni, "Entdeckungen über die Theorie des Klanges" (Leipzig, 1787); "Standing wave" and "Melde's experiment", Wikipedia; OpenStax, "University Physics Volume 1", sections 16.5 Interference of waves and 16.6 Standing waves and resonance (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 16 (Waves I); D'Addario, string tension guide (scale length 25.5 inches, tension formula).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const MU = 0.1, GAM = 0.5, HAND = 0.005, N = 200, TMAX = 90, FMAX = 10;
+const P = new L.Plot("#c", { height: 250, xlim: [-0.1, 2.6], ylim: [-0.05, 0.05], pad: { l: 52, r: 12, t: 12, b: 34 } });
+const RA = new L.Plot("#c2", { height: 210, xlim: [0, FMAX], ylim: [0, 0.05], pad: { l: 52, r: 12, t: 24, b: 34 } });
+let st = null, dots = [], curve = null, curveKey = "";
+const ui = L.controls("#ctl", {
+  f: { label: "frequency f of the hand", min: 0.5, max: FMAX, step: 0.01, value: 6, fmt: (v) => (+v).toFixed(2) + " Hz" },
+  L: { label: "length L of the rope", min: 1.5, max: 5, step: 0.1, value: 2.5, fmt: (v) => (+v).toFixed(1) + " m" },
+  T: { label: "tension T", min: 2.5, max: 22.5, step: 0.5, value: 10, fmt: (v) => (+v).toFixed(1) + " N" },
+  end: { type: "select", label: "far end", options: { fix: "fixed (tied to a post)", free: "loose (ring on a pole)" }, value: "fix" },
+  btns: { type: "buttons", items: [{ label: "▶ Shake", primary: true, id: "play" }, { label: "Next harmonic", id: "next", onClick: () => { ui.set("f", nextHarmonic(), false); changed("f"); } }, { label: "Send one pulse", id: "pulse", onClick: () => { loop.stop(); init("pulse"); pLoop.start(); } }, { label: "Reset", id: "reset", onClick: () => { loop.stop(); pLoop.stop(); dots = []; init(); draw(); } }] },
+}, (key) => changed(key));
+function changed(key) {
+  const wasPulse = st.kind === "pulse"; pLoop.stop();
+  if (key !== "f") dots = [];
+  if (loop.running && key === "f") { st.steady = false; st.log = []; return; }          // keep shaking, just at another speed
+  if (loop.running) return void init();
+  if (wasPulse && key !== "f") { init("pulse"); pLoop.start(); return; }
+  init(); advance(14); draw();
+}
+const speed = () => Math.sqrt(ui.v.T / MU), fixed = () => ui.v.end === "fix";
+const harm = (n) => (fixed() ? n * speed() / (2 * ui.v.L) : (2 * n - 1) * speed() / (4 * ui.v.L));   // n-th pattern
+const nearest = () => { let b = 1; for (let n = 1; harm(n) < 3 * FMAX; n++) if (Math.abs(harm(n) - ui.v.f) < Math.abs(harm(b) - ui.v.f)) b = n; return b; };
+function nextHarmonic() { for (let n = 1; ; n++) { const h = Math.round(harm(n) * 100) / 100; if (h > FMAX) return Math.max(0.5, Math.round(harm(1) * 100) / 100); if (h > ui.v.f + 0.006) return Math.max(0.5, h); } }
+// exact steady swing at a place s metres from the far end (complex wave number because of the damping)
+function steadyAmp(f, s) {
+  const w = 2 * Math.PI * f, v = speed(), re = w * w, im = -2 * GAM * w, m = Math.hypot(re, im), kr = Math.sqrt((m + re) / 2) / v, ki = Math.sqrt((m - re) / 2) / v;
+  const q = (u) => Math.sqrt((fixed() ? Math.sin(kr * u) : Math.cos(kr * u)) ** 2 + Math.sinh(ki * u) ** 2);
+  return HAND * q(s) / q(ui.v.L);
+}
+function steadyMax(f) { let b = 0; for (let i = 0; i <= 120; i++) b = Math.max(b, steadyAmp(f, ui.v.L * i / 120)); return b; }
+function init(kind = "shake") {
+  const z = () => new Float64Array(N + 1), dx = ui.v.L / N, dt = 0.8 * dx / speed();
+  st = { kind, a: z(), b: z(), c: z(), t: 0, th: 0, dx, dt, env: z(), last: null, next: 2 * Math.PI, max: NaN, steady: false, log: [], up: 0, back: 0 };
+}
+const hump = (t) => 0.03 * Math.exp(-(((t - 0.15) / 0.05) ** 2));
+function step() {   // damped wave equation, leapfrog; left end = hand, right end = post or loose ring
+  const g = GAM * st.dt, C2 = 0.64, u0 = st.a, u1 = st.b, u2 = st.c;
+  for (let i = 1; i < N; i++) u2[i] = (2 * u1[i] - (1 - g) * u0[i] + C2 * (u1[i + 1] - 2 * u1[i] + u1[i - 1])) / (1 + g);
+  u2[N] = fixed() ? 0 : (2 * u1[N] - (1 - g) * u0[N] + 2 * C2 * (u1[N - 1] - u1[N])) / (1 + g);
+  st.t += st.dt; st.th += 2 * Math.PI * ui.v.f * st.dt;
+  u2[0] = st.kind === "pulse" ? hump(st.t) : HAND * Math.sin(st.th);
+  st.a = u1; st.b = u2; st.c = u0;
+  if (st.kind === "pulse") { const m = u2[N / 2], half = 0.15 + ui.v.L / speed(); if (st.t < half) { if (Math.abs(m) > Math.abs(st.up)) st.up = m; } else if (Math.abs(m) > Math.abs(st.back)) st.back = m; return; }
+  for (let i = 0; i <= N; i++) { const q = Math.abs(u2[i]); if (q > st.env[i]) st.env[i] = q; }
+  if (st.th >= st.next) {   // one full shake done: keep the reach of every point during it
+    const m = Math.max(...st.env); st.max = m; st.log.push([st.t, m]);
+    const old = st.log.filter((q) => q[0] <= st.t - 1).pop(); st.steady = !!old && st.t > 3 && Math.abs(m - old[1]) < 0.005 * m;   // no change for a whole second
+    st.last = st.env; st.env = new Float64Array(N + 1); st.next += 2 * Math.PI;
+    if (st.steady && !dots.some((d) => Math.abs(d[0] - ui.v.f) < 1e-9)) dots.push([ui.v.f, m]);
+  }
+}
+function advance(T) { while (st.t < T - 1e-9 && st.t < TMAX) step(); }
+function nodes() {   // still places inside the rope: deep minima of the measured reach
+  const e = st.last, out = []; if (!e) return out;
+  for (let i = 4; i < N - 3; i++) if (e[i] <= e[i - 1] && e[i] < e[i + 1] && e[i] < 0.4 * st.max) { const a = e[i - 1], b = e[i], c = e[i + 1], d = a - 2 * b + c; out.push((i + (d > 0 ? L.clamp(0.5 * (a - c) / d, -0.5, 0.5) : 0)) * st.dx); }
+  return out;
+}
+const bellies = () => { const e = st.last; let n = 0; if (!e) return 0; for (let i = 1; i <= N; i++) if (e[i] > 0.5 * st.max && e[i] > e[i - 1] && (i === N || e[i] >= e[i + 1])) n++; return n; };
+const cm = (v) => String(+(v * 100).toFixed(1)).replace("-", "−");
+const pulseEnd = () => 0.15 + 1.85 * ui.v.L / speed();
+function draw() {
+  const { f, L: len, T } = ui.v, v = speed(), xs = Array.from({ length: N + 1 }, (_, i) => i * st.dx), pul = st.kind === "pulse", n = nearest();
+  const ym = pul ? 0.042 : 1.25 * Math.max(0.012, steadyMax(f), ...(st.last || [0]), ...st.b.map(Math.abs));
+  P.setLimits([-0.03 * len, 1.04 * len], [-ym, ym]);
+  P.clear().axes({ xlabel: "position along the rope x (m)", ylabel: "displacement (cm)", yfmt: cm });
+  P.hline(0, { color: L.col("ink2"), width: 0.8 });
+  if (!pul && st.last) P.band(xs, Array.from(st.last, (q) => -q), Array.from(st.last), { color: L.col("s1"), alpha: 0.16 });
+  if (fixed()) P.rect(len, -0.5 * ym, len * 1.025, 0.5 * ym, { fill: L.col("ink2"), alpha: 0.7 });
+  else P.line([len, len], [-ym, ym], { color: L.col("ink2"), width: 3 });
+  P.line(xs, Array.from(st.b), { color: L.col("s1"), width: 2.8 });
+  P.rect(-0.03 * len, st.b[0] - 0.09 * ym, 0, st.b[0] + 0.09 * ym, { fill: L.col("ink2"), alpha: 0.9 });
+  if (!fixed()) P.marker(len, st.b[N], { r: 6, color: L.col("ink") });
+  const nd = pul ? [] : nodes(); nd.forEach((x) => P.dot(x, 0, { r: 5, color: L.col("s8") }));
+  if (pul && st.t > 0.1) P.text(st.t < 0.15 + len / v ? "going out →" : "← coming back", len / 2, 0.85 * ym, { size: 13, weight: "bold", color: L.col("ink"), align: "center" });
+  const key = [len, T, ui.v.end].join(); if (key !== curveKey) { curveKey = key; const fs = L.linspace(0.3, FMAX, 780); curve = [fs, fs.map(steadyMax)]; }
+  const top = 1.12 * Math.max(...curve[1]);
+  RA.setLimits([0, FMAX], [0, top]);
+  RA.clear().axes({ xlabel: "frequency of the hand f (Hz)", ylabel: "reach (cm)", yfmt: cm });
+  for (let k = 1; harm(k) <= FMAX; k++) { if (harm(k) < 0.3) continue; RA.line([harm(k), harm(k)], [0, top], { color: L.col("ink2"), dash: [3, 4], width: 1, alpha: 0.7 }); if (v / (2 * len) * RA.sx(1) > 16) RA.text(String(fixed() ? k : 2 * k - 1), harm(k), top, { size: 11.5, color: L.col("ink2"), align: "center", dy: -9 }); }
+  RA.line(curve[0], curve[1], { color: L.col("s1"), width: 2 });
+  RA.points(dots, { r: 4, color: L.col("s2") }); if (!pul) RA.marker(f, steadyMax(f), { r: 7 });
+  const sp = nd.length >= 2 ? (nd[nd.length - 1] - nd[0]) / (nd.length - 1) : NaN;
+  const ro = { "wave speed √(T/μ)": v.toFixed(2) + " m/s", "lowest harmonic f₁": harm(1).toFixed(3) + " Hz" };
+  Object.assign(ro, pul ? {
+    "pulse at the middle, going out": cm(st.up) + " cm", "pulse at the middle, coming back": st.back && st.t > 0.15 + 1.3 * len / v ? cm(st.back) + " cm" : "–",
+    "way there and back 2L": (2 * len).toFixed(1) + " m, " + (2 * len / v).toFixed(2) + " s", "time (real)": st.t.toFixed(2) + " s",
+  } : {
+    "nearest harmonic": (fixed() ? n : 2 * n - 1) + " × f₁ = " + harm(n).toFixed(2) + " Hz", "wavelength v/f": (v / f).toFixed(2) + " m",
+    "largest swing, measured": isNaN(st.max) ? "–" : (st.max * 100).toFixed(2) + " cm" + (st.steady ? "" : " (settling)"),
+    "times the movement of the hand": isNaN(st.max) ? "–" : (st.max / HAND).toFixed(1) + " ×",
+    "bellies": st.last ? String(bellies()) : "–", "nodes inside the rope at": nd.length ? nd.map((x) => x.toFixed(2)).join(", ") + " m" : "none",
+    "distance between nodes": isNaN(sp) ? "–" : sp.toFixed(3) + " m", "time (real)": st.t.toFixed(1) + " s",
+  });
+  L.readout("#ro", ro);
+}
+P.ondraw = draw; RA.ondraw = draw;
+L.legend("#leg", [{ label: "rope", color: L.col("s1"), kind: "line" }, { label: "reach of each point in the last shake", color: L.rgba(L.col("s1"), 0.3), kind: "box" }, { label: "nodes, measured", color: L.col("s8"), kind: "dot" }]);
+L.legend("#leg2", [{ label: "largest swing, formula", color: L.col("s1"), kind: "line" }, { label: "measured in the simulation", color: L.col("s2"), kind: "dot" }, { label: "harmonics (multiples of f₁)", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop((dt) => { pLoop.stop(); if (st.kind !== "shake" || st.t >= TMAX) init(); advance(st.t + dt / 2); draw(); if (st.t >= TMAX) return false; });
+const pLoop = L.loop((dt) => { advance(Math.min(pulseEnd(), st.t + dt / 8)); draw(); if (st.t >= pulseEnd() - st.dt) return false; });
+L.playButton(ui.els.play, loop, ["▶ Shake", "⏸ Pause"]);
+
+// mechanism flow: the lab's rope (2.5 m, 10 m/s) without damping, drawn from the exact sums of waves
+(() => {
+  const len = 2.5, v = 10, A = 0.02, h = (u) => Math.exp(-((u / 0.28) ** 2)), minus = (s) => String(s).replace("-", "−");
+  const lay = (g, y0, sc) => ({ X: (x) => 40 + (g.W - 84) * x / len, Y: (y) => y0 - y * sc, y0 });
+  const curveOf = (g, Lo, fn, c, lw = 2, dash, a = 1) => { const pts = []; for (let i = 0; i <= 240; i++) { const x = len * i / 240; pts.push([Lo.X(x), Lo.Y(fn(x))]); } g.line(pts, { color: c, lw, dash, alpha: a }); };
+  const ends = (g, Lo, free, y = 0, hy = 0) => { g.line([[Lo.X(0), Lo.y0], [Lo.X(len), Lo.y0]], { color: "axis", lw: 1 }); g.box(Lo.X(0) - 14, Lo.Y(hy) - 10, 14, 20, { fill: "ink2", stroke: "ink2", r: 3 });
+    if (free) { g.line([[Lo.X(len), Lo.y0 - 50], [Lo.X(len), Lo.y0 + 50]], { color: "ink2", lw: 3 }); g.ring(Lo.X(len), Lo.Y(y), 6, { tone: "ink", lw: 2 }); } else g.box(Lo.X(len), Lo.y0 - 34, 12, 68, { fill: "ink2", stroke: "ink2", r: 2 }); };
+  const head = (g, s) => g.text(g.W - 14, 16, s, { size: 12.5, align: "right", bold: true });
+  const w6 = 2 * Math.PI * 6, k6 = w6 / v;
+  const going = (x, t) => A * Math.sin(k6 * x - w6 * t), coming = (x, t) => A * Math.sin(k6 * x + w6 * t);   // zero at x = 0 and 2.5 m: third harmonic
+  const steps = [
+    { how: 0, title: "The echo", dur: 5,
+      text: "A 3 cm pulse needs a quarter of a second for the 2.5 m. The post holds the end fast, and the pulse comes back upside down. A loose ring is flung up instead and sends it back upright.",
+      draw(g, p) { const u = g.lerp(0.7, 4.0, p), y = (s) => (x) => 0.03 * (h(x - u) + s * h(x - (2 * len - u))), a = lay(g, g.H * 0.28, 1500), b = lay(g, g.H * 0.74, 1100);
+        ends(g, a, false); ends(g, b, true, y(1)(len)); curveOf(g, a, y(-1), "s1", 3); curveOf(g, b, y(1), "s3", 3);
+        g.text(48, a.y0 - 58, "fixed end", { size: 12, align: "left", bold: true, color: "s1" }); g.text(48, b.y0 - 58, "loose end", { size: 12, align: "left", bold: true, color: "s3" });
+        const back = u > len, xp = back ? 2 * len - u : u; [[a, back ? 1 : -1], [b, -1]].forEach(([Lo, s]) => g.arrow(Lo.X(xp) + (back ? 20 : -20), Lo.y0 - s * -14 + (s > 0 ? 0 : 28), Lo.X(xp) + (back ? -20 : 20), Lo.y0 - s * -14 + (s > 0 ? 0 : 28), { color: "ink2", lw: 2 })); head(g, "t = " + (u / v).toFixed(2) + " s"); } },
+    { how: 1, title: "Going and coming at once", dur: 5,
+      text: "Now the hand keeps shaking, six times a second. The wave going out (orange) and the one coming back (green) run through each other. The rope (blue) shows their sum.",
+      draw(g, p) { const t = 0.02 + 0.32 * p, a = lay(g, g.H * 0.27, 1500), b = lay(g, g.H * 0.72, 1500); g.line([[a.X(0), a.y0], [a.X(len), a.y0]], { color: "axis", lw: 1 }); ends(g, b, false);
+        curveOf(g, a, (x) => going(x, t), "s2", 2.2); curveOf(g, a, (x) => coming(x, t), "s3", 2.2); curveOf(g, b, (x) => going(x, t) + coming(x, t), "s1", 3);
+        g.text(48, 16, "going →", { size: 12, align: "left", bold: true, color: "s2" }); g.text(120, 16, "← coming", { size: 12, align: "left", bold: true, color: "s3" }); g.text(48, g.H * 0.72 - 76, "the rope: their sum", { size: 12, align: "left", bold: true, color: "s1" }); head(g, "t = " + t.toFixed(2) + " s"); } },
+    { how: 2, title: "Nodes and antinodes", dur: 5,
+      text: "At 0.83 m and 1.67 m the two waves cancel at every moment: nodes, half a wavelength apart. In between the rope swings up and down, 4 cm to each side. The pattern itself goes nowhere.",
+      draw(g, p) { const t = 0.5 * p + 0.0, b = lay(g, g.H * 0.5, 1900); ends(g, b, false); for (let q = 0; q < 9; q++) curveOf(g, b, (x) => 2 * A * Math.sin(k6 * x) * Math.cos(Math.PI * q / 8), "s1", 1, null, 0.25);
+        curveOf(g, b, (x) => 2 * A * Math.sin(k6 * x) * Math.cos(w6 * t), "s1", 3);
+        [1, 2].forEach((n) => { g.dot(b.X(n * len / 3), b.y0, 6, { tone: "s8" }); g.text(b.X(n * len / 3), b.y0 + 24, "node", { size: 11.5, color: "s8", bold: true }); }); [0.5, 1.5, 2.5].forEach((n) => g.text(b.X(n * len / 3), b.Y(2 * A) - 12, "antinode", { size: 11.5, color: "ink2" })); head(g, "t = " + t.toFixed(2) + " s"); } },
+    { how: 3, title: "Does the round trip fit?", dur: 6,
+      text: "There and back is 5 m. At 6 Hz the wavelength is 1.67 m, so exactly 3 waves fit in: after a round trip the wave meets the hand in step, and each trip adds to the last. At 5 Hz it is 2.5 waves: the second trip cancels the first.",
+      draw(g, p) { const rowsOf = [[6, g.H * 0.27, "s1"], [5, g.H * 0.74, "s2"]]; rowsOf.forEach(([f, y0, c]) => { const lam = v / f, X = (s) => 40 + (g.W - 84) * s / (2 * len), sEnd = 2 * len * g.seg(p, 0, 0.75), pts = []; for (let i = 0; i <= 260; i++) { const s = sEnd * i / 260; pts.push([X(s), y0 - 30 * Math.sin(2 * Math.PI * s / lam)]); }
+        g.line([[X(0), y0], [X(2 * len), y0]], { color: "axis", lw: 1 }); [0, len, 2 * len].forEach((s, i) => { g.line([[X(s), y0 - 40], [X(s), y0 + 40]], { color: "ink2", lw: 1.2, dash: [3, 4] }); g.text(X(s), y0 + 51, ["hand", "far end, 2.5 m", "back at the hand, 5 m"][i], { size: 11, color: "ink2", align: i === 2 ? "right" : i ? "center" : "left" }); });
+        g.line(pts, { color: c, lw: 2.6 }); g.text(40, y0 - 52, f + " Hz: λ = " + lam.toFixed(2) + " m", { size: 12.5, align: "left", bold: true, color: c }); if (p > 0.8) g.chip(g.W - 44, y0 - 54, f === 6 ? "3 waves: in step" : "2.5 waves: out of step", { tone: c, align: "right", alpha: g.seg(p, 0.8, 1) }); }); } },
+    { how: 4, title: "The ladder of harmonics", dur: 5,
+      text: "With both ends held, one, two, three, … half waves fit: 2, 4, 6, … Hz. With a loose end it is one, three, five, … quarter waves: 1, 3, 5, … Hz.",
+      draw(g, p) { const c = Math.cos(4 * Math.PI * p), W = g.W / 2 - 40; [[24, false], [g.W / 2 + 16, true]].forEach(([x0, free]) => { g.text(x0, 16, free ? "one end loose" : "both ends held", { size: 12.5, align: "left", bold: true });
+        [1, 2, 3].forEach((n) => { const y0 = 20 + (g.H - 30) * (n - 0.5) / 3, q = free ? (2 * n - 1) / 4 : n / 2, w = W - 62, am = Math.min(28, g.H * 0.1), al = g.seg(p, 0.12 * (n - 1), 0.12 * (n - 1) + 0.2); if (al <= 0) return; [1, -1, 0].forEach((s) => { const pts = []; for (let i = 0; i <= 100; i++) pts.push([x0 + w * i / 100, y0 - am * (s || c) * Math.sin(2 * Math.PI * q * i / 100)]); g.line(pts, { color: free ? "s3" : "s1", lw: s ? 1 : 2.6, alpha: al * (s ? 0.4 : 1) }); });
+          g.box(x0 - 5, y0 - 12, 5, 24, { fill: "ink2", stroke: "ink2", r: 1, alpha: al }); if (free) g.line([[x0 + w, y0 - am - 4], [x0 + w, y0 + am + 4]], { color: "ink2", lw: 2.5, alpha: al }); else g.box(x0 + w, y0 - 12, 5, 24, { fill: "ink2", stroke: "ink2", r: 1, alpha: al });
+          g.text(x0 + w + 14, y0, (free ? 2 * n - 1 : 2 * n) + " Hz", { size: 13, bold: true, align: "left", alpha: al }); }); }); } },
+  ];
+  L.flow({ title: "Watch the pattern stand still", steps, height: (w) => Math.max(310, Math.min(360, w * 0.55)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { [2, 3, 4, 5, 7, 8, 9].forEach((f) => { ui.set("f", f, false); init(); advance(14); }); ui.set("f", 6, false); init(); advance(14); draw(); }, () => { dots = []; init(); }, { also: [ui.els.pulse] });
+</script>
+</body></html>
