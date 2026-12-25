@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Maxwell–Boltzmann speed distribution</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="maxwell-boltzmann">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Imagine a crowd of dodgem cars that all start at exactly the same speed. The first bumps change that at once: in a glancing hit one car is knocked faster and the other is slowed, although together they keep the same energy. After a few bumps each, the crowd has a spread of speeds: a few nearly stopped, a few racing, most somewhere in the middle. Molecules in a gas are knocked about the same way, billions of times a second, and the spread they end up with always has the same shape. James Clerk Maxwell found it in 1860; Ludwig Boltzmann showed why collisions always lead to it. The temperature sets where the curve sits, and the mass of the molecules sets how fast that is.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Start with every molecule at the same speed, flying in random directions; the average energy per molecule fixes the temperature.</li>
+    <li>In a collision, two molecules keep their total energy and momentum but usually share them unevenly: one comes out faster, the other slower.</li>
+    <li>After a few collisions per molecule the speeds have spread out: some molecules are slow, some fast, most in between.</li>
+    <li>The spread settles onto the Maxwell–Boltzmann curve $f(v) \propto v^2 e^{-mv^2/2kT}$ and stays there, although every single molecule keeps changing speed.</li>
+    <li>A higher temperature or lighter molecules push the curve to higher speeds and make it wider.</li>
+  </ol>
+</div>
+<h2>Maxwell's guess and Boltzmann's proof</h2>
+<p>By the 1850s Rudolf Clausius had shown that the pressure and temperature of a gas follow from molecules flying at hundreds of metres per second (see <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>). But did all molecules fly at the same speed? In 1860 Maxwell, then 28, answered with a short argument: if the three components of a molecule's velocity are independent of each other, and no direction is special, the only possible distribution is a bell curve for each component. From that the distribution of speeds follows. Ludwig Boltzmann went further. In 1868 he extended the result to molecules in a force field, such as air in gravity, and in 1872 he proved with his "H-theorem" that collisions drive <i>any</i> starting distribution towards Maxwell's, and that once there it stays. The same law later became the <a href="../../05-heat-thermodynamics/entropy-second-law/index.html">second law of thermodynamics</a> seen from the molecules' side.</p>
+<p>Direct measurements came much later. In 1920 Otto Stern measured the speed of silver atoms flying out of a hot oven, and in 1955 Robert C. Miller and Polykarp Kusch sent a beam of potassium and thallium atoms through a rotating drum with spiral slots that let only one speed through; the counts at each speed followed Maxwell's curve very closely. Today the distribution is used to estimate how many molecules are fast enough to react, to escape from a liquid, or to leak out of a planet's atmosphere.</p>
+$$ f(v) = 4\pi \left(\frac{m}{2\pi k T}\right)^{3/2} v^2\, e^{-m v^2 / 2kT} $$
+<span class="fx"><b>In words:</b> the chance of finding a molecule with a speed near $v$ is the product of two factors that pull in opposite directions. The factor $v^2$ grows with speed: there are more ways to have a large speed, because the velocity can point anywhere on a larger sphere of directions. The exponential falls with speed: fast molecules carry a large kinetic energy $\tfrac12 mv^2$, and in thermal equilibrium the chance of a state falls as $e^{-E/kT}$, the Boltzmann factor. The result rises from zero, peaks and then falls with a long tail. The front factor makes the area under the curve equal to 1.<span class="sym">$f(v)$ — probability density of speeds (s/m): $f(v)\,\Delta v$ is the fraction of molecules with speeds between $v$ and $v + \Delta v$; $m$ — mass of one molecule (kg); $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ — Boltzmann constant; $T$ — temperature (K)</span></span>
+$$ v_p = \sqrt{\frac{2kT}{m}}, \quad \langle v \rangle = \sqrt{\frac{8kT}{\pi m}}, \quad v_{\text{rms}} = \sqrt{\frac{3kT}{m}} $$
+<span class="fx"><b>In words:</b> three "typical" speeds, in the ratio 1 : 1.128 : 1.225. The most probable speed $v_p$ is the peak of the curve. The mean speed is a little higher because the long tail of fast molecules pulls it up. The root-mean-square speed, the square root of the average of $v^2$, is higher still and is the one that gives the energy: $\tfrac12 m v_{\text{rms}}^2 = \tfrac32 kT$. For nitrogen, the main gas of the air, at 300 K they are 422, 476 and 517 m/s.<span class="sym">$v_p$ — most probable speed (m/s); $\langle v \rangle$ — mean speed (m/s); $v_{\text{rms}}$ — root-mean-square speed (m/s)</span></span>
+<p>The tail matters most. At 300 K only about 4.6% of the molecules move faster than twice the most probable speed, but a reaction or an evaporation that needs a large energy relies on exactly those molecules, and their number grows very quickly with the temperature (see <a href="../../13-thermochem-kinetics-equilibrium/collision-theory/index.html">collision theory</a>). Hydrogen and helium, the lightest gases, have so many fast molecules high in the atmosphere that some reach escape speed, which is why Earth's air has almost no helium.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"At a given temperature all molecules move at the same speed."</b> They have a wide spread of speeds; the temperature fixes only the average energy.</li>
+  <li><b>"The average speed is the most common speed."</b> The curve is lopsided: the mean is 13% above the most probable speed.</li>
+  <li><b>"Heavier molecules at the same temperature have more energy."</b> They have the same average energy, $\tfrac32 kT$, and move more slowly.</li>
+  <li><b>"Once the gas is in equilibrium the molecules stop changing speed."</b> Every molecule keeps changing speed at every collision; only the overall shape stays the same.</li>
+</ul></div>
+<p><b>About the model.</b> 1000 molecules, modelled as hard spheres 0.34 nm across, fly in a cube 10.5 nm wide. The cube is periodic: a molecule that leaves through one face comes back through the opposite face, so there are no walls. The gas is about 30 times denser than air at room conditions, which only makes the collisions come sooner; the shape of the curve does not depend on the density. Every molecule starts at the speed $v_{\text{rms}} = \sqrt{3kT/m}$ in a random direction, so the gas has exactly the energy of temperature $T$ from the start. Collisions are elastic and between equal masses. The time step is chosen so that a molecule at the starting speed moves 0.01 nm per step. The histogram shows the speeds at this moment; the curve is the formula. The ratio $\langle v^4\rangle/\langle v^2\rangle^2$ is a measure of the spread: 1 when all speeds are equal, 5/3 for the Maxwell–Boltzmann distribution. Masses: He 4.0026 u, Ne 20.180 u, N<sub>2</sub> 28.014 u, Ar 39.948 u, Xe 131.29 u; $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$, $1\,\mathrm{u} = 1.66053906892 \times 10^{-27}\,\mathrm{kg}$ (CODATA 2022).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Run with nitrogen at 300 K. All molecules start at 517 m/s, and the histogram is a single spike. After one collision per molecule it is already a broad hump and the ratio $\langle v^4\rangle/\langle v^2\rangle^2$ has risen from 1.000 to 1.22; after six it is 1.62 and the histogram lies on the curve.</li>
+  <li>Watch the speeds: the rms speed stays at 516.8 m/s the whole time (energy is conserved), while the mean speed falls from 517 m/s to 478 m/s, close to the formula's 476 m/s.</li>
+  <li>At the end of the run, the averages over collisions 6 to 12 show 4.5% of the molecules faster than $2v_p$ = 844 m/s, close to the 4.6% the formula predicts, although none was that fast at the start. The ratio averages 1.63 against 1.667: with 1000 molecules the sample is noisy.</li>
+  <li>Switch to helium: the curve moves out to a most probable speed of 1116 m/s, $\sqrt{28.014/4.0026} = 2.65$ times nitrogen's. Xenon at 300 K peaks at only 195 m/s.</li>
+  <li>Back to nitrogen, set 1200 K: four times the temperature gives twice the speeds (most probable 844 m/s), and the curve becomes lower and wider.</li>
+</ul></div>
+<div class="refs">References: J. C. Maxwell, "Illustrations of the dynamical theory of gases", Philosophical Magazine 19, 19–32 (1860); L. Boltzmann, "Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen", Sitzungsberichte der Akademie der Wissenschaften Wien 66, 275–370 (1872); O. Stern, "Eine direkte Messung der thermischen Molekulargeschwindigkeit", Zeitschrift für Physik 2, 49–56 (1920); R. C. Miller and P. Kusch, "Velocity distributions in potassium and thallium atomic beams", Physical Review 99, 1314–1321 (1955); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022"; IUPAC, "Atomic weights of the elements" (standard atomic weights); OpenStax, "University Physics Volume 2", section 2.4 (Distribution of molecular speeds) (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 19 (The kinetic theory of gases).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// units inside the simulation: nm, ps, u (atomic mass units); 1 nm/ps = 1000 m/s
+const KB = 0.00831446262;            // Boltzmann constant in u nm²/(ps² K)
+const NMOL = 1000, BOX = 10.5, DIAM = 0.34, CS = 0.5, STEP = 0.01, NB = 32, CMAX = 12, PERFRAME = 10;
+const GAS = { he: ["helium", 4.0026], ne: ["neon", 20.180], n2: ["nitrogen N₂", 28.014], ar: ["argon", 39.948], xe: ["xenon", 131.29] };
+const A = new L.Plot("#c", { height: 210, equal: true, xlim: [-0.2, 2 * BOX + 1.2], ylim: [-0.2, BOX + 0.2], pad: { l: 10, r: 10, t: 8, b: 8 } });
+const H = new L.Plot("#c2", { height: 250, xlim: [0, 1500], ylim: [0, 0.003], pad: { l: 60, r: 12, t: 10, b: 36 } });
+const K = new L.Plot("#c3", { height: 170, xlim: [0, CMAX], ylim: [0.9, 1.8], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  gas: { type: "select", label: "gas", options: { he: "helium (4.0 u)", ne: "neon (20.2 u)", n2: "nitrogen N₂ (28.0 u)", ar: "argon (39.9 u)", xe: "xenon (131.3 u)" }, value: "n2" },
+  T: { label: "temperature T", min: 100, max: 1500, step: 50, value: 300, fmt: (v) => v + " K" },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+let st = null;
+function makeGas(mass, T, seed) {   // all molecules at the rms speed, in random directions
+  const N = NMOL, R = L.Random(seed), x = new Float64Array(3 * N), v = new Float64Array(3 * N), v0 = Math.sqrt(3 * KB * T / mass);
+  for (let i = 0; i < N; i++) {
+    for (let tries = 0; tries < 2000; tries++) {
+      for (let a = 0; a < 3; a++) x[3 * i + a] = R.u() * BOX;
+      let ok = true;
+      for (let j = 0; j < i && ok; j++) { let d2 = 0; for (let a = 0; a < 3; a++) { let d = x[3 * i + a] - x[3 * j + a]; d -= BOX * Math.round(d / BOX); d2 += d * d; } ok = d2 > DIAM * DIAM; }
+      if (ok) break;
+    }
+    const cz = 2 * R.u() - 1, ph = 2 * Math.PI * R.u(), s = Math.sqrt(1 - cz * cz);
+    v[3 * i] = v0 * s * Math.cos(ph); v[3 * i + 1] = v0 * s * Math.sin(ph); v[3 * i + 2] = v0 * cz;
+  }
+  const nc = Math.floor(BOX / CS);
+  return { x, v, N, v0, mass, T, dt: STEP / v0, nc, head: new Int32Array(nc * nc * nc), next: new Int32Array(N), t: 0, colls: 0 };
+}
+function stepGas(s) {
+  const { x, v, N, nc, head, next, dt } = s;
+  for (let k = 0; k < 3 * N; k++) { x[k] += v[k] * dt; if (x[k] < 0) x[k] += BOX; else if (x[k] >= BOX) x[k] -= BOX; }
+  head.fill(-1);
+  const cell = (i, a) => Math.min(nc - 1, Math.floor(x[3 * i + a] / BOX * nc));
+  for (let i = 0; i < N; i++) { const c = (cell(i, 0) * nc + cell(i, 1)) * nc + cell(i, 2); next[i] = head[c]; head[c] = i; }
+  const W = (c) => (c + nc) % nc;
+  for (let i = 0; i < N; i++) {
+    const cx = cell(i, 0), cy = cell(i, 1), cz = cell(i, 2);
+    for (let ax = -1; ax <= 1; ax++) for (let ay = -1; ay <= 1; ay++) for (let az = -1; az <= 1; az++) {
+      for (let j = head[(W(cx + ax) * nc + W(cy + ay)) * nc + W(cz + az)]; j >= 0; j = next[j]) {
+        if (j <= i) continue;
+        let dx = x[3 * j] - x[3 * i], dy = x[3 * j + 1] - x[3 * i + 1], dz = x[3 * j + 2] - x[3 * i + 2];
+        dx -= BOX * Math.round(dx / BOX); dy -= BOX * Math.round(dy / BOX); dz -= BOX * Math.round(dz / BOX);   // nearest copy across the periodic faces
+        const d2 = dx * dx + dy * dy + dz * dz;
+        if (d2 >= DIAM * DIAM) continue;
+        const dot = dx * (v[3 * j] - v[3 * i]) + dy * (v[3 * j + 1] - v[3 * i + 1]) + dz * (v[3 * j + 2] - v[3 * i + 2]);
+        if (dot >= 0) continue;           // already moving apart
+        const q = dot / d2;               // equal masses, elastic: swap the velocity parts along the line of centres
+        v[3 * i] += q * dx; v[3 * i + 1] += q * dy; v[3 * i + 2] += q * dz; v[3 * j] -= q * dx; v[3 * j + 1] -= q * dy; v[3 * j + 2] -= q * dz;
+        s.colls++;
+      }
+    }
+  }
+  s.t += dt; s.n = (s.n || 0) + 1;
+}
+const perMol = (s) => 2 * s.colls / s.N;
+function stats(s) {   // speeds in m/s and their moments
+  const sp = new Float64Array(s.N); let a1 = 0, a2 = 0, a4 = 0;
+  for (let i = 0; i < s.N; i++) { const u = 1000 * Math.hypot(s.v[3 * i], s.v[3 * i + 1], s.v[3 * i + 2]); sp[i] = u; a1 += u; a2 += u * u; a4 += u ** 4; }
+  return { sp, mean: a1 / s.N, rms: Math.sqrt(a2 / s.N), ratio: (a4 / s.N) / (a2 / s.N) ** 2 };
+}
+const mb = (u, mass, T) => { const a = mass / (KB * T) * 1e-6; return 4 * Math.PI * (a / (2 * Math.PI)) ** 1.5 * u * u * Math.exp(-0.5 * a * u * u); };   // u in m/s
+const vp = (mass, T) => 1000 * Math.sqrt(2 * KB * T / mass);
+function init() {
+  st = makeGas(GAS[ui.v.gas][1], ui.v.T, 5);
+  st.trace = [[0, 1]]; st.avg = { n: 0, mean: 0, ratio: 0, fast: 0 };
+}
+const AVG0 = 6;   // averages of the readouts start after 6 collisions per molecule
+const stepRec = () => { stepGas(st); if (st.n % 20 === 0) { const S = stats(st), p = vp(st.mass, st.T); st.trace.push([perMol(st), S.ratio]); if (perMol(st) >= AVG0) { let f = 0; S.sp.forEach((u) => { if (u > 2 * p) f++; }); const a = st.avg; a.n++; a.mean += S.mean; a.ratio += S.ratio; a.fast += f / st.N; } } };
+function advance(c) { while (perMol(st) < c - 1e-9) stepRec(); }
+function draw() {
+  const s = st, S = stats(s), p = vp(s.mass, s.T), umax = 3.2 * p, w = umax / NB;
+  A.clear();
+  A.rect(0, 0, BOX, BOX, { fill: L.col("neutral"), alpha: 0.3, stroke: L.col("ink2"), width: 1.5 });
+  const r = Math.max(1.6, A.sx(DIAM / 2));
+  for (let i = 0; i < s.N; i++) if (s.x[3 * i + 2] < BOX / 2) A.dot(s.x[3 * i], s.x[3 * i + 1], { r, color: L.rgbStr(L.seq(Math.min(1, S.sp[i] / (2 * p)))) });
+  A.text("front half of the cube (10.5 nm), coloured by speed", BOX + 0.6, BOX * 0.8, { size: 11.5, color: L.col("ink2"), align: "left" });
+  A.text(L.fmt(perMol(s), 2) + " collisions per molecule", BOX + 0.6, BOX * 0.55, { size: 13, weight: "bold", color: L.col("ink"), align: "left" });
+  A.text("time " + s.t.toFixed(1) + " ps", BOX + 0.6, BOX * 0.35, { size: 12, color: L.col("ink2"), align: "left" });
+  // histogram of speeds now
+  const cnt = new Float64Array(NB); S.sp.forEach((u) => { const b = Math.floor(u / w); if (b < NB) cnt[b]++; });
+  const dens = Array.from(cnt, (c) => c / (s.N * w)), peak = mb(p, s.mass, s.T);
+  H.setLimits([0, umax], [0, Math.max(1.35 * peak, Math.min(6 * peak, 1.08 * Math.max(...dens)))]);
+  H.clear().axes({ xlabel: "speed (m/s)", ylabel: "probability density (10⁻³ s/m)", yfmt: (y) => (y * 1000).toFixed(1) });
+  H.bars(L.range(NB).map((b) => (b + 0.5) * w), dens, w * 0.92, { color: L.col("s1") });
+  H.fn((u) => mb(u, s.mass, s.T), { from: 0, to: umax, n: 300, color: L.col("s8"), width: 2.4 });
+  [[p, "v_p"], [p * Math.sqrt(4 / Math.PI), "⟨v⟩"], [p * Math.sqrt(1.5), "v_rms"]].forEach(([u, lb], k) => { H.vline(u, { color: L.col("ink2"), width: 1, dash: [4, 4] }); H.text(lb, u, H.ylim[1], { dy: 12 + 14 * k, dx: 4, size: 11, color: L.col("ink2"), align: "left" }); });
+  // spread measure against collisions per molecule
+  K.clear().axes({ xlabel: "collisions per molecule", ylabel: "⟨v⁴⟩ / ⟨v²⟩²" });
+  K.hline(5 / 3, { color: L.col("s8"), width: 1.5, dash: [6, 4] });
+  K.hline(1, { color: L.col("ink2"), width: 1, dash: [3, 3] });
+  K.polyline(s.trace.concat([[perMol(s), S.ratio]]), { color: L.col("s1"), width: 2 });
+  let fast = 0; S.sp.forEach((u) => { if (u > 2 * p) fast++; });
+  const kms = (u) => u.toFixed(0) + " m/s";
+  L.readout("#ro", {
+    "most probable v_p = √(2kT/m)": kms(p),
+    "mean ⟨v⟩: formula √(8kT/πm)": kms(p * Math.sqrt(4 / Math.PI)),
+    "mean speed of the molecules": kms(S.mean),
+    "rms: formula √(3kT/m)": kms(p * Math.sqrt(1.5)),
+    "rms speed of the molecules": kms(S.rms),
+    "⟨v⁴⟩/⟨v²⟩² now (MB: 1.667)": S.ratio.toFixed(3),
+    "faster than 2 v_p now (MB: 4.6%)": L.pct(fast / s.N, 1),
+    "averages after 6 collisions/molecule: mean speed, ⟨v⁴⟩/⟨v²⟩², faster than 2 v_p": s.avg.n ? kms(s.avg.mean / s.avg.n) + ", " + (s.avg.ratio / s.avg.n).toFixed(3) + ", " + L.pct(s.avg.fast / s.avg.n, 1) : "– (after 6 collisions per molecule)",
+    "collisions per molecule": L.fmt(perMol(s), 2),
+  });
+}
+A.ondraw = draw; H.ondraw = draw; K.ondraw = draw;
+L.legend("#leg", [{ label: "slow", color: L.rgbStr(L.seq(0.1)), kind: "dot" }, { label: "most probable speed", color: L.rgbStr(L.seq(0.5)), kind: "dot" }, { label: "twice that or faster", color: L.rgbStr(L.seq(1)), kind: "dot" }]);
+L.legend("#leg2", [{ label: "speeds of the 1000 molecules now", color: L.col("s1"), kind: "box" }, { label: "Maxwell–Boltzmann formula", color: L.col("s8"), kind: "line" }]);
+L.legend("#leg3", [{ label: "measured", color: L.col("s1"), kind: "line" }, { label: "Maxwell–Boltzmann: 5/3", color: L.col("s8"), kind: "dash" }, { label: "all speeds equal: 1", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop(() => { for (let n = 0; n < PERFRAME; n++) stepRec(); draw(); if (perMol(st) >= CMAX) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: nitrogen at 300 K, the lab's own gas, plus one collision worked out
+(() => {
+  const m = 28.014, T = 300, p = vp(m, T), v0 = p * Math.sqrt(1.5), w = 3.2 * p / NB;
+  const run = { s: null, snaps: [] };
+  const snapAt = (c) => {   // histogram after c collisions per molecule, computed only as far as needed
+    if (!run.s) { run.s = makeGas(m, T, 5); run.snaps.push([0, stats(run.s).sp]); }
+    while (run.snaps[run.snaps.length - 1][0] < c - 1e-9) { const target = Math.min(c, run.snaps[run.snaps.length - 1][0] + 0.25); while (perMol(run.s) < target) stepGas(run.s); run.snaps.push([target, stats(run.s).sp]); }
+    return run.snaps.find((q) => q[0] >= c - 1e-9)[1];
+  };
+  const hist = (g, sp, o = {}) => {   // a small speed histogram with the formula curve
+    const x0 = o.x0 || 60, x1 = g.W - 20, yb = g.H - 36, yt = 30, umax = o.umax || 3.2 * p, X = (u) => x0 + (x1 - x0) * u / umax, ymax = o.ymax || 2.2 * mb(p, m, T), Y = (d) => yb - (yb - yt) * Math.min(d, ymax) / ymax;
+    g.line([[x0, yb], [x1, yb]], { color: "axis", lw: 1.2 });
+    (umax > 2000 ? [0, 1000, 2000, 3000] : [0, 500, 1000]).forEach((u) => g.text(X(u), yb + 14, u + " m/s", { size: 10.5, color: "ink2" }));
+    if (sp) { const cnt = new Float64Array(NB); sp.forEach((u) => { const b = Math.floor(u / w); if (b < NB) cnt[b]++; }); for (let b = 0; b < NB; b++) { const d = cnt[b] / (sp.length * w); if (d > 0) g.box(X(b * w) + 1, Y(d), X(w) - x0 - 2, yb - Y(d), { fill: "s1", stroke: "s1", r: 0, lw: 0 }); } }
+    (o.curves || [[m, T, "s8"]]).forEach(([mm, TT, tone]) => { const pts = []; for (let i = 0; i <= 200; i++) { const u = umax * i / 200; pts.push([X(u), Y(mb(u, mm, TT))]); } g.line(pts, { color: tone, lw: 2.4, alpha: o.curveAlpha === undefined ? 1 : o.curveAlpha }); });
+    return { X, Y, x0, yb };
+  };
+  const steps = [
+    { how: 0, title: "Everyone at the same speed", dur: 3.5,
+      text: "1000 nitrogen molecules start at 517 m/s, the rms speed $\\sqrt{3kT/m}$ of 300 K, in random directions. The histogram is a single spike; the curve shows where it will end up.",
+      draw(g, p0) { hist(g, snapAt(0), { ymax: 2.2 * mb(p, m, T), curveAlpha: 0.35 + 0.65 * p0 }); g.chip(g.W / 2, 18, "all 1000 at 517 m/s", { tone: "s1" }); } },
+    { how: 1, title: "A collision shares energy unevenly", dur: 5,
+      text: "Two molecules at 517 m/s meet at right angles and hit along the first one's path. The first one stops dead, the second leaves at $\\sqrt{2} \\times 517 = 731$ m/s. Energy and momentum are both conserved.",
+      draw(g, pp) { const cx = g.W / 2, cy = g.H / 2 + 10, sc = 0.16, a = g.seg(pp, 0, 0.45), b = g.seg(pp, 0.55, 1), before = pp < 0.5;
+        const A0 = [cx - 517 * sc, cy], B0 = [cx + 18, cy + 517 * sc];
+        const A1 = before ? [g.lerp(A0[0], cx - 18, a), cy] : [cx - 18, cy], B1 = before ? [cx + 18, g.lerp(B0[1], cy, a)] : [cx + 18 + 517 * sc * b * 0.7, cy - 517 * sc * b * 0.7];
+        g.dot(A1[0], A1[1], 14, { tone: "s1" }); g.dot(B1[0], B1[1], 14, { tone: "s2" });
+        g.chip(A1[0], A1[1] - 30, before ? "517 m/s →" : "0 m/s", { tone: "s1" }); g.chip(B1[0] + 70, B1[1], before ? "517 m/s ↑" : "731 m/s ↗", { tone: "s2" });
+        g.text(cx, 18, before ? "before: 517² + 517² = 534 578 (m/s)²" : "after: 0² + 731² = 534 578 (m/s)²", { size: 12.5, bold: true }); } },
+    { how: 2, title: "The speeds spread out", dur: 5,
+      text: "Collision after collision the spike melts into a hump: after 0.5, 1 and 2 collisions per molecule there are already slow and fast molecules everywhere in between. Molecules that have not been hit yet still sit in the spike.",
+      draw(g, pp) { const c = pp < 0.33 ? 0.5 : pp < 0.66 ? 1 : 2; hist(g, snapAt(c), { curveAlpha: 0.45 }); g.chip(g.W / 2, 18, c + " collision" + (c === 1 ? "" : "s") + " per molecule", { tone: "s1" }); } },
+    { how: 3, title: "It settles on Maxwell's curve", dur: 4.5,
+      text: "After 8 collisions per molecule the histogram lies on $f(v) \\propto v^2 e^{-mv^2/2kT}$: peak at $v_p = 422$ m/s, mean 476 m/s, rms still 517 m/s. Each molecule keeps changing speed; the shape stays.",
+      draw(g, pp) { const h = hist(g, snapAt(8)); [[p, "v_p 422"], [476.2, "⟨v⟩ 476"], [v0, "v_rms 517"]].forEach(([u, lb], k) => { g.line([[h.X(u), h.yb], [h.X(u), 40 + 16 * k]], { color: "ink2", lw: 1, dash: [4, 4] }); g.text(h.X(u) + 4, 40 + 16 * k, lb, { size: 11, align: "left", color: "ink2" }); }); } },
+    { how: 4, title: "Hotter or lighter: faster and wider", dur: 4.5,
+      text: "Nitrogen at 1200 K peaks at 844 m/s, twice as fast as at 300 K, and helium at 300 K at 1116 m/s. The areas stay 1, so faster curves are lower.",
+      draw(g, pp) { hist(g, null, { curves: [[m, T, "s8"], [m, 1200, "s2"], [4.0026, 300, "s7"]], ymax: 1.15 * mb(p, m, T), umax: 3000 });
+        const lab = [["N₂, 300 K", "s8"], ["N₂, 1200 K", "s2"], ["He, 300 K", "s7"]]; lab.forEach(([t, tone], k) => g.chip(g.W - 90, 30 + 24 * k, t, { tone, alpha: g.seg(pp, 0.2 * k, 0.2 * k + 0.3) })); } },
+  ];
+  L.flow({ title: "Watch the speeds spread out", steps, height: (w) => Math.max(270, Math.min(330, w * 0.5)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { for (let n = 0; n < 40; n++) stepRec(); return perMol(st) < CMAX; }, init, { draw });
+</script>
+</body></html>

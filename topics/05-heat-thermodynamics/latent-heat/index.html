@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phase changes and latent heat</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="latent-heat">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Put a pan of ice cubes on a steady flame and watch a thermometer. The temperature climbs to 0 °C and then stops, for minutes, while the ice turns to water, even though the flame keeps pouring energy in. Only when the last ice has gone does the temperature climb again, up to 100 °C, where it stops once more, this time for much longer, while the water boils away. The energy is not lost. It goes into pulling the molecules apart: out of their tidy crystal when ice melts, and completely away from each other when water boils. Joseph Black called this energy "latent", hidden, because the thermometer cannot see it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The heater adds energy at a steady rate $P$, in joules every second.</li>
+    <li>Below 0 °C the energy makes the molecules of the ice shake harder about their fixed places, so the temperature rises.</li>
+    <li>At 0 °C the energy goes into breaking the crystal apart instead: the ice melts, and the temperature stays at 0 °C until all of it has melted. That takes $Q = mL_f$.</li>
+    <li>The liquid water warms to 100 °C, more slowly than the ice did, because water needs about twice as much energy per kelvin.</li>
+    <li>At 100 °C the molecules tear free of the liquid altogether. Boiling takes $Q = mL_v$, almost seven times as much as melting, and the temperature stays at 100 °C until the water is gone.</li>
+    <li>Only then does the steam warm up again.</li>
+  </ol>
+</div>
+<h2>Black's hidden heat</h2>
+<p>Around 1761, in Glasgow, the chemist Joseph Black noticed that snow on the hills does not melt the moment the air warms above freezing, and that a lump of ice in a warm room takes hours to melt while staying at its melting point. He measured how much heat melting takes by comparing ice and the same mass of ice-cold water warming side by side in the same room, and did the same for boiling. He called this heat latent, because it went in without showing on the thermometer, in contrast to the "sensible" heat that changes the temperature (see <a href="../../05-heat-thermodynamics/specific-heat/index.html">specific heat</a>, Black's other discovery). He taught it in his lectures; they were published only in 1803, four years after his death. His assistant James Watt, who was trying to make steam engines waste less fuel, learnt from Black's measurements how much heat it takes to make steam, and in 1765 he invented the separate condenser.</p>
+<p>Latent heat runs much of daily life and the weather. Sweating cools you because every gram of sweat that evaporates takes about 2.4 kJ from your skin. Steam scalds worse than boiling water at the same 100 °C, because it gives up its latent heat as it condenses on the skin. Water vapour carries energy up into clouds, where it condenses and releases it, the fuel of thunderstorms and hurricanes. A refrigerator and a heat pump move heat by evaporating a fluid in one place and condensing it in another.</p>
+<h2>Two kinds of heating</h2>
+$$ Q = m\,c\,\Delta T $$
+<span class="fx"><b>In words:</b> while the substance stays in one phase, the heat warms it: mass times <a href="../../05-heat-thermodynamics/specific-heat/index.html">specific heat</a> times the rise in temperature. For water, $c = 4.18\,\mathrm{kJ/(kg\,K)}$; ice needs only about half as much, $2.09\,\mathrm{kJ/(kg\,K)}$, and steam at constant pressure about $2.08\,\mathrm{kJ/(kg\,K)}$. So with a steady heater the ice warms twice as fast as the same mass of water.<span class="sym">$Q$ — heat put in (J); $m$ — mass (kg); $c$ — specific heat capacity of that phase (J/(kg K)); $\Delta T$ — rise in temperature (K)</span></span>
+$$ Q = m\,L $$
+<span class="fx"><b>In words:</b> during a phase change the heat changes the phase, not the temperature. The latent heat $L$ is the energy per kilogram it takes. For water, melting needs $L_f = 334\,\mathrm{kJ/kg}$, as much as warming the same water by 80 K. Boiling at normal air pressure needs $L_v = 2257\,\mathrm{kJ/kg}$, more than five times what it took to warm the water all the way from 0 °C to 100 °C. Run backwards, freezing and condensing release exactly the same energy.<span class="sym">$L_f$ — latent heat of fusion, melting (J/kg); $L_v$ — latent heat of vaporisation, boiling (J/kg)</span></span>
+<p>Chemists usually give the same numbers per mole, as the enthalpy of fusion and of vaporisation: $6.01\,\mathrm{kJ/mol}$ to melt ice and $40.7\,\mathrm{kJ/mol}$ to boil water at 100 °C (one mole of water is 18.0 g).</p>
+$$ t = \frac{m\,L}{P} $$
+<span class="fx"><b>In words:</b> with a steady heater, the length of each flat step of the heating curve is the energy the phase change needs divided by the power. Twice the mass makes every step twice as long; twice the power halves it. The height of the step, the temperature, does not change: it is set by the substance and the pressure.<span class="sym">$t$ — time the plateau lasts (s); $P$ — heater power (W = J/s)</span></span>
+<h2>Why the temperature waits</h2>
+<p>Temperature measures the average energy of <i>motion</i> of the molecules (see <a href="../../05-heat-thermodynamics/temperature/index.html">temperature</a>). In ice, each water molecule is held in the crystal by hydrogen bonds to four neighbours. To melt, some of these bonds must break, and the heater's energy goes into that, raising the molecules' <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">potential energy</a> while their motion stays the same. In the liquid the molecules still touch and attract each other; to boil, each one has to escape from its neighbours entirely and fly off into a gas that takes up about 1600 times more volume. That is why boiling costs so much more than melting. Water's latent heats are large for such a small molecule because its hydrogen bonds are strong.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heating something always makes it hotter."</b> During melting and boiling the energy goes in and the temperature stays put.</li>
+  <li><b>"Turning up the stove makes boiling water hotter."</b> At normal air pressure it stays at 100 °C; more power only boils it away faster. (A pressure cooker raises the pressure, and with it the boiling point.)</li>
+  <li><b>"Ice is always at 0 °C."</b> Ice from a freezer is at about −18 °C; 0 °C is only where it melts.</li>
+  <li><b>"The bubbles in boiling water are air."</b> They are water vapour: steam forming inside the liquid.</li>
+</ul></div>
+<p><b>About the model.</b> The temperature curve is computed from the energy balance: the heater's energy $P\,t$ is used first to warm the ice, then to melt it, then to warm the water, to boil it and to warm the steam, with constant values for water at normal air pressure (101.325 kPa): $c_{\text{ice}} = 2.09$, $c_{\text{water}} = 4.18$ and $c_{\text{steam}} = 2.08\,\mathrm{kJ/(kg\,K)}$, $L_f = 333.55$ and $L_v = 2256.4\,\mathrm{kJ/kg}$. The container is perfectly insulated, all of the heater's power goes into the water, the sample is stirred so that it has one temperature, and the steam stays in the container at constant pressure. Real pans lose heat, melt their ice unevenly and evaporate some water well below 100 °C. The particle picture is a sketch driven by the computed amounts of ice, water and steam, not a molecular simulation: molecules shake harder as the temperature rises, leave the crystal as it melts and fly off as it boils.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Run with the defaults (100 g of ice at −20 °C, 500 W). The melting step at 0 °C lasts 66.7 s and the boiling step at 100 °C 451.3 s, 6.8 times as long. The whole run to steam at 120 °C takes 618.3 s.</li>
+  <li>Look at the energy bars: warming the water from 0 °C to 100 °C takes 41.8 kJ, boiling it takes 225.6 kJ, 5.4 times as much.</li>
+  <li>Double the power to 1000 W: every step takes half as long (melting 33.4 s), but the plateaus stay at exactly 0 °C and 100 °C.</li>
+  <li>Back at 500 W, take 200 g: every step lasts twice as long (melting 133.4 s), and the slopes of the warming parts are half as steep.</li>
+  <li>Start the ice at −40 °C: the first warming part takes 16.7 s instead of 8.4 s, a small change next to the 66.7 s of melting.</li>
+</ul></div>
+<div class="refs">References: J. Black, "Lectures on the Elements of Chemistry", edited by J. Robison (Edinburgh, 1803); IAPWS, "Revised Release on the IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use" (2018); NIST Chemistry WebBook, "Water" (SRD 69); OpenStax, "University Physics Volume 2", section 1.6 (Phase changes) (2016); OpenStax, "Chemistry 2e", section 10.3 (Phase transitions) (2019); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 18 (Temperature, heat, and the first law of thermodynamics).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// water at normal air pressure; energies in J, masses in kg, temperatures in °C
+const C_ICE = 2090, C_WATER = 4180, C_STEAM = 2080, LF = 333550, LV = 2256400, T_END = 120, PLAY = 15;
+const P = new L.Plot("#c", { height: 250, equal: true, xlim: [0, 1], ylim: [0, 1.08], pad: { l: 10, r: 10, t: 6, b: 6 } });
+const Q = new L.Plot("#c2", { height: 230, xlim: [0, 620], ylim: [-45, 130], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const B = new L.Plot("#c3", { height: 190, xlim: [-0.6, 4.6], ylim: [0, 250], pad: { l: 56, r: 12, t: 18, b: 40 } });
+const ui = L.controls("#ctl", {
+  P: { label: "heater power P", min: 50, max: 2000, step: 50, value: 500, fmt: (v) => v + " W" },
+  m: { label: "mass of ice m", min: 10, max: 1000, step: 10, value: 100, fmt: (v) => v + " g" },
+  T0: { label: "start temperature of the ice", min: -40, max: 0, step: 1, value: -20, fmt: (v) => String(v).replace("-", "−") + " °C" },
+  btns: { type: "buttons", items: [{ label: "▶ Heat", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+let st = null, anim = 0;
+function stages(m, T0) {   // the five parts of the heating: energy each needs (J)
+  return [
+    { name: "warm ice", short: "warm ice", Q: m * C_ICE * (0 - T0), from: T0, to: 0, phase: "ice" },
+    { name: "melt at 0 °C", short: "melt", Q: m * LF, from: 0, to: 0, phase: "melt" },
+    { name: "warm water", short: "warm water", Q: m * C_WATER * 100, from: 0, to: 100, phase: "water" },
+    { name: "boil at 100 °C", short: "boil", Q: m * LV, from: 100, to: 100, phase: "boil" },
+    { name: "warm steam", short: "warm steam", Q: m * C_STEAM * (T_END - 100), from: 100, to: T_END, phase: "steam" },
+  ];
+}
+function stateAt(E, sg) {   // temperature, stage and fractions of ice / water / steam after energy E
+  let e = E;
+  for (let k = 0; k < sg.length; k++) {
+    const s = sg[k];
+    if (e <= s.Q || k === sg.length - 1) {
+      const f = s.Q > 0 ? Math.min(1, e / s.Q) : 1, T = s.from + (s.to - s.from) * f;
+      const ice = k === 0 ? 1 : k === 1 ? 1 - f : 0, steam = k < 3 ? 0 : k === 3 ? f : 1;
+      return { T, k, f, ice, water: 1 - ice - steam, steam };
+    }
+    e -= s.Q;
+  }
+}
+function init() {
+  const m = ui.v.m / 1000, sg = stages(m, ui.v.T0), Etot = L.sum(sg.map((s) => s.Q)), tEnd = Etot / ui.v.P;
+  const corners = [0]; sg.forEach((s) => corners.push(corners[corners.length - 1] + s.Q));
+  st = { m, sg, Etot, tEnd, corners, t: 0 };
+}
+// particle sketch: 48 molecules; a crystal at the bottom, a liquid pool, a gas above
+const R = L.Random(11), NP = 48, mol = L.range(NP).map((i) => {
+  const c = i % 8, r = Math.floor(i / 8);
+  return { lx: 0.2 + 0.086 * c + (r % 2) * 0.043, ly: 0.07 + 0.075 * r, ox: R.n(0, 0.03), oy: R.n(0, 0.015), ph: [R.u() * 6.28, R.u() * 6.28, R.u() * 6.28],
+    melt: R.u(), boil: 1 - r / 6 + 0.1 * R.u(), gx: R.u(), gy: R.u(), gvx: R.n(0, 0.35), gvy: R.n(0, 0.35) };
+});
+const meltRank = L.range(NP).sort((a, b) => mol[a].melt - mol[b].melt), boilRank = L.range(NP).sort((a, b) => mol[b].boil - mol[a].boil);
+const fold = (u) => { u = ((u % 2) + 2) % 2; return u <= 1 ? u : 2 - u; };
+function molecules(s, tA) {   // positions and phase of each molecule for state s at animation time tA (seconds)
+  const nMelt = Math.round((1 - s.ice) * NP), nGas = Math.round(s.steam * NP), out = new Array(NP);
+  const liquid = new Set(meltRank.slice(0, nMelt)), gas = new Set(boilRank.slice(0, nGas)), amp = 0.006 * Math.sqrt((s.T + 273.15) / 273.15);
+  for (let i = 0; i < NP; i++) {
+    const q = mol[i];
+    if (gas.has(i)) { const sp = 1.6 * Math.sqrt((s.T + 273.15) / 373.15); out[i] = { x: 0.03 + 0.94 * fold(q.gx + q.gvx * sp * tA), y: 0.03 + 0.94 * fold(q.gy + q.gvy * sp * tA), p: "gas" }; }
+    else if (liquid.has(i)) out[i] = { x: q.lx + q.ox + 0.025 * Math.sin(0.9 * tA + q.ph[0]) + amp * Math.sin(17 * tA + q.ph[1]), y: Math.max(0.035, q.ly * 0.95 + q.oy + 0.012 * Math.sin(1.3 * tA + q.ph[2])), p: "liquid" };
+    else out[i] = { x: q.lx + amp * Math.sin(23 * tA + q.ph[0]), y: q.ly + amp * Math.sin(19 * tA + q.ph[1]), p: "solid" };
+  }
+  return out;
+}
+const phaseCol = { solid: "s1", liquid: "s3", gas: "s2" };
+function drawMolecules(ctx, X, Y, rad, s, tA) {
+  molecules(s, tA).forEach((q) => { ctx.fillStyle = L.col(phaseCol[q.p]); ctx.beginPath(); ctx.arc(X(q.x), Y(q.y), rad, 0, 2 * Math.PI); ctx.fill(); });
+}
+function draw() {
+  const E = ui.v.P * st.t, s = stateAt(E, st.sg), sg = st.sg;
+  P.clear();
+  P.rect(0.02, 0.01, 0.98, 0.99, { fill: L.col("neutral"), alpha: 0.25, stroke: L.col("ink2"), width: 1.5 });
+  P.rect(0.1, 0, 0.9, 0.012, { fill: L.col("s8"), alpha: 0.9 });
+  drawMolecules(P.ctx, (x) => P.X(x), (y) => P.Y(y), Math.max(3, Math.min(P.sx(0.022), 7)), s, anim);
+  P.text(s.T.toFixed(1).replace("-", "−") + " °C · " + sg[s.k].name, 0.5, 1.0, { dy: -9, size: 12.5, weight: "bold", color: L.col("ink") });
+  // heating curve
+  Q.setLimits([0, st.tEnd], [Math.min(-45, ui.v.T0 - 5), 130]);
+  Q.clear().axes({ xlabel: "time (s)", ylabel: "temperature (°C)" });
+  const tx = st.corners.map((c) => c / ui.v.P), ty = [ui.v.T0, 0, 0, 100, 100, T_END];
+  Q.line(tx, ty, { color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  const done = [[0, ui.v.T0]]; for (let k = 1; k < tx.length && tx[k] <= st.t; k++) done.push([tx[k], ty[k]]); done.push([st.t, s.T]);
+  Q.polyline(done, { color: L.col("s8"), width: 2.6 });
+  Q.dot(st.t, s.T, { r: 5, color: L.col("s8") });
+  Q.text("melting", (tx[1] + tx[2]) / 2, 0, { dy: -10, size: 11, color: L.col("ink2") });
+  Q.text("boiling", (tx[3] + tx[4]) / 2, 100, { dy: -10, size: 11, color: L.col("ink2") });
+  // energy of each part
+  const kJ = sg.map((q) => q.Q / 1000), top = Math.max(...kJ) * 1.18;
+  B.setLimits(null, [0, top]);
+  B.clear().axes({ ylabel: "energy (kJ)", xticks: [], grid: true });
+  let e = E;
+  sg.forEach((q, k) => {
+    const d = Math.max(0, Math.min(q.Q, e)); e -= q.Q;
+    const col = k === 1 || k === 3 ? L.col("s7") : L.col("s4");
+    B.rect(k - 0.35, 0, k + 0.35, kJ[k], { fill: col, alpha: 0.2, stroke: col, width: 1 });
+    if (d > 0) B.rect(k - 0.35, 0, k + 0.35, d / 1000, { fill: col, alpha: 0.85 });
+    B.text(kJ[k].toFixed(1) + " kJ", k, kJ[k], { dy: -8, size: 11, color: L.col("ink") });
+    B.text(q.short, k, 0, { dy: 14, size: 11, color: L.col("ink2"), baseline: "top" });
+  });
+  const tm = (q) => (q.Q / ui.v.P).toFixed(1) + " s";
+  L.readout("#ro", {
+    "time": st.t.toFixed(1) + " s",
+    "temperature": s.T.toFixed(1).replace("-", "−") + " °C",
+    "energy added P t": (E / 1000).toFixed(2) + " kJ",
+    "ice / water / steam": [s.ice, s.water, s.steam].map((f) => (f * ui.v.m).toFixed(0)).join(" / ") + " g",
+    "melting step m L_f / P": tm(sg[1]),
+    "boiling step m L_v / P": tm(sg[3]),
+    "boiling ÷ melting": (sg[3].Q / sg[1].Q).toFixed(2),
+    "whole run": st.tEnd.toFixed(1) + " s",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw; B.ondraw = draw;
+L.legend("#leg", [{ label: "molecule in the ice crystal", color: L.col("s1"), kind: "dot" }, { label: "in the liquid", color: L.col("s3"), kind: "dot" }, { label: "in the steam", color: L.col("s2"), kind: "dot" }, { label: "heater", color: L.col("s8"), kind: "box" }]);
+L.legend("#leg2", [{ label: "temperature so far", color: L.col("s8"), kind: "line" }, { label: "the whole heating curve", color: L.col("ink2"), kind: "dash" }, { label: "phase change (latent heat)", color: L.col("s7"), kind: "box" }, { label: "warming (sensible heat)", color: L.col("s4"), kind: "box" }]);
+const loop = L.loop((dt) => { anim += dt; st.t = Math.min(st.tEnd, st.t + dt * st.tEnd / PLAY); draw(); if (st.t >= st.tEnd) return false; });
+L.playButton(ui.els.play, loop, ["▶ Heat", "⏸ Pause"]);
+
+// mechanism flow: the default run, 100 g of ice at −20 °C on a 500 W heater
+(() => {
+  const m = 0.1, Pw = 500, sg = stages(m, -20), cum = [0]; sg.forEach((q) => cum.push(cum[cum.length - 1] + q.Q));
+  const tx = cum.map((c) => c / Pw), ty = [-20, 0, 0, 100, 100, T_END];
+  const scene = (g, E, tA, hl) => {   // molecules on the left, heating curve on the right, current point marked
+    const s = stateAt(E, sg), bw = Math.min(g.W * 0.38, g.H - 60), x0 = 18, y0 = 30, X = (x) => x0 + x * bw, Y = (y) => y0 + (1 - y) * bw;
+    g.box(x0, y0, bw, bw, { fill: "surface", stroke: "ink2", r: 3, lw: 1.5 });
+    g.box(x0 + 0.1 * bw, y0 + bw - 4, 0.8 * bw, 4, { fill: "s8", stroke: "s8", r: 1, lw: 1 });
+    drawMolecules(g.ctx, X, Y, Math.max(3, bw * 0.02), s, tA);
+    g.text(x0 + bw / 2, y0 - 12, s.T.toFixed(0).replace("-", "−") + " °C", { size: 13, bold: true });
+    const cx0 = x0 + bw + 58, cx1 = g.W - 16, cy0 = y0 + 6, cy1 = y0 + bw, CX = (t) => cx0 + (cx1 - cx0) * t / tx[5], CY = (T) => cy1 - (cy1 - cy0) * (T + 30) / 160;
+    g.line([[cx0, cy1], [cx1, cy1]], { color: "axis", lw: 1.2 }); g.line([[cx0, cy1], [cx0, cy0]], { color: "axis", lw: 1.2 });
+    [-20, 0, 100].forEach((T) => g.text(cx0 - 6, CY(T), String(T).replace("-", "−") + " °C", { size: 10.5, color: "ink2", align: "right" }));
+    g.line(tx.map((t, k) => [CX(t), CY(ty[k])]), { color: "ink2", lw: 1, dash: [4, 4] });
+    if (hl !== undefined) g.line([[CX(tx[hl]), CY(ty[hl])], [CX(tx[hl + 1]), CY(ty[hl + 1])]], { color: "s8", lw: 4 });
+    const t = E / Pw; g.dot(CX(t), CY(s.T), 5, { tone: "s8" });
+    g.text(cx1, cy1 + 16, "time: " + t.toFixed(0) + " s of " + tx[5].toFixed(0) + " s", { size: 10.5, color: "ink2", align: "right" });
+    return s;
+  };
+  const through = (k, p) => cum[k] + (cum[k + 1] - cum[k]) * p;
+  const steps = [
+    { how: 0, title: "A steady stream of energy", dur: 3.5,
+      text: "The 500 W heater adds 500 J every second to 100 g of ice at −20 °C. At first nothing visible happens: the molecules sit in their crystal.",
+      draw(g, p) { scene(g, 0, 3 * p); g.chip(g.W * 0.2, g.H - 14, "+500 J every second", { tone: "s8" }); } },
+    { how: 1, title: "The ice warms", dur: 3.5,
+      text: "Warming the ice to 0 °C takes $m c \\Delta T = 0.1 \\times 2090 \\times 20 = 4.18$ kJ, 8.4 s. The molecules shake harder about their places.",
+      draw(g, p) { scene(g, through(0, p), 3 * p, 0); } },
+    { how: 2, title: "Melting: the temperature waits", dur: 5,
+      text: "Now $m L_f = 0.1 \\times 333.55 = 33.4$ kJ go into breaking the crystal. For 66.7 s the thermometer stays at 0 °C while the ice turns to water.",
+      draw(g, p) { scene(g, through(1, p), 3 + 4 * p, 1); } },
+    { how: 3, title: "The water warms", dur: 4,
+      text: "From 0 °C to 100 °C the water takes $0.1 \\times 4180 \\times 100 = 41.8$ kJ, 83.6 s: per kelvin about twice as long as the ice, since water's specific heat is twice as large.",
+      draw(g, p) { scene(g, through(2, p), 7 + 3 * p, 2); } },
+    { how: 4, title: "Boiling: the longest wait", dur: 5,
+      text: "Boiling needs $m L_v = 0.1 \\times 2256.4 = 225.6$ kJ: 451 s at 100 °C, 6.8 times as long as melting. Molecules escape from the liquid one after another.",
+      draw(g, p) { scene(g, through(3, p), 10 + 5 * p, 3); } },
+    { how: 5, title: "The steam warms", dur: 3.5,
+      text: "With all the water turned to steam, the temperature rises again: 4.2 kJ more bring the steam to 120 °C, after 618 s in all.",
+      draw(g, p) { scene(g, through(4, p), 15 + 3 * p, 4); } },
+  ];
+  L.flow({ title: "Watch the ice melt and boil", steps, height: (w) => Math.max(280, Math.min(340, w * 0.5)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { st.t = 0.62 * st.tEnd; draw(); }, init);
+</script>
+</body></html>

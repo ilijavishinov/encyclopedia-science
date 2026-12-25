@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Diffusion, random walks and Brownian motion</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="diffusion-random-walk">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Look at a drop of milky water under a microscope and the tiny fat droplets never keep still: they tremble and wander about, without ever settling. Nothing is alive here. Each droplet is surrounded by water molecules that hit it from all sides, far too often to count. At any moment a few more hit from one side than from the other, so the droplet is shoved a tiny bit, then shoved again in some other direction. Its path is a random walk, like a drunkard who forgets after every step which way he was going. Such a walker does get somewhere, but slowly: to get twice as far it needs four times as long. Ink spreading in still water, and a smell creeping through a quiet room, are the same random walk of molecules.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>A small grain floats in water, surrounded by molecules that fly at hundreds of metres per second and hit it from every side.</li>
+    <li>The kicks never balance exactly: at every instant the grain gets a small net push in a random direction, and the water's viscosity brakes it again at once.</li>
+    <li>Push after push, the grain makes a random walk: each step is independent of the one before.</li>
+    <li>The steps partly cancel, so the distance grows only as the square root of the time: the mean square distance grows in proportion to time, $\langle r^2\rangle = 4Dt$ in the microscope's plane.</li>
+    <li>The diffusion coefficient $D = kT/(6\pi\eta r)$ is larger for a hotter liquid, a thinner liquid and a smaller grain. Measuring $D$ gives Boltzmann's constant, and with it the number of molecules in a mole.</li>
+  </ol>
+</div>
+<h2>From pollen to the reality of atoms</h2>
+<p>In 1827 the Scottish botanist Robert Brown watched tiny particles released from pollen grains of the plant <i>Clarkia pulchella</i> in water, and saw them jiggle without end. At first he suspected a "vital force", but he found the same motion in grains of glass, rock and soot: it had nothing to do with life. For 75 years nobody could explain it. In 1855 Adolf Fick described how a dissolved substance spreads from where it is concentrated to where it is not, with a diffusion coefficient that had to be measured.</p>
+<p>In 1905, his "miracle year", Albert Einstein showed that if heat is the motion of molecules, a small grain must be kicked about by them, and he worked out how far it should wander: not a steady speed, but a mean square distance that grows in proportion to the time. Marian Smoluchowski reached the same result independently in 1906. In the same year as Einstein, Karl Pearson posed "the problem of the random walk" in a letter to <i>Nature</i>. From 1908 Jean Perrin followed single resin grains under a microscope, recording their positions every 30 seconds, and found exactly Einstein's law. From his measurements he obtained the <a href="../../12-reactions-mole-solutions/mole/index.html">Avogadro constant</a> close to today's value, which convinced the last doubters that atoms are real; he received the 1926 Nobel Prize in Physics for it. Today the same physics sets how fast oxygen reaches our cells, how long a drug takes to spread, how dopants move into silicon chips, and how single molecules are tracked in living cells.</p>
+$$ \langle x^2 \rangle = 2\,D\,t, \qquad \langle r^2 \rangle = 4\,D\,t \ \text{(in a plane)} $$
+<span class="fx"><b>In words:</b> average the squared distance moved along one direction over many grains (or many tries with one grain), and it grows in proportion to the time; each direction adds the same, so in the plane of the microscope it is twice as much, and in space three times. The typical distance, the square root, grows only as $\sqrt t$: after four times as long the cloud of grains is only twice as wide. That is why diffusion is fast over a micrometre and hopeless over a metre.<span class="sym">$\langle x^2\rangle$, $\langle r^2\rangle$ — mean square displacement (m²); $D$ — diffusion coefficient (m²/s); $t$ — time (s)</span></span>
+$$ D = \frac{k T}{6 \pi \eta\, r} $$
+<span class="fx"><b>In words:</b> Einstein's relation. The top, $kT$, is the size of the molecular kicks: the warmer the liquid, the harder they shake the grain. The bottom is the braking: by <a href="../../02-motion-forces/drag-terminal-velocity/index.html">Stokes' law</a> a sphere of radius $r$ moving slowly through a liquid of viscosity $\eta$ feels a drag $6\pi\eta r v$. Small grains in thin, warm liquids wander fastest. For a grain 1 µm across ($r = 0.5\,\mu\mathrm{m}$) in water at 20 °C ($\eta = 1.002\,\mathrm{mPa\,s}$), $D = 0.43\,\mu\mathrm{m^2/s}$.<span class="sym">$k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ — Boltzmann constant; $T$ — absolute temperature (K); $\eta$ — <a href="../../04-fluids-oscillations-waves/bernoulli/index.html">viscosity</a> of the liquid (Pa s); $r$ — radius of the grain (m)</span></span>
+$$ x_{\text{rms}} = \ell\,\sqrt{N} $$
+<span class="fx"><b>In words:</b> a walker that takes $N$ steps of length $\ell$, each in a random direction, ends up typically only $\sqrt N$ steps from where it started, because steps one way and the other mostly cancel. A hundred steps take it about ten steps away; a million steps, about a thousand. Since $N$ grows in proportion to the time, so does $x_{\text{rms}}^2$: this is the formula above, seen one step at a time.<span class="sym">$x_{\text{rms}}$ — root-mean-square distance from the start (m); $\ell$ — length of one step (m); $N$ — number of steps</span></span>
+<p>The same law governs molecules. A sugar molecule in water has $D \approx 5 \times 10^{-10}\,\mathrm{m^2/s}$. It diffuses across a cell, about 10 µm, in a tenth of a second ($t = x^2 / 2D$), but it would need about a day to diffuse 1 cm, although it moves at hundreds of metres per second between collisions. Blood vessels, lungs and roots exist because diffusion alone is too slow beyond a fraction of a millimetre.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Diffusion is slow because molecules move slowly."</b> They fly at hundreds of metres per second, but bump into a neighbour after a fraction of a nanometre (in a liquid) and set off in a new direction each time.</li>
+  <li><b>"A diffusing cloud spreads at a steady speed."</b> Its width grows as $\sqrt t$: the second centimetre takes three times as long as the first.</li>
+  <li><b>"Brownian grains are alive, or are pushed by currents in the water."</b> Brown ruled out life with grains of rock and glass; drifting currents would move neighbouring grains together, while Brownian grains move independently.</li>
+  <li><b>"You smell perfume across a room by diffusion."</b> In a real room, air currents carry it there much faster; pure diffusion would take hours.</li>
+</ul></div>
+<p><b>About the model.</b> 200 spheres float in water and are watched in the focal plane of a microscope, a flat view. Each one moves every 0.05 s by a random step drawn from a bell curve with a spread $\sqrt{2D\,\Delta t}$ along each axis, with $D$ from Einstein's relation: this is the overdamped motion Einstein described, in which a grain's speed is lost to friction long before the next step (a 1 µm grain in water loses its speed within a microsecond). All 200 start at the centre, like a drop of dye put in at one point, and they do not interact. The same seeded random numbers are used for every setting, so changing a knob only rescales the walk: the knobs change $D$, never the luck of the draw. With the box ticked, the viscosity follows that of water at the chosen temperature (1.792 mPa s at 0 °C, 1.002 at 20 °C, 0.653 at 40 °C, 0.354 at 80 °C, interpolated in between). The measured $D$ is a straight-line fit through the origin of the mean square displacement against time.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Run with the defaults (grains 1 µm across, water at 20 °C). Einstein's relation gives $D = 0.429\,\mu\mathrm{m^2/s}$. After 60 s the cloud's rms spread is 10.5 µm against $\sqrt{4Dt} = 10.1$ µm, and the fitted $D$ is 0.448 µm²/s, 5% high: 200 grains are a small sample.</li>
+  <li>Watch the green circle: after 15 s its radius is 5.0 µm, after 60 s 10.5 µm. Four times the time, about twice the spread.</li>
+  <li>Make the grains twice as large (radius 1 µm): $D$ halves to 0.214 µm²/s, and after 60 s the spread is only $1/\sqrt2$ of what it was, 7.4 µm.</li>
+  <li>Tick "viscosity of water at this temperature" and set 80 °C: the water is 2.8 times thinner and 1.2 times warmer, so $D$ grows 3.4 times, to 1.46 µm²/s.</li>
+  <li>Read the Boltzmann constant off the fitted $D$, $k = 6\pi\eta r D/T$, as Perrin did: it comes out at $1.44 \times 10^{-23}$ J/K, 5% above the true $1.380649 \times 10^{-23}$ J/K, and with $R = 8.314$ J/(mol K) the Avogadro constant $R/k$ comes out at $5.76 \times 10^{23}$ per mole instead of $6.02 \times 10^{23}$. Perrin's own values were uncertain by about as much.</li>
+</ul></div>
+<div class="refs">References: R. Brown, "A brief account of microscopical observations made in the months of June, July and August, 1827, on the particles contained in the pollen of plants", Philosophical Magazine 4, 161–173 (1828); A. Fick, "Über Diffusion", Annalen der Physik 94, 59–86 (1855); A. Einstein, "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen", Annalen der Physik 17, 549–560 (1905); M. von Smoluchowski, "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen", Annalen der Physik 21, 756–780 (1906); K. Pearson, "The problem of the random walk", Nature 72, 294 (1905); J. Perrin, "Mouvement brownien et réalité moléculaire", Annales de chimie et de physique 18, 5–114 (1909); IAPWS, "Release on the IAPWS Formulation 2008 for the Viscosity of Ordinary Water Substance" (2008); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022"; H. C. Berg, "Random Walks in Biology" (Princeton University Press, 1993).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// grains in water seen through a microscope; lengths in µm, times in s
+const KBJ = 1.380649e-23, RGAS = 8.314462618, NG = 200, DT = 0.05, TMAX = 60, NS = Math.round(TMAX / DT), PLAY = 10;
+const WATER = [[0, 1.792], [10, 1.306], [20, 1.002], [30, 0.797], [40, 0.653], [50, 0.547], [60, 0.466], [70, 0.404], [80, 0.354], [90, 0.314]];   // viscosity of water (mPa s)
+const P = new L.Plot("#c", { height: 300, equal: true, xlim: [-30, 30], ylim: [-30, 30], pad: { l: 44, r: 10, t: 10, b: 32 } });
+const Q = new L.Plot("#c2", { height: 220, xlim: [0, TMAX], ylim: [0, 120], pad: { l: 56, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  T: { label: "temperature", min: 0, max: 90, step: 1, value: 20, fmt: (v) => v + " °C" },
+  r: { label: "grain radius r", min: 0.1, max: 2, step: 0.05, value: 0.5, fmt: (v) => (+v).toFixed(2) + " µm" },
+  eta: { label: "viscosity η of the liquid", min: 0.3, max: 5, step: 0.01, value: 1.002, fmt: (v) => (+v).toFixed(3) + " mPa s" },
+  water: { type: "check", label: "viscosity of water at this temperature", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+// unit random walks, drawn once: x and y of every grain at every step, for steps of variance 1 per axis
+const UW = (() => { const R = L.Random(1905), w = new Float32Array(NG * (NS + 1) * 2); for (let g = 0; g < NG; g++) { let x = 0, y = 0; for (let n = 1; n <= NS; n++) { x += R.n(); y += R.n(); const k = 2 * (g * (NS + 1) + n); w[k] = x; w[k + 1] = y; } } return w; })();
+const MSD1 = (() => { const m = new Float64Array(NS + 1); for (let n = 0; n <= NS; n++) { let s = 0; for (let g = 0; g < NG; g++) { const k = 2 * (g * (NS + 1) + n); s += UW[k] ** 2 + UW[k + 1] ** 2; } m[n] = s / NG; } return m; })();
+const waterEta = (tc) => { for (let i = 1; i < WATER.length; i++) if (tc <= WATER[i][0]) { const [t0, e0] = WATER[i - 1], [t1, e1] = WATER[i]; return e0 + (e1 - e0) * (tc - t0) / (t1 - t0); } return WATER[WATER.length - 1][1]; };
+const etaNow = () => (ui.v.water ? waterEta(ui.v.T) : ui.v.eta);
+const diffD = (T, eta, r) => KBJ * T / (6 * Math.PI * eta * 1e-3 * r * 1e-6) * 1e12;   // µm²/s
+let st = null;
+function init() {
+  const T = ui.v.T + 273.15, eta = etaNow(), D = diffD(T, eta, ui.v.r), s = Math.sqrt(2 * D * DT);
+  const half = Math.max(4, 2.2 * Math.sqrt(4 * D * TMAX));
+  P.setLimits([-half, half], [-half, half]);
+  st = { T, eta, D, s, n: 0, half };
+}
+const pos = (g, n) => { const k = 2 * (g * (NS + 1) + n); return [st.s * UW[k], st.s * UW[k + 1]]; };
+const msd = (n) => st.s * st.s * MSD1[n];
+function fitD(n) {   // straight line through the origin: <r²> = 4 D t
+  let a = 0, b = 0; for (let k = 1; k <= n; k++) { const t = k * DT; a += t * msd(k); b += t * t; }
+  return n > 0 ? a / b / 4 : NaN;
+}
+function draw() {
+  const n = st.n, t = n * DT, D = st.D;
+  P.clear().axes({ xlabel: "x (µm)", ylabel: "y (µm)" });
+  P.clip(true);
+  const tr = []; for (let k = 0; k <= n; k += 2) tr.push(pos(0, k)); tr.push(pos(0, n));
+  P.polyline(tr, { color: L.col("s2"), width: 1.3 });
+  for (let g = 1; g < NG; g++) { const [x, y] = pos(g, n); P.dot(x, y, { r: 3, color: L.col("s1") }); }
+  const [x0, y0] = pos(0, n); P.dot(x0, y0, { r: 5, color: L.col("s2") });
+  const circ = (R0, o) => { const pts = L.range(121).map((i) => [R0 * Math.cos(i * Math.PI / 60), R0 * Math.sin(i * Math.PI / 60)]); P.polyline(pts, o); };
+  if (n > 0) { circ(Math.sqrt(msd(n)), { color: L.col("s3"), width: 2.2 }); circ(Math.sqrt(4 * D * t), { color: L.col("ink"), width: 1.4, dash: [6, 4] }); }
+  P.clip(false);
+  // mean square displacement against time
+  const top = 1.25 * Math.max(4 * D * TMAX, msd(NS));
+  Q.setLimits([0, TMAX], [0, top]);
+  Q.clear().axes({ xlabel: "time t (s)", ylabel: "⟨r²⟩ (µm²)" });
+  Q.line([0, TMAX], [0, 4 * D * TMAX], { color: L.col("ink"), width: 1.4, dash: [6, 4] });
+  const fd = fitD(n);
+  if (n > 0) Q.line([0, t], [0, 4 * fd * t], { color: L.col("s8"), width: 1.6 });
+  const pts = []; for (let k = 0; k <= n; k += 10) pts.push([k * DT, msd(k)]);
+  Q.points(pts, { r: 2.6, color: L.col("s3") });
+  const kMeas = 6 * Math.PI * st.eta * 1e-3 * ui.v.r * 1e-6 * fd * 1e-12 / st.T;
+  L.readout("#ro", {
+    "D = kT/(6πηr)": D.toFixed(3) + " µm²/s",
+    "D fitted to ⟨r²⟩ = 4Dt": n > 0 ? fd.toFixed(3) + " µm²/s" : "–",
+    "rms spread of the grains": Math.sqrt(msd(n)).toFixed(2) + " µm",
+    "√(4Dt)": Math.sqrt(4 * D * t).toFixed(2) + " µm",
+    "viscosity used": st.eta.toFixed(3) + " mPa s",
+    "k from the fit, 6πηrD/T": n > 0 ? (kMeas * 1e23).toFixed(3) + " × 10⁻²³ J/K" : "–",
+    "Avogadro R/k from the fit": n > 0 ? (RGAS / kMeas / 1e23).toFixed(2) + " × 10²³ /mol" : "–",
+    "time to wander 1 mm (rms, in a plane)": ((1e6 / (4 * D)) / 86400).toFixed(1) + " days",
+    "time": t.toFixed(1) + " s",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "199 grains", color: L.col("s1"), kind: "dot" }, { label: "one grain and its path", color: L.col("s2"), kind: "line" }, { label: "measured rms spread", color: L.col("s3"), kind: "line" }, { label: "√(4Dt) from Einstein's relation", color: L.col("ink"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "measured ⟨r²⟩ of the 200 grains", color: L.col("s3"), kind: "dot" }, { label: "4Dt, Einstein's relation", color: L.col("ink"), kind: "dash" }, { label: "straight-line fit so far", color: L.col("s8"), kind: "line" }]);
+const loop = L.loop((dt) => { st.n = Math.min(NS, st.n + Math.max(1, Math.round(dt * NS / PLAY))); draw(); if (st.n >= NS) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: one grain 1 µm across in water at 20 °C, then the whole cloud
+(() => {
+  const D = diffD(293.15, 1.002, 0.5), s = Math.sqrt(2 * D * DT), R = L.Random(7);
+  const hits = L.range(60).map(() => ({ a: R.u() * 2 * Math.PI, t: R.u(), str: 0.6 + 0.8 * R.u() }));
+  const W = (g, n) => { const k = 2 * (g * (NS + 1) + n); return [s * UW[k], s * UW[k + 1]]; };
+  const grain = (g, cx, cy, rad, p, o = {}) => {   // a grain with water molecules striking it
+    hits.forEach((h) => { const ph = (p * 3 + h.t) % 1, d = rad + 6 + (1 - ph) * 50, x = cx + d * Math.cos(h.a), y = cy + d * Math.sin(h.a); g.dot(x, y, 2.6, { tone: "s1", alpha: 0.35 + 0.5 * ph }); });
+    g.dot(cx, cy, rad, { tone: "s2" });
+    if (o.net) { const k = Math.floor(p * 8), a = hits[k].a, L0 = 26 * hits[k].str; g.arrow(cx + rad * Math.cos(a), cy + rad * Math.sin(a), cx + (rad + L0) * Math.cos(a), cy + (rad + L0) * Math.sin(a), { color: "s8", lw: 3 }); }
+  };
+  const view = (g, half) => { const cx = g.W / 2, cy = g.H / 2 + 4, sc = Math.min(g.W, g.H - 40) / (2 * half); return { X: (x) => cx + x * sc, Y: (y) => cy - y * sc, sc, cx, cy }; };
+  const steps = [
+    { how: 0, title: "A grain among molecules", dur: 3.5,
+      text: "A grain 1 µm across floats in water at 20 °C. Water molecules, a few thousand times smaller than the grain, hit it from every side, billions of billions of times a second.",
+      draw(g, p) { grain(g, g.W / 2, g.H / 2, 34, p); g.chip(g.W / 2, g.H - 20, "drawn far from scale: the molecules are 0.3 nm across", { tone: "s1" }); } },
+    { how: 1, title: "The kicks do not balance", dur: 4,
+      text: "At each instant slightly more molecules hit from one side than from the other. The grain gets a small net push in a random direction, and the water's viscosity stops it again within a microsecond.",
+      draw(g, p) { grain(g, g.W / 2, g.H / 2, 34, p, { net: true }); g.chip(g.W / 2, 20, "net push, changing all the time", { tone: "s8" }); } },
+    { how: 2, title: "A random walk", dur: 5,
+      text: "Seen through the microscope every 0.05 s, the grain makes a step of about $\\sqrt{2D\\,\\Delta t} = 0.21$ µm along each axis, each independent of the last. Over 60 s its path wanders like this.",
+      draw(g, p) { const v = view(g, 14), n = Math.max(1, Math.floor(p * NS)), pts = []; for (let k = 0; k <= n; k++) { const [x, y] = W(0, k); pts.push([v.X(x), v.Y(y)]); }
+        g.line(pts, { color: "s2", lw: 1.3 }); const [x, y] = W(0, n); g.dot(v.X(x), v.Y(y), 5, { tone: "s2" }); g.dot(v.X(0), v.Y(0), 3, { tone: "ink2" });
+        g.line([[16, g.H - 16], [16 + 5 * v.sc, g.H - 16]], { color: "ink", lw: 3 }); g.text(16 + 2.5 * v.sc, g.H - 28, "5 µm", { size: 11 });
+        g.text(g.W - 16, 20, "t = " + (n * DT).toFixed(1) + " s", { size: 12.5, bold: true, align: "right" }); } },
+    { how: 3, title: "Spread grows as √t", dur: 5,
+      text: "200 grains start at the centre. Their rms spread is 5.0 µm after 15 s and 10.5 µm after 60 s: four times the time, only twice the spread, as $\\langle r^2\\rangle = 4Dt$ says.",
+      draw(g, p) { const v = view(g, 30), n = Math.max(1, Math.floor(p * NS)); let m = 0;
+        for (let k = 0; k < NG; k++) { const [x, y] = W(k, n); m += x * x + y * y; g.dot(v.X(x), v.Y(y), 2.6, { tone: "s1" }); }
+        const rr = Math.sqrt(m / NG) * v.sc, ctx = g.ctx; ctx.save(); ctx.strokeStyle = g.c("s3"); ctx.lineWidth = 2.2; ctx.beginPath(); ctx.arc(v.cx, v.cy, rr, 0, 2 * Math.PI); ctx.stroke(); ctx.restore();
+        g.text(g.W - 16, 20, "t = " + (n * DT).toFixed(1) + " s", { size: 12.5, bold: true, align: "right" }); g.text(g.W - 16, 40, "rms spread " + Math.sqrt(m / NG).toFixed(1) + " µm", { size: 12, color: "s3", align: "right" }); } },
+    { how: 4, title: "What sets D", dur: 4.5,
+      text: "$D = kT/(6\\pi\\eta r)$: 0.43 µm²/s for our grain at 20 °C, half that for a grain twice as wide, and 3.4 times as much in water at 80 °C, which is warmer and much thinner. Perrin turned this round: from measured $D$, $\\eta$, $r$ and $T$ he found $k$, and so Avogadro's number.",
+      draw(g, p) { const rows = [["r = 0.5 µm, 20 °C", D], ["r = 1 µm, 20 °C", diffD(293.15, 1.002, 1)], ["r = 0.5 µm, 80 °C water", diffD(353.15, 0.354, 0.5)]], x0 = 30, bwm = g.W - 230, bh = 38;
+        rows.forEach(([lb, d], i) => { const y = 50 + i * (bh + 46), a = g.seg(p, i * 0.25, i * 0.25 + 0.35), w = bwm * d / 1.6 * a;
+          g.text(x0, y - 9, lb, { size: 12, align: "left", color: "ink2" }); g.box(x0, y, Math.max(1, w), bh, { fill: i ? "s2" : "s1", stroke: i ? "s2" : "s1", r: 3, lw: 1 });
+          if (a > 0.6) g.text(x0 + w + 8, y + bh / 2, "D = " + d.toFixed(3) + " µm²/s", { size: 12.5, bold: true, align: "left" }); }); } },
+  ];
+  L.flow({ title: "Watch a grain wander", steps, height: (w) => Math.max(290, Math.min(350, w * 0.55)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { st.n = NS; draw(); }, init);
+</script>
+</body></html>

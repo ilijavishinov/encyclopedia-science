@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temperature and thermal equilibrium</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="temperature">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Everything is made of particles that never sit still: in a gas they fly about, in a solid they shake around their places. Temperature is a measure of how violently they jiggle: the average energy of motion of one particle. Put a hot body against a cold one and the fast particles at the contact bump into slow ones. In each bump energy tends to go from the faster to the slower particle, so the hot side slows down and the cold side speeds up, until the average jiggle is the same on both sides. That shared state is thermal equilibrium, and it is why a thermometer works: it simply jiggles along with whatever it touches until both read the same.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The particles of a body move at many different speeds. The average kinetic energy of one particle is set by the temperature: $\langle E_{\text{kin}}\rangle = kT$ for the flat atoms of the lab.</li>
+    <li>Two bodies touch: particles on each side of the contact surface collide with each other.</li>
+    <li>In a collision between a fast and a slow particle, the slow one usually comes out faster and the fast one slower: on average energy moves from hot to cold.</li>
+    <li>The hot body loses energy and cools, the cold body gains the same energy and warms. That energy in transit is heat.</li>
+    <li>When both averages are equal, the collisions go on but trade as much energy each way: no net heat flows, and both have the same temperature.</li>
+  </ol>
+</div>
+<h2>From thermoscopes to the kelvin</h2>
+<p>Around 1600 Galileo and others built "thermoscopes", glass bulbs whose air pushed a column of water up and down as they warmed and cooled, but without a scale nobody could compare readings. Daniel Gabriel Fahrenheit made reliable mercury thermometers and published his scale in 1724. In 1742 the Swedish astronomer Anders Celsius proposed a scale with two fixed points, the melting of snow and the boiling of water at normal air pressure, 100 degrees apart. Celsius put 100 at the freezing point and 0 at boiling; the scale was turned the other way round soon after his death in 1744.</p>
+<p>Gases shrink by the same fraction for every degree of cooling, which pointed to a lowest possible temperature, about −273 °C. In 1848 William Thomson (later Lord Kelvin) defined an absolute scale that starts there. Since 2019 the SI defines the kelvin by fixing the <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">Boltzmann constant</a>: $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ exactly, which ties a temperature directly to an energy per particle. The idea that two bodies each in equilibrium with a third are in equilibrium with each other is so basic that it was named last, in the 1930s, after the first and second laws were already numbered: the "zeroth law of thermodynamics".</p>
+$$ T = t_{\mathrm{C}} + 273.15, \qquad t_{\mathrm{F}} = \tfrac{9}{5}\,t_{\mathrm{C}} + 32 $$
+<span class="fx"><b>In words:</b> the Celsius and kelvin scales have steps of the same size; they only start at different places. Absolute zero, 0 K, is −273.15 °C, and water at normal air pressure freezes at 273.15 K and boils near 373.12 K. The Fahrenheit degree is smaller, $5/9$ of a kelvin, and its scale is shifted: water freezes at 32 °F and body temperature, 37 °C, is 98.6 °F. In physics formulas always use kelvins.<span class="sym">$T$ — absolute temperature (K); $t_{\mathrm{C}}$ — Celsius temperature (°C); $t_{\mathrm{F}}$ — Fahrenheit temperature (°F)</span></span>
+<h2>What a thermometer really measures</h2>
+$$ \langle E_{\text{kin}} \rangle = \tfrac{n}{2}\,k\,T $$
+<span class="fx"><b>In words:</b> each independent direction a particle can move in carries, on average, an energy of $\tfrac12 kT$. An atom of a gas can move in three directions, so its average kinetic energy is $\tfrac32 kT$, $6.21 \times 10^{-21}\,\mathrm{J}$ at 300 K (see <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>). The atoms of the lab live in a flat box and can move in only two directions, so for them $\langle E_{\text{kin}}\rangle = kT$. Temperature is about the <i>average</i>: at any moment some particles are much faster and some much slower.<span class="sym">$\langle E_{\text{kin}} \rangle$ — average kinetic energy of one particle (J); $n$ — number of directions it can move in (3 in space, 2 in the lab); $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ — Boltzmann constant; $T$ — temperature (K)</span></span>
+<p>So temperature is a property of a crowd. A single molecule has a speed and an energy, but not a temperature; a thermometer reads a temperature because the trillions of particles in its tip jiggle along with the trillions around it.</p>
+<h2>The shared temperature</h2>
+<p>When two bodies come into contact, energy flows from the one with the higher temperature to the one with the lower, whatever their size: a hot nail dropped into a cold bathtub cools down, even though the bath holds far more energy. If no energy is lost to the outside, everything the hot body gives the cold one receives.</p>
+$$ T_{\text{final}} = \frac{N_1 T_1 + N_2 T_2}{N_1 + N_2} $$
+<span class="fx"><b>In words:</b> the final temperature is an average of the two starting temperatures, weighted by how many particles each body has. This form holds when every particle of both bodies stores the same energy per kelvin, as the identical atoms of the lab do. For real materials the weights are their heat capacities, mass times <a href="../../05-heat-thermodynamics/specific-heat/index.html">specific heat</a>, which is why a little hot water barely warms a big cold pot.<span class="sym">$N_1, N_2$ — number of particles in each body; $T_1, T_2$ — their starting temperatures (K)</span></span>
+$$ Q = N_1\,k\,(T_1 - T_{\text{final}}) $$
+<span class="fx"><b>In words:</b> the heat that flows is the energy the hot body loses: its number of particles, times the energy each stores per kelvin ($k$ in the flat lab), times how far it cooled. The cold body gains exactly the same, so the total energy does not change; this is the <a href="../../03-energy-momentum-rotation/energy-conservation/index.html">conservation of energy</a> at the level of particles.<span class="sym">$Q$ — heat that flows from body 1 to body 2 (J)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Heat and temperature are the same thing."</b> Temperature is the average jiggle of one particle; heat is energy that flows because of a temperature difference. A bathtub of warm water holds far more energy than a cup of hot tea, but the tea is hotter.</li>
+  <li><b>"Cold flows into things."</b> Only energy flows, and always from hot to cold. Ice in a drink does not give it coldness; the drink gives the ice energy.</li>
+  <li><b>"A metal spoon is colder than a wooden one in the same drawer."</b> They are at the same temperature. Metal feels colder because it carries heat away from your hand much faster.</li>
+  <li><b>"In a hot body every particle is fast."</b> The speeds are spread widely. Temperature fixes the average, and the lab's histograms show the whole spread.</li>
+</ul></div>
+<p><b>About the model.</b> Two blocks of argon-like atoms (mass 39.95 u, hard discs 0.34 nm across), each 5 nm wide and 10 nm high, seen from above in a flat world. A line between the blocks keeps every atom on its own side, but atoms on opposite sides that come within 0.34 nm of each other collide, so energy can pass only through contact at the boundary, as heat passes where two solids touch. All collisions are elastic, and the outer walls do not take up energy, so the total energy stays fixed. The temperature of each block is computed from its atoms' kinetic energy, $T = \langle E_{\text{kin}} \rangle / k$; the thick lines are averages over 20 ps, the thin ones the instantaneous values. The histograms count speeds over the last 25 ps and are compared with the flat-world Maxwell–Boltzmann curve at the expected final temperature. With only a few hundred atoms the temperatures keep wobbling by several percent around equilibrium; in an object you can hold, with about $10^{23}$ atoms, the wobble is far too small to measure. Constants: $k = 1.380649 \times 10^{-23}\,\mathrm{J/K}$ (exact), $1\,\mathrm{u} = 1.66053906892 \times 10^{-27}\,\mathrm{kg}$ (CODATA 2022).</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press Run with the defaults: 200 atoms at 500 K on the left, 200 at 100 K on the right. The 20 ps averages meet near 300 K within about 150 ps. After 1500 ps the averages over the second half of the run are 296.4 K and 303.6 K, and the heat passed to the right is 5.6 × 10⁻¹⁹ J, close to the expected $N_1 k (T_1 - T_{\text{final}}) = 5.52 \times 10^{-19}$ J.</li>
+  <li>Set 50 atoms at 500 K against 200 at 100 K: the expected final temperature is 180 K, much closer to the big cold block's start. After 1500 ps the right block averages 183 K, while the small left block wobbles widely around it.</li>
+  <li>Start both blocks at 300 K: no net heat flows. The curves only wobble around 300 K, and the histograms match the dashed curve from the start.</li>
+  <li>Compare the wobble with both blocks at 300 K and a 1500 ps run. With 20 atoms per block the left block's 20 ps averages range from 209 K to 419 K (spread 72 K); with 200 atoms, only from 272 K to 321 K (spread 11 K). Bigger blocks wobble less; an object you can hold has about $10^{23}$ atoms.</li>
+</ul></div>
+<div class="refs">References: A. Celsius, "Observationer om twänne beständiga grader på en thermometer", Kungliga Svenska Vetenskapsakademiens Handlingar 3, 171–180 (1742); D. G. Fahrenheit, "Experimenta et observationes de congelatione aquae in vacuo factae", Philosophical Transactions of the Royal Society 33, 78–84 (1724); W. Thomson, "On an absolute thermometric scale", Philosophical Magazine 33, 313–317 (1848); BIPM, "The International System of Units (SI)", 9th edition (2019), definition of the kelvin; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022"; OpenStax, "University Physics Volume 2", chapter 1 (Temperature and heat) and section 2.3 (Heat capacity and equipartition of energy) (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 18 (Temperature, heat, and the first law of thermodynamics).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// units inside the simulation: nm, ps, u (atomic mass units); energies in u nm²/ps²
+const KB = 0.00831446262;            // Boltzmann constant in u nm²/(ps² K)
+const ZJ = 1.66053906892;            // 1 u nm²/ps² in zeptojoules (1e-21 J)
+const MASS = 39.95, DIAM = 0.34, BW = 5, BH = 10, GAP = 0.05, DT = 0.05, CS = 0.5, SAMPLE = 0.5, AVG = 20, HWIN = 25, VMAX = 1200, NB = 30, TEND = 1500;
+const P = new L.Plot("#c", { height: 250, equal: true, xlim: [-0.3, 20.3], ylim: [-0.3, BH + 1.2], pad: { l: 36, r: 10, t: 8, b: 28 } });
+const Q = new L.Plot("#c2", { height: 200, xlim: [0, 600], ylim: [0, 600], pad: { l: 52, r: 12, t: 10, b: 36 } });
+const H = new L.Plot("#c3", { height: 190, xlim: [0, VMAX], ylim: [0, 0.3], pad: { l: 56, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  T1: { label: "left block: start temperature", min: 50, max: 600, step: 10, value: 500, fmt: (v) => v + " K" },
+  N1: { label: "left block: number of atoms", min: 20, max: 200, step: 10, value: 200 },
+  T2: { label: "right block: start temperature", min: 50, max: 600, step: 10, value: 100, fmt: (v) => v + " K" },
+  N2: { label: "right block: number of atoms", min: 20, max: 200, step: 10, value: 200 },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+let st = null;
+function makeState(N1, N2, T1, T2, seed) {
+  const N = N1 + N2, R = L.Random(seed), x = new Float64Array(2 * N), v = new Float64Array(2 * N), side = new Uint8Array(N), lo = new Float64Array(N), hi = new Float64Array(N);
+  for (let i = 0; i < N; i++) {
+    side[i] = i < N1 ? 0 : 1;
+    lo[i] = side[i] ? BW + GAP : DIAM / 2; hi[i] = side[i] ? 2 * BW - DIAM / 2 : BW - GAP;
+    for (let tries = 0; tries < 3000; tries++) {   // random positions without overlaps
+      x[2 * i] = lo[i] + R.u() * (hi[i] - lo[i]); x[2 * i + 1] = DIAM / 2 + R.u() * (BH - DIAM);
+      let ok = true;
+      for (let j = 0; j < i && ok; j++) ok = (x[2 * i] - x[2 * j]) ** 2 + (x[2 * i + 1] - x[2 * j + 1]) ** 2 > DIAM * DIAM;
+      if (ok) break;
+    }
+  }
+  [[0, N1, T1], [N1, N, T2]].forEach(([a, b, T]) => {   // random directions, then scaled so that the mean kinetic energy is exactly k T
+    let ke = 0; const s = Math.sqrt(KB * T / MASS);
+    for (let k = 2 * a; k < 2 * b; k++) { v[k] = R.n(0, s); ke += 0.5 * MASS * v[k] * v[k]; }
+    const f = Math.sqrt((b - a) * KB * T / ke); for (let k = 2 * a; k < 2 * b; k++) v[k] *= f;
+  });
+  const nx = Math.floor(2 * BW / CS), ny = Math.floor(BH / CS);
+  const s = { x, v, side, lo, hi, N, N1, N2, nx, ny, head: new Int32Array(nx * ny), next: new Int32Array(N), t: 0, colls: 0, cross: 0 };
+  s.E0 = energies(s);
+  return s;
+}
+function energies(s) { const e = [0, 0]; for (let i = 0; i < s.N; i++) e[s.side[i]] += 0.5 * MASS * (s.v[2 * i] ** 2 + s.v[2 * i + 1] ** 2); return e; }
+function stepState(s) {
+  const { x, v, N, lo, hi, nx, ny, head, next, side } = s;
+  for (let i = 0; i < N; i++) {   // fly, bounce off the walls and off the dividing line
+    x[2 * i] += v[2 * i] * DT; x[2 * i + 1] += v[2 * i + 1] * DT;
+    if (x[2 * i] < lo[i]) { x[2 * i] = 2 * lo[i] - x[2 * i]; v[2 * i] = -v[2 * i]; } else if (x[2 * i] > hi[i]) { x[2 * i] = 2 * hi[i] - x[2 * i]; v[2 * i] = -v[2 * i]; }
+    const y0 = DIAM / 2, y1 = BH - DIAM / 2;
+    if (x[2 * i + 1] < y0) { x[2 * i + 1] = 2 * y0 - x[2 * i + 1]; v[2 * i + 1] = -v[2 * i + 1]; } else if (x[2 * i + 1] > y1) { x[2 * i + 1] = 2 * y1 - x[2 * i + 1]; v[2 * i + 1] = -v[2 * i + 1]; }
+  }
+  head.fill(-1);
+  const cx = (i) => Math.min(nx - 1, Math.floor(x[2 * i] / CS)), cy = (i) => Math.min(ny - 1, Math.floor(x[2 * i + 1] / CS));
+  for (let i = 0; i < N; i++) { const c = cx(i) * ny + cy(i); next[i] = head[c]; head[c] = i; }
+  for (let i = 0; i < N; i++) {
+    const ax = cx(i), ay = cy(i);
+    for (let bx = Math.max(0, ax - 1); bx <= Math.min(nx - 1, ax + 1); bx++) for (let by = Math.max(0, ay - 1); by <= Math.min(ny - 1, ay + 1); by++) {
+      for (let j = head[bx * ny + by]; j >= 0; j = next[j]) {
+        if (j <= i) continue;
+        const dx = x[2 * j] - x[2 * i], dy = x[2 * j + 1] - x[2 * i + 1], d2 = dx * dx + dy * dy;
+        if (d2 >= DIAM * DIAM) continue;
+        const dot = dx * (v[2 * j] - v[2 * i]) + dy * (v[2 * j + 1] - v[2 * i + 1]);
+        if (dot >= 0) continue;           // already moving apart
+        const q = dot / d2;               // equal masses, elastic: swap the velocity parts along the line of centres
+        v[2 * i] += q * dx; v[2 * i + 1] += q * dy; v[2 * j] -= q * dx; v[2 * j + 1] -= q * dy;
+        s.colls++; if (side[i] !== side[j]) s.cross++;
+      }
+    }
+  }
+  s.t += DT;
+}
+const tempsOf = (s) => { const e = energies(s); return [e[0] / (s.N1 * KB), e[1] / (s.N2 * KB)]; };
+function init() {
+  st = makeState(ui.v.N1, ui.v.N2, ui.v.T1, ui.v.T2, 7 + ui.v.N1 + 3 * ui.v.N2);
+  st.samples = [[0, ui.v.T1, ui.v.T2]]; st.hists = []; st.next = SAMPLE;
+  st.Tf = (ui.v.N1 * ui.v.T1 + ui.v.N2 * ui.v.T2) / (ui.v.N1 + ui.v.N2);
+}
+function histNow() {   // speed counts of each block
+  const h = [new Float64Array(NB), new Float64Array(NB)];
+  for (let i = 0; i < st.N; i++) { const sp = 1000 * Math.hypot(st.v[2 * i], st.v[2 * i + 1]), b = Math.floor(sp / VMAX * NB); if (b < NB) h[st.side[i]][b]++; }
+  return h;
+}
+function advance(T) {
+  while (st.t < T - 1e-9) {
+    stepState(st);
+    if (st.t >= st.next - 1e-9) { const T2 = tempsOf(st); st.samples.push([st.t, T2[0], T2[1]]); st.hists.push(histNow()); if (st.hists.length > HWIN / SAMPLE) st.hists.shift(); st.next += SAMPLE; }
+  }
+}
+const smooth = (k, j) => { let s = 0, n = 0; for (let m = k; m >= 0 && st.samples[k][0] - st.samples[m][0] < AVG; m--) { s += st.samples[m][j]; n++; } return s / n; };
+const halfAvg = (j) => { let a = 0, n = 0; for (const q of st.samples) if (q[0] >= st.t / 2 - 1e-9) { a += q[j]; n++; } return a / n; };
+const mb2 = (u, T) => { const a = MASS / (KB * T) * 1e-6; return a * u * Math.exp(-0.5 * a * u * u); };   // flat-world speed density, u in m/s
+function draw() {
+  const { x, v, N } = st, cols = [L.col("s2"), L.col("s1")];
+  P.clear().axes({ xlabel: "x (nm)", ylabel: "y (nm)" });
+  P.rect(0, 0, BW, BH, { fill: L.col("s2"), alpha: 0.08, stroke: L.col("ink2"), width: 1.5 });
+  P.rect(BW, 0, 2 * BW, BH, { fill: L.col("s1"), alpha: 0.08, stroke: L.col("ink2"), width: 1.5 });
+  P.line([BW, BW], [0, BH], { color: L.col("ink"), width: 2 });
+  const vr = Math.sqrt(2 * KB * 300 / MASS), r = Math.max(2, P.sx(DIAM / 2));
+  for (let i = 0; i < N; i++) { const s = Math.hypot(v[2 * i], v[2 * i + 1]); P.dot(x[2 * i], x[2 * i + 1], { r, color: L.rgbStr(L.seq(Math.min(1, s / (2.2 * vr)))) }); }
+  const kk = st.samples.length - 1, Tmax = Math.max(ui.v.T1, ui.v.T2) * 1.15;   // two thermometers: the 20 ps averages
+  [[13, 1, "left"], [17, 2, "right"]].forEach(([xc, j, name]) => {
+    const T = smooth(kk, j), hgt = BH * Math.min(1, T / Tmax);
+    P.rect(xc - 0.8, 0, xc + 0.8, BH, { fill: L.col("neutral"), alpha: 0.5, stroke: L.col("ink2"), width: 1 });
+    P.rect(xc - 0.8, 0, xc + 0.8, hgt, { fill: cols[j - 1], alpha: 0.85 });
+    P.text(name + ": " + T.toFixed(0) + " K", xc, BH, { dy: -10, size: 11.5, weight: "bold", color: L.col("ink") });
+  });
+  P.line([11.8, 18.2], [BH * st.Tf / Tmax, BH * st.Tf / Tmax], { color: L.col("ink"), width: 1.5, dash: [5, 3] });
+  P.text("final " + st.Tf.toFixed(0) + " K", 19.2, BH * st.Tf / Tmax, { dy: -9, size: 10.5, color: L.col("ink2") });
+  // temperatures
+  const k = st.samples.length - 1, tm = Math.max(300, Math.ceil(st.t / 100) * 100), top = Math.max(ui.v.T1, ui.v.T2) * 1.25;
+  Q.setLimits([0, tm], [0, top]);
+  Q.clear().axes({ xlabel: "time (ps)", ylabel: "temperature (K)" });
+  Q.hline(st.Tf, { color: L.col("ink2"), width: 1.2, dash: [6, 4] });
+  [1, 2].forEach((j) => {
+    Q.line(st.samples.map((q) => q[0]), st.samples.map((q) => q[j]), { color: cols[j - 1], width: 0.8, alpha: 0.35 });
+    const sm = []; for (let m = 0; m < st.samples.length; m += 2) sm.push([st.samples[m][0], smooth(m, j)]);
+    if (sm.length > 1) Q.polyline(sm, { color: cols[j - 1], width: 2.4 });
+  });
+  // speed histograms over the last 25 ps
+  H.clear().axes({ xlabel: "speed (m/s)", ylabel: "share of atoms per 100 m/s" });
+  const w = VMAX / NB, peak = mb2(Math.sqrt(KB * Math.min(ui.v.T1, ui.v.T2, st.Tf) / MASS) * 1000, Math.min(ui.v.T1, ui.v.T2, st.Tf));
+  H.setLimits(null, [0, 115 * peak]);
+  H.fn((u) => 100 * mb2(u, st.Tf), { from: 1, to: VMAX, color: L.col("ink2"), width: 1.6, dash: [6, 4] });
+  const hs = st.hists.length ? st.hists : [histNow()];
+  [0, 1].forEach((s) => {
+    const n = s ? st.N2 : st.N1, pts = [];
+    for (let b = 0; b < NB; b++) { let c = 0; hs.forEach((h) => (c += h[s][b])); const d = 100 * c / (hs.length * n * w); pts.push([b * w, d], [(b + 1) * w, d]); }
+    H.polyline(pts, { color: cols[s], width: 2 });
+  });
+  const e = energies(st), h1 = halfAvg(1), h2 = halfAvg(2);
+  L.readout("#ro", {
+    "left block now (20 ps average)": smooth(k, 1).toFixed(0) + " K",
+    "right block now (20 ps average)": smooth(k, 2).toFixed(0) + " K",
+    "left, average over the 2nd half of the run": h1.toFixed(1) + " K",
+    "right, average over the 2nd half of the run": h2.toFixed(1) + " K",
+    "expected final (N₁T₁ + N₂T₂)/(N₁ + N₂)": st.Tf.toFixed(1) + " K",
+    "heat passed left → right (2nd-half average)": (ui.v.N1 * 1.380649e-23 * (ui.v.T1 - h1) * 1e18).toFixed(3) + " × 10⁻¹⁸ J",
+    "expected N₁k(T₁ − T_final)": (ui.v.N1 * 1.380649e-23 * (ui.v.T1 - st.Tf) * 1e18).toFixed(3) + " × 10⁻¹⁸ J",
+    "total energy drift": L.pct(((e[0] + e[1]) - (st.E0[0] + st.E0[1])) / (st.E0[0] + st.E0[1]), 4),
+    "collisions across the boundary": st.cross.toLocaleString("en-US"),
+    "time simulated": st.t.toFixed(0) + " ps",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw; H.ondraw = draw;
+L.legend("#leg", [{ label: "slow atom", color: L.rgbStr(L.seq(0.1)), kind: "dot" }, { label: "average at 300 K", color: L.rgbStr(L.seq(0.45)), kind: "dot" }, { label: "fast atom", color: L.rgbStr(L.seq(0.95)), kind: "dot" }, { label: "thermometers: 20 ps averages", color: L.col("s2"), kind: "box" }]);
+L.legend("#leg2", [{ label: "left block", color: L.col("s2"), kind: "line" }, { label: "right block", color: L.col("s1"), kind: "line" }, { label: "expected final temperature", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "left block speeds", color: L.col("s2"), kind: "line" }, { label: "right block speeds", color: L.col("s1"), kind: "line" }, { label: "Maxwell–Boltzmann (flat world) at the final temperature", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop(() => { advance(st.t + 1); draw(); if (st.t >= TEND - 1e-9) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: the default blocks (200 atoms at 500 K against 200 at 100 K)
+(() => {
+  const run = { s: null, frames: [], vf: [], temps: [] };
+  const getRun = (nf = 301) => {   // the default run, one frame per picosecond, computed only as far as a step needs it
+    if (!run.s) run.s = makeState(200, 200, 500, 100, 7 + 200 + 600);
+    while (run.frames.length < nf) { run.frames.push(Float64Array.from(run.s.x)); run.vf.push(Float32Array.from(run.s.v)); run.temps.push([run.s.t, ...tempsOf(run.s)]); for (let n = 0; n < 20; n++) stepState(run.s); }
+    return run;
+  };
+  const sm = (temps, k, j) => { let a = 0, n = 0; for (let m = Math.max(0, k - 20); m <= k; m++) { a += temps[m][j]; n++; } return a / n; };
+  const vr = Math.sqrt(2 * KB * 300 / MASS);
+  const blocks = (g, fr, o = {}) => {   // the two blocks, scaled into the left part of the tile
+    const s = Math.min((o.w || g.W * 0.55) / (2 * BW), (g.H - 60) / BH), x0 = o.x0 || 20, y0 = 34;
+    g.box(x0, y0, BW * s, BH * s, { fill: "s2", alpha: 0.12, stroke: "ink2", r: 2, lw: 1.5 });
+    g.box(x0 + BW * s, y0, BW * s, BH * s, { fill: "s1", alpha: 0.12, stroke: "ink2", r: 2, lw: 1.5 });
+    g.line([[x0 + BW * s, y0], [x0 + BW * s, y0 + BH * s]], { color: "ink", lw: 2 });
+    for (let i = 0; i < 400; i++) { const sp = o.v ? Math.hypot(o.v[2 * i], o.v[2 * i + 1]) : vr; g.dot(x0 + fr[2 * i] * s, y0 + (BH - fr[2 * i + 1]) * s, 2.4, { color: L.rgbStr(L.seq(Math.min(1, sp / (2.2 * vr)))), alpha: o.hl && !o.hl(fr[2 * i]) ? 0.2 : 1 }); }
+    return { x0, y0, s };
+  };
+  const therm = (g, b, T1, T2, lab) => {   // two thermometer columns to the right of the blocks
+    const xa = b.x0 + 2 * BW * b.s + 40, w = 34, hh = BH * b.s, sc = hh / 600;
+    [[T1, "s2", "left"], [T2, "s1", "right"]].forEach(([T, tone, nm], i) => { const x = xa + i * (w + 46);
+      g.box(x, b.y0, w, hh, { fill: "surface", stroke: "ink2", r: 3, lw: 1 }); g.box(x, b.y0 + hh - T * sc, w, T * sc, { fill: tone, stroke: tone, r: 3, lw: 1 });
+      g.text(x + w / 2, b.y0 + hh + 14, nm, { size: 11, color: "ink2" }); g.text(x + w / 2, b.y0 + hh - T * sc - 10, T.toFixed(0) + " K", { size: 12, bold: true }); });
+    if (lab) g.wrap(xa, b.y0 + hh + 30, lab, 2 * w + 46, { size: 11 });
+  };
+  const m = 39.95 * 1.66053906892e-27, ke = (u) => 0.5 * m * u * u * 1e21;
+  const steps = [
+    { how: 0, title: "Atoms jiggle at many speeds", dur: 4,
+      text: "Left: 200 argon atoms at 500 K, average kinetic energy $kT = 6.9 \\times 10^{-21}$ J. Right: 200 atoms at 100 K, $1.4 \\times 10^{-21}$ J. Each atom has its own speed; the temperature fixes the average.",
+      draw(g, p) { const r = getRun(21), k = Math.floor(p * 20); const b = blocks(g, r.frames[k], { v: r.vf[k] }); g.text(b.x0 + BW * b.s / 2, b.y0 - 12, "hot block", { size: 12, bold: true, color: "s2" }); g.text(b.x0 + 1.5 * BW * b.s, b.y0 - 12, "cold block", { size: 12, bold: true, color: "s1" }); therm(g, b, 500, 100, "dark dots: fast atoms; pale dots: slow atoms"); } },
+    { how: 1, title: "The blocks touch", dur: 3.5,
+      text: "Atoms cannot cross the line between the blocks, but two atoms on opposite sides that come within 0.34 nm collide. Only these atoms near the boundary can pass energy across.",
+      draw(g, p) { const r = getRun(36), k = 20 + Math.floor(p * 15); const b = blocks(g, r.frames[k], { v: r.vf[k], hl: (x) => Math.abs(x - BW) < 1 }); therm(g, b, sm(r.temps, k, 1), sm(r.temps, k, 2), "only the atoms near the line (bright) can pass energy across"); } },
+    { how: 2, title: "Fast hits slow", dur: 5,
+      text: "A head-on hit between equal masses swaps their speeds: an atom at 600 m/s ($11.9 \\times 10^{-21}$ J) hits one at 200 m/s ($1.3 \\times 10^{-21}$ J), and afterwards the cold side has the fast one. Glancing hits share less, but on average energy goes from fast to slow.",
+      draw(g, p) { const cy = g.H / 2, mid = g.W / 2, u = g.seg(p, 0, 0.45), w = g.seg(p, 0.55, 1), d = 16;
+        g.line([[mid, 40], [mid, g.H - 40]], { color: "ink", lw: 2 });
+        const xa = p < 0.5 ? g.lerp(mid - 200, mid - d, u) : g.lerp(mid - d, mid - 200 / 3, w), xb = p < 0.5 ? g.lerp(mid + 200 / 3, mid + d, u) : g.lerp(mid + d, mid + 200, w);
+        g.dot(xa, cy, 13, { tone: "s2" }); g.dot(xb, cy, 13, { tone: "s1" });
+        const before = p < 0.5;
+        g.chip(xa, cy - 34, before ? "600 m/s · 11.9 zJ" : "200 m/s · 1.3 zJ", { tone: before ? "s8" : "s1" });
+        g.chip(xb, cy + 34, before ? "200 m/s · 1.3 zJ" : "600 m/s · 11.9 zJ", { tone: before ? "s1" : "s8" });
+        g.text(mid, 28, before ? "before the collision" : "after: the speeds have swapped", { size: 13, bold: true }); g.text(mid, g.H - 22, "1 zJ = 10⁻²¹ J", { size: 11, color: "ink2" }); } },
+    { how: 3, title: "Hot cools, cold warms", dur: 5,
+      text: "Collision by collision, the left block loses energy and the right one gains the same amount. The 20 ps averages of the two temperatures move towards each other; the total energy stays fixed.",
+      draw(g, p) { const r = getRun(), K = r.temps.length - 1, kk = Math.max(1, Math.floor(K * p)), x0 = 60, x1 = g.W - 20, yt = 30, yb = g.H - 40, X = (t) => x0 + (x1 - x0) * t / r.temps[K][0], Y = (T) => yb - (yb - yt) * T / 600;
+        g.line([[x0, yb], [x1, yb]], { color: "axis", lw: 1.2 }); g.line([[x0, yb], [x0, yt]], { color: "axis", lw: 1.2 });
+        [100, 300, 500].forEach((T) => g.text(x0 - 6, Y(T), T + " K", { size: 10.5, color: "ink2", align: "right" }));
+        g.line([[x0, Y(300)], [x1, Y(300)]], { color: "ink2", lw: 1, dash: [5, 4] });
+        [1, 2].forEach((j) => { const pts = []; for (let k = 0; k <= kk; k++) pts.push([X(r.temps[k][0]), Y(sm(r.temps, k, j))]); g.line(pts, { color: j === 1 ? "s2" : "s1", lw: 2.4 }); });
+        g.text(x1, yb + 18, "time: " + r.temps[kk][0].toFixed(0) + " ps", { size: 11, color: "ink2", align: "right" }); } },
+    { how: 4, title: "Equilibrium: no net flow", dur: 4,
+      text: "Averaged over 150–300 ps, both blocks sit near $(200 \\times 500 + 200 \\times 100)/400 = 300$ K. Atoms still collide across the line, but each way they now carry as much energy as the other: thermal equilibrium. Small blocks wobble a little around it.",
+      draw(g, p) { const r = getRun(), K = r.temps.length - 1, k = Math.max(0, K - 20 + Math.floor(20 * p)); const b = blocks(g, r.frames[k], { v: r.vf[k] });
+        const av = (j) => { let a = 0, n = 0; for (let m = 150; m <= K; m++) { a += r.temps[m][j]; n++; } return a / n; };
+        therm(g, b, av(1), av(2), "averages over 150–300 ps"); } },
+  ];
+  L.flow({ title: "Watch the energy even out", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { advance(st.t + 5); return st.t < 800 - 1e-9; }, init, { draw });
+</script>
+</body></html>

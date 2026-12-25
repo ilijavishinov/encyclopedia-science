@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doppler effect and shock waves</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="doppler-effect">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Drop pebbles into a pond while you walk along the bank: every pebble starts a ring, but each new ring starts a step further along. In front of you the rings crowd together, behind you they spread apart. Sound works the same way. A siren sends out a crest of pressure a few hundred times per second, and every crest spreads from the spot where the siren was when it sent it. Someone in front meets the crowded crests more often and hears a higher note; someone behind hears a lower one. If the source is faster than the waves, it outruns its own crests, and their edges line up into a cone: a shock wave, which a listener hears as a bang.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The source sends out one crest every period $T = 1/f$. Each crest spreads as a circle at the wave speed $c$, centred where the source was when it sent it.</li>
+    <li>If the source moves at speed $v$, each new circle starts $vT$ further along. Ahead, the crests bunch up to a spacing $(c - v)/f$; behind, they spread to $(c + v)/f$.</li>
+    <li>The crests still travel at $c$, so the closer spacing ahead reaches an ear more often: it hears $f\,c/(c - v)$, a higher pitch. Behind, it hears $f\,c/(c + v)$, a lower one.</li>
+    <li>When a source drives past you, you hear the high pitch while it comes and the low pitch while it goes: the "neee-yowww" of a passing car.</li>
+    <li>At $v = c$ the crests pile up into one wall of pressure in front of the source. Faster still, the circles fall behind it and their edges form a cone of half-angle $\theta$ with $\sin\theta = c/v$: a shock wave.</li>
+  </ol>
+</div>
+<h2>Doppler's stars and Buys Ballot's trumpeters</h2>
+<p>In 1842 Christian Doppler, a mathematics professor in Prague, presented a paper "On the coloured light of the double stars". He argued that the frequency of a wave we receive depends on how fast its source moves towards or away from us, and he hoped this would explain why some stars look red or blue. That part was wrong (stars move far too slowly compared with light to change their colour visibly), but the principle was right. In 1845 the Dutch scientist C. H. D. Buys Ballot tested it with sound: he put horn players on an open railway car on the line near Utrecht and had musicians with a trained ear on the platform judge the note as the train went past. The note was higher while the train approached and lower as it moved away. Hippolyte Fizeau worked out the effect for light independently in 1848.</p>
+<p>Today the Doppler effect is everywhere: police radar guns and weather radar measure speeds from the shift of reflected waves, Doppler ultrasound shows how fast blood flows in an artery, astronomers find planets around other stars from the tiny back-and-forth shift of the star's light, and the redshift of distant galaxies showed that the universe is expanding. This page builds on <a href="../../04-fluids-oscillations-waves/sound-waves/index.html">sound waves</a> (what sets the speed $c$) and <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">travelling waves</a> ($c = f\lambda$).</p>
+<h2>Bunched ahead, stretched behind</h2>
+<p>During one period $T = 1/f$ the crest that was just sent travels a distance $cT$, while the source follows it by $vT$. So the next crest starts only $(c - v)T$ behind it. That gap is the wavelength ahead of the source; behind, the source moves away from the last crest, and the gap is $(c + v)T$.</p>
+$$ \lambda_{\text{ahead}} = \frac{c - v}{f}, \qquad \lambda_{\text{behind}} = \frac{c + v}{f} $$
+<span class="fx"><b>In words:</b> a still source would leave crests $c/f$ apart. Moving at $v$, it chases the crest it just sent, so the crests ahead are closer by $v/f$; behind, they are farther apart by the same amount. For a 440 Hz tone in air at 20 °C ($c = 343\,\mathrm{m/s}$) the still spacing is 0.78 m; a source at half the speed of sound squeezes it to 0.39 m ahead and stretches it to 1.17 m behind.<span class="sym">$\lambda$ — distance between crests, the <a href="../../04-fluids-oscillations-waves/traveling-waves/index.html">wavelength</a> (m); $c$ — wave speed in the medium (m/s); $v$ — speed of the source through the medium (m/s); $f$ — frequency the source sends (Hz)</span></span>
+$$ f_{\text{heard}} = f\,\frac{c + v_{\text{o}}}{c - v_{\text{s}}} $$
+<span class="fx"><b>In words:</b> the waves travel at $c$ whatever the source does, so the pitch you hear is $c$ divided by the spacing of the crests that reach you, $f\,c/(c - v_s)$ for a source coming straight at you. If you move towards the source yourself, you run into the crests faster, at $c + v_o$ instead of $c$, which raises the pitch again. Speeds count as positive when source and listener approach each other and negative when they move apart. Only the part of each speed along the line between them counts.<span class="sym">$f_{\text{heard}}$ — frequency the listener hears (Hz); $v_s$ — speed of the source towards the listener (m/s); $v_o$ — speed of the listener (observer) towards the source (m/s); both measured relative to the air</span></span>
+<p>A car on the motorway at 30 m/s (108 km/h) sounding a 440 Hz horn is heard at 482 Hz as it comes and 405 Hz as it goes. That ratio of 1.19 is about three semitones, the drop you hear when it passes. The pitch does not slide up while the car approaches: it stays high, then falls quickly in the few seconds when the car is closest, as the direction from you to the car swings round.</p>
+<h2>Faster than sound: the Mach cone</h2>
+<p>When the source moves at the speed of the waves, it keeps up with every crest it sends: the crests pile up into one steep front of pressure just ahead of it. Early aircraft that came close to this speed met violent buffeting, the "sound barrier". On 14 October 1947 Chuck Yeager flew the rocket-powered Bell X-1 faster than sound. Long before that, in 1886, Ernst Mach and Peter Salcher had photographed the shock wave of a supersonic bullet, and the ratio $M = v/c$ carries Mach's name.</p>
+$$ \sin\theta = \frac{c}{v} = \frac{1}{M} $$
+<span class="fx"><b>In words:</b> in the time $t$ the source travels $vt$, the crest it sent at the start has grown to a radius $ct$. All circles touch two lines (in three dimensions, a cone) that leave the source at the angle $\theta$, with $\sin\theta = ct/vt = c/v$. At Mach 2 the half-angle is 30°; the faster the source, the narrower the cone. Below Mach 1 there is no solution and no cone.<span class="sym">$\theta$ — half-angle of the cone (degrees); $M = v/c$ — Mach number (no unit)</span></span>
+<p>Along the cone the pressure jumps in a thin layer: that sudden jump is the sonic boom. It is not made once, at the moment the aircraft "breaks the barrier". It is dragged along the whole time the aircraft flies faster than sound, and each place on the ground hears it when the cone sweeps over. A whip crack, the crack of a rifle bullet passing and the V-shaped wake of a boat are the same geometry.</p>
+<h2>Light, radar and the expanding universe</h2>
+<p>Light has no medium to move through, so only the relative speed of source and observer counts, and for speeds near $c$ the formula needs Einstein's relativity. For speeds small compared with the speed of light, the shift is simply $\Delta f / f \approx v/c$. A radar gun bounces a microwave off a car: the car receives a shifted wave and sends it back shifted again, so the total shift is $\Delta f \approx 2 v f / c$. For a car at 30 m/s and a 24 GHz radar this is $2 \times 30 \times 24 \times 10^{9} / 2.998 \times 10^{8} \approx 4.8\,\mathrm{kHz}$, easy to measure electronically.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The pitch rises because the sound gets louder as the car comes closer."</b> Loudness and pitch are different. A car coming straight at you at constant speed sounds at a steady higher pitch; only the loudness grows.</li>
+  <li><b>"Sound from a moving source travels faster in front of it."</b> No: the speed of the waves is set by the air, not by the source. What changes is the spacing of the crests.</li>
+  <li><b>"The sonic boom happens once, when a plane breaks the sound barrier."</b> The cone travels with the aircraft for as long as it is supersonic, and sweeps a band of ground below it.</li>
+  <li><b>"The Doppler shift depends on how far away the source is."</b> It depends only on the speeds along the line of sight; distance changes the loudness and the moment you hear it.</li>
+</ul></div>
+<p><b>About the model.</b> A top view of a point source moving in a straight line at constant speed through still air (no wind), with every crest drawn as a perfect circle. The lab runs in slow motion: one second on screen is 25 ms of real time (less for fast sources, so that a run takes at least 8 s). The second chart shows the pitch for a listener standing 4 m from the source's path. Its line is the formula $f/|1 - (v/c)\cos\alpha|$, evaluated at the moment each crest was sent, where $\alpha$ is the angle between the source's motion and the direction to the listener. The dots are measured: the lab computes when each crest reaches the listener and takes one over the time between two crests. Real shock waves are steeper and stronger than the circles of a quiet tone (the air itself is pushed and heated), and loud sound travels a little faster than quiet sound; the model leaves this out. The speed of sound in air is 343 m/s at 20 °C.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Set the source speed to 0: the circles are evenly spaced, 0.78 m apart, and the listener hears exactly 440 Hz.</li>
+  <li>Set 30 m/s (a car on a motorway, Mach 0.087) and press Run: the pitch ahead is 482.2 Hz and behind 404.6 Hz. The listener's curve starts at 479 Hz and falls steeply around 0.345 s, when the crests sent as the source passed x = 0 arrive: there it is 440 Hz.</li>
+  <li>At the default 171.5 m/s (Mach 0.50) the crests ahead are only 0.39 m apart and the pitch there is 880 Hz, an octave up; behind it is 293.3 Hz.</li>
+  <li>Set 686 m/s (Mach 2.0): the circles fall behind the source and touch two lines at 30.0° to the path. The run is short now, so pause it halfway. The listener hears nothing at all until the cone sweeps over at 0.0247 s, and then two pitches at once: the crests sent while the source approached arrive after those sent later, in reverse order.</li>
+  <li>Keep 686 m/s and raise the wave speed to 1481 m/s, the speed of sound in water at 20 °C: the same source is now below Mach 0.5, and the cone disappears.</li>
+</ul></div>
+<div class="refs">References: C. Doppler, "Über das farbige Licht der Doppelsterne und einiger anderer Gestirne des Himmels", Abhandlungen der Königlich Böhmischen Gesellschaft der Wissenschaften 2, 465–482 (1842); C. H. D. Buys Ballot, "Akustische Versuche auf der Niederländischen Eisenbahn, nebst gelegentlichen Bemerkungen zur Theorie des Hrn. Prof. Doppler", Annalen der Physik und Chemie 66, 321–351 (1845); E. Mach and P. Salcher, "Photographische Fixirung der durch Projectile in der Luft eingeleiteten Vorgänge", Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften Wien 95 (1887); OpenStax, "University Physics Volume 1", sections 17.7 (The Doppler effect) and 17.8 (Shock waves) (2016); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 17 (Waves II).</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+// top view in metres; time in seconds of real time, played back in slow motion
+const X0 = -10, LX = 0, LY = -4, SLOW = 1 / 40, XEND = 30, TCAP = 0.6, RMAX = 45;
+const P = new L.Plot("#c", { height: 300, equal: true, xlim: [-12, 12], ylim: [-6, 6], pad: { l: 40, r: 10, t: 10, b: 30 } });
+const Q = new L.Plot("#c2", { height: 220, xlim: [0, 0.25], ylim: [0, 1000], pad: { l: 56, r: 12, t: 10, b: 36 } });
+const ui = L.controls("#ctl", {
+  v: { label: "source speed v", min: 0, max: 700, step: 0.5, value: 171.5, fmt: (v) => (+v).toFixed(1) + " m/s (" + (v * 3.6).toFixed(0) + " km/h)" },
+  c: { label: "wave speed c (air at 20 °C: 343 m/s)", min: 100, max: 1500, step: 1, value: 343, fmt: (v) => v + " m/s" },
+  f: { label: "frequency f of the source", min: 100, max: 1000, step: 10, value: 440, fmt: (v) => v + " Hz" },
+  cone: { type: "check", label: "draw the Mach cone lines", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Run", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { if (key === "cone") return draw(); loop.stop(); init(); draw(); });
+let st = null;
+const srcX = (te) => X0 + ui.v.v * te;
+function heardAt(te) {   // pitch the listener hears from the crest sent at time te, and when it arrives
+  const v = ui.v.v, c = ui.v.c, dx = LX - srcX(te), r = Math.hypot(dx, LY);
+  return { ta: te + r / c, f: ui.v.f / Math.abs(1 - (v / c) * (dx / r)) };
+}
+function init() {
+  const v = ui.v.v, f = ui.v.f, T = 1 / f;
+  const tmax = v > 0 ? Math.min(TCAP, (XEND - X0) / v) : TCAP;
+  const n = Math.floor(tmax / T) + 1, arr = new Float64Array(n);
+  for (let k = 0; k < n; k++) arr[k] = heardAt(k * T).ta;
+  const meas = [];   // measured pitch: one over the time between two crests arriving at the listener
+  for (let k = 0; k + 1 < n; k++) meas.push([(arr[k] + arr[k + 1]) / 2, 1 / Math.abs(arr[k + 1] - arr[k])]);
+  const curve = L.range(1601).map((i) => heardAt(tmax * i / 1600));
+  st = { t: 0, tmax, T, n, arr, meas, curve, first: Math.min(...arr), slow: Math.min(SLOW, tmax / 8) };
+}
+function heardNow(t) {   // latest measured pitch whose two crests have both arrived (crests come in reverse order above Mach 1)
+  let best = null;
+  for (let k = 0; k + 1 < st.n; k++) { const tb = Math.max(st.arr[k], st.arr[k + 1]); if (tb <= t && (!best || tb > best[0])) best = [tb, st.meas[k][1]]; }
+  return best && t - best[0] < 3 * st.T ? best[1] : null;
+}
+function draw() {
+  const v = ui.v.v, c = ui.v.c, f = ui.v.f, M = v / c, t = st.t, ctx = P.ctx;
+  P.clear().axes({ xlabel: "x (m)", ylabel: "y (m)" });
+  P.line([-12, 12], [0, 0], { color: L.col("ink2"), width: 1, dash: [4, 4] });
+  P.clip(true);
+  ctx.save(); ctx.strokeStyle = L.col("s1"); ctx.lineWidth = 1.3;
+  const kMax = Math.floor(t / st.T + 1e-9);
+  for (let k = kMax; k >= 0; k--) {
+    const te = k * st.T, r = c * (t - te);
+    if (r > RMAX) break;
+    ctx.globalAlpha = 0.35 + 0.6 * (1 - r / RMAX);
+    ctx.beginPath(); ctx.arc(P.X(srcX(te)), P.Y(0), Math.max(0.5, P.sx(r)), 0, 2 * Math.PI); ctx.stroke();
+  }
+  ctx.restore();
+  const xs = srcX(t);
+  if (ui.v.cone && M > 1 && t > 0) {
+    const th = Math.asin(1 / M), D = t * Math.sqrt(v * v - c * c);
+    [1, -1].forEach((s) => P.line([xs, xs - D * Math.cos(th)], [0, s * D * Math.sin(th)], { color: L.col("s8"), width: 2.2, dash: [7, 4] }));
+  }
+  P.dot(xs, 0, { r: 7, color: L.col("s2") });
+  P.clip(false);
+  P.dot(LX, LY, { r: 6, color: L.col("s3") });
+  P.text("listener", LX, LY, { dy: 16, size: 11.5, color: L.col("ink2") });
+  // pitch heard by the listener
+  const top = M < 0.97 ? Math.max(1.6 * f, 1.25 * f / (1 - M)) : 3.2 * f;
+  Q.setLimits([0, st.tmax], [0, top]);
+  Q.clear().axes({ xlabel: "time (s, real time)", ylabel: "pitch heard (Hz)" });
+  Q.hline(f, { color: L.col("ink2"), width: 1, dash: [5, 4] });
+  if (M < 1) { Q.hline(f / (1 - M), { color: L.col("s2"), width: 1, dash: [2, 3] }); Q.hline(f / (1 + M), { color: L.col("s7"), width: 1, dash: [2, 3] }); }
+  Q.clip(true);
+  let seg = [];
+  const flush = () => { if (seg.length > 1) Q.polyline(seg, { color: L.col("s1"), width: 1.6 }); seg = []; };
+  const every = Math.max(1, Math.ceil(st.meas.length / 160));
+  for (let k = 0; k < st.meas.length; k += every) { const m = st.meas[k]; if (Math.max(st.arr[k], st.arr[k + 1]) <= t) Q.dot(m[0], m[1], { r: 3, color: L.col("s3") }); }
+  st.curve.forEach((q) => { if (q.ta <= t && q.f < 4 * top) seg.push([q.ta, q.f]); else flush(); });
+  flush();
+  Q.vline(t, { color: L.col("ink2"), width: 1 });
+  Q.clip(false);
+  const hz = (x) => x.toFixed(1) + " Hz", hn = heardNow(t);
+  L.readout("#ro", {
+    "Mach number v / c": M.toFixed(3),
+    "spacing ahead (c − v)/f": M < 1 ? ((c - v) / f).toFixed(3) + " m" : "– (source outruns its crests)",
+    "spacing behind (c + v)/f": ((c + v) / f).toFixed(3) + " m",
+    "pitch ahead f c/(c − v)": M < 1 ? hz(f * c / (c - v)) : "silence until the source has passed",
+    "pitch behind f c/(c + v)": hz(f * c / (c + v)),
+    "Mach cone half-angle": M >= 1 ? (Math.asin(1 / M) * 180 / Math.PI).toFixed(1) + "°" : "– (no cone below Mach 1)",
+    "listener hears now": hn ? hz(hn) : "silence",
+    "first sound at the listener": st.first.toFixed(4) + " s",
+    ["time (slow motion, 1/" + Math.round(1 / st.slow) + ")"]: (t * 1000).toFixed(1) + " ms",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "crests (circles of sound)", color: L.col("s1"), kind: "line" }, { label: "source", color: L.col("s2"), kind: "dot" }, { label: "listener, 4 m from the path", color: L.col("s3"), kind: "dot" }, { label: "Mach cone", color: L.col("s8"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "formula f / |1 − (v/c) cos α|", color: L.col("s1"), kind: "line" }, { label: "measured from crest arrivals", color: L.col("s3"), kind: "dot" }, { label: "source frequency f", color: L.col("ink2"), kind: "dash" }, { label: "straight ahead", color: L.col("s2"), kind: "dash" }, { label: "straight behind", color: L.col("s7"), kind: "dash" }]);
+const loop = L.loop((dt) => { st.t = Math.min(st.tmax, st.t + dt * st.slow); draw(); if (st.t >= st.tmax) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run", "⏸ Pause"]);
+
+// mechanism flow: a 440 Hz source in air (343 m/s), still, at Mach 0.5, at Mach 1 and at Mach 2
+(() => {
+  const C = 343, F = 440, TT = 1 / F, lam = C / F;
+  const scene = (g, M, t, o = {}) => {   // circles of a source that started at x = xa and is at x = xb at time t (world 24 m × 12 m)
+    const s = Math.min(g.W / 24, (g.H - 64) / 12), cx = g.W / 2, cy = 26 + 6 * s, v = M * C, xa = o.xa === undefined ? -8 : o.xa;
+    const X = (x) => cx + x * s, ctx = g.ctx;
+    g.line([[X(-12), cy], [X(12), cy]], { color: "ink2", lw: 1, dash: [4, 4] });
+    ctx.save(); ctx.beginPath(); ctx.rect(X(-12), cy - 6 * s, 24 * s, 12 * s); ctx.clip();
+    ctx.strokeStyle = g.c("s1"); ctx.lineWidth = 1.3;
+    for (let k = Math.floor(t / TT); k >= 0; k--) { const r = C * (t - k * TT); if (r > 40) break; ctx.globalAlpha = 0.45 + 0.5 * (1 - r / 40); ctx.beginPath(); ctx.arc(X(xa + v * k * TT), cy, Math.max(0.5, r * s), 0, 2 * Math.PI); ctx.stroke(); }
+    const xs = xa + v * t;
+    if (o.cone && M > 1) { const th = Math.asin(1 / M), D = t * C * Math.sqrt(M * M - 1); [1, -1].forEach((q) => g.line([[X(xs), cy], [X(xs - D * Math.cos(th)), cy + q * D * Math.sin(th) * s]], { color: "s8", lw: 2.2, dash: [7, 4] })); }
+    ctx.restore();
+    g.dot(X(xs), cy, 7, { tone: "s2" });
+    return { X, cy, s, xs };
+  };
+  const pass = []; { const v = 171.5, tm = 40 / v; for (let i = 0; i <= 400; i++) { const te = tm * i / 400, dx = -(-10 + v * te), r = Math.hypot(dx, 4); pass.push([te + r / C, F / (1 - (v / C) * dx / r)]); } }
+  const f0 = pass[0][1], f1 = pass[pass.length - 1][1];
+  const steps = [
+    { how: 0, title: "One crest every period", dur: 4,
+      text: "A still source sends a crest every $T = 1/440$ s $= 2.27$ ms. Each crest spreads as a circle at 343 m/s, so neighbouring circles are $c/f = 0.78$ m apart.",
+      draw(g, p) { const t = 0.012 + 0.018 * p, sc = scene(g, 0, t, { xa: 0 }); g.chip(g.W / 2, sc.cy + 6 * sc.s + 18, "λ = c / f = " + lam.toFixed(2) + " m", { tone: "s1" }); g.text(14, 16, "t = " + (t * 1000).toFixed(1) + " ms", { size: 12, align: "left", bold: true }); } },
+    { how: 1, title: "A moving source bunches the crests", dur: 4.5,
+      text: "Now the source moves at 171.5 m/s, half the speed of sound. Each crest starts 0.39 m further along, so ahead the crests are $(c - v)/f = 0.39$ m apart and behind $(c + v)/f = 1.17$ m.",
+      draw(g, p) { const t = 0.02 + 0.03 * p, sc = scene(g, 0.5, t); g.chip(sc.X(sc.xs + 4), sc.cy - 6 * sc.s + 14, "ahead: 0.39 m", { tone: "s2" }); g.chip(sc.X(-10), sc.cy - 6 * sc.s + 14, "behind: 1.17 m", { tone: "s7" }); } },
+    { how: 2, title: "Closer crests, higher pitch", dur: 4.5,
+      text: "The crests still move at 343 m/s. Ahead, crests 0.39 m apart pass an ear $343 / 0.39 = 880$ times per second, an octave above 440 Hz. Behind, $343 / 1.17 = 293$ per second.",
+      draw(g, p) { const sc = scene(g, 0.5, 0.05), yl = sc.cy + 6 * sc.s + 18;
+        g.dot(sc.X(10.5), sc.cy, 6, { tone: "s3", glow: 1 }); g.dot(sc.X(-10.5), sc.cy, 6, { tone: "s3" });
+        g.chip(sc.X(8), yl, "880 Hz", { tone: "s2", alpha: g.seg(p, 0.1, 0.5) }); g.chip(sc.X(-8), yl, "293 Hz", { tone: "s7", alpha: g.seg(p, 0.5, 0.9) }); } },
+    { how: 3, title: "The pitch drops as it passes", dur: 5,
+      text: `A listener 4 m from the path hears ${f0.toFixed(0)} Hz while the source is still far away, then the pitch falls quickly as it passes, to ${f1.toFixed(0)} Hz as it leaves. The crests sent while it approaches arrive bunched; those sent while it leaves arrive spread out.`,
+      draw(g, p) { const x0 = 56, x1 = g.W - 20, yt = 30, yb = g.H - 40, tm = pass[pass.length - 1][0], X = (t) => x0 + (x1 - x0) * t / tm, Y = (f) => yb - (yb - yt) * f / 1000;
+        g.line([[x0, yb], [x1, yb]], { color: "axis", lw: 1.2 }); g.line([[x0, yb], [x0, yt]], { color: "axis", lw: 1.2 });
+        [0, 440, 880].forEach((fv) => g.text(x0 - 6, Y(fv), fv + " Hz", { size: 10.5, color: "ink2", align: "right" }));
+        g.line([[x0, Y(440)], [x1, Y(440)]], { color: "ink2", lw: 1, dash: [5, 4] });
+        const shown = pass.filter((q) => q[0] <= pass[0][0] + (tm - pass[0][0]) * p).map((q) => [X(q[0]), Y(q[1])]);
+        if (shown.length > 1) g.line(shown, { color: "s1", lw: 2.4 });
+        g.text(x1, yb + 18, "time (s)", { size: 10.5, color: "ink2", align: "right" }); } },
+    { how: 4, title: "At Mach 1 the crests pile up", dur: 4,
+      text: "At 343 m/s the source keeps up with every crest it sends. All the circles touch at the source: the pressure piles up into one steep front, the 'sound barrier'.",
+      draw(g, p) { const sc = scene(g, 1, 0.01 + 0.035 * p); g.chip(sc.X(sc.xs) + 56, sc.cy - 40, "all crests meet here", { tone: "s8" }); } },
+    { how: 4, title: "Faster than sound: a cone", dur: 4.5,
+      text: "At 686 m/s (Mach 2) the source outruns its crests. Their edges line up on two lines at $\\theta = \\arcsin(1/2) = 30°$ to the path: the shock cone, heard as a boom when it sweeps past.",
+      draw(g, p) { const sc = scene(g, 2, 0.006 + 0.022 * p, { xa: -10, cone: true }); g.chip(sc.X(sc.xs) - 60, sc.cy + 6 * sc.s - 10, "θ = 30°", { tone: "s8", alpha: g.seg(p, 0.4, 0.8) }); } },
+  ];
+  L.flow({ title: "Watch the crests bunch up", steps, height: (w) => Math.max(260, Math.min(340, w * 0.5)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { st.t = 0.075; draw(); }, init);
+</script>
+</body></html>

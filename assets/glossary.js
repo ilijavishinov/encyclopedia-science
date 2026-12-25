@@ -533,7 +533,7 @@
   G("stick–slip|stick-slip", "Jerky motion in which surfaces alternately stick and slip, because static friction is larger than kinetic friction; it makes doors creak and violin strings sing.", "friction");
   G("work done|mechanical work", "Energy given to an object by a force acting along its motion: force times distance times the cosine of the angle between them, in joules. Negative when the force opposes the motion.", "work");
   G("dot product|scalar product", "A way of multiplying two vectors that gives a plain number: the sum of the products of their components, or their sizes times the cosine of the angle between them.", "work");
-  G("thermal equilibrium", "The state two bodies in contact reach when they have the same temperature: heat no longer flows between them.", "specific-heat");
+  G("thermal equilibrium", "The state two bodies in contact reach when they have the same temperature: heat no longer flows between them.", "temperature");
   G("calorie|calories|kilocalorie|thermochemical calorie", "An old unit of heat, about the energy that warms one gram of water by one degree; the thermochemical calorie is exactly 4.184 J, and a food Calorie is a kilocalorie.", "specific-heat");
   G("Dulong–Petit law|Dulong-Petit law|law of Dulong and Petit", "The rule (1819) that most solid elements need about 25 J per mole to warm by one kelvin (three times the gas constant), so specific heat times molar mass is nearly constant.", "specific-heat");
   G("method of mixtures", "Measuring a specific heat by mixing a sample at one temperature with water at another in an insulated cup and reading the final temperature.", "specific-heat");
@@ -696,6 +696,39 @@
   G("speed of sound", "How fast sound travels: about 343 m/s in air at 20 °C, some 1480 m/s in water and almost 6000 m/s in steel.", "sound-waves");
   G("bulk modulus", "The resistance of a material to being squeezed: the extra pressure divided by the fraction by which the volume shrinks, in pascals.", "sound-waves");
   G("decibel|decibels", "The unit of sound level. Every 20 decibels more means a pressure swing ten times as large.", "sound-waves");
+
+  G("Doppler effect|Doppler shift|Doppler shifts", "The change in the frequency you receive when the source of a wave and you move towards each other (higher) or apart (lower); a car horn at 30 m/s goes from 482 to 405 Hz as it passes.", "doppler-effect");
+  G("Mach number", "The speed of an object divided by the speed of sound in the medium around it; above Mach 1 the flight is supersonic.", "doppler-effect");
+  G("shock wave|shock waves|Mach cone", "The thin front of suddenly higher pressure that forms when a source moves faster than its own waves; the crests pile up on a cone whose half-angle θ obeys sin θ = 1/M.", "doppler-effect");
+  G("sonic boom|sonic booms", "The bang heard on the ground when the shock cone of a supersonic aircraft sweeps over; it lasts as long as the flight stays supersonic, not just the moment it passes Mach 1.", "doppler-effect");
+  G("supersonic", "Faster than the speed of sound in the surrounding medium, so at a Mach number above 1.", "doppler-effect");
+
+  G("zeroth law of thermodynamics|zeroth law", "If two bodies are each in thermal equilibrium with a third, they are in equilibrium with each other; it is why a thermometer can compare temperatures.", "temperature");
+  G("thermometer|thermometers", "An instrument that reads its own temperature after it has come into thermal equilibrium with what it touches.", "temperature");
+  G("degree Celsius|degrees Celsius|Celsius scale", "The everyday temperature scale: water freezes at 0 °C and boils near 100 °C at normal air pressure; a step of 1 °C equals 1 K, and 0 °C = 273.15 K.", "temperature");
+  G("degree Fahrenheit|degrees Fahrenheit|Fahrenheit scale", "A temperature scale with degrees 5/9 the size of a kelvin, on which water freezes at 32 °F and boils at 212 °F.", "temperature");
+  G("absolute zero", "The lowest possible temperature, 0 K = −273.15 °C, where the jiggling energy of particles is as small as it can be.", "temperature");
+  G("equipartition of energy|equipartition theorem|equipartition", "In thermal equilibrium every independent way a particle can move carries on average an energy ½kT; a gas atom moving in three directions has 3/2 kT.", "temperature");
+
+  G("latent heat|latent heats", "The energy per kilogram a substance takes in to change phase (melt or boil) without changing its temperature, and gives back when it freezes or condenses.", "latent-heat");
+  G("latent heat of fusion|heat of fusion|enthalpy of fusion", "The energy needed to melt one kilogram (or one mole) of a solid at its melting point: 334 kJ/kg, or 6.01 kJ/mol, for ice.", "latent-heat");
+  G("latent heat of vaporisation|latent heat of vaporization|heat of vaporisation|heat of vaporization|enthalpy of vaporisation|enthalpy of vaporization", "The energy needed to turn one kilogram (or one mole) of liquid into vapour at its boiling point: 2257 kJ/kg, or 40.7 kJ/mol, for water at 100 °C.", "latent-heat");
+  G("phase change|phase changes|phase transition|phase transitions", "A change between solid, liquid and gas (melting, freezing, boiling, condensing, sublimation); at fixed pressure it happens at one temperature while latent heat goes in or out.", "latent-heat");
+  G("sensible heat", "Heat that changes the temperature of a body, as opposed to latent heat, which changes its phase.", "latent-heat");
+  G("heating curve", "A graph of temperature against time (or energy added) for a substance heated steadily; it rises while one phase warms and is flat during each phase change.", "latent-heat");
+
+  G("Maxwell–Boltzmann distribution|Maxwell-Boltzmann distribution|Maxwell–Boltzmann speed distribution|Maxwell-Boltzmann speed distribution|Maxwell distribution", "The spread of molecular speeds in a gas in thermal equilibrium, f(v) ∝ v² e^(−mv²/2kT): it rises from zero, peaks at √(2kT/m) and has a long tail of fast molecules.", "maxwell-boltzmann");
+  G("most probable speed", "The peak of the Maxwell–Boltzmann curve, √(2kT/m): 422 m/s for nitrogen at 300 K.", "maxwell-boltzmann");
+  G("Boltzmann factor", "The factor e^(−E/kT) by which a state of energy E is less likely than a state of zero energy in thermal equilibrium at temperature T.", "maxwell-boltzmann");
+  G("H-theorem", "Boltzmann's 1872 proof that collisions drive any distribution of molecular velocities towards the Maxwell–Boltzmann distribution, the first molecular view of the second law.", "maxwell-boltzmann");
+
+  G("Brownian motion", "The endless jiggling of small grains in a liquid or gas, caused by uneven kicks from the molecules around them; Einstein's theory of it (1905) and Perrin's measurements proved that atoms are real.", "diffusion-random-walk");
+  G("random walk|random walks", "A path made of steps in random directions, each independent of the last; after N steps the typical distance from the start is only √N steps.", "diffusion-random-walk");
+  G("diffusion coefficient|diffusion coefficients|diffusion constant|diffusivity", "The constant D in ⟨x²⟩ = 2Dt that says how fast particles spread by random motion, in m²/s; about 5 × 10⁻¹⁰ m²/s for sugar in water.", "diffusion-random-walk");
+  G("mean square displacement|mean squared displacement", "The average of the squared distance particles have moved from their start; for diffusion it grows in proportion to time.", "diffusion-random-walk");
+  G("Einstein relation|Stokes–Einstein relation|Stokes-Einstein relation", "D = kT/(6πηr): the diffusion coefficient of a sphere of radius r in a liquid of viscosity η at temperature T.", "diffusion-random-walk");
+  G("Fick's law|Fick's laws|Fick's first law", "A dissolved substance flows from high to low concentration at a rate proportional to the concentration gradient, with the diffusion coefficient as the constant (Fick, 1855).", "diffusion-random-walk");
+  G("diffusion", "The spreading of particles by their random thermal motion, from where they are concentrated to where they are not; the spread grows as the square root of time.", "diffusion-random-walk");
 
   window.GLOSSARY = out;
 })();
