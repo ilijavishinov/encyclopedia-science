@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heat engines, refrigerators and the Carnot limit</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="heat-engines-carnot">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A water wheel only turns when water falls from a high pond to a low one, and the bigger the drop, the more work each litre can give. Sadi Carnot pictured heat the same way: an engine makes work only while heat "falls" from something hot to something cold. A steam engine takes heat from its fire, turns part of it into motion and has to throw the rest away into the cooler air or a river. That leftover is not a design flaw that better engineering could remove. Even a perfect, frictionless engine must dump some heat, and the share it can turn into work depends only on how hot the hot side is and how cold the cold side is. Run the same machine backwards, putting work in, and it carries heat from cold to hot: that is a refrigerator or a heat pump.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The gas in the cylinder touches the hot reservoir and expands at its temperature $T_h$, taking in heat $Q_h$ and pushing the piston out.</li>
+    <li>Cut off from the heat, the gas keeps expanding on its own (adiabatically) and cools until it reaches the cold temperature $T_c$.</li>
+    <li>Now the piston must push the gas back. Touching the cold reservoir, the gas is squeezed at $T_c$ and gives heat $Q_c$ away. Squeezing cold gas takes less work than the hot gas gave.</li>
+    <li>A last adiabatic squeeze heats the gas back to $T_h$ and closes the loop. The gas is back where it started, so the net work equals $Q_h - Q_c$, the area inside the loop on the pressure–volume diagram.</li>
+    <li>The gas took in entropy $Q_h/T_h$ on the hot side and must hand at least as much to the cold side, $Q_c/T_c \ge Q_h/T_h$. So the efficiency can never beat $1 - T_c/T_h$, the Carnot limit.</li>
+    <li>Run the loop backwards and work goes in while heat $Q_c$ is lifted out of the cold side and $Q_h = Q_c + W$ is delivered to the hot side: a refrigerator or a heat pump.</li>
+  </ol>
+</div>
+<h2>Carnot (1824): the motive power of fire</h2>
+<p>By 1824 steam engines were pumping mines and driving mills across Britain, but nobody knew how good an engine could possibly be. A young French engineer, Sadi Carnot, asked the question in general: for any engine, using any working substance, what is the most work a given amount of heat can give? His short book <i>Réflexions sur la puissance motrice du feu</i> answered with an idealised, perfectly reversible cycle, now called the Carnot cycle, and showed that no engine working between the same two temperatures can do better. He still thought of heat as a fluid, "caloric", that is conserved, and his book was hardly read until Émile Clapeyron redrew it on a pressure–volume diagram in 1834 (see <a href="../../05-heat-thermodynamics/pv-processes/index.html">PV diagrams</a>).</p>
+<p>William Thomson (later Lord Kelvin) used Carnot's result in 1848 to define an absolute temperature scale that does not depend on any particular thermometer substance; the kelvin of today's <a href="../../05-heat-thermodynamics/temperature/index.html">temperature</a> scale descends from it. Rudolf Clausius (1850) and Thomson (1851) then combined Carnot's idea with the <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">first law</a>: heat is not conserved, part of it really becomes work, but a share must always flow on to the cold side. This is one form of the <a href="../../05-heat-thermodynamics/entropy-second-law/index.html">second law of thermodynamics</a>. In 1852 Thomson also proposed running the cycle backwards to warm buildings, the first description of a heat pump.</p>
+<h2>The bookkeeping of a cycle</h2>
+$$ W = Q_h - Q_c $$
+<span class="fx"><b>In words:</b> after one full cycle the gas is back in its starting state, so its internal energy has not changed. By the first law, the heat it took in minus the heat it gave out must have left as work. On a pressure–volume diagram that net work is the area enclosed by the loop: the expansion strokes give work (area under the upper curve), the compression strokes take some back (area under the lower curve).<span class="sym">$W$ — net work done by the engine per cycle (J); $Q_h$ — heat taken from the hot reservoir (J); $Q_c$ — heat given to the cold reservoir (J)</span></span>
+$$ \eta = \frac{W}{Q_h} = 1 - \frac{Q_c}{Q_h} \;\le\; \eta_{\text{Carnot}} = 1 - \frac{T_c}{T_h} $$
+<span class="fx"><b>In words:</b> the efficiency is the share of the heat that becomes work. The heat taken in at $T_h$ brings entropy $Q_h/T_h$ into the gas, and the gas must get rid of it to return to its start, so it gives the cold side at least that much entropy, $Q_c/T_c \ge Q_h/T_h$. This gives $Q_c/Q_h \ge T_c/T_h$ and the limit. The equals sign holds only for a perfectly reversible engine. Temperatures must be absolute (kelvins): an engine between 600 K and 300 K can reach at most 50 %, one between 100 °C and 20 °C at most 21 %.<span class="sym">$\eta$ — efficiency (a fraction, often written in %); $T_h$, $T_c$ — absolute temperatures of the hot and cold reservoirs (K)</span></span>
+$$ \mathrm{COP}_{\text{heat pump}} = \frac{Q_h}{W} \le \frac{T_h}{T_h - T_c}, \qquad \mathrm{COP}_{\text{fridge}} = \frac{Q_c}{W} \le \frac{T_c}{T_h - T_c} $$
+<span class="fx"><b>In words:</b> backwards, the useful output is heat, so the measure is the coefficient of performance: heat delivered (heat pump) or heat removed (refrigerator) per joule of work. It is usually bigger than 1, because the machine moves heat rather than making it. The smaller the temperature lift $T_h - T_c$, the better: an ideal heat pump moving heat from 0 °C outdoors (273 K) into 35 °C floor heating (308 K) could deliver 8.8 J of heat per joule of electricity. Real heat pumps reach about 3 to 4 under such conditions, because their heat exchangers need temperature differences to work and their compressors have losses.<span class="sym">COP — coefficient of performance (no unit)</span></span>
+<p>Real engines fall well short of the limit. A steam power station heating steam to about 840 K and cooling it near 300 K has a Carnot limit near 64 %, but reaches roughly 40 %. A car's petrol engine converts about a quarter to a third of its fuel's energy into work at its best. Every real engine also loses heat through friction and through heat flowing across finite temperature differences, which is exactly what the reversible Carnot cycle avoids, and also why a reversible engine would run infinitely slowly. Refrigerators and heat pumps in practice evaporate a fluid on the cold side and condense it on the hot side, carrying the <a href="../../05-heat-thermodynamics/latent-heat/index.html">latent heat</a> of the phase change rather than heating and cooling a gas.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"A good enough engine could turn all of its heat into work."</b> No engine running in a cycle can. The Carnot limit holds even for an engine with no friction and no leaks; only a colder cold side or a hotter hot side raises it.</li>
+  <li><b>"A heat pump that gives out 3 J of heat for 1 J of electricity breaks energy conservation."</b> It does not create the extra 2 J. It lifts them from the cold outdoor air, and $Q_h = Q_c + W$ balances exactly.</li>
+  <li><b>"Leaving the fridge door open cools the kitchen."</b> The fridge moves heat from its inside to the coils at its back, both in the same kitchen, and adds its own work as heat. With the door open, the kitchen slowly warms up.</li>
+  <li><b>"Efficiency limits are about wasted energy."</b> The energy is all still there; the first law is never broken. What is limited is how much of the heat can become work, and that is the second law.</li>
+</ul></div>
+<p><b>About the lab.</b> The working gas is 0.1 mol of helium, an ideal monatomic gas ($C_V = \tfrac32 R$, $\gamma = 5/3$, $R = 8.314\,462\,618\,\mathrm{J/(mol\,K)}$), and every stroke is quasi-static and frictionless. Every cycle starts at 1 litre. The Carnot cycle uses two isotherms and two adiabats. The Stirling cycle swaps the adiabats for constant-volume strokes; here it has no regenerator (a heat store that would recycle the heat of those strokes internally), so its constant-volume heating draws on the hot reservoir while the gas is colder than it. The Otto cycle, the idealised petrol engine, uses two adiabats and two constant-volume strokes, and takes its heat in a burst from the hot side at temperatures between the end of compression and $T_h$. The volume ratio is the Carnot and Stirling isothermal expansion ratio, and the Otto compression ratio; the Otto ratio is capped so that the compressed gas stays colder than $T_h$. The reversed cycle is shown for the Carnot cycle only. The entropy readout adds the entropy changes of the two reservoirs over one cycle.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (Carnot engine between 600 K and 300 K, volume ratio 2): the gas takes in $Q_h = 345.8$ J, gives out $Q_c = 172.9$ J and does $W = 172.9$ J, so $\eta = 50.0\,\%$, exactly the Carnot limit. The reservoirs' entropy change is 0.000 J/K.</li>
+  <li>Set the volume ratio to 4: the loop gets wider and the work doubles to 345.8 J, but the efficiency stays 50.0 %. Then raise $T_h$ to 900 K: the efficiency rises to 66.7 %. Only the temperatures matter.</li>
+  <li>Back at 600 K and ratio 2, choose the Stirling engine: the same work, 172.9 J, but it needs 720.0 J of heat, so $\eta = 24.0\,\%$, and the reservoirs gain 0.624 J/K of entropy. The Otto engine gives 37.0 % (57.1 J of work from 154.4 J).</li>
+  <li>Choose the reversed Carnot cycle and set $T_h = 310$ K and $T_c = 275$ K (a warm room and a cold outdoors): the COP as a heat pump is 8.86 and as a refrigerator 7.86. Lower $T_c$ to 200 K and the heat-pump COP falls to 2.82.</li>
+</ul></div>
+<div class="refs">References: S. Carnot, "Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance" (Bachelier, Paris, 1824); É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", Journal de l'École polytechnique 14 (1834); W. Thomson, "On an absolute thermometric scale founded on Carnot's theory of the motive power of heat", Philosophical Magazine 33, 313–317 (1848); W. Thomson, "On the economy of the heating or cooling of buildings by means of currents of air", Proceedings of the Philosophical Society of Glasgow 3, 269–272 (1852); R. Clausius, Annalen der Physik 79 (1850); OpenStax, "University Physics Volume 2", chapter 4 (sections 4.2 to 4.5: heat engines, refrigerators and heat pumps, the Carnot cycle) (2016); D. V. Schroeder, "An Introduction to Thermal Physics" (Addison-Wesley, 2000), chapter 4; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RG = 8.314462618, NMOL = 0.1, CV = 1.5 * RG, GAM = 5 / 3, VA = 1, SEGT = 1.5;   // J/(mol K), mol, J/K, -, litres, s per stroke
+const P = new L.Plot("#c", { height: 320, xlim: [0, 10], ylim: [0, 600], pad: { l: 52, r: 14, t: 14, b: 40 } });
+const E = new L.Plot("#c2", { height: 270, xlim: [0, 10], ylim: [0, 10], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const ui = L.controls("#ctl", {
+  cyc: { type: "select", label: "cycle", options: { carnot: "Carnot engine: 2 isotherms + 2 adiabats", stirling: "Stirling engine (no regenerator): 2 isotherms + 2 constant-volume", otto: "Otto engine (petrol engine): 2 adiabats + 2 constant-volume", rev: "Carnot cycle reversed: refrigerator / heat pump" }, value: "carnot" },
+  Th: { label: "hot reservoir $T_h$", min: 250, max: 1200, step: 5, value: 600, fmt: (v) => v + " K" },
+  Tc: { label: "cold reservoir $T_c$", min: 200, max: 400, step: 5, value: 300, fmt: (v) => v + " K" },
+  r: { label: "volume ratio (Otto: compression ratio)", min: 1.2, max: 6, step: 0.1, value: 2, fmt: (v) => (+v).toFixed(1) },
+  btns: { type: "buttons", items: [{ label: "▶ Run the cycle", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+// one stroke from (Va, Ta) to (Vb, Tb): kind iso | adi | cho; returns points (V in L, p in kPa), heat into the gas and work by the gas (J)
+function stroke(kind, Va, Ta, Vb, Tb, name) {
+  const pts = L.range(61).map((i) => { const u = i / 60; let V = Va + (Vb - Va) * u, T;
+    if (kind === "iso") T = Ta; else if (kind === "adi") T = Ta * Math.pow(Va / V, GAM - 1); else { V = Va; T = Ta + (Tb - Ta) * u; }
+    return [V, NMOL * RG * T / (V / 1000) / 1000, T]; });
+  const W = kind === "iso" ? NMOL * RG * Ta * Math.log(Vb / Va) : kind === "adi" ? -NMOL * CV * (Tb - Ta) : 0;
+  const Q = kind === "iso" ? W : kind === "cho" ? NMOL * CV * (Tb - Ta) : 0;
+  return { kind, pts, Q, W, name, Ta, Tb };
+}
+function cycle() {
+  const kind = ui.v.cyc, Tc = ui.v.Tc, Th = Math.max(ui.v.Th, Tc + 10), note = [];
+  if (ui.v.Th < Tc + 10) note.push("hot side raised to " + Th + " K: it must be hotter than the cold side");
+  let r = ui.v.r; const k = Math.pow(Th / Tc, 1 / (GAM - 1));   // volume factor of an adiabat from Th down to Tc
+  let S, lab;
+  if (kind === "carnot" || kind === "rev") {
+    const A = [VA, Th], B = [VA * r, Th], C = [VA * r * k, Tc], D = [VA * k, Tc];
+    S = [stroke("iso", ...A, ...B, "isothermal expansion at the hot temperature"), stroke("adi", ...B, ...C, "adiabatic expansion"), stroke("iso", ...C, ...D, "isothermal compression at the cold temperature"), stroke("adi", ...D, ...A, "adiabatic compression")];
+    lab = [A, B, C, D];
+    if (kind === "rev") { S = [stroke("adi", ...A, ...D, "adiabatic expansion down to the cold temperature"), stroke("iso", ...D, ...C, "isothermal expansion: heat taken from the cold side"), stroke("adi", ...C, ...B, "adiabatic compression up to the hot temperature"), stroke("iso", ...B, ...A, "isothermal compression: heat given to the hot side")]; }
+  } else if (kind === "stirling") {
+    const A = [VA, Th], B = [VA * r, Th], C = [VA * r, Tc], D = [VA, Tc];
+    S = [stroke("iso", ...A, ...B, "isothermal expansion at the hot temperature"), stroke("cho", ...B, ...C, "cooling at constant volume"), stroke("iso", ...C, ...D, "isothermal compression at the cold temperature"), stroke("cho", ...D, ...A, "heating at constant volume")];
+    lab = [A, B, C, D];
+  } else {
+    const rmax = Math.pow(Th / Tc, 1 / (GAM - 1));
+    if (r > 0.95 * rmax) { r = Math.floor(0.95 * rmax * 10) / 10; note.push("compression ratio capped at " + r.toFixed(1) + " so the compressed gas stays colder than the hot side"); }
+    const A = [VA * r, Tc], B = [VA, Tc * Math.pow(r, GAM - 1)], C = [VA, Th], D = [VA * r, Th * Math.pow(r, 1 - GAM)];
+    S = [stroke("adi", ...A, ...B, "adiabatic compression"), stroke("cho", ...B, ...C, "heating at constant volume (combustion)"), stroke("adi", ...C, ...D, "adiabatic expansion (power stroke)"), stroke("cho", ...D, ...A, "cooling at constant volume (exhaust)")];
+    lab = [A, B, C, D];
+  }
+  const Qin = L.sum(S.map((s) => Math.max(0, s.Q))), Qout = -L.sum(S.map((s) => Math.min(0, s.Q))), W = L.sum(S.map((s) => s.W));
+  const rev = kind === "rev", Qh = rev ? Qout : Qin, Qc = rev ? Qin : Qout;
+  const dS = rev ? Qh / Th - Qc / Tc : Qc / Tc - Qh / Th;
+  return { S, lab, Th, Tc, r, Qh, Qc, W, rev, dS, note, eta: W / Qh, etaC: 1 - Tc / Th, copH: Qh / -W, copF: Qc / -W, copHC: Th / (Th - Tc), copFC: Tc / (Th - Tc) };
+}
+let st = null;
+function init() { st = { u: 0, run: false }; }
+const toneOf = (s, rev) => (s.Q > 1e-9 ? (rev ? "s1" : "s2") : s.Q < -1e-9 ? (rev ? "s2" : "s1") : "s7");
+function fillPoly(pl, pts, col, a) { const c = pl.ctx; c.save(); c.globalAlpha = a; c.fillStyle = col; c.beginPath(); pts.forEach(([x, y], i) => (i ? c.lineTo(pl.X(x), pl.Y(y)) : c.moveTo(pl.X(x), pl.Y(y)))); c.closePath(); c.fill(); c.restore(); }
+function draw() {
+  const cy = cycle(), all = cy.S.flatMap((s) => s.pts), cur = Math.floor(st.u) % 4, fr = st.u - Math.floor(st.u);
+  const vmax = Math.max(...all.map((q) => q[0])), pmax = Math.max(...all.map((q) => q[1]));
+  P.setLimits([0, Math.ceil(vmax * 1.12)], [0, Math.ceil(pmax * 1.12 / 50) * 50]);
+  P.clear().axes({ xlabel: "volume V (litres)", ylabel: "pressure p (kPa)" });
+  fillPoly(P, all, L.col("s3"), 0.22);
+  cy.S.forEach((s, i) => P.polyline(s.pts, { color: L.col(toneOf(s, cy.rev)), width: st.run && i === cur ? 4.5 : 2.5 }));
+  cy.S.forEach((s) => { const m = s.pts[30], n = s.pts[34]; P.arrow(m[0], m[1], n[0], n[1], { color: L.col("ink2"), width: 1.5, head: 9 }); });
+  cy.lab.forEach(([V, T], i) => { const p = NMOL * RG * T / (V / 1000) / 1000; P.dot(V, p, { r: 4, color: L.col("ink") }); P.text("ABCD"[i] + "  " + T.toFixed(0) + " K", V, p, { size: 11, weight: "bold", color: L.col("ink"), dx: 8, dy: -10 }); });
+  const cx = P.xlim[1] * 0.5, cyy = P.ylim[1] * 0.85;
+  P.text((cy.W > 0 ? "net work by the gas = " : "net work put in = ") + Math.abs(cy.W).toFixed(1) + " J (enclosed area)", P.xlim[1] * 0.97, cyy, { size: 12, weight: "bold", color: L.col("ink"), align: "right" });
+  if (st.run) { const s = cy.S[cur], q = s.pts[Math.round(fr * 60)]; P.dot(q[0], q[1], { r: 7, color: L.col(toneOf(s, cy.rev)) }); P.text(s.name, P.xlim[1] * 0.97, P.ylim[1] * 0.75, { size: 11.5, color: L.col("ink2"), align: "right" }); }
+  // energy flow diagram
+  E.clear();
+  const qmax = Math.max(cy.Qh, cy.Qc, Math.abs(cy.W)), wpx = (q) => 3 + 15 * Math.abs(q) / qmax, ex = 3.2;
+  const act = st.run ? cy.S[cur] : null, hotOn = act && act.Q !== 0 && toneOf(act, cy.rev) === "s2", coldOn = act && act.Q !== 0 && toneOf(act, cy.rev) === "s1";
+  E.rect(0.4, 8.3, 6.0, 9.8, { fill: L.col("s8"), alpha: hotOn ? 0.5 : 0.25, stroke: L.col("s8"), width: 1.5 });
+  E.text("hot reservoir  " + cy.Th + " K", ex, 9.05, { size: 12.5, weight: "bold", color: L.col("ink"), align: "center" });
+  E.rect(0.4, 0.2, 6.0, 1.7, { fill: L.col("s1"), alpha: coldOn ? 0.5 : 0.25, stroke: L.col("s1"), width: 1.5 });
+  E.text("cold reservoir  " + cy.Tc + " K", ex, 0.95, { size: 12.5, weight: "bold", color: L.col("ink"), align: "center" });
+  const up = cy.rev;
+  E.dot(ex, 5, { r: 26, color: L.col("neutral"), stroke: L.col("ink2") });
+  E.arrow(ex, up ? 6.1 : 8.25, ex, up ? 8.25 : 6.1, { color: L.col("s2"), width: wpx(cy.Qh), head: 10 + wpx(cy.Qh) * 1.5 });
+  E.arrow(ex, up ? 1.75 : 3.9, ex, up ? 3.9 : 1.75, { color: L.col("s1"), width: wpx(cy.Qc), head: 10 + wpx(cy.Qc) * 1.5 });
+  E.arrow(up ? 6.0 : ex + 0.9, 5, up ? ex + 0.9 : 6.0, 5, { color: L.col("s3"), width: wpx(cy.W), head: 10 + wpx(cy.W) * 1.5 });
+  E.text(up ? "pump" : "engine", ex, 5, { size: 11.5, weight: "bold", color: L.col("ink"), align: "center" });
+  E.text("heat " + cy.Qh.toFixed(1) + " J", ex + 0.35, 7.2, { size: 12, color: L.col("ink") });
+  E.text("heat " + cy.Qc.toFixed(1) + " J", ex + 0.35, 2.8, { size: 12, color: L.col("ink") });
+  E.text("work " + Math.abs(cy.W).toFixed(1) + " J", 4.8, 5.85, { size: 12, color: L.col("ink"), align: "center" });
+  // efficiency or COP against its limit
+  const bx = 7.0, top = 8.0, base = 1.6;
+  const vals = up ? [["COP heat pump", cy.copH, cy.copHC], ["COP fridge", cy.copF, cy.copFC]] : [["efficiency", cy.eta, cy.etaC]];
+  const vmx = up ? Math.max(...vals.map((v) => v[2])) * 1.15 : 1;
+  E.line([bx - 0.2, 9.9], [base, base], { color: L.col("axis"), width: 1.2 });
+  vals.forEach(([lb, v, lim], i) => { const x = bx + i * 1.45, h = (top - base) * v / vmx, hl = (top - base) * lim / vmx;
+    E.rect(x, base, x + 1.0, base + h, { fill: L.col("s3"), alpha: 0.85 });
+    E.line([x - 0.15, x + 1.15], [base + hl, base + hl], { color: L.col("ink"), width: 2, dash: [4, 3] });
+    E.text(up ? v.toFixed(2) : (100 * v).toFixed(1) + " %", x + 0.5, base + h + 0.45, { size: 11.5, weight: "bold", color: L.col("ink"), align: "center" });
+    E.text(lb, x + 0.5, base - 0.45, { size: 10.5, color: L.col("ink2"), align: "center" }); });
+  E.text("dashed: Carnot limit", bx + (up ? 1.2 : 0.5), 9.5, { size: 10.5, color: L.col("ink2"), align: "center" });
+  const ro = { [up ? "heat given to the hot side" : "heat from the hot side"]: cy.Qh.toFixed(1) + " J", [up ? "heat taken from the cold side" : "heat to the cold side"]: cy.Qc.toFixed(1) + " J", [up ? "work put in W" : "net work W"]: Math.abs(cy.W).toFixed(1) + " J" };
+  if (up) { ro["COP heat pump"] = cy.copH.toFixed(2) + " (limit " + cy.copHC.toFixed(2) + ")"; ro["COP refrigerator"] = cy.copF.toFixed(2) + " (limit " + cy.copFC.toFixed(2) + ")"; }
+  else { ro["efficiency η"] = (100 * cy.eta).toFixed(1) + " %"; ro["Carnot limit 1 − Tc/Th"] = (100 * cy.etaC).toFixed(1) + " %"; }
+  ro["entropy change of the reservoirs"] = (Math.abs(cy.dS) < 5e-4 ? 0 : cy.dS).toFixed(3) + " J/K";
+  ro["first-law check: heat in − heat out − work"] = L.fmt(Math.abs(cy.Qh - cy.Qc - (up ? -cy.W : cy.W)) < 1e-9 ? 0 : cy.Qh - cy.Qc - (up ? -cy.W : cy.W), 6) + " J";
+  if (cy.note.length) ro["note"] = cy.note.join("; ");
+  L.readout("#ro", ro);
+}
+P.ondraw = draw; E.ondraw = draw;
+L.legend("#leg", [{ label: "heat exchanged with the hot side", color: L.col("s2"), kind: "line" }, { label: "heat exchanged with the cold side", color: L.col("s1"), kind: "line" }, { label: "adiabatic: no heat", color: L.col("s7"), kind: "line" }, { label: "net work (area)", color: L.col("s3"), kind: "box" }]);
+const loop = L.loop((dt) => { st.run = true; st.u += dt / SEGT; if (st.u >= 8) { st.u = 0; st.run = false; draw(); return false; } draw(); });
+L.playButton(ui.els.play, loop, ["▶ Run the cycle", "⏸ Pause"]);
+
+// mechanism flow: the Carnot engine of the lab's defaults, 600 K and 300 K, volume ratio 2
+(() => {
+  const Th = 600, Tc = 300, k = Math.pow(2, 1.5), V = [1, 2, 2 * k, k], T = [Th, Th, Tc, Tc];
+  const pk = (v, t) => NMOL * RG * t / (v / 1000) / 1000, Qh = NMOL * RG * Th * Math.log(2), Qc = NMOL * RG * Tc * Math.log(2), Wad = NMOL * CV * (Th - Tc);
+  const S = [stroke("iso", V[0], Th, V[1], Th), stroke("adi", V[1], Th, V[2], Tc), stroke("iso", V[2], Tc, V[3], Tc), stroke("adi", V[3], Tc, V[0], Th)];
+  const tone = ["s2", "s7", "s1", "s7"];
+  const map = (g) => { const x0 = g.W * 0.5, x1 = g.W - 16, y0 = g.H - 38, y1 = 20, X = (v) => x0 + (x1 - x0) * v / 6.5, Y = (p) => y0 - (y0 - y1) * p / 540;
+    g.line([[x0, y1], [x0, y0], [x1, y0]], { color: "axis", lw: 1.2 });
+    [0, 2, 4, 6].forEach((v) => g.text(X(v), y0 + 10, String(v), { size: 10.5, color: "ink2" })); [0, 200, 400].forEach((p) => g.text(x0 - 5, Y(p), String(p), { size: 10.5, color: "ink2", align: "right" }));
+    g.text((x0 + x1) / 2, y0 + 24, "volume (litres)", { size: 10.5, color: "ink2" }); g.text(x0 + 4, y1 - 8, "p (kPa)", { size: 10.5, color: "ink2", align: "left" });
+    return { X, Y }; };
+  const loopDraw = (g, A, upto, frac, o = {}) => {
+    if (o.fill) g.line(S.flatMap((s) => s.pts).map((q) => [A.X(q[0]), A.Y(q[1])]), { color: "s3", lw: 0.5, fill: g.a("s3", 0.25 * o.fill), close: true });
+    S.forEach((s, i) => { if (i > upto) return; const n = i < upto ? 60 : Math.round(60 * frac); g.line(s.pts.slice(0, n + 1).map((q) => [A.X(q[0]), A.Y(q[1])]), { color: tone[i], lw: i === upto && !o.all ? 3.5 : 2.2 }); });
+    "ABCD".split("").forEach((c, i) => { if (i <= upto + (frac >= 1 ? 1 : 0) || o.all) { g.dot(A.X(V[i]), A.Y(pk(V[i], T[i])), 3.5, { tone: "ink" }); g.text(A.X(V[i]) + 8, A.Y(pk(V[i], T[i])) - 9, c, { size: 11, bold: true, align: "left" }); } });
+    if (!o.all && upto < 4) { const q = S[upto].pts[Math.round(60 * frac)]; g.dot(A.X(q[0]), A.Y(q[1]), 6, { tone: tone[upto] }); }
+  };
+  const res = (g, hot, cold, qh, qc, w, rev) => {   // reservoirs and the engine on the left
+    const x = 18, w0 = g.W * 0.4, cx = x + w0 / 2;
+    g.box(x, 14, w0, 34, { tone: "s8", text: "hot  600 K", size: 12, glow: hot ? 1 : 0, alpha: 1 });
+    g.box(x, g.H - 48, w0, 34, { tone: "s1", text: "cold  300 K", size: 12, glow: cold ? 1 : 0 });
+    g.dot(cx, g.H / 2, 24, { tone: "neutral", stroke: "ink2" }); g.text(cx, g.H / 2, rev ? "pump" : "gas", { size: 11.5, bold: true });
+    if (qh) g.arrow(cx, rev ? g.H / 2 - 26 : 50, cx, rev ? 50 : g.H / 2 - 26, { color: "s2", lw: 4, p: qh, head: 10 });
+    if (qc) g.arrow(cx, rev ? g.H - 50 : g.H / 2 + 26, cx, rev ? g.H / 2 + 26 : g.H - 50, { color: "s1", lw: 4, p: qc, head: 10 });
+    if (w) g.arrow(rev ? x + w0 + 6 : cx + 26, g.H / 2, rev ? cx + 26 : x + w0 + 6, g.H / 2, { color: "s3", lw: 4, p: w, head: 10 });
+    return cx;
+  };
+  const steps = [
+    { how: 0, title: "Take heat from the hot side", dur: 4,
+      text: "Touching the 600 K reservoir, 0.1 mol of helium expands from 1 to 2 litres at constant temperature. It takes in $Q_h = nRT_h\\ln 2 = 345.8$ J and does the same amount of work on the piston.",
+      draw(g, p) { const A = map(g); loopDraw(g, A, 0, p); const cx = res(g, true, false, p, 0, 0); g.chip(cx + 30, 72, "heat in " + (Qh * p).toFixed(1) + " J", { tone: "s2", align: "left" }); } },
+    { how: 1, title: "Expand alone and cool", dur: 4,
+      text: "Insulated now, the gas keeps expanding from 2 to 5.66 litres. With no heat coming in, the work it does, 374.2 J, comes out of its internal energy, and it cools from 600 K to 300 K.",
+      draw(g, p) { const A = map(g); loopDraw(g, A, 1, p); res(g, false, false, 0, 0, 0); g.chip(g.W * 0.2 + 18, g.H / 2 + 44, "T = " + (Th * Math.pow(2 / (2 + (2 * k - 2) * p), 2 / 3)).toFixed(0) + " K", { tone: "s7" }); } },
+    { how: 2, title: "Squeeze it cold", dur: 4,
+      text: "Touching the 300 K reservoir, the gas is pushed back from 5.66 to 2.83 litres. Compressing cold gas is easier: it takes only 172.9 J of work, which leaves as heat $Q_c = 172.9$ J into the cold side.",
+      draw(g, p) { const A = map(g); loopDraw(g, A, 2, p); const cx = res(g, false, true, 0, p, 0); g.chip(cx + 30, g.H - 72, "heat out " + (Qc * p).toFixed(1) + " J", { tone: "s1", align: "left" }); } },
+    { how: 3, title: "Close the loop: net work", dur: 4.5,
+      text: "An insulated squeeze heats the gas back to 600 K at 1 litre, taking the 374.2 J of step 2 back. Net: $W = Q_h - Q_c = 345.8 - 172.9 = 172.9$ J, the area inside the loop.",
+      draw(g, p) { const A = map(g); const a = g.seg(p, 0, 0.6); loopDraw(g, A, a < 1 ? 3 : 4, a, { fill: g.seg(p, 0.6, 1), all: a >= 1 }); res(g, false, false, 0, 0, g.seg(p, 0.6, 1)); g.chip(A.X(3.4), A.Y(170), "W = 172.9 J", { tone: "s3", alpha: g.seg(p, 0.7, 1) }); } },
+    { how: 4, title: "Why not all of it?", dur: 4.5,
+      text: "The gas took in entropy $Q_h/T_h = 345.8/600 = 0.576$ J/K and must hand it on: $Q_c/T_c = 172.9/300 = 0.576$ J/K. So $\\eta = 172.9/345.8 = 50\\,\\%$, exactly $1 - T_c/T_h$, and no engine between these temperatures can do better.",
+      draw(g, p) { const A = map(g); loopDraw(g, A, 4, 1, { fill: 1, all: true }); res(g, true, true, 1, 1, 1);
+        const bx = g.W * 0.2 + 18; g.chip(bx, g.H / 2 - 50, "in: 0.576 J/K", { tone: "s2", alpha: g.seg(p, 0, 0.3) }); g.chip(bx, g.H / 2 + 50, "out: 0.576 J/K", { tone: "s1", alpha: g.seg(p, 0.3, 0.6) }); g.chip(A.X(3.4), A.Y(470), "η = 50 % = 1 − 300/600", { tone: "s3", alpha: g.seg(p, 0.6, 1) }); } },
+    { how: 5, title: "Run it backwards", dur: 5,
+      text: "Reverse every stroke: now 172.9 J of work goes in, 172.9 J of heat is lifted out of the cold side and 345.8 J is delivered to the hot side. As a heat pump that is a COP of $345.8/172.9 = 2.0 = 600/(600-300)$.",
+      draw(g, p) { const A = map(g); loopDraw(g, A, 4, 1, { fill: 1, all: true });
+        S.forEach((s) => { const m = s.pts[34], n = s.pts[28]; g.arrow(A.X(m[0]), A.Y(m[1]), A.X(n[0]), A.Y(n[1]), { color: "ink", lw: 2, p: g.seg(p, 0, 0.3), head: 9 }); });
+        res(g, g.seg(p, 0.6, 1) > 0, g.seg(p, 0.3, 0.6) > 0, g.seg(p, 0.6, 1), g.seg(p, 0.3, 0.6), g.seg(p, 0, 0.3), true); } },
+  ];
+  L.flow({ title: "Watch one Carnot cycle", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+init(); draw();
+</script>
+</body></html>

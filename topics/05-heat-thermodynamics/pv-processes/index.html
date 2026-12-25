@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PV diagrams and thermodynamic processes</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="pv-processes">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>A gas in a cylinder is described by three numbers: how hard it pushes (pressure), how much room it takes (volume) and how hot it is (temperature). For an ideal gas they are tied together, so two of them fix the third. That means the whole state fits on a map with pressure up and volume across: a single dot. Anything you do to the gas, heating it, squeezing it, letting it push a piston out, moves the dot and draws a path. The shape of the path tells you what kind of change it was, and the area under it tells you how much work the gas did. Think of it as a route on a map, where the distance travelled depends on the road you took, not just on where you started and ended.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>The gas has a pressure $p$, a volume $V$ and a temperature $T$, tied by $pV = nRT$. So its state is one dot on a pressure–volume diagram, and $T$ can be read off from where the dot is.</li>
+    <li>Change the gas slowly and the dot traces a path. Keep $T$ fixed and the path is a hyperbola (isothermal). Keep $p$ fixed and it is flat (isobaric). Lock the piston and it is vertical (isochoric).</li>
+    <li>Each small move of the piston by $\mathrm{d}V$ takes work $p\,\mathrm{d}V$, so the work the gas does is the area under its path. An expanding gas does work; a gas being squeezed has work done on it.</li>
+    <li>The first law splits the heat: $Q = \Delta U + W$. The change $\Delta U$ depends only on the start and end temperatures, but $W$, and so $Q$, depend on the path.</li>
+    <li>Wrap the cylinder in insulation and no heat can flow (adiabatic). The work must come out of the internal energy, so an expanding gas cools and a squeezed gas heats up, and the path is steeper than an isotherm.</li>
+  </ol>
+</div>
+<h2>From the steam engine's indicator to Clapeyron's diagram</h2>
+<p>In 1796 James Watt's assistant John Southern built the "indicator": a small spring-loaded piston connected to the engine's cylinder, with a pencil that drew the steam pressure on a card that moved with the main piston. The closed loop on the card showed the engineers how much work each stroke did, and Watt's firm kept it a trade secret for years. In 1834 Émile Clapeyron took the same picture of pressure against volume and used it to explain Sadi Carnot's ideas about the most efficient possible engine (see <a href="../../05-heat-thermodynamics/heat-engines-carnot/index.html">heat engines and the Carnot limit</a>). Pressure–volume diagrams have been the language of engines, refrigerators and compressors ever since.</p>
+<p>The special adiabatic path has its own story. Isaac Newton calculated the speed of sound assuming the air stays at the same temperature as it is squeezed, and got a value about 15 % too low. Pierre-Simon Laplace (1816) saw that the squeezes in a sound wave are too fast for heat to flow, so they are adiabatic, and Siméon Denis Poisson (1823) wrote down the law $pV^\gamma = \text{constant}$ that fixed the <a href="../../04-fluids-oscillations-waves/sound-waves/index.html">speed of sound</a>.</p>
+<h2>The map and the area</h2>
+$$ pV = nRT $$
+<span class="fx"><b>In words:</b> the ideal gas law (see <a href="../../12-reactions-mole-solutions/gas-laws/index.html">gas laws</a> and <a href="../../05-heat-thermodynamics/kinetic-theory/index.html">kinetic theory</a>). For a fixed amount of gas, the product of pressure and volume is proportional to the absolute temperature. So every point on the diagram has its own temperature, and all points of equal temperature lie on a hyperbola $p = nRT/V$, an isotherm. Hotter isotherms lie further from the origin.<span class="sym">$p$ — pressure (Pa); $V$ — volume ($\mathrm{m^3}$; the lab shows litres, $1\,\mathrm{L} = 10^{-3}\,\mathrm{m^3}$); $n$ — amount of gas (mol); $R = 8.314\,462\,618\,\mathrm{J/(mol\,K)}$ — molar gas constant; $T$ — absolute <a href="../../05-heat-thermodynamics/temperature/index.html">temperature</a> (K)</span></span>
+$$ W = \int_{V_1}^{V_2} p\,\mathrm{d}V $$
+<span class="fx"><b>In words:</b> cut the path into thin vertical strips. Each strip is a small volume change $\mathrm{d}V$ at the pressure $p$ the gas has there, so it is a sliver of work $p\,\mathrm{d}V$, and the integral adds them all up: the work is the area under the path. Going right (expanding), $W$ is positive and the gas does work on the piston. Going left (being compressed), $W$ is negative. Going straight up or down, there is no area and no work. Two paths with the same ends can have very different areas, which is why work is not a property of the gas's state.<span class="sym">$W$ — work done <i>by</i> the gas (J); $V_1, V_2$ — start and end volumes ($\mathrm{m^3}$); $\mathrm{d}V$ — a tiny change of volume</span></span>
+<h2>Four standard paths</h2>
+<table>
+<tr><th>process</th><th>what stays fixed</th><th>work $W$ done by the gas</th><th>heat $Q$ put in</th></tr>
+<tr><td>isothermal</td><td>$T$</td><td>$nRT\ln(V_2/V_1)$</td><td>$Q = W$ (since $\Delta U = 0$)</td></tr>
+<tr><td>isobaric</td><td>$p$</td><td>$p\,(V_2 - V_1)$</td><td>$nC_p\,\Delta T$</td></tr>
+<tr><td>isochoric</td><td>$V$</td><td>0</td><td>$nC_V\,\Delta T$</td></tr>
+<tr><td>adiabatic</td><td>no heat flows</td><td>$-\Delta U = nC_V\,(T_1 - T_2)$</td><td>0</td></tr>
+</table>
+<p>In every row the <a href="../../05-heat-thermodynamics/first-law-thermodynamics/index.html">first law</a> holds, $Q = \Delta U + W$, with $\Delta U = nC_V\,\Delta T$ for an ideal gas whatever the path. Here $C_V = \tfrac32 R$ for a monatomic gas such as helium and $\tfrac52 R$ for a diatomic gas such as nitrogen or air near room temperature, and $C_p = C_V + R$.</p>
+$$ W_{\text{isothermal}} = nRT\,\ln\frac{V_2}{V_1} $$
+<span class="fx"><b>In words:</b> on an isotherm the pressure falls as the gas expands, $p = nRT/V$, so each extra litre gives less work than the one before; the area under a hyperbola grows like a logarithm. Doubling the volume always gives the same work, $nRT\ln 2$, whether it is from 1 to 2 litres or from 4 to 8. To keep the temperature fixed, heat must flow in from the surroundings exactly as fast as the gas spends it as work.<span class="sym">$\ln$ — natural logarithm; $T$ — the fixed temperature (K)</span></span>
+$$ pV^{\gamma} = \text{constant}, \qquad TV^{\gamma - 1} = \text{constant}, \qquad \gamma = \frac{C_p}{C_V} $$
+<span class="fx"><b>In words:</b> along an adiabat the pressure falls faster than along an isotherm, because the gas cools as it expands. The exponent $\gamma$ is the ratio of the two heat capacities: $5/3$ for a monatomic gas and $7/5$ for a diatomic one. The second form says the same in temperatures: halve the volume of a monatomic gas without letting heat in or out and its absolute temperature rises by $2^{2/3} = 1.59$ times.<span class="sym">$\gamma$ — adiabatic index or heat capacity ratio (no unit); $C_p$, $C_V$ — molar heat capacities at constant pressure and volume (J/(mol·K))</span></span>
+<p>Why does a squeezed gas heat up even though no heat goes in? Picture one molecule hitting a piston that is moving towards it: like a tennis ball off an approaching racket, it bounces back faster. Each bounce speeds up the molecules a little, so the whole <a href="../../05-heat-thermodynamics/maxwell-boltzmann/index.html">spread of molecular speeds</a> shifts upwards, and that is a higher temperature. A piston moving away slows them down. Bicycle pumps get warm for this reason, and diesel engines use it: they squeeze air to a small fraction of its volume (compression ratios of roughly 15 to 20), and it becomes hot enough to ignite the fuel sprayed into it without a spark plug. Air rising in the atmosphere expands as the pressure drops and cools for the same reason, which is why mountain tops are cold.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Adiabatic means the temperature stays the same."</b> It means no heat flows. With no heat, the temperature is exactly what <i>does</i> change: in the lab an adiabatic expansion from 2.5 to 5 litres cools helium from 300 K to 189 K.</li>
+  <li><b>"Isothermal means no heat flows."</b> The opposite: to stay at the same temperature while expanding, the gas must take in heat equal to all the work it does.</li>
+  <li><b>"The work depends only on where the gas starts and ends."</b> Work is an area under a path, and different paths between the same two states enclose different areas. Only $U$ (and $p$, $V$, $T$) belong to the state itself. This is what lets an engine run in a loop and still deliver net work.</li>
+</ul></div>
+<p><b>About the lab.</b> The cylinder holds 0.1 mol of an ideal gas, with $R = 8.314\,462\,618\,\mathrm{J/(mol\,K)}$ (CODATA 2022) and heat capacities that do not change with temperature. Every change is quasi-static: so slow that the gas always has one well-defined pressure and temperature. For the isothermal path the cylinder touches a large reservoir at $T_1$; for the adiabatic path it is perfectly insulated. The isochoric process ignores the end-volume slider and heats or cools the locked gas to the end temperature $T_2$. Real gases at high pressure and real, quick compressions deviate from these ideal paths.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Press ▶ with the defaults: helium expands at 300 K from 2.5 to 5 litres. The pressure halves from 99.8 to 49.9 kPa, $\Delta U = 0$ and the gas takes in exactly as much heat as it does work, $Q = W = 172.9$ J.</li>
+  <li>Switch to isobaric. The path is flat at 99.8 kPa and the area is larger, $W = 249.4$ J. The temperature doubles to 600 K, so $\Delta U = 374.2$ J and the heat needed is $Q = 623.6$ J.</li>
+  <li>Switch to adiabatic: $Q = 0$, the temperature falls to 189.0 K and the pressure to 31.4 kPa, and the work, $W = 138.5$ J, equals the drop in internal energy. Expanding from the same start to the same volume, the three paths give 249.4, 172.9 and 138.5 J.</li>
+  <li>Squeeze adiabatically from 10 to 1 litres: helium heats from 300 K to 1392.5 K, but air (diatomic) only to 753.6 K, because its molecules also spin and share the energy. Then choose isochoric and heat from 300 to 600 K: no area, $W = 0$, and all the heat, 374.2 J, goes into $U$ while the pressure doubles to 199.5 kPa.</li>
+</ul></div>
+<div class="refs">References: É. Clapeyron, "Mémoire sur la puissance motrice de la chaleur", Journal de l'École polytechnique 14, 153–190 (1834); S. D. Poisson, "Sur la chaleur des gaz et des vapeurs", Annales de chimie et de physique 23, 337–352 (1823); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 19 (the kinetic theory of gases: adiabatic expansion); OpenStax, "University Physics Volume 2", chapter 3 (sections 3.3 to 3.6: thermodynamic processes, heat capacities, adiabatic processes) (2016); D. V. Schroeder, "An Introduction to Thermal Physics" (Addison-Wesley, 2000), section 1.5; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const RG = 8.314462618, NMOL = 0.1, DUR = 3;   // J/(mol K), mol, seconds per run
+const KINDS = ["iso", "bar", "cho", "adi"], NAME = { iso: "isothermal", bar: "isobaric", cho: "isochoric", adi: "adiabatic" }, COL = { iso: "s1", bar: "s2", cho: "s5", adi: "s7" };
+const P = new L.Plot("#c", { height: 320, xlim: [0, 11], ylim: [0, 250], pad: { l: 52, r: 14, t: 12, b: 40 } });
+const Q = new L.Plot("#c2", { height: 220, xlim: [0, 10], ylim: [-1.3, 1.25], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const litres = (v) => (+v).toFixed(1) + " L";
+const ui = L.controls("#ctl", {
+  proc: { type: "select", label: "process", options: { iso: "isothermal: constant temperature", bar: "isobaric: constant pressure", cho: "isochoric: constant volume", adi: "adiabatic: no heat in or out" }, value: "iso" },
+  gas: { type: "select", label: "gas", options: { mono: "monatomic (helium, argon): γ = 5/3", di: "diatomic (nitrogen, air): γ = 7/5" }, value: "mono" },
+  T1: { label: "start temperature T₁", min: 200, max: 600, step: 10, value: 300, fmt: (v) => v + " K" },
+  V1: { label: "start volume V₁", min: 1, max: 10, step: 0.5, value: 2.5, fmt: litres },
+  V2: { label: "end volume V₂", min: 1, max: 10, step: 0.5, value: 5, fmt: litres },
+  T2: { label: "end temperature T₂ (the volume stays V₁)", min: 100, max: 900, step: 10, value: 600, fmt: (v) => v + " K" },
+  all: { type: "check", label: "show the other three paths from the same start", value: true },
+  btns: { type: "buttons", items: [{ label: "▶ Run the process", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); rows(); init(); draw(); });
+function rows() { const cho = ui.v.proc === "cho"; ui.els.V2.closest(".ctl").style.display = cho ? "none" : ""; ui.els.T2.closest(".ctl").style.display = cho ? "" : "none"; }
+const cv = () => (ui.v.gas === "mono" ? 1.5 : 2.5) * RG;
+// state after a fraction s (0..1) of process k: V (m³), p (Pa), T (K), work W by the gas, ΔU and heat Q in (J)
+function state(k, s) {
+  const T1 = ui.v.T1, V1 = ui.v.V1 / 1000, Cv = cv(), gam = (Cv + RG) / Cv, p1 = NMOL * RG * T1 / V1;
+  let V = V1 + s * (ui.v.V2 / 1000 - V1), T = T1, W;
+  if (k === "cho") { V = V1; T = T1 + s * (ui.v.T2 - T1); W = 0; }
+  else if (k === "iso") W = NMOL * RG * T1 * Math.log(V / V1);
+  else if (k === "bar") { T = T1 * V / V1; W = p1 * (V - V1); }
+  else { T = T1 * Math.pow(V1 / V, gam - 1); W = NMOL * Cv * (T1 - T); }
+  const dU = NMOL * Cv * (T - T1), q = k === "adi" ? 0 : dU + W;
+  return { V, p: NMOL * RG * T / V, T, W, dU, Q: q, gam };
+}
+const path = (k) => L.range(121).map((i) => state(k, i / 120));
+const j1 = (v) => (Math.abs(v) < 0.05 ? 0 : v).toFixed(1);
+let st = null;
+function init() { st = { f: 0 }; }
+function draw() {
+  const k = ui.v.proc, others = ui.v.all ? KINDS.filter((x) => x !== k) : [], cur = path(k), s = state(k, st.f), end = cur[120];
+  const paths = {}; others.forEach((o) => (paths[o] = path(o)));
+  let pmax = 0; [cur, ...Object.values(paths)].forEach((ps) => ps.forEach((q) => (pmax = Math.max(pmax, q.p / 1000))));
+  const ptop = Math.ceil(pmax * 1.15 / 25) * 25;
+  P.setLimits([0, 11], [0, ptop]);
+  P.clear().axes({ xlabel: "volume V (litres)", ylabel: "pressure p (kPa)" });
+  P.clip(true);
+  const iso = (T, lab) => { const vmin = NMOL * RG * T / (ptop * 1000) * 1000; P.fn((V) => NMOL * RG * T / (V / 1000) / 1000, { from: Math.max(0.2, vmin), to: 11, n: 160, color: L.col("ink2"), width: 1, dash: [2, 4] }); P.text(lab, 10.9, NMOL * RG * T / 0.0109 / 1000, { size: 10.5, color: L.col("ink2"), align: "right", dy: -9 }); };
+  iso(ui.v.T1, ui.v.T1 + " K");
+  if (Math.abs(end.T - ui.v.T1) > 15) iso(end.T, end.T.toFixed(0) + " K");
+  others.forEach((o) => P.line(paths[o].map((q) => q.V * 1000), paths[o].map((q) => q.p / 1000), { color: L.col(COL[o]), width: 1.5, dash: [6, 4], alpha: 0.8 }));
+  const m = Math.round(st.f * 120), done = cur.slice(0, m + 1);
+  if (k !== "cho" && m > 0) P.area(done.map((q) => q.V * 1000), done.map((q) => q.p / 1000), { base: 0, color: L.col(end.W >= 0 ? "s3" : "s8"), alpha: 0.3 });
+  P.line(cur.map((q) => q.V * 1000), cur.map((q) => q.p / 1000), { color: L.col(COL[k]), width: 1.5, alpha: 0.35 });
+  if (m > 0) P.line(done.map((q) => q.V * 1000), done.map((q) => q.p / 1000), { color: L.col(COL[k]), width: 3 });
+  P.clip(false);
+  P.dot(cur[0].V * 1000, cur[0].p / 1000, { r: 5, color: L.col("ink2") });
+  P.dot(s.V * 1000, s.p / 1000, { r: 6.5, color: L.col(COL[k]) });
+  P.text(s.T.toFixed(0) + " K", s.V * 1000, s.p / 1000, { size: 11.5, weight: "bold", color: L.col("ink"), dx: 10, dy: -12 });
+  if (k !== "cho" && st.f > 0.3 && Math.abs(end.W) > 1) P.text("W = " + j1(s.W) + " J" + (end.W >= 0 ? " (work by the gas)" : " (work done on the gas)"), 10.8, ptop * 0.93, { size: 12, weight: "bold", color: L.col("ink"), align: "right" });
+  // thermometer and energy bars
+  let Tmax = 0; cur.forEach((q) => (Tmax = Math.max(Tmax, q.T)));
+  const Ttop = Math.max(400, Math.ceil(Tmax * 1.15 / 100) * 100), ty = (T) => -1 + 2 * T / Ttop, tstep = Ttop > 1000 ? 200 : 100;
+  Q.clear();
+  Q.rect(0.95, -1, 1.45, 1, { fill: L.col("neutral"), alpha: 0.6, stroke: L.col("ink2"), width: 1 });
+  Q.rect(1.02, -1, 1.38, ty(s.T), { fill: L.col("s8"), alpha: 0.85 });
+  Q.dot(1.2, -1.08, { r: 10, color: L.col("s8") });
+  for (let T = 0; T <= Ttop; T += tstep) { Q.line([1.45, 1.6], [ty(T), ty(T)], { color: L.col("ink2"), width: 1 }); Q.text(String(T), 1.65, ty(T), { size: 10, color: L.col("ink2") }); }
+  Q.line([0.8, 1.6], [ty(ui.v.T1), ty(ui.v.T1)], { color: L.col("ink"), width: 1.5, dash: [3, 2] });
+  Q.text("T = " + s.T.toFixed(1) + " K", 0.15, 1.15, { size: 12, weight: "bold", color: L.col("ink") });
+  const vals = [["Q", end.Q, "s2"], ["ΔU", end.dU, "s1"], ["W", end.W, "s3"]];
+  const emax = Math.max(1, ...vals.map((x) => Math.abs(x[1]))), sc = 0.82 / emax, now = [s.Q, s.dU, s.W];
+  Q.line([3.4, 9.9], [0, 0], { color: L.col("axis"), width: 1.5 });
+  vals.forEach(([lb, , c], i) => { const x = 3.8 + i * 2.1, v = now[i], y1 = v * sc;
+    if (Math.abs(y1) > 0.002) Q.rect(x, Math.min(0, y1), x + 1.4, Math.max(0, y1), { fill: L.col(c), alpha: 0.9 });
+    Q.text(lb, x + 0.7, v >= 0 ? -0.13 : 0.13, { size: 12.5, weight: "bold", color: L.col("ink"), align: "center" });
+    Q.text(j1(v) + " J", x + 0.7, y1 + (v >= 0 ? 0.13 : -0.13), { size: 11.5, color: L.col("ink"), align: "center" }); });
+  L.readout("#ro", {
+    "process": NAME[k],
+    "pressure p": (s.p / 1000).toFixed(1) + " kPa",
+    "volume V": (s.V * 1000).toFixed(2) + " L",
+    "temperature T": s.T.toFixed(1) + " K",
+    "work by the gas W": j1(s.W) + " J",
+    "heat in Q": j1(s.Q) + " J",
+    "ΔU": j1(s.dU) + " J",
+    "γ": s.gam.toFixed(3),
+    "Q − ΔU − W": L.fmt(Math.abs(s.Q - s.dU - s.W) < 1e-9 ? 0 : s.Q - s.dU - s.W, 6) + " J",
+  });
+}
+P.ondraw = draw; Q.ondraw = draw;
+L.legend("#leg", [{ label: "isothermal", color: L.col("s1"), kind: "line" }, { label: "isobaric", color: L.col("s2"), kind: "line" }, { label: "isochoric", color: L.col("s5"), kind: "line" }, { label: "adiabatic", color: L.col("s7"), kind: "line" }, { label: "work by the gas (area)", color: L.col("s3"), kind: "box" }, { label: "work on the gas", color: L.col("s8"), kind: "box" }, { label: "isotherms", color: L.col("ink2"), kind: "dash" }]);
+L.legend("#leg2", [{ label: "thermometer", color: L.col("s8"), kind: "box" }, { label: "start temperature", color: L.col("ink"), kind: "dash" }, { label: "heat Q in", color: L.col("s2"), kind: "box" }, { label: "ΔU", color: L.col("s1"), kind: "box" }, { label: "work W by the gas", color: L.col("s3"), kind: "box" }]);
+const loop = L.loop((dt) => { st.f = Math.min(1, st.f + dt / DUR); draw(); if (st.f >= 1) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run the process", "⏸ Pause"]);
+
+// mechanism flow: 0.1 mol of helium from 300 K, 2.5 L
+(() => {
+  const T1 = 300, V1 = 2.5, V2 = 5, cvm = 1.5 * RG, p1 = NMOL * RG * T1 / (V1 / 1000) / 1000;   // kPa
+  const fIso = (V) => p1 * V1 / V, fBar = () => p1, fAdi = (V) => p1 * Math.pow(V1 / V, 5 / 3);
+  const Tadi = T1 * Math.pow(V1 / V2, 2 / 3), Wiso = NMOL * RG * T1 * Math.log(2), Wbar = p1 * 1000 * (V2 - V1) / 1000, Wadi = NMOL * cvm * (T1 - Tadi), dUbar = NMOL * cvm * T1;
+  const axes = (g) => {
+    const x0 = g.W * 0.47, x1 = g.W - 18, y0 = g.H - 40, y1 = 22, X = (V) => x0 + (x1 - x0) * V / 6, Y = (p) => y0 - (y0 - y1) * p / 220;
+    g.line([[x0, y1], [x0, y0], [x1, y0]], { color: "axis", lw: 1.2 });
+    for (let V = 0; V <= 6; V++) g.text(X(V), y0 + 10, String(V), { size: 10.5, color: "ink2" });
+    [0, 50, 100, 150, 200].forEach((p) => g.text(x0 - 5, Y(p), String(p), { size: 10.5, color: "ink2", align: "right" }));
+    g.text((x0 + x1) / 2, y0 + 25, "volume V (litres)", { size: 10.5, color: "ink2" }); g.text(x0 + 4, y1 - 10, "p (kPa)", { size: 10.5, color: "ink2", align: "left" });
+    return { X, Y, x0, y0 };
+  };
+  const pts = (A, f, a, b, u) => L.range(41).map((i) => { const V = a + (b - a) * u * i / 40; return [A.X(V), A.Y(f(V))]; });
+  const under = (g, A, f, a, b, u, tone) => { const q = pts(A, f, a, b, u); g.line([...q, [q[q.length - 1][0], A.y0], [q[0][0], A.y0]], { color: tone, lw: 0.5, fill: g.a(tone, 0.3), close: true }); };
+  const isoBg = (g, A, T) => g.line(L.range(41).map((i) => { const V = 1.2 + 4.8 * i / 40; return [A.X(V), A.Y(NMOL * RG * T / (V / 1000) / 1000)]; }), { color: "ink2", lw: 1, dash: [2, 4] });
+  const cyl = (g, V, T, o = {}) => {   // cylinder sketch on the left; piston height grows with V
+    const x = 26, w = g.W * 0.3, yb = g.H - 50, hp = 36 * V;
+    g.line([[x, yb - 250], [x, yb], [x + w, yb], [x + w, yb - 250]], { color: o.insul ? "s4" : "ink2", lw: o.insul ? 6 : 3 });
+    g.box(x + 3, yb - hp, w - 6, hp, { fill: L.rgbStr(L.div(L.clamp((T - 300) / 300, -1, 1))), stroke: "ink2", r: 0, lw: 0.5, alpha: 0.75 });
+    g.box(x + 3, yb - hp - 9, w - 6, 9, { fill: o.lock ? "s8" : "ink", stroke: o.lock ? "s8" : "ink", r: 1 });
+    g.text(x + w / 2, yb + 16, T.toFixed(0) + " K, " + V.toFixed(2) + " L", { size: 11.5, bold: true });
+    if (o.insul) g.text(x + w / 2, yb + 32, "insulated: Q = 0", { size: 11, color: "s4", bold: true });
+  };
+  const steps = [
+    { how: 0, title: "A state is a dot", dur: 3.5,
+      text: "0.1 mol of helium at 300 K in 2.5 litres pushes with $p = nRT/V = 99.8$ kPa. Those numbers are one dot on the pressure–volume map, on the 300 K isotherm.",
+      draw(g, p) { const A = axes(g); isoBg(g, A, 300); cyl(g, V1, T1); g.dot(A.X(V1), A.Y(p1), 4 + 3 * p, { tone: "s1" }); g.chip(A.X(V1) + 8, A.Y(p1) - 18, "p = 99.8 kPa, V = 2.5 L", { tone: "s1", align: "left", alpha: g.seg(p, 0.3, 0.7) }); g.text(A.X(5.6), A.Y(fIso(5.6)) - 10, "300 K", { size: 10.5, color: "ink2" }); } },
+    { how: 1, title: "Changes draw paths", dur: 5,
+      text: "Expand slowly to 5 litres at constant temperature: a hyperbola down to 49.9 kPa. At constant pressure: a flat line. Locked piston, heated to 600 K: straight up to 199.5 kPa.",
+      draw(g, p) { const A = axes(g); isoBg(g, A, 300); const a = g.seg(p, 0, 0.33), b = g.seg(p, 0.33, 0.66), c = g.seg(p, 0.66, 1);
+        cyl(g, c > 0 ? V1 : b > 0 ? V1 + (V2 - V1) * b : V1 + (V2 - V1) * a, c > 0 ? 300 + 300 * c : b > 0 ? 300 + 300 * b : 300, { lock: c > 0 });
+        g.line(pts(A, fIso, V1, V2, a), { color: "s1", lw: 3 }); if (a > 0.9) g.text(A.X(5) + 4, A.Y(49.9) + 14, "isothermal", { size: 11, color: "s1", bold: true, align: "right" });
+        if (b > 0) { g.line(pts(A, fBar, V1, V2, b), { color: "s2", lw: 3 }); if (b > 0.9) g.text(A.X(5), A.Y(p1) - 12, "isobaric", { size: 11, color: "s2", bold: true, align: "right" }); }
+        if (c > 0) { g.line([[A.X(V1), A.Y(p1)], [A.X(V1), A.Y(p1 + p1 * c)]], { color: "s5", lw: 3 }); g.text(A.X(V1) + 6, A.Y(p1 * 2) + 4, "isochoric", { size: 11, color: "s5", bold: true, align: "left" }); }
+        g.dot(A.X(V1), A.Y(p1), 5, { tone: "ink2" }); } },
+    { how: 2, title: "Work is the area", dur: 4.5,
+      text: "Under the isotherm the area is $W = nRT\\ln 2 = 172.9$ J. Under the flat isobar from the same start it is $p\\,\\Delta V = 249.4$ J. Under the vertical line it is zero.",
+      draw(g, p) { const A = axes(g); const a = g.seg(p, 0, 0.5), b = g.seg(p, 0.5, 1); cyl(g, V1 + (V2 - V1) * a, 300);
+        if (b > 0) { under(g, A, fBar, V1, V2, b, "s2"); g.line(pts(A, fBar, V1, V2, 1), { color: "s2", lw: 2.5, alpha: b }); g.chip(A.X(3.75), A.Y(p1) - 14, "W = 249.4 J", { tone: "s2", alpha: g.seg(p, 0.8, 1) }); }
+        if (a > 0) under(g, A, fIso, V1, V2, a, "s3");
+        g.line(pts(A, fIso, V1, V2, 1), { color: "s1", lw: 3 }); if (a > 0.6) g.chip(A.X(3.75), A.Y(30), "W = " + (Wiso * a).toFixed(1) + " J", { tone: "s3" }); } },
+    { how: 3, title: "The first law splits the heat", dur: 5,
+      text: "Isothermal: $\\Delta U = 0$, so $Q = W = 172.9$ J. Isobaric: the temperature doubles to 600 K, $\\Delta U = 374.2$ J and $Q = 374.2 + 249.4 = 623.6$ J. Same start, same end volume, different heat.",
+      draw(g, p) { const sc = (g.H - 120) / 640, yb = g.H - 50, bw = 30;
+        const grp = (x0, title, vals, u) => { g.text(x0 + 70, 24, title, { size: 12, bold: true });
+          g.line([[x0 - 6, yb], [x0 + 3 * (bw + 14), yb]], { color: "axis", lw: 1.2 });
+          [["Q", vals[0], "s2"], ["ΔU", vals[1], "s1"], ["W", vals[2], "s3"]].forEach(([lb, v, c], i) => { const x = x0 + i * (bw + 14), h = sc * v * u;
+            if (h > 0.5) g.box(x, yb - h, bw, h, { fill: c, stroke: c, r: 2, lw: 1 }); g.text(x + bw / 2, yb + 13, lb, { size: 11.5, bold: true }); g.text(x + bw / 2, yb - h - 10, (v * u).toFixed(1), { size: 11, color: "ink" }); }); };
+        grp(30, "isothermal (J)", [Wiso, 0, Wiso], g.seg(p, 0, 0.45)); grp(g.W * 0.55, "isobaric (J)", [Wbar + dUbar, dUbar, Wbar], g.seg(p, 0.45, 0.9));
+        g.text(g.W / 2, g.H - 16, "Q = ΔU + W in both", { size: 12, color: "ink2", alpha: g.seg(p, 0.85, 1) }); } },
+    { how: 4, title: "No heat: the adiabat", dur: 5,
+      text: "Insulate the cylinder and expand again to 5 litres. With $Q = 0$ the work, 138.5 J, comes out of $U$: the gas cools to 189.0 K and the pressure falls to 31.4 kPa, below the isotherm.",
+      draw(g, p) { const A = axes(g); isoBg(g, A, 300); isoBg(g, A, Tadi); const a = g.seg(p, 0, 0.85), V = V1 + (V2 - V1) * a;
+        cyl(g, V, T1 * Math.pow(V1 / V, 2 / 3), { insul: true });
+        g.line(pts(A, fIso, V1, V2, 1), { color: "s1", lw: 1.5, dash: [6, 4] });
+        if (a > 0) { under(g, A, fAdi, V1, V2, a, "s3"); g.line(pts(A, fAdi, V1, V2, a), { color: "s7", lw: 3 }); }
+        g.text(A.X(5.6), A.Y(NMOL * RG * Tadi / 0.0056 / 1000) - 10, "189 K", { size: 10.5, color: "ink2" });
+        g.chip(A.X(3.6), A.Y(150), "W = " + (Wadi * a).toFixed(1) + " J, Q = 0", { tone: "s7", alpha: g.seg(p, 0.5, 0.9) }); } },
+  ];
+  L.flow({ title: "Watch the gas move on the map", steps, height: (w) => Math.max(300, Math.min(380, w * 0.58)) });
+})();
+rows(); init(); draw(); L.preview(ui.els.play, () => { st.f = 1; draw(); }, init);
+</script>
+</body></html>

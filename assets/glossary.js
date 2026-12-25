@@ -134,11 +134,11 @@
   G("molar heat capacity|heat capacity", "The heat needed to warm a body (or one mole of a substance) by one kelvin; for a gas it is larger at constant pressure than at constant volume.", "first-law-thermodynamics");
   G("monatomic|monatomic gas", "Made of single atoms (helium, neon, argon); such a gas stores energy only as motion, 3/2 RT per mole.", "first-law-thermodynamics");
   G("diatomic|diatomic gas", "Made of two-atom molecules (nitrogen, oxygen); they can also spin, so they store 5/2 RT per mole near room temperature.", "first-law-thermodynamics");
-  G("isobaric|constant-pressure process", "A change in which the pressure stays the same, such as heating a gas under a freely moving loaded piston.", "first-law-thermodynamics");
-  G("isochoric|constant-volume process", "A change in which the volume stays the same, so the gas does no work.", "first-law-thermodynamics");
-  G("isotherm|isothermal", "A line of constant temperature on a pressure–volume diagram, or a change that keeps the temperature fixed.", "first-law-thermodynamics");
-  G("quasi-static|quasistatic", "So slow that the system stays in balance at every moment, with a well-defined pressure and temperature.", "first-law-thermodynamics");
-  G("p–V diagram|pV diagram|pressure–volume diagram", "A graph of pressure against volume; the area under the path of a gas is the work it does.", "first-law-thermodynamics");
+  G("isobaric|constant-pressure process", "A change in which the pressure stays the same, such as heating a gas under a freely moving loaded piston.", "pv-processes");
+  G("isochoric|constant-volume process", "A change in which the volume stays the same, so the gas does no work.", "pv-processes");
+  G("isotherm|isothermal", "A line of constant temperature on a pressure–volume diagram, or a change that keeps the temperature fixed.", "pv-processes");
+  G("quasi-static|quasistatic", "So slow that the system stays in balance at every moment, with a well-defined pressure and temperature.", "pv-processes");
+  G("p–V diagram|pV diagram|pressure–volume diagram", "A graph of pressure against volume; the area under the path of a gas is the work it does.", "pv-processes");
   G("perpetual motion machine", "A machine that would make energy from nothing (first kind) or turn heat completely into work in a cycle (second kind); both are impossible.", "first-law-thermodynamics");
   G("Mayer's relation", "For an ideal gas the molar heat capacities differ by the gas constant: C_p − C_V = R.", "first-law-thermodynamics");
   G("standard atmosphere", "A reference pressure of exactly 101,325 Pa, close to the average air pressure at sea level.", "pressure-depth");
@@ -547,7 +547,7 @@
   G("Stefan–Boltzmann law|Stefan-Boltzmann law", "The heat a body radiates grows as the fourth power of its absolute temperature: twice as hot in kelvins, sixteen times the radiation.", "heat-transfer");
   G("Stefan–Boltzmann constant|Stefan-Boltzmann constant", "The constant σ = 5.670 374 × 10⁻⁸ W/(m² K⁴) that gives the power radiated by each square metre of a black body at temperature T, σT⁴.", "heat-transfer");
   G("emissivity|emissivities", "How well a surface radiates compared with a perfect emitter, from 0 to 1: near 1 for soot and skin, a few hundredths for polished metal.", "heat-transfer");
-  G("black body|blackbody|black bodies", "An ideal surface that absorbs all light falling on it and, when hot, radiates as strongly as any body at that temperature can.", "heat-transfer");
+  G("black body|blackbody|black bodies", "An ideal surface that absorbs all light falling on it and, when hot, radiates as strongly as any body at that temperature can.", "blackbody-greenhouse");
   G("vacuum flask|Dewar flask", "A double-walled bottle with the air pumped out of the gap and silvered faces, so that hardly any heat gets through.", "heat-transfer");
 
   G("uniform motion", "Motion in a straight line at constant speed; by Newton's first law it needs no net force.", "inertia");
@@ -574,7 +574,7 @@
   G("triboelectric series|triboelectric effect|contact electrification|triboelectric charging", "A list of materials ordered by which one ends up positive and which negative when two of them touch or are rubbed together.", "electric-charge");
   G("electrostatic induction|charging by induction", "The shift of charge inside a conductor when a charged body comes near; earthing the far side for a moment leaves the conductor charged without being touched.", "electric-charge");
   G("electric polarisation|electric polarization|dielectric polarisation", "The slight shift of plus and minus charge inside the molecules of an insulator in an electric field, which leaves the opposite kind nearer the charge that caused it.", "electric-charge");
-  G("relative permittivity|dielectric constant", "A number without unit (εr) for how strongly a material polarises and weakens an electric field inside it: 1 for vacuum, about 80 for water.", "electric-charge");
+  G("relative permittivity|dielectric constant", "A number without unit (εr) for how strongly a material polarises and weakens an electric field inside it: 1 for vacuum, about 80 for water.", "capacitors");
   G("method of images|image charge|mirror charge", "A trick for charges near a conductor or flat surface: the surface acts as if a mirror-image charge of opposite sign sat behind it.", "electric-charge");
   G("electric field|electric fields|electric field strength", "The push per coulomb that charges create at every point around them: the force a small positive test charge would feel there, divided by its charge, in N/C or V/m.", "electric-field");
   G("field line|field lines|electric field line|electric field lines|lines of force|line of force", "A curve that follows the direction of the field at every point; electric field lines start on plus charges, end on minus ones and crowd where the field is strong.", "electric-field");
@@ -719,7 +719,7 @@
 
   G("Maxwell–Boltzmann distribution|Maxwell-Boltzmann distribution|Maxwell–Boltzmann speed distribution|Maxwell-Boltzmann speed distribution|Maxwell distribution", "The spread of molecular speeds in a gas in thermal equilibrium, f(v) ∝ v² e^(−mv²/2kT): it rises from zero, peaks at √(2kT/m) and has a long tail of fast molecules.", "maxwell-boltzmann");
   G("most probable speed", "The peak of the Maxwell–Boltzmann curve, √(2kT/m): 422 m/s for nitrogen at 300 K.", "maxwell-boltzmann");
-  G("Boltzmann factor", "The factor e^(−E/kT) by which a state of energy E is less likely than a state of zero energy in thermal equilibrium at temperature T.", "maxwell-boltzmann");
+  G("Boltzmann factor", "The factor e^(−E/kT) by which a state of energy E is less likely than a state of zero energy in thermal equilibrium at temperature T.", "boltzmann-factor");
   G("H-theorem", "Boltzmann's 1872 proof that collisions drive any distribution of molecular velocities towards the Maxwell–Boltzmann distribution, the first molecular view of the second law.", "maxwell-boltzmann");
 
   G("Brownian motion", "The endless jiggling of small grains in a liquid or gas, caused by uneven kicks from the molecules around them; Einstein's theory of it (1905) and Perrin's measurements proved that atoms are real.", "diffusion-random-walk");
@@ -729,6 +729,45 @@
   G("Einstein relation|Stokes–Einstein relation|Stokes-Einstein relation", "D = kT/(6πηr): the diffusion coefficient of a sphere of radius r in a liquid of viscosity η at temperature T.", "diffusion-random-walk");
   G("Fick's law|Fick's laws|Fick's first law", "A dissolved substance flows from high to low concentration at a rate proportional to the concentration gradient, with the diffusion coefficient as the constant (Fick, 1855).", "diffusion-random-walk");
   G("diffusion", "The spreading of particles by their random thermal motion, from where they are concentrated to where they are not; the spread grows as the square root of time.", "diffusion-random-walk");
+
+  G("adiabatic|adiabatic process|adiabat|adiabats", "A change in which no heat flows into or out of the system, because it is insulated or too quick; the work then comes out of (or goes into) the internal energy, so the temperature changes.", "pv-processes");
+  G("adiabatic index|heat capacity ratio|ratio of specific heats", "γ = C_p/C_V, the ratio of a gas's heat capacities at constant pressure and constant volume: 5/3 for a monatomic gas, 7/5 for a diatomic gas near room temperature.", "pv-processes");
+  G("indicator diagram|steam indicator", "The pressure-against-volume loop drawn by a pen attached to an engine's cylinder (Watt and Southern, 1796); its enclosed area is the work of one cycle.", "pv-processes");
+  G("compression ratio", "How many times smaller an engine's cylinder volume becomes when the piston squeezes the gas: largest volume divided by smallest.", "pv-processes");
+
+  G("heat engine|heat engines", "A machine that runs in a cycle, takes heat from a hot place, turns part of it into work and gives the rest to a colder place.", "heat-engines-carnot");
+  G("Carnot cycle|Carnot engine", "The ideal reversible engine cycle of two isotherms and two adiabats; no engine between the same two temperatures can be more efficient.", "heat-engines-carnot");
+  G("Carnot efficiency|Carnot limit", "The highest possible efficiency of a heat engine between absolute temperatures T_h and T_c: 1 − T_c/T_h.", "heat-engines-carnot");
+  G("coefficient of performance|COP", "Heat delivered (heat pump) or heat removed (refrigerator) per unit of work put in; often larger than 1, because the machine moves heat rather than making it.", "heat-engines-carnot");
+  G("heat pump|heat pumps", "A heat engine run backwards: work moves heat from a cold place (outdoor air, the ground) to a warmer one (a house).", "heat-engines-carnot");
+  G("thermal reservoir|heat reservoir|hot reservoir|cold reservoir", "A body so large that taking heat from it or giving heat to it does not change its temperature, such as a furnace, a river or the outdoor air.", "heat-engines-carnot");
+  G("Stirling cycle|Stirling engine", "An engine cycle of two isotherms and two constant-volume strokes (Robert Stirling, 1816); with an ideal regenerator it reaches the Carnot efficiency.", "heat-engines-carnot");
+  G("Otto cycle", "The idealised petrol-engine cycle: adiabatic compression, heating at constant volume (combustion), adiabatic expansion and cooling at constant volume (exhaust).", "heat-engines-carnot");
+
+  G("Einstein solid|Einstein model|Einstein's model of a solid", "A model of a crystal (Einstein, 1907) in which every atom is a quantum oscillator holding a whole number of equal energy quanta.", "boltzmann-factor");
+  G("energy quantum|energy quanta|quantum of energy|quanta of energy", "The smallest packet of energy a quantum system can take or give, such as hf for an oscillator of frequency f.", "boltzmann-factor");
+  G("partition function", "Z, the sum of the Boltzmann factors e^(−E/kT) over all states of a system; dividing by it turns Boltzmann factors into probabilities.", "boltzmann-factor");
+  G("statistical mechanics|statistical physics", "The theory that explains heat, temperature and entropy by counting the microscopic states of very many particles and their probabilities.", "boltzmann-factor");
+
+  G("Planck's law|Planck radiation law|Planck's radiation law", "The formula (Planck, 1900) for how much light a black body emits at each wavelength; its derivation needed light to come in packets of energy hf.", "blackbody-greenhouse");
+  G("Wien's displacement law|Wien's law|Wien's displacement constant", "The peak of a black body's spectrum lies at the wavelength b/T, with b = 2.898 mm·K: hotter bodies glow bluer.", "blackbody-greenhouse");
+  G("greenhouse effect", "The warming of a planet's surface because gases in its atmosphere absorb infrared from the surface and send part of it back down.", "blackbody-greenhouse");
+  G("greenhouse gas|greenhouse gases", "A gas that absorbs and emits infrared radiation, such as water vapour, carbon dioxide, methane and nitrous oxide; nitrogen and oxygen are not.", "blackbody-greenhouse");
+  G("albedo", "The fraction of incoming sunlight that a surface or planet reflects; about 0.3 for the Earth as a whole, near 0.9 for fresh snow.", "blackbody-greenhouse");
+  G("radiative forcing|effective radiative forcing", "A change in the energy flowing into the climate system, in W/m², caused by a change such as more CO₂; about 3.9 W/m² for doubled CO₂ (IPCC AR6).", "blackbody-greenhouse");
+  G("climate sensitivity|equilibrium climate sensitivity", "The eventual warming of the Earth's surface for a doubling of CO₂; IPCC AR6 best estimate 3 °C, likely 2.5 to 4 °C.", "blackbody-greenhouse");
+  G("IPCC|Intergovernmental Panel on Climate Change", "The UN body, founded in 1988, that assesses the published research on climate change in regular reports.", "blackbody-greenhouse");
+  G("effective temperature|effective emission temperature", "The temperature a black body would need to emit the same total radiation as a planet or star; about 255 K for the Earth, 5772 K for the Sun.", "blackbody-greenhouse");
+  G("total solar irradiance|solar constant", "The power of sunlight on one square metre facing the Sun at Earth's distance, above the air: about 1361 W/m².", "blackbody-greenhouse");
+
+  G("capacitor|capacitors|parallel-plate capacitor", "A component made of two conductors separated by an insulator; it stores equal and opposite charges, and energy in the field between them.", "capacitors");
+  G("capacitance", "The charge a capacitor holds for each volt between its plates, C = Q/V, measured in farads.", "capacitors");
+  G("farad|farads|picofarad|picofarads|microfarad|microfarads", "The SI unit of capacitance: one coulomb of charge per volt. Everyday capacitors hold picofarads to millifarads.", "capacitors");
+  G("dielectric|dielectrics", "An electrical insulator placed in an electric field, especially between the plates of a capacitor, where its polarisation raises the capacitance.", "capacitors");
+  G("Leyden jar|Leyden jars", "The first capacitor (1745–1746): a glass jar coated inside and outside with metal, which stores charge on the two coatings.", "capacitors");
+  G("dielectric breakdown|breakdown field|dielectric strength", "The field at which an insulator stops insulating and a spark or current passes through it; about 3 MV/m for dry air.", "capacitors");
+  G("bound charge|bound charges", "Charge that appears on the faces of a polarised insulator because its molecules' charges shift slightly; it cannot flow away.", "capacitors");
+  G("supercapacitor|supercapacitors", "A capacitor that stores charge in extremely thin layers at the surface of porous electrodes, reaching thousands of farads.", "capacitors");
 
   window.GLOSSARY = out;
 })();

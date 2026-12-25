@@ -72,13 +72,13 @@ Kinetic theory of gases | gas pressure is the drumbeat of molecules hitting wall
 The Maxwell–Boltzmann speed distribution | in a gas at a given temperature, molecular speeds spread out in a predictable curve | maxwell-boltzmann
 Diffusion, random walks and Brownian motion | molecules wander randomly so their spread grows as the square root of time, and visible grains jiggle from molecular kicks, the evidence that atoms are real | diffusion-random-walk
 Internal energy, heat and work: the first law | energy is conserved: heat in equals change in internal energy plus work done by the system | first-law-thermodynamics
-PV diagrams and thermodynamic processes | isothermal, isobaric, isochoric and adiabatic changes drawn as paths, with work as the area underneath
-Heat engines, refrigerators and the Carnot limit | engines turn heat flowing from hot to cold into work, never all of it, and running them backwards pumps heat uphill
+PV diagrams and thermodynamic processes | isothermal, isobaric, isochoric and adiabatic changes drawn as paths, with work as the area underneath | pv-processes
+Heat engines, refrigerators and the Carnot limit | engines turn heat flowing from hot to cold into work, never all of it, and running them backwards pumps heat uphill | heat-engines-carnot
 Entropy and the second law | isolated systems drift to more probable arrangements; entropy counts how many microstates look the same | entropy-second-law
-The Boltzmann factor and statistical mechanics | the chance of a state falls exponentially with its energy divided by kT, which explains atmospheres, reaction rates and populations
+The Boltzmann factor and statistical mechanics | the chance of a state falls exponentially with its energy divided by kT, which explains atmospheres, reaction rates and populations | boltzmann-factor
 Free energy and phase diagrams | systems minimise free energy, balancing low energy against high entropy, which decides solid, liquid or gas
 Phase transitions and the Ising model | many interacting parts can suddenly order, as when a magnet loses its magnetism above a critical temperature
-Blackbody radiation and the greenhouse effect | hot objects glow with a spectrum set by temperature, and greenhouse gases return part of Earth's infrared glow
+Blackbody radiation and the greenhouse effect | hot objects glow with a spectrum set by temperature, and greenhouse gases return part of Earth's infrared glow | blackbody-greenhouse
 
 ## Electricity, magnetism and circuits
 Electric charge and static electricity | charge comes in plus and minus, is conserved, and moves by rubbing, conduction and induction | electric-charge
@@ -86,7 +86,7 @@ Coulomb's law | the force between two charges grows with the charges and falls w
 Electric field and field lines | a charge fills the space around it with a field that tells any test charge which way to go and how hard | electric-field
 Electric flux and Gauss's law | the field lines leaving any closed surface count the charge inside
 Electric potential and voltage | voltage is potential energy per charge, like height in a gravity landscape, and fields point downhill | electric-potential
-Capacitors and dielectrics | two plates store separated charge; capacitance grows with area, shrinks with gap and grows with an insulator inside
+Capacitors and dielectrics | two plates store separated charge; capacitance grows with area, shrinks with gap and grows with an insulator inside | capacitors
 Current, resistance and Ohm's law | current is charge flow per second (slow electron drift, fast signal), and in many materials it is proportional to voltage, I = V/R, with resistance set by material, length and width | ohms-law
 Electric power and energy | power is voltage times current; energy bills count kilowatt-hours
 Series and parallel circuits | resistors in series share the voltage, in parallel they share the current

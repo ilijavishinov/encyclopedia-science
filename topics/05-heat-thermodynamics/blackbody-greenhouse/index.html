@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blackbody radiation and the greenhouse effect</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="blackbody-greenhouse">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Heat a poker in a fire and it glows dull red, then orange, then yellow-white: the hotter it is, the more light it sends out and the bluer that light becomes. Everything glows like this, including you and the ground, but at everyday temperatures the glow is infrared, invisible to our eyes. The Sun's surface at almost 5800 K glows mostly in visible light; the Earth at about 290 K glows in the infrared around 10 micrometres. Earth's temperature settles where the infrared it sends to space balances the sunlight it absorbs. Some gases in the air, water vapour and carbon dioxide above all, are transparent to most sunlight but absorb much of the infrared. They glow too, in every direction, so part of Earth's own glow comes back down to the ground. The surface then has to be warmer to get rid of the same energy: that is the greenhouse effect.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Every body glows with a spectrum set by its temperature. For an ideal "black body" it peaks at the wavelength $b/T$ and its total power per square metre is $\sigma T^4$. The Sun (5772 K) peaks in visible light, the Earth (about 288 K) in the infrared.</li>
+    <li>Sunlight brings 1361 W/m² to a surface facing the Sun. Spread over the whole rotating globe that is 340 W/m² on average, and about 30 % is reflected by clouds, ice and the ground, so about 238 W/m² is absorbed.</li>
+    <li>With no infrared-absorbing gases, the surface would warm until its own glow carried away the same 238 W/m²: at $\sigma T^4 = 238\,\mathrm{W/m^2}$, which is 255 K (−18 °C).</li>
+    <li>Greenhouse gases (water vapour, CO<sub>2</sub>, methane and others) absorb most of the surface's infrared and re-emit it in all directions: roughly half goes up to space, half comes back down to the ground.</li>
+    <li>The surface now receives sunlight plus this infrared from above, so it warms until it balances again, at about 287 K in the lab's one-layer model. More CO<sub>2</sub> absorbs a little more, and the balance moves to a warmer surface.</li>
+  </ol>
+</div>
+<h2>From glowing coals to the quantum, and to the climate</h2>
+<p>Gustav Kirchhoff (1859–1860) proved that a body that absorbs all light, a "black body", radiates with a spectrum that depends only on its temperature. Josef Stefan (1879) and Ludwig Boltzmann (1884) found that its total radiation grows as the fourth power of the absolute temperature (see <a href="../../05-heat-thermodynamics/heat-transfer/index.html">heat transfer</a>), and Wilhelm Wien (1893) that its peak moves to shorter wavelengths in proportion to $1/T$. No one could explain the full shape until Max Planck in December 1900 assumed that light is emitted and absorbed in packets of energy $hf$. That step was the birth of quantum physics (see the <a href="../../08-relativity-quantum/photoelectric-effect/index.html">photoelectric effect</a>).</p>
+<p>The climate part of the story is older than the quantum. Joseph Fourier (1824) argued that the atmosphere keeps the Earth warmer than it would otherwise be. Eunice Foote (1856) found that a glass cylinder filled with carbon dioxide heated more in sunlight than one with ordinary air. John Tyndall (1859–1861) measured how strongly water vapour and carbon dioxide absorb heat radiation while oxygen and nitrogen hardly do. In 1896 Svante Arrhenius calculated by hand how much the Earth's surface would warm or cool if the CO<sub>2</sub> in the air changed, the first estimate of what is now called climate sensitivity. Measurements started by Charles David Keeling in 1958 show CO<sub>2</sub> rising year after year, and today the Intergovernmental Panel on Climate Change (IPCC) assesses the science in its reports.</p>
+<h2>The glow of a black body</h2>
+$$ B_\lambda(T) = \frac{2hc^2}{\lambda^5}\,\frac{1}{e^{hc/\lambda k T} - 1} $$
+<span class="fx"><b>In words:</b> Planck's law gives how much light a black body sends out at each wavelength. The first factor grows quickly towards short wavelengths, because there are more ways for short waves to fit in a space. The second factor is the average energy of a light mode in packets of $hc/\lambda$, and it contains the <a href="../../05-heat-thermodynamics/boltzmann-factor/index.html">Boltzmann factor</a>: packets much bigger than $kT$ are exponentially rare, which cuts the spectrum off at short wavelengths. Together they make a hump.<span class="sym">$B_\lambda$ — spectral radiance (W per m² per steradian per metre of wavelength); $\lambda$ — wavelength (m); $T$ — absolute temperature (K); $h = 6.626\,070\,15 \times 10^{-34}\,\mathrm{J\,s}$ — Planck constant; $c = 299\,792\,458\,\mathrm{m/s}$; $k = 1.380\,649 \times 10^{-23}\,\mathrm{J/K}$ (all exact)</span></span>
+$$ \lambda_{\text{peak}} = \frac{b}{T}, \qquad M = \sigma T^4 $$
+<span class="fx"><b>In words:</b> Wien's displacement law: double the absolute temperature and the peak moves to half the wavelength. The Sun's surface (5772 K) peaks at 502 nm, blue-green light; a person (310 K) at 9.3 μm; the Earth (288 K) at 10.1 μm. The Stefan–Boltzmann law gives the total power per square metre: the Sun's surface sends out 63 MW from every square metre, a surface at 288 K about 390 W.<span class="sym">$b = 2.897\,771\,955 \times 10^{-3}\,\mathrm{m\,K}$ — Wien's displacement constant; $M$ — power emitted per square metre (W/m²); $\sigma = 5.670\,374\,419 \times 10^{-8}\,\mathrm{W/(m^2\,K^4)}$ — Stefan–Boltzmann constant (CODATA 2022)</span></span>
+<h2>Earth's energy balance</h2>
+$$ \frac{S\,(1 - \alpha)}{4} = \sigma T_e^4 \quad\Rightarrow\quad T_e = 255\,\mathrm{K} $$
+<span class="fx"><b>In words:</b> the Earth intercepts sunlight on a disc of area $\pi R^2$ but radiates from a whole sphere of area $4\pi R^2$, hence the factor 4. The fraction $\alpha$ is reflected straight back. In balance the absorbed sunlight equals the infrared sent to space, and with $S = 1361\,\mathrm{W/m^2}$ and $\alpha = 0.30$ this happens at an "effective" temperature of 254.6 K. That is the temperature at which the Earth, seen from space, appears to glow. The real average surface is about 33 K warmer.<span class="sym">$S$ — total solar irradiance at Earth's distance (W/m²); $\alpha$ — albedo, the reflected fraction (no unit); $T_e$ — effective emission temperature (K)</span></span>
+$$ T_s = T_e \left(\frac{2}{2 - \varepsilon}\right)^{1/4} $$
+<span class="fx"><b>In words:</b> the one-layer model. A single layer of air lets sunlight through but absorbs a fraction $\varepsilon$ of the surface's infrared. Being in balance itself, it radiates what it absorbs, half upwards and half downwards. With $\varepsilon = 0$ the surface sits at $T_e$; with a layer that absorbs everything ($\varepsilon = 1$) it would be $2^{1/4} = 1.19$ times warmer, 303 K. The lab sets $\varepsilon = 0.762$, which puts the surface at 287 K (about 14 °C) for the pre-industrial 278 ppm of CO<sub>2</sub>. Extra CO<sub>2</sub> raises $\varepsilon$ in proportion to its radiative forcing, $\Delta F = 3.93\,\mathrm{W/m^2} \times \log_2(C/278\,\mathrm{ppm})$: each doubling adds the same 3.93 W/m², the IPCC's assessed value.<span class="sym">$T_s$ — surface temperature (K); $\varepsilon$ — fraction of the surface's infrared absorbed by the layer (0 to 1); $\Delta F$ — radiative forcing (W/m²); $C$ — CO<sub>2</sub> concentration (ppm)</span></span>
+<p>Why do water vapour, CO<sub>2</sub> and methane absorb infrared while nitrogen and oxygen, 99 % of dry air, do not? Infrared light is absorbed when it can make a molecule vibrate or rotate in a way that shifts its electric charge. A CO<sub>2</sub> molecule bending, with its oxygens moving one way and its carbon the other, does that, and it absorbs strongly near 15 μm, close to the peak of Earth's glow. Molecules made of two identical atoms, N<sub>2</sub> and O<sub>2</sub>, cannot shift their charge by vibrating, so they let infrared pass.</p>
+<h2>What the IPCC finds</h2>
+<p>The IPCC's Sixth Assessment Report (Working Group I, 2021) states that it is unequivocal that human influence has warmed the atmosphere, ocean and land. In 2019 the CO<sub>2</sub> concentration averaged 410 ppm, higher than at any time in at least 2 million years, against 278 ppm in 1750. The global surface temperature in 2011–2020 was 1.09 °C (very likely range 0.95 to 1.20 °C) higher than in 1850–1900. The report puts the equilibrium climate sensitivity, the eventual warming for a doubling of CO<sub>2</sub>, at a best estimate of 3 °C, with a likely range of 2.5 to 4 °C. That is larger than the lab's 1.2 °C because the lab has no feedbacks: in the real climate, warmer air holds more water vapour, which absorbs more infrared, and melting snow and ice reflect less sunlight, while changes in clouds and in how temperature falls with height add or subtract further.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"The greenhouse effect works like a glass greenhouse."</b> A garden greenhouse stays warm mainly because its glass stops warm air from rising away. The atmosphere's effect is about infrared radiation being absorbed and re-emitted; the name is only an analogy.</li>
+  <li><b>"A cold atmosphere cannot warm a warmer surface: that breaks the second law."</b> Heat still flows from the warm surface to the cold air. The air's own glow just reduces the surface's <i>net</i> loss, the way a blanket or a cloudy night keeps you or the ground warmer without being warmer itself.</li>
+  <li><b>"Only hot things radiate."</b> Every body above absolute zero radiates; at room temperature the glow is infrared. The ground and the sky radiate all night long.</li>
+  <li><b>"A red flame or star is hotter than a blue one."</b> The reverse: hotter bodies glow bluer, because the peak moves to shorter wavelengths.</li>
+</ul></div>
+<p><b>About the lab.</b> The spectrum is Planck's law for an ideal black body, scaled so that its peak is at the top; the dashed reference curves are a 5772 K Sun and a 288 K Earth, and the shaded strips mark visible light (380–750 nm) and the main CO<sub>2</sub> band (roughly 13–17 μm). The climate is the textbook one-layer model: sunlight $S = 1361\,\mathrm{W/m^2}$, all reflection lumped into the albedo, an atmosphere that is a single layer absorbing a fraction $\varepsilon$ of the surface's infrared and none of the sunlight, and no convection, clouds or feedbacks. It is a picture of the mechanism, not a climate model: real absorption depends on wavelength and height, and much of the real effect comes from water vapour and clouds. ▶ starts in balance at 278 ppm and an albedo of 0.30, applies the chosen values at once and follows 40 years, with the heat capacity of a 100 m ocean layer ($4.1 \times 10^8\,\mathrm{J/(m^2\,K)}$) for the surface and of the whole air column ($1.0 \times 10^7\,\mathrm{J/(m^2\,K)}$) for the layer, stepped with RK4 every 2 days. The real ocean also has a deep part that takes centuries to warm.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Set the temperature to 5772 K (the Sun): the peak is at 502 nm, inside the visible strip, and 44 % of the light falls between 380 and 750 nm. Now 288 K: the peak moves to 10.06 μm, right next to the CO<sub>2</sub> band, and the surface emits 390 W/m².</li>
+  <li>Try 1000 K, a hot stove plate: the peak is at 2.90 μm and only 0.0006 % of the light is visible, too little to see in daylight; that is why hot metal can look cold. At 3000 K, a lamp filament, 11 % is visible.</li>
+  <li>Double the CO<sub>2</sub> from 278 to 556 ppm: the forcing is 3.93 W/m², the absorbed fraction $\varepsilon$ rises from 0.762 to 0.782, and the model's surface warms by 1.20 °C. The IPCC estimate with feedbacks, shown beside it, is 3.0 °C (likely 2.5 to 4.0). Press ▶: the model's surface covers half of its warming in about 2.8 years.</li>
+  <li>Back at 278 ppm, lower the albedo from 0.30 to 0.29, as if some ice melted: the absorbed sunlight rises by 3.4 W/m² and the surface warms by 1.02 °C, about as much as a doubling of CO<sub>2</sub> gives in this model.</li>
+</ul></div>
+<div class="refs">References: IPCC, "Climate Change 2021: The Physical Science Basis. Contribution of Working Group I to the Sixth Assessment Report", Summary for Policymakers (A.1, A.2.1) and chapter 7 (the Earth's energy budget, climate feedbacks and climate sensitivity; 2×CO<sub>2</sub> effective radiative forcing 3.93 ± 0.47 W/m²) (Cambridge University Press, 2021); M. Planck, "Über das Gesetz der Energieverteilung im Normalspectrum", Annalen der Physik 4, 553–563 (1901); S. Arrhenius, "On the influence of carbonic acid in the air upon the temperature of the ground", Philosophical Magazine 41, 237–276 (1896); E. Foote, "Circumstances affecting the heat of the sun's rays", American Journal of Science 22, 382–383 (1856); J. Tyndall, "On the absorption and radiation of heat by gases and vapours", Philosophical Transactions of the Royal Society 151, 1–36 (1861); G. Kopp and J. Lean, "A new, lower value of total solar irradiance", Geophysical Research Letters 38, L01706 (2011); IAU 2015 Resolution B3 (nominal solar effective temperature 5772 K); D. J. Jacob, "Introduction to Atmospheric Chemistry" (Princeton, 1999), chapter 7; OpenStax, "University Physics Volume 3", chapter 6 (blackbody radiation) (2016); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const HP = 6.62607015e-34, CL = 299792458, KB = 1.380649e-23, SIG = 5.670374419e-8, WIEN = 2.897771955e-3;   // SI, CODATA 2022
+const SUN = 1361, C0 = 278, TS0 = 287, F2X = 3.93, CS = 4.1e8, CA = 1.0e7, DT = 2 * 86400, YEAR = 365.25 * 86400;
+const TE0 = Math.pow(SUN * 0.7 / 4 / SIG, 0.25), EPS0 = 2 * (1 - Math.pow(TE0 / TS0, 4));   // effective temperature, layer absorptivity at 278 ppm
+const S = new L.Plot("#c", { height: 250, xlim: [-1, 2], ylim: [0, 1.12], pad: { l: 46, r: 12, t: 10, b: 38 } });
+const B = new L.Plot("#c2", { height: 260, xlim: [0, 10], ylim: [0, 10], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const Y = new L.Plot("#c3", { height: 200, xlim: [0, 40], ylim: [13, 16], pad: { l: 46, r: 12, t: 10, b: 38 } });
+const ui = L.controls("#ctl", {
+  T: { label: "temperature of the glowing body", min: 200, max: 8000, step: 1, value: 5772, fmt: (v) => v + " K" },
+  co2: { label: "CO₂ in the air", min: 180, max: 1120, step: 2, value: 278, fmt: (v) => v + " ppm" },
+  alb: { label: "albedo α (share of sunlight reflected)", min: 0.1, max: 0.6, step: 0.01, value: 0.3, fmt: (v) => (+v).toFixed(2) },
+  btns: { type: "buttons", items: [{ label: "▶ Run 40 years", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, () => { loop.stop(); init(); draw(); });
+const planck = (lam, T) => 2 * HP * CL * CL / Math.pow(lam, 5) / Math.expm1(HP * CL / (lam * KB * T));   // W/(m² sr m)
+const visShare = (T) => Math.PI * L.integrate((l) => planck(l, T), 380e-9, 750e-9, 400) / (SIG * T ** 4);
+function climate(co2, alb) {   // equilibrium of the one-layer model
+  const F = F2X * Math.log2(co2 / C0), eps = Math.min(1, EPS0 + 2 * F / (SIG * TS0 ** 4)), absorbed = SUN * (1 - alb) / 4;
+  const Te = Math.pow(absorbed / SIG, 0.25), Ts = Te * Math.pow(2 / (2 - eps), 0.25), Ta = Ts / Math.pow(2, 0.25);
+  return { F, eps, absorbed, Te, Ts, Ta, refl: SUN * alb / 4 };
+}
+function rates(s, eps, absorbed) {   // dTs/dt, dTa/dt (K/s)
+  const up = SIG * s[0] ** 4, la = eps * SIG * s[1] ** 4;
+  return [(absorbed + la - up) / CS, (eps * up - 2 * la) / CA];
+}
+let st = null;
+function init() { const c0 = climate(C0, 0.3); st = { t: 0, s: [c0.Ts, c0.Ta], hist: [[0, c0.Ts]], run: false }; }
+function stepRK(eps, absorbed) {
+  const s = st.s, k1 = rates(s, eps, absorbed), s2 = s.map((v, i) => v + DT / 2 * k1[i]), k2 = rates(s2, eps, absorbed);
+  const s3 = s.map((v, i) => v + DT / 2 * k2[i]), k3 = rates(s3, eps, absorbed), s4 = s.map((v, i) => v + DT * k3[i]), k4 = rates(s4, eps, absorbed);
+  st.s = s.map((v, i) => v + DT / 6 * (k1[i] + 2 * k2[i] + 2 * k3[i] + k4[i])); st.t += DT;
+  if (Math.round(st.t / DT) % 10 === 0) st.hist.push([st.t / YEAR, st.s[0]]);
+}
+const fmtLam = (l) => (l >= 1e-6 ? (l * 1e6).toFixed(2) + " μm" : (l * 1e9).toFixed(0) + " nm");
+function draw() {
+  const T = ui.v.T, lp = WIEN / T, cl = climate(ui.v.co2, ui.v.alb), c0 = climate(C0, 0.3);
+  // spectrum on a logarithmic wavelength axis, each curve scaled to its own peak
+  S.clear().axes({ xlabel: "wavelength (log scale)", ylabel: "brightness (peak = 1)", xticks: [-1, 0, 1, 2], xfmt: (v) => ({ "-1": "0.1 μm", "0": "1 μm", "1": "10 μm", "2": "100 μm" })[String(v)] || "" });
+  S.rect(Math.log10(0.38), 0, Math.log10(0.75), 1.12, { fill: L.col("s4"), alpha: 0.18 }); S.text("visible", Math.log10(0.53), 1.06, { size: 11, color: L.col("ink"), align: "center" });
+  S.rect(Math.log10(13), 0, Math.log10(17), 1.12, { fill: L.col("s8"), alpha: 0.14 }); S.text("CO₂ band", Math.log10(15), 1.06, { size: 11, color: L.col("ink"), align: "center" });
+  const curve = (TT, o) => { const pk = planck(WIEN / TT, TT); S.fn((x) => planck(Math.pow(10, x) * 1e-6, TT) / pk, { from: -1, to: 2, n: 300, ...o }); };
+  curve(5772, { color: L.col("s4"), width: 1.3, dash: [5, 4] }); curve(288, { color: L.col("s1"), width: 1.3, dash: [5, 4] });
+  curve(T, { color: L.col("s2"), width: 3 });
+  const xp = Math.log10(lp * 1e6);
+  if (xp > -1 && xp < 2) { S.vline(xp, { color: L.col("ink2"), dash: [2, 3] }); S.text("peak " + fmtLam(lp), xp, 0.5, { size: 11.5, weight: "bold", color: L.col("ink"), dx: 6, align: "left" }); }
+  // energy flows of the one-layer model (W/m²), arrow widths in proportion
+  B.clear();
+  const wpx = (q) => 2 + 14 * q / 400, cur = st.run ? { Ts: st.s[0], Ta: st.s[1] } : cl;
+  const up = SIG * cur.Ts ** 4, layer = cl.eps * SIG * cur.Ta ** 4, through = (1 - cl.eps) * up;
+  B.rect(0, 0, 10, 1.1, { fill: L.col("s6"), alpha: 0.35 }); B.text("surface  " + cur.Ts.toFixed(1) + " K (" + (cur.Ts - 273.15).toFixed(1) + " °C)", 5, 0.55, { size: 12, weight: "bold", color: L.col("ink"), align: "center" });
+  B.rect(0, 5.3, 10, 6.6, { fill: L.col("ink2"), alpha: 0.16 }); B.text("air layer absorbs " + (100 * cl.eps).toFixed(1) + " % of the infrared  (" + cur.Ta.toFixed(0) + " K)", 5, 5.95, { size: 11.5, color: L.col("ink"), align: "center" });
+  B.text("space", 0.2, 9.6, { size: 11.5, color: L.col("ink2"), align: "left" });
+  const lab = (s, x, y, al = "left") => B.text(s, x, y, { size: 11.5, color: L.col("ink"), align: al });
+  B.arrow(1.2, 9.6, 1.2, 1.15, { color: L.col("s4"), width: wpx(SUN / 4), head: 10 + wpx(SUN / 4) }); lab("sunlight " + (SUN / 4).toFixed(0), 1.5, 8.9);
+  B.arrow(2.6, 1.15, 2.6, 9.6, { color: L.col("s4"), width: wpx(cl.refl), head: 10 + wpx(cl.refl), alpha: 0.55 }); lab("reflected " + cl.refl.toFixed(0), 2.9, 7.6);
+  B.arrow(5.0, 1.15, 5.0, 5.25, { color: L.col("s2"), width: wpx(up), head: 10 + wpx(up) }); lab("surface glow " + up.toFixed(0), 5.3, 3.2);
+  if (through > 0.5) { B.arrow(5.0, 6.65, 5.0, 9.6, { color: L.col("s2"), width: wpx(through), head: 10 + wpx(through) }); lab("passes " + through.toFixed(0), 5.3, 7.9); }
+  B.arrow(8.0, 6.65, 8.0, 9.6, { color: L.col("s8"), width: wpx(layer), head: 10 + wpx(layer) }); lab("up " + layer.toFixed(0), 8.3, 8.1);
+  B.arrow(8.0, 5.25, 8.0, 1.15, { color: L.col("s8"), width: wpx(layer), head: 10 + wpx(layer) }); lab("down " + layer.toFixed(0), 8.3, 3.2);
+  B.text("all flows in W/m², averaged over the globe", 9.9, 9.6, { size: 10.5, color: L.col("ink2"), align: "right" });
+  // surface temperature over time after the change
+  const pts = st.hist.map(([t, v]) => [t, v - 273.15]), lo = Math.min(c0.Ts, cl.Ts) - 273.15, hi = Math.max(c0.Ts, cl.Ts) - 273.15;
+  Y.setLimits([0, 40], [Math.floor(lo - 0.6), Math.ceil(hi + 0.6)]);
+  Y.clear().axes({ xlabel: "years after the change", ylabel: "surface (°C)" });
+  Y.hline(cl.Ts - 273.15, { color: L.col("s2"), dash: [5, 4], width: 1.5 }); Y.hline(c0.Ts - 273.15, { color: L.col("ink2"), dash: [2, 3], width: 1 });
+  if (pts.length > 1) Y.polyline(pts, { color: L.col("s1"), width: 2.5 });
+  L.readout("#ro", {
+    "peak wavelength b/T": fmtLam(lp),
+    "emitted σT⁴": (SIG * T ** 4 >= 1e6 ? (SIG * T ** 4 / 1e6).toFixed(1) + " MW/m²" : (SIG * T ** 4).toFixed(1) + " W/m²"),
+    "visible share (380–750 nm)": (100 * visShare(T)).toPrecision(2) + " %",
+    "absorbed sunlight": cl.absorbed.toFixed(1) + " W/m²",
+    "CO₂ forcing vs 278 ppm": cl.F.toFixed(2) + " W/m²",
+    "infrared absorbed by the layer ε": cl.eps.toFixed(3),
+    "surface in balance": cl.Ts.toFixed(2) + " K (" + (cl.Ts - 273.15).toFixed(1) + " °C)",
+    "warming vs 278 ppm, α 0.30 (model, no feedbacks)": (cl.Ts - c0.Ts >= 0 ? "+" : "") + (cl.Ts - c0.Ts).toFixed(2) + " °C",
+    "IPCC AR6 with feedbacks (CO₂ only, eventual)": (3 * Math.log2(ui.v.co2 / C0)).toFixed(1) + " °C (likely " + [2.5, 4].map((k) => k * Math.log2(ui.v.co2 / C0)).sort((u, w) => u - w).map((v) => v.toFixed(1)).join(" to ") + ")",
+    "run: year, surface": (st.t / YEAR).toFixed(1) + ", " + (st.s[0] - 273.15).toFixed(2) + " °C",
+  });
+}
+S.ondraw = draw; B.ondraw = draw; Y.ondraw = draw;
+L.legend("#leg", [{ label: "chosen temperature", color: L.col("s2"), kind: "line" }, { label: "Sun 5772 K", color: L.col("s4"), kind: "dash" }, { label: "Earth 288 K", color: L.col("s1"), kind: "dash" }]);
+L.legend("#leg3", [{ label: "model surface after the change", color: L.col("s1"), kind: "line" }, { label: "new balance", color: L.col("s2"), kind: "dash" }, { label: "start (278 ppm, α 0.30)", color: L.col("ink2"), kind: "dash" }]);
+const loop = L.loop(() => { st.run = true; const cl = climate(ui.v.co2, ui.v.alb); for (let i = 0; i < 40; i++) stepRK(cl.eps, cl.absorbed); draw(); if (st.t >= 40 * YEAR) return false; });
+L.playButton(ui.els.play, loop, ["▶ Run 40 years", "⏸ Pause"]);
+
+// mechanism flow: the lab's one-layer Earth at 278 ppm
+(() => {
+  const c = climate(C0, 0.3), up = SIG * c.Ts ** 4, layer = c.eps * SIG * c.Ta ** 4, thr = (1 - c.eps) * up;
+  const spec = (g, x0, y0, w, h, TT, tone, p) => {   // a small spectrum on a log axis 0.1–100 μm
+    const pk = planck(WIEN / TT, TT), pts = L.range(121).map((i) => { const x = -1 + 3 * i / 120; return [x0 + w * (x + 1) / 3, y0 + h - h * planck(Math.pow(10, x) * 1e-6, TT) / pk]; });
+    g.line(pts.slice(0, 1 + Math.round(120 * p)), { color: tone, lw: 2.5 });
+  };
+  const scene = (g) => {   // ground, air layer and space bands
+    g.box(10, g.H - 44, g.W - 20, 34, { fill: g.a("s6", 0.3), stroke: "s6", r: 4 });
+    return { yS: g.H - 44, yL0: g.H * 0.42, yL1: g.H * 0.42 + 30 };
+  };
+  const steps = [
+    { how: 0, title: "Everything glows", dur: 4.5,
+      text: "The Sun's surface at 5772 K glows with a peak at 502 nm, visible light. The Earth at 288 K glows too, peaking at 10 μm in the infrared: about 390 W from each square metre, invisible to us.",
+      draw(g, p) { const x0 = 40, w = g.W - 80, y0 = 30, h = g.H - 90;
+        g.box(x0 + w * (Math.log10(0.38) + 1) / 3, y0, w * (Math.log10(0.75 / 0.38)) / 3, h, { fill: g.a("s4", 0.18), stroke: g.a("s4", 0.3), r: 0 });
+        spec(g, x0, y0, w, h, 5772, "s4", g.seg(p, 0, 0.5)); spec(g, x0, y0, w, h, 288, "s1", g.seg(p, 0.5, 1));
+        g.line([[x0, y0 + h], [x0 + w, y0 + h]], { color: "axis" }); ["0.1 μm", "1 μm", "10 μm", "100 μm"].forEach((s, i) => g.text(x0 + w * i / 3, y0 + h + 12, s, { size: 10.5, color: "ink2" }));
+        g.chip(x0 + w * (Math.log10(0.502) + 1) / 3, y0 + 12, "Sun: 502 nm", { tone: "s4" }); if (p > 0.6) g.chip(x0 + w * 2 / 3, y0 + 12, "Earth: 10.1 μm", { tone: "s1" }); } },
+    { how: 1, title: "Sunlight arrives", dur: 4,
+      text: "1361 W/m² falls on the disc the Earth presents to the Sun; spread over the whole globe that is 340 W/m². With an albedo of 0.30, 102 W/m² is reflected and 238 W/m² absorbed.",
+      draw(g, p) { const z = scene(g); g.arrow(80, 14, 80, z.yS - 2, { color: "s4", lw: 9, p: g.seg(p, 0, 0.5), head: 16 }); g.chip(96, 40, "340 W/m²", { tone: "s4", align: "left" });
+        g.arrow(170, z.yS - 2, 170, 14, { color: "s4", lw: 5, p: g.seg(p, 0.5, 1), head: 12, alpha: 0.6 }); if (p > 0.6) g.chip(186, 70, "102 reflected", { tone: "s4", align: "left" });
+        g.chip(g.W / 2 + 60, z.yS + 17, "238 W/m² absorbed", { tone: "s6", alpha: g.seg(p, 0.7, 1) }); } },
+    { how: 2, title: "No absorbing air: 255 K", dur: 4,
+      text: "If the air let all infrared escape, the surface would warm until its glow $\\sigma T^4$ carried away the same 238 W/m². That happens at 254.6 K, −18.6 °C: a frozen planet.",
+      draw(g, p) { const z = scene(g); g.arrow(80, 14, 80, z.yS - 2, { color: "s4", lw: 8, head: 16 }); g.chip(96, 40, "238 in", { tone: "s4", align: "left" });
+        g.arrow(g.W / 2, z.yS - 2, g.W / 2, 14, { color: "s2", lw: 8, p: g.seg(p, 0, 0.6), head: 16 }); g.chip(g.W / 2 + 16, 60, "238 out", { tone: "s2", align: "left", alpha: g.seg(p, 0.4, 0.7) });
+        g.chip(g.W / 2, z.yS + 17, "surface " + (254.6 * g.seg(p, 0.5, 1) + 200 * (1 - g.seg(p, 0.5, 1))).toFixed(1) + " K", { tone: "s6" }); } },
+    { how: 3, title: "Greenhouse gases absorb and re-emit", dur: 5,
+      text: "Now add the lab's air layer. It absorbs 76.2 % of the surface's infrared and, warmed to 241 K, glows with 147 W/m² both upwards to space and downwards to the ground.",
+      draw(g, p) { const z = scene(g); g.box(10, z.yL0, g.W - 20, 30, { fill: g.a("ink2", 0.16), stroke: "ink2", r: 4, text: "air layer: water vapour, CO₂, CH₄ …", size: 11.5, bold: false });
+        g.arrow(g.W * 0.35, z.yS - 2, g.W * 0.35, z.yL1 + 2, { color: "s2", lw: 9, p: g.seg(p, 0, 0.3), head: 16 }); g.chip(g.W * 0.35 + 14, (z.yS + z.yL1) / 2, "385 up", { tone: "s2", align: "left", alpha: g.seg(p, 0.1, 0.3) });
+        g.arrow(g.W * 0.35, z.yL0 - 2, g.W * 0.35, 14, { color: "s2", lw: 4, p: g.seg(p, 0.3, 0.5), head: 12 }); if (p > 0.4) g.chip(g.W * 0.35 + 14, 40, "92 passes", { tone: "s2", align: "left" });
+        g.arrow(g.W * 0.75, z.yL0 - 2, g.W * 0.75, 14, { color: "s8", lw: 6, p: g.seg(p, 0.5, 0.8), head: 14 }); g.arrow(g.W * 0.75, z.yL1 + 2, g.W * 0.75, z.yS - 2, { color: "s8", lw: 6, p: g.seg(p, 0.5, 0.8), head: 14 });
+        if (p > 0.7) { g.chip(g.W * 0.75 + 14, 40, "147 to space", { tone: "s8", align: "left" }); g.chip(g.W * 0.75 + 14, (z.yS + z.yL1) / 2, "147 back down", { tone: "s8", align: "left" }); } } },
+    { how: 4, title: "A warmer balance", dur: 5,
+      text: "The ground now gets 238 W/m² of sunlight plus 147 W/m² from the air, 385 in all, and settles where it glows exactly that much: 287.0 K, about 14 °C. To space still go $92 + 147 = 238$ W/m², balancing the sunlight. More CO<sub>2</sub> nudges the absorbed share up and the balance to a warmer surface.",
+      draw(g, p) { const z = scene(g); g.box(10, z.yL0, g.W - 20, 30, { fill: g.a("ink2", 0.16), stroke: "ink2", r: 4, text: "air layer 241 K", size: 11.5, bold: false });
+        g.arrow(70, 14, 70, z.yS - 2, { color: "s4", lw: 8, head: 16 }); g.chip(84, z.yL0 - 30, "238 sun", { tone: "s4", align: "left" });
+        g.arrow(g.W * 0.75, z.yL1 + 2, g.W * 0.75, z.yS - 2, { color: "s8", lw: 6, head: 14 }); g.chip(g.W * 0.75 + 14, (z.yS + z.yL1) / 2, "147 down", { tone: "s8", align: "left" });
+        g.arrow(g.W * 0.45, z.yS - 2, g.W * 0.45, z.yL1 + 2, { color: "s2", lw: 9, head: 16 }); g.chip(g.W * 0.45 + 14, (z.yS + z.yL1) / 2 + 22, "385 up", { tone: "s2", align: "left" });
+        g.chip(g.W / 2, z.yS + 17, "surface " + (254.6 + (287.0 - 254.6) * g.seg(p, 0, 0.7)).toFixed(1) + " K", { tone: "s6" });
+        g.chip(g.W / 2, 30, "to space: 92 + 147 = 238 W/m²", { tone: "s3", alpha: g.seg(p, 0.6, 1) }); } },
+  ];
+  L.flow({ title: "Watch the energy balance form", steps, height: (w) => Math.max(300, Math.min(360, w * 0.55)) });
+})();
+init(); draw();
+</script>
+</body></html>

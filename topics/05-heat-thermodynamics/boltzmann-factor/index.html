@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Boltzmann factor and statistical mechanics</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="boltzmann-factor">
+<div class="layout">
+<article class="lesson">
+<div class="intuition"><b>The intuition</b>
+  <p>Picture a crowd of people passing coins around at random: whoever has a coin may hand one to anyone else. Nobody plans anything, yet after a while the crowd always ends up with the same pattern. Most people hold no coins or one, fewer hold two, fewer still hold three, and every extra coin makes it rarer by about the same factor. A rich person is not forbidden, just unlikely, because there are far fewer ways to arrange the rest of the coins when one person holds many of them. Atoms sharing packets of vibration energy in a solid do exactly this. The result is the most important rule of statistical mechanics: in a system at temperature $T$, a state with energy $E$ turns up in proportion to $e^{-E/kT}$, the Boltzmann factor.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Energy comes in packets. In Einstein's model of a solid each atom is an oscillator that holds a whole number of energy quanta $\varepsilon$, and $q$ quanta are shared among $N$ oscillators.</li>
+    <li>Neighbouring atoms pass quanta back and forth at random. Over time every arrangement of the quanta (every microstate) is equally likely.</li>
+    <li>Count the arrangements in which one chosen oscillator holds $n$ quanta: they are the ways to share the remaining $q - n$ quanta among the others. The more it takes, the fewer ways are left for the rest.</li>
+    <li>For a large solid, each extra quantum cuts the number of ways by the same factor, $e^{-\varepsilon/kT}$. Repeated cuts by one factor make an exponential: $P(n) \propto e^{-n\varepsilon/kT}$.</li>
+    <li>The rule holds for any small system in contact with a large one at temperature $T$: molecules high in the air, molecules with enough energy to react, atoms in excited states. All are rare by the factor $e^{-E/kT}$.</li>
+  </ol>
+</div>
+<h2>Boltzmann's counting</h2>
+<p>Ludwig Boltzmann found the factor in 1868, generalising Maxwell's distribution of molecular speeds to gas molecules in a force field such as gravity (see the <a href="../../05-heat-thermodynamics/maxwell-boltzmann/index.html">Maxwell–Boltzmann distribution</a>). In 1877 he gave the deeper reason. He imagined the energy of a gas cut into small equal portions and counted the ways of sharing them among the molecules; the most probable sharing, with by far the most ways, is the exponential one, and its logarithm is the <a href="../../05-heat-thermodynamics/entropy-second-law/index.html">entropy</a>. For Boltzmann the portions were a mathematical trick. In 1900 Max Planck used the same counting with energy elements that really are discrete, and in 1907 Albert Einstein applied it to atoms vibrating in a solid, the model the lab uses. It explained why the heat capacities of solids drop at low temperatures. J. Willard Gibbs (1902) turned the method into a general theory, statistical mechanics, in which the Boltzmann factor gives the probability of every state of a system kept at a fixed temperature.</p>
+<p>Today the factor is everywhere. It sets how fast the air thins with height, how much faster a reaction runs when it is warmer (the <a href="../../13-thermochem-kinetics-equilibrium/arrhenius/index.html">Arrhenius equation</a>), how many molecules of a liquid are fast enough to escape as vapour (the reason behind the strong temperature dependence of evaporation, see <a href="../../05-heat-thermodynamics/latent-heat/index.html">latent heat</a>), how many electrons a semiconductor can lift into conduction, and how bright each line of a star's spectrum is.</p>
+<h2>From counting to an exponential</h2>
+$$ \Omega(N, q) = \binom{q + N - 1}{q} = \frac{(q + N - 1)!}{q!\,(N-1)!} $$
+<span class="fx"><b>In words:</b> the number of ways to share $q$ identical quanta among $N$ oscillators. Picture the quanta as $q$ dots in a row and the borders between oscillators as $N - 1$ bars; every order of dots and bars is one arrangement, and there are $q + N - 1$ places of which $q$ hold dots. For 3 oscillators and 3 quanta there are 10 ways; for 400 oscillators and 400 quanta about $10^{239}$.<span class="sym">$\Omega$ — number of microstates (no unit); $N$ — number of oscillators; $q$ — number of energy quanta</span></span>
+$$ P(E) \propto \Omega_{\text{rest}}(U - E) = e^{S_{\text{rest}}(U - E)/k} \approx \text{constant} \times e^{-E/kT} $$
+<span class="fx"><b>In words:</b> give a small part (one oscillator, one molecule) the energy $E$, and the rest of the system is left with $U - E$. All microstates are equally likely, so the chance is proportional to the number of ways the rest can arrange itself. Boltzmann's entropy $S = k\ln\Omega$ turns that number into $e^{S/k}$. Taking energy away lowers the rest's entropy by about $E/T$, because temperature is exactly the rate at which entropy grows with energy, $1/T = \Delta S/\Delta U$ (see <a href="../../05-heat-thermodynamics/temperature/index.html">temperature</a>). So the chance falls by the factor $e^{-E/kT}$.<span class="sym">$P(E)$ — probability that the small part has energy $E$; $U$ — total energy (J); $S_{\text{rest}}$ — entropy of the rest (J/K); $k = 1.380\,649 \times 10^{-23}\,\mathrm{J/K}$ — Boltzmann constant (exact); $T$ — absolute temperature (K)</span></span>
+$$ P(n) = \frac{e^{-n\varepsilon/kT}}{Z} = (1 - x)\,x^n, \qquad x = e^{-\varepsilon/kT} = \frac{\bar q}{1 + \bar q} $$
+<span class="fx"><b>In words:</b> for one oscillator the chance of holding $n$ quanta falls by the same factor $x$ for each extra quantum. Dividing by the "partition function" $Z = \sum_n e^{-n\varepsilon/kT} = 1/(1 - x)$, the sum over all states, makes the chances add up to 1. With an average of $\bar q$ quanta per oscillator the factor is $x = \bar q/(1 + \bar q)$: with one quantum each on average, half the oscillators hold none, a quarter hold one, an eighth hold two. Solving for the temperature gives $kT = \varepsilon/\ln(1 + 1/\bar q)$.<span class="sym">$n$ — number of quanta in one oscillator (0, 1, 2, …); $\varepsilon$ — energy of one quantum (J); $Z$ — partition function (no unit); $\bar q = q/N$ — average quanta per oscillator</span></span>
+$$ \frac{P(E_2)}{P(E_1)} = e^{-(E_2 - E_1)/kT} $$
+<span class="fx"><b>In words:</b> only energy differences matter, compared with the thermal energy $kT$ (0.0257 eV, or 2.48 kJ/mol, at 25 °C). A state $kT$ higher is $e = 2.72$ times rarer; one $10\,kT$ higher, 22,000 times rarer. In the air, a molecule at height $h$ has the extra energy $mgh$, so the density falls as $e^{-mgh/kT}$, by a factor $e$ every $kT/mg \approx 8.4$ km for air at 15 °C (if the temperature did not change with height). For a reaction with a barrier of 53 kJ/mol, warming from 25 °C to 35 °C doubles the share of collisions energetic enough to react. If a level can be reached in several different states (it is "degenerate"), its chance is multiplied by their number.<span class="sym">$E_1, E_2$ — energies of two states (J); $m$ — mass of one molecule (kg); $g = 9.81\,\mathrm{m/s^2}$; $h$ — height (m)</span></span>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Random sharing makes everyone end up with the same energy."</b> It makes the energy spread out unevenly, in the exponential pattern. An even share is just one arrangement among astronomically many, and the lab shows an even start falling apart within a few rounds of exchanges.</li>
+  <li><b>"The most likely state of each atom is the average energy."</b> For an oscillator the single most likely number of quanta is always zero, whatever the temperature; the average is pulled up by the long tail.</li>
+  <li><b>"High-energy states are forbidden below some temperature."</b> They are never forbidden, only exponentially rare. That small tail is what lets reactions run, water evaporate at room temperature and stars shine.</li>
+</ul></div>
+<p><b>About the lab.</b> The solid is Einstein's model: $N$ identical oscillators, each holding a whole number of quanta of the same size $\varepsilon$ (real atoms in a crystal vibrate at many frequencies). In each exchange the lab picks a random oscillator; if it holds a quantum, it passes one to another oscillator picked at random. These moves treat all microstates alike, so the solid wanders through them with equal chances, as real collisions do. One "round" is $N$ attempted exchanges. The histogram is a snapshot of how many oscillators hold 0, 1, 2, … quanta, so it flickers. The curve is the Boltzmann distribution $(1 - x)\,x^n$ with the temperature that belongs to the average $\bar q$; the log plot turns it into a straight line of slope $-\varepsilon/kT$. Random numbers are seeded, so the runs repeat exactly. Temperatures are given as $kT/\varepsilon$, a pure number: for a solid whose quanta are 10 meV (a typical size for vibrations in a crystal), $kT/\varepsilon = 1$ means 116 K.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (400 oscillators, 1 quantum each on average, shared equally): press ▶. All 400 start with exactly one quantum, but within a few rounds the bars fall away from left to right; after 300 rounds 199 oscillators hold none (theory: 200, a half), 98 hold one (100) and 52 hold two (50). The straight-line fit of the log plot gives $kT/\varepsilon \approx 1.48$, close to the theory's 1.443; it is a snapshot, so it flickers by a few per cent.</li>
+  <li>Set 4 quanta per oscillator: the solid is hotter, $kT/\varepsilon = 4.48$, the decay is gentler ($x = 0.8$) and the log plot's line is flatter. At 0.2 per oscillator it is cold ($kT/\varepsilon = 0.558$): 335 of the 400 oscillators hold nothing (theory 333, five sixths).</li>
+  <li>Choose "all quanta in one oscillator" with 400 oscillators and 1 per oscillator. One atom starts with 400 quanta. It gets picked to give about once per round, so it needs about 600 rounds to hand them out (set the speed to 120 rounds per second). After 1000 rounds the counts read 206 / 97 / 43, just like the even start: the end state does not remember the start.</li>
+  <li>Compare 100 and 6400 oscillators: the snapshot of the small solid scatters round the curve, while the large one sits on it. In the log plot the large solid's points follow the straight line down to fractions of about 1 in 250 (7 quanta), where only some 25 oscillators are left to count.</li>
+</ul></div>
+<div class="refs">References: L. Boltzmann, "Studien über das Gleichgewicht der lebendigen Kraft zwischen bewegten materiellen Punkten", Sitzungsberichte der Akademie der Wissenschaften Wien 58, 517–560 (1868); L. Boltzmann, "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung", Sitzungsberichte der Akademie der Wissenschaften Wien 76, 373–435 (1877); A. Einstein, "Die Plancksche Theorie der Strahlung und die Theorie der spezifischen Wärme", Annalen der Physik 22, 180–190 (1907); J. W. Gibbs, "Elementary Principles in Statistical Mechanics" (Yale University Press, 1902); D. V. Schroeder, "An Introduction to Thermal Physics" (Addison-Wesley, 2000), chapters 2, 3 and 6; T. A. Moore and D. V. Schroeder, "A different approach to introducing statistical mechanics", American Journal of Physics 65, 26–36 (1997); OpenStax, "University Physics Volume 2", chapter 2 (2016); NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c3"></canvas><div id="leg3"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const G = new L.Plot("#c", { height: 190, xlim: [0, 1], ylim: [0, 1], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const H = new L.Plot("#c2", { height: 240, xlim: [-0.6, 10.6], ylim: [0, 0.6], pad: { l: 52, r: 12, t: 12, b: 38 } });
+const LG = new L.Plot("#c3", { height: 200, xlim: [-0.6, 10.6], ylim: [-8, 0], pad: { l: 52, r: 12, t: 12, b: 38 } });
+const ui = L.controls("#ctl", {
+  N: { type: "select", label: "number of oscillators N", options: { 100: "100 (10 × 10)", 400: "400 (20 × 20)", 1600: "1600 (40 × 40)", 6400: "6400 (80 × 80)" }, value: "400" },
+  qb: { label: "average quanta per oscillator q/N (total energy)", min: 0.2, max: 5, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) },
+  start: { type: "select", label: "start", options: { even: "quanta shared equally", one: "all quanta in one oscillator" }, value: "even" },
+  speed: { label: "rounds per second", min: 5, max: 120, step: 5, value: 30 },
+  btns: { type: "buttons", items: [{ label: "▶ Exchange quanta", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { if (key === "speed") return; loop.stop(); init(); draw(); });
+let st = null, R = null;
+function init() {
+  R = L.Random(7);
+  const N = +ui.v.N, q = Math.round(N * ui.v.qb), n = new Int32Array(N);
+  if (ui.v.start === "one") n[0] = q; else for (let i = 0; i < q; i++) n[i % N]++;
+  st = { N, q, n, rounds: 0, acc: 0 };
+}
+function round() {   // N attempted exchanges: a random oscillator with a quantum gives one to another random oscillator
+  const N = st.N, n = st.n;
+  for (let t = 0; t < N; t++) { const i = Math.floor(R.u() * N); if (n[i] === 0) continue; let j = Math.floor(R.u() * (N - 1)); if (j >= i) j++; n[i]--; n[j]++; }
+  st.rounds++;
+}
+const theory = () => { const qb = st.q / st.N, x = qb / (1 + qb); return { x, kT: 1 / Math.log(1 + 1 / qb) }; };
+function hist() { const c = new Array(41).fill(0); for (const v of st.n) c[Math.min(40, v)]++; return c; }
+function fit(c) {   // weighted least-squares slope of ln(fraction) against n (weight = count), bins with at least 5 oscillators
+  const pts = []; c.forEach((v, k) => { if (v >= 5 && k < 40) pts.push([k, Math.log(v / st.N), v]); });
+  if (pts.length < 2) return NaN;
+  const sw = L.sum(pts.map((p) => p[2])), mx = L.sum(pts.map((p) => p[2] * p[0])) / sw, my = L.sum(pts.map((p) => p[2] * p[1])) / sw;
+  const b = L.sum(pts.map((p) => p[2] * (p[0] - mx) * (p[1] - my))) / L.sum(pts.map((p) => p[2] * (p[0] - mx) ** 2));
+  return -1 / b;   // kT/ε
+}
+function draw() {
+  const N = st.N, side = Math.round(Math.sqrt(N)), th = theory(), c = hist(), kfit = fit(c);
+  // the oscillators as a grid of cells, darker = more quanta
+  G.clear();
+  const w = G.W, h = G.H, cell = Math.min((h - 8) / side, (w * 0.62) / side), x0 = 6, y0 = (h - cell * side) / 2, ctx = G.ctx;
+  ctx.save(); ctx.setTransform(G.dpr, 0, 0, G.dpr, 0, 0);
+  for (let i = 0; i < N; i++) { const v = st.n[i], r = Math.floor(i / side), cc = i % side;
+    ctx.fillStyle = v === 0 ? L.col("neutral") : L.rgbStr(L.seq(Math.min(1, 0.15 + v * 0.17))); ctx.fillRect(x0 + cc * cell, y0 + r * cell, Math.max(1, cell - (cell > 4 ? 1 : 0)), Math.max(1, cell - (cell > 4 ? 1 : 0))); }
+  const lx = x0 + cell * side + 18; ctx.font = "12px " + getComputedStyle(document.body).fontFamily; ctx.fillStyle = L.col("ink"); ctx.textBaseline = "middle";
+  ctx.fillText("each square is one oscillator", lx, 18);
+  [0, 1, 2, 3, 4, 5].forEach((v, k) => { ctx.fillStyle = v === 0 ? L.col("neutral") : L.rgbStr(L.seq(Math.min(1, 0.15 + v * 0.17))); ctx.fillRect(lx, 40 + k * 20, 14, 14); ctx.strokeStyle = L.col("ink2"); ctx.lineWidth = 0.5; ctx.strokeRect(lx, 40 + k * 20, 14, 14);
+    ctx.fillStyle = L.col("ink"); ctx.fillText(v === 5 ? "5 or more quanta" : v + (v === 1 ? " quantum" : " quanta"), lx + 22, 47 + k * 20); });
+  ctx.restore();
+  // histogram against the Boltzmann distribution
+  const nmax = Math.max(6, Math.min(40, Math.ceil(Math.log(0.004) / Math.log(th.x)))), ytop = Math.max(0.12, 1.2 * Math.max(1 - th.x, ...c.slice(0, nmax + 1).map((v) => v / N)));
+  H.setLimits([-0.6, nmax + 0.6], [0, ytop]);
+  H.clear().axes({ xlabel: "quanta n in one oscillator", ylabel: "fraction of oscillators" });
+  H.bars(L.range(nmax + 1), L.range(nmax + 1).map((k) => c[k] / N), 0.75, { color: L.col("s1") });
+  H.line(L.range(nmax + 1), L.range(nmax + 1).map((k) => (1 - th.x) * Math.pow(th.x, k)), { color: L.col("s2"), width: 2.5 });
+  H.points(L.range(nmax + 1).map((k) => [k, (1 - th.x) * Math.pow(th.x, k)]), { r: 3.5, color: L.col("s2"), ring: false });
+  const top = st.n.reduce((a, b) => Math.max(a, b), 0);
+  if (top > nmax) H.text("richest oscillator: " + top + " quanta (off the scale)", nmax + 0.5, ytop * 0.92, { size: 11.5, color: L.col("ink"), align: "right" });
+  // log plot: a straight line
+  const ylo = Math.floor(Math.log(1 / N) - 0.5);
+  LG.setLimits([-0.6, nmax + 0.6], [ylo, 0.3]);
+  LG.clear().axes({ xlabel: "quanta n in one oscillator", ylabel: "ln(fraction)" });
+  LG.line([0, nmax], [Math.log(1 - th.x), Math.log(1 - th.x) + nmax * Math.log(th.x)], { color: L.col("s2"), width: 2 });
+  LG.points(L.range(nmax + 1).filter((k) => c[k] > 0).map((k) => [k, Math.log(c[k] / N)]), { r: 4, color: L.col("s1") });
+  LG.text("slope = −ε/kT = " + Math.log(th.x).toFixed(3), nmax + 0.4, -0.5, { size: 11.5, color: L.col("ink"), align: "right" });
+  L.readout("#ro", {
+    "rounds of exchanges": st.rounds,
+    "oscillators N, quanta q": N + ", " + st.q,
+    "holding 0 / 1 / 2 quanta": c[0] + " / " + c[1] + " / " + c[2],
+    "theory 0 / 1 / 2": [0, 1, 2].map((k) => (N * (1 - th.x) * th.x ** k).toFixed(0)).join(" / "),
+    "factor per quantum x = e^(−ε/kT)": th.x.toFixed(3),
+    "temperature kT/ε (theory)": th.kT.toFixed(3),
+    "kT/ε fitted from the log plot": isFinite(kfit) ? kfit.toFixed(2) : "–",
+    "entropy S/k = ln Ω": (L.lchoose(st.q + N - 1, st.q)).toFixed(1),
+  });
+}
+G.ondraw = draw; H.ondraw = draw; LG.ondraw = draw;
+L.legend("#leg", [{ label: "oscillators holding n quanta (snapshot)", color: L.col("s1"), kind: "box" }, { label: "Boltzmann distribution (1 − x) xⁿ", color: L.col("s2"), kind: "line" }]);
+L.legend("#leg3", [{ label: "measured", color: L.col("s1"), kind: "dot" }, { label: "straight line ln(1 − x) + n ln x", color: L.col("s2"), kind: "line" }]);
+const loop = L.loop((dt) => { st.acc += dt * ui.v.speed; let k = 0; while (st.acc >= 1 && k < 20) { round(); st.acc -= 1; k++; } draw(); if (st.rounds >= 3000) return false; });
+L.playButton(ui.els.play, loop, ["▶ Exchange quanta", "⏸ Pause"]);
+
+// mechanism flow: 6 oscillators sharing 6 quanta
+(() => {
+  const NS = 6, QS = 6, RS = L.Random(3), hist6 = [[1, 1, 1, 1, 1, 1]];
+  let cur = [1, 1, 1, 1, 1, 1];
+  const moves = [];
+  for (let k = 0; k < 6; k++) { let i; do { i = Math.floor(RS.u() * NS); } while (cur[i] === 0); let j = Math.floor(RS.u() * (NS - 1)); if (j >= i) j++; cur = cur.slice(); cur[i]--; cur[j]++; moves.push([i, j]); hist6.push(cur); }
+  const ways = L.range(QS + 1).map((n) => Math.round(Math.exp(L.lchoose(QS - n + NS - 2, QS - n))));   // ways for the other 5 to share 6 − n
+  const total = Math.round(Math.exp(L.lchoose(QS + NS - 1, QS)));
+  const osc = (g, state, o = {}) => {   // six boxes with their quanta as dots
+    const bw = Math.min(78, (g.W - 60) / 6 - 10), y = o.y ?? 40, hgt = Math.max(110, g.H - 130);
+    state.forEach((v, i) => { const x = 30 + i * (bw + 10);
+      g.box(x, y, bw, hgt, { tone: o.hl === i ? "s2" : null, glow: o.hl === i ? 1 : 0 });
+      for (let k = 0; k < v; k++) g.dot(x + bw / 2 + ((k % 2) ? 10 : -10), y + hgt - 16 - Math.floor(k / 2) * 20, 7, { tone: "s1" });
+      g.text(x + bw / 2, y + hgt + 14, "atom " + (i + 1), { size: 11, color: "ink2" }); });
+    return (i) => 30 + i * (bw + 10) + bw / 2;
+  };
+  const steps = [
+    { how: 0, title: "Energy in packets", dur: 3.5,
+      text: "A tiny solid: 6 atoms, each a quantum oscillator, sharing 6 quanta of energy $\\varepsilon$. To start, every atom holds exactly one.",
+      draw(g, p) { osc(g, hist6[0]); g.chip(g.W / 2, g.H - 26, "q = 6 quanta among N = 6 oscillators", { tone: "s1", alpha: g.seg(p, 0.3, 0.7) }); } },
+    { how: 1, title: "Quanta hop at random", dur: 5,
+      text: "Atoms jostle their neighbours and quanta hop from one to another at random. After a few hops the even share is gone: some atoms have none, others two. All 462 possible arrangements are equally likely.",
+      draw(g, p) { const k = Math.min(5, Math.floor(p * 6)), f = p * 6 - k, [i, j] = moves[k], X = osc(g, f < 0.6 ? hist6[k] : hist6[k + 1]);
+        if (f < 0.6) { const u = g.ease(f / 0.6); g.dot(g.lerp(X(i), X(j), u), 30 - 18 * Math.sin(Math.PI * u), 7, { tone: "s2" }); }
+        g.text(g.W / 2, g.H - 26, "hop " + (k + 1) + " of 6:  atom " + (i + 1) + " → atom " + (j + 1), { size: 12.5, bold: true }); } },
+    { how: 2, title: "Count the ways", dur: 5,
+      text: "How often does atom 1 hold $n$ quanta? Count the ways the other 5 atoms can share the remaining $6 - n$: 210 ways for $n = 0$, 126 for 1, 70 for 2, 35, 15, 5 and 1. They add up to 462.",
+      draw(g, p) { const x0 = 50, w = g.W - 100, y = 40, hh = g.H - 100, u = g.seg(p, 0, 0.8);
+        g.bars(x0, y, w, hh, ways.map((v, n) => v * L.clamp(u * 7 - n, 0, 1)), { tone: "s1", max: 210, labels: ways.map((_, n) => "n = " + n) });
+        ways.forEach((v, n) => { if (u * 7 - n > 0.5) g.text(x0 + (n + 0.5) * w / 7, y + hh - hh * v / 210 - 10, String(v), { size: 11.5, bold: true }); });
+        g.text(g.W / 2, g.H - 18, "ways for atom 1 to hold n quanta (total " + total + ")", { size: 11.5, color: "ink2" }); } },
+    { how: 3, title: "Each quantum costs a factor", dur: 5,
+      text: "Each extra quantum for atom 1 cuts the ways by roughly the same factor: 0.60, 0.56, 0.50, 0.43. In a large solid with one quantum per atom the factor is exactly $x = 1/2$, so $P(n) = \\tfrac12, \\tfrac14, \\tfrac18, \\dots$: the exponential $e^{-n\\varepsilon/kT}$ with $kT = 1.44\\,\\varepsilon$.",
+      draw(g, p) { const x0 = 50, w = g.W - 100, y = 40, hh = g.H - 100;
+        g.bars(x0, y, w, hh, ways.map((v) => v / total), { tone: "s1", max: 0.5, labels: ways.map((_, n) => "n = " + n), alpha: 0.8 });
+        const pts = L.range(7).map((n) => [x0 + (n + 0.5) * w / 7, y + hh - hh * 0.5 ** (n + 1) / 0.5]);
+        g.line(pts.slice(0, 1 + Math.round(6 * g.seg(p, 0.3, 0.9))), { color: "s2", lw: 2.5 });
+        for (let n = 0; n < 4; n++) g.chip((pts[n][0] + pts[n + 1][0]) / 2, y + 16 + 22 * (n % 2), "× " + (ways[n + 1] / ways[n]).toFixed(2), { tone: "s4", alpha: g.seg(p, 0.05 + 0.06 * n, 0.25 + 0.06 * n) });
+        g.text(g.W / 2, g.H - 18, "bars: the 6-atom solid; line: a large solid, (1/2)^(n+1)", { size: 11.5, color: "ink2" }); } },
+    { how: 4, title: "The same factor everywhere", dur: 5,
+      text: "Any small part of a system at temperature $T$ follows $e^{-E/kT}$. Air thins by a factor $e$ every 8.4 km of height ($E = mgh$); a reaction with a 53 kJ/mol barrier runs twice as fast at 35 °C as at 25 °C.",
+      draw(g, p) { const a = g.seg(p, 0, 0.5), b = g.seg(p, 0.5, 1), x0 = 40, y0 = g.H - 40, hh = g.H - 90, wd = g.W * 0.4;
+        g.line([[x0, y0 - hh], [x0, y0], [x0 + wd, y0]], { color: "axis", lw: 1.2 });
+        g.line(L.range(41).map((i) => { const z = 25 * i / 40; return [x0 + wd * Math.exp(-z / 8.43), y0 - hh * z / 25]; }).slice(0, 1 + Math.round(40 * a)), { color: "s1", lw: 2.5 });
+        [0, 8.4, 16.9].forEach((z, k) => { if (a > 0.3 * k + 0.1) g.text(x0 + wd * Math.exp(-z / 8.43) + 6, y0 - hh * z / 25, ["100 %", "37 %", "14 %"][k] + " at " + z + " km", { size: 11, align: "left" }); });
+        g.text(x0 + wd / 2, y0 + 16, "air density (isothermal, 15 °C)", { size: 11, color: "ink2" }); g.text(x0 + 6, y0 - hh - 4, "height (0 to 25 km)", { size: 11, color: "ink2", align: "left" });
+        const bx = g.W * 0.62, bw = 44;
+        [["25 °C", 1], ["35 °C", 2.0]].forEach(([lb, v], k) => { const hgt = (hh - 30) * v / 2.2 * b; g.box(bx + k * (bw + 30), y0 - hgt, bw, Math.max(1, hgt), { fill: "s2", stroke: "s2", r: 3 }); g.text(bx + k * (bw + 30) + bw / 2, y0 + 14, lb, { size: 11.5, bold: true }); if (b > 0.8) g.text(bx + k * (bw + 30) + bw / 2, y0 - hgt - 12, "× " + v.toFixed(1), { size: 11.5 }); });
+        g.text(bx + bw + 15, y0 - hh - 4, "reaction rate", { size: 11.5, color: "ink2", alpha: b }); } },
+  ];
+  L.flow({ title: "Watch quanta share themselves out", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw(); L.preview(ui.els.play, () => { for (let i = 0; i < 300; i++) round(); draw(); }, init);
+</script>
+</body></html>

@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Capacitors and dielectrics</title>
+<link rel="stylesheet" href="../../../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../../../assets/style.css">
+<script defer src="../../../assets/vendor/katex/katex.min.js"></script>
+<script defer src="../../../assets/vendor/katex/auto-render.min.js"></script>
+<script src="../../../assets/topics.js"></script>
+<script src="../../../assets/lib.js"></script>
+</head>
+<body data-topic="capacitors">
+<div class="layout">
+<article class="lesson">
+<div class="callout safety"><b>Safety first</b>The lab's capacitor is virtual and tiny. Real capacitors in mains-powered equipment (power supplies, microwave ovens, televisions, camera flashes, motor starters) can hold a dangerous or lethal charge for minutes or longer after the device is unplugged. Never open such equipment or touch the terminals of a large capacitor; discharging them safely is a job for someone trained to do it.</div>
+<div class="intuition"><b>The intuition</b>
+  <p>A capacitor is a charge store made of two metal plates that face each other across a thin gap of insulator. Connect a battery and it pulls electrons off one plate and pushes them onto the other, so one plate ends up positive and the other equally negative. Think of filling a tyre with a pump: the more air goes in, the harder it pushes back, until the pump cannot push any more in. On the plates, the separated charge builds up a voltage of its own that opposes the battery, and the charging stops when the two are equal. A capacitor with big plates close together holds a lot of charge for each volt; put an insulator such as plastic or glass in the gap and it holds even more, because the insulator's molecules lean in the field and partly cancel it.</p>
+  <div class="how-title">How it works, step by step</div>
+  <ol class="how">
+    <li>Two metal plates of area $A$ face each other across a gap $d$, and a battery of voltage $V$ is connected to them.</li>
+    <li>The battery moves electrons from one plate to the other through the wires: one plate gets a charge $+Q$, the other $-Q$. No charge crosses the gap.</li>
+    <li>The separated charges make a nearly uniform field $E = V/d$ in the gap, and the plates' voltage grows with $Q$. When it matches the battery, the current stops: $Q = CV$.</li>
+    <li>Fill the gap with an insulator and its molecules polarise: their charges shift slightly, leaving a thin layer of opposite charge on each face. That cancels part of the field, so the plates can hold $\kappa$ times as much charge at the same voltage.</li>
+    <li>The capacitor now stores energy $\tfrac12 CV^2$ in the field between its plates, ready to be released in a burst, as in a camera flash.</li>
+  </ol>
+</div>
+<h2>The Leyden jar (1745) to the memory chip</h2>
+<p>In 1745 Ewald Georg von Kleist, a cleric in Pomerania, charged a nail in a medicine bottle full of water from a friction machine and got a painful shock when he touched it. A few months later, in 1746, Pieter van Musschenbroek in Leiden did the same by accident and wrote that he would not repeat it for the kingdom of France. The "Leyden jar", a glass jar coated inside and outside with metal foil, became the first capacitor and the star of 18th-century science shows. Benjamin Franklin showed that the charge sits on the two coatings, opposite on each, held apart by the glass, and called a row of jars a "battery". Michael Faraday (1837) found that the insulator in the gap matters: filling it with shellac, glass or sulphur instead of air raised the charge stored at the same voltage by a factor that belongs to the material, its "specific inductive capacity", today the relative permittivity or dielectric constant. The unit of capacitance, the farad, is named after him.</p>
+<p>Capacitors are now everywhere. Every bit of a computer's main memory (DRAM) is a tiny capacitor that is either charged or not; a phone's touch screen senses a finger through the change in capacitance it causes; power supplies use capacitors to smooth a rippling voltage; a defibrillator dumps a capacitor's energy through a patient's heart in a few milliseconds.</p>
+<h2>Capacitance</h2>
+$$ C = \frac{Q}{V} $$
+<span class="fx"><b>In words:</b> the capacitance is how much charge the plates hold for each volt between them. Double the voltage and twice as much charge sits on each plate, so the ratio is fixed by the shape and the material, not by how much it is charged. One farad is one coulomb per volt, an enormous amount; real capacitors range from picofarads ($10^{-12}$ F) to millifarads, and supercapacitors reach thousands of farads.<span class="sym">$C$ — capacitance in farads (F); $Q$ — charge on the positive plate (C); $V$ — <a href="../../06-electricity-magnetism/electric-potential/index.html">voltage</a> between the plates (V)</span></span>
+$$ C = \kappa\,\varepsilon_0\,\frac{A}{d} $$
+<span class="fx"><b>In words:</b> for two flat plates close together, the capacitance grows with the plate area (more room for charge) and shrinks with the gap (the same charge makes a larger voltage across a wider gap, because the field has to reach further). The dielectric constant $\kappa$ of the insulator multiplies it. With 100 cm² plates 1 mm apart in vacuum, $C = 88.5$ pF. To make 1 F that way you would need plates about 10.6 km on a side, which is why real capacitors roll up long, thin strips of foil and use insulating layers only micrometres or nanometres thick.<span class="sym">$\kappa$ — dielectric constant (relative permittivity) of the insulator, 1 for vacuum (no unit); $\varepsilon_0 = 8.854\,187\,8188 \times 10^{-12}\,\mathrm{F/m}$ — vacuum permittivity (CODATA 2022); $A$ — area of one plate ($\mathrm{m^2}$); $d$ — gap between the plates (m)</span></span>
+$$ E = \frac{V}{d} = \frac{\sigma}{\kappa\,\varepsilon_0} $$
+<span class="fx"><b>In words:</b> between the plates the <a href="../../06-electricity-magnetism/electric-field/index.html">electric field</a> is the same everywhere (apart from near the edges): the voltage drop per metre across the gap. Seen from the charges, it is the charge per square metre on a plate divided by $\kappa\varepsilon_0$. The insulator's polarised molecules leave a layer of bound charge on each face, opposite to the plate's; it cancels part of the field, which is the reason $\kappa$ appears. In air the field must stay below about 3 MV/m (3 kV per millimetre), or the air breaks down and a spark jumps the gap.<span class="sym">$E$ — electric field (V/m); $\sigma = Q/A$ — free charge per square metre on a plate ($\mathrm{C/m^2}$)</span></span>
+$$ U = \tfrac12 C V^2 = \tfrac12 Q V = \frac{Q^2}{2C} $$
+<span class="fx"><b>In words:</b> charging is uphill work: the first bit of charge moves across no voltage, the last across the full $V$, so on average each coulomb was lifted through $V/2$. On a graph of voltage against charge the energy is the area of the triangle under the line. The energy sits in the field itself, $\tfrac12 \kappa\varepsilon_0 E^2$ per cubic metre of gap.<span class="sym">$U$ — stored energy (J)</span></span>
+<p>Whether the battery stays connected changes what happens when you alter the capacitor. Connected, the voltage is fixed: sliding in an insulator or moving the plates closer draws more charge from the battery. Disconnected, the charge is trapped: an insulator slid in lowers the voltage and the stored energy, because the field pulls the slab into the gap and does work on it, while pulling the plates apart raises the voltage and the energy, paid for by the work you do against their attraction.</p>
+<div class="callout"><b>Misconceptions this page corrects</b>
+<ul>
+  <li><b>"Current flows through a capacitor."</b> No charge crosses the insulating gap. While charging, electrons pile up on one plate and leave the other, so a current flows in the wires on both sides, and it stops once the capacitor is full.</li>
+  <li><b>"A charged capacitor holds a net charge."</b> It holds $+Q$ on one plate and $-Q$ on the other; as a whole it is neutral. What it stores is separated charge, and the energy of its field.</li>
+  <li><b>"A capacitor is just a small battery."</b> A battery releases energy from chemical reactions at a nearly steady voltage (see <a href="../../14-acids-redox/galvanic-cells/index.html">galvanic cells</a>); a capacitor's voltage falls in proportion as its charge drains away, but it can give up its energy far faster.</li>
+  <li><b>"An insulator in the gap blocks the field, so it should lower the capacitance."</b> It weakens the field for a given charge, so the same voltage now holds more charge: the capacitance goes up.</li>
+</ul></div>
+<p><b>About the lab.</b> The plates are ideal: much wider than the gap, so the field between them is uniform and the edges are ignored, and the drawing is not to scale. The insulator fills the whole thickness of the gap; while ▶ slides it in, the covered part and the empty part act as two capacitors side by side, $C = \varepsilon_0 (A/d)[1 + (\kappa - 1) f]$ for a covered fraction $f$. The dielectric constants are the room-temperature values listed by Halliday, Resnick and Walker; real values vary between samples and with frequency, and water conducts too well to be used this way. Each + or − symbol stands for the amount of charge given beside the plates, chosen so that a readable number of symbols is drawn; the field lines are drawn the same way. Breakdown is flagged when the field passes 3 MV/m in air.</p>
+<div class="callout try"><b>Try this</b><ul>
+  <li>Defaults (100 cm², 1 mm, vacuum, 12 V): $C = 88.5$ pF, $Q = 1.06$ nC, $E = 12$ kV/m and $U = 6.38$ nJ. Double the area: 177 pF and 2.13 nC. Then double the gap as well: back to 88.5 pF.</li>
+  <li>Back at the defaults, choose paper ($\kappa = 3.5$) and press ▶ to slide it in with the battery connected: the field stays 12 kV/m, but the charge climbs to 3.72 nC and the energy to 22.3 nJ, drawn from the battery.</li>
+  <li>Now start again in vacuum, tick "disconnect the battery" and slide the paper in: the charge stays 1.06 nC while the voltage falls to 3.43 V and the energy to 1.82 nJ. In the voltage–charge graph the point drops straight down.</li>
+  <li>Still disconnected, in vacuum, widen the gap from 1 to 2 mm: the voltage doubles to 24 V and the energy to 12.8 nJ, while the field stays 12 kV/m: the trapped charge sets the field. Reconnect, choose air, a 0.2 mm gap and 700 V: the field is 3.5 MV/m, above air's breakdown field, and the lab warns of a spark.</li>
+</ul></div>
+<div class="refs">References: M. Faraday, "Experimental Researches in Electricity, Eleventh Series", Philosophical Transactions of the Royal Society 128, 1–40 (1838); P. van Musschenbroek, letter to R.-A. F. de Réaumur (January 1746); J. L. Heilbron, "Electricity in the 17th and 18th Centuries" (University of California Press, 1979); D. Halliday, R. Resnick and J. Walker, "Fundamentals of Physics", chapter 25 (capacitance; table of dielectric constants); OpenStax, "University Physics Volume 2", chapter 8 (Capacitance) (2016); D. J. Griffiths, "Introduction to Electrodynamics", chapters 2 and 4; NIST, "CODATA Recommended Values of the Fundamental Physical Constants: 2022".</div>
+</article>
+<aside class="lab">
+<div class="viz"><canvas id="c"></canvas><div id="leg"></div></div>
+<div class="viz"><canvas id="c2"></canvas><div id="leg2"></div></div>
+<div class="controls" id="ctl"></div>
+<div id="ro"></div>
+</aside>
+</div>
+<script>
+const EPS0 = 8.8541878188e-12, QE = 1.602176634e-19, EBD = 3e6;   // F/m, C, V/m (air breakdown)
+const MAT = { vac: ["vacuum", 1], air: ["air", 1.00054], ptfe: ["Teflon (PTFE)", 2.1], ps: ["polystyrene", 2.6], paper: ["paper", 3.5], pyrex: ["Pyrex glass", 4.7], mica: ["mica", 5.4], water: ["water (20 °C)", 80.4] };
+const P = new L.Plot("#c", { height: 300, xlim: [0, 10], ylim: [0, 10], pad: { l: 4, r: 4, t: 4, b: 4 } });
+const G = new L.Plot("#c2", { height: 220, xlim: [0, 1], ylim: [0, 1], pad: { l: 56, r: 14, t: 12, b: 40 } });
+const opts = {}; Object.entries(MAT).forEach(([k, [n, kap]]) => (opts[k] = n + " (κ = " + kap + ")"));
+const ui = L.controls("#ctl", {
+  A: { label: "plate area A", min: 10, max: 1000, step: 10, value: 100, fmt: (v) => v + " cm²" },
+  d: { label: "gap d", min: 0.2, max: 10, step: 0.1, value: 1, fmt: (v) => (+v).toFixed(1) + " mm" },
+  mat: { type: "select", label: "insulator in the gap", options: opts, value: "vac" },
+  V: { label: "battery voltage", min: 0, max: 1000, step: 1, value: 12, fmt: (v) => v + " V" },
+  off: { type: "check", label: "disconnect the battery (the charge stays trapped)", value: false },
+  btns: { type: "buttons", items: [{ label: "▶ Slide the insulator in", primary: true, id: "play" }, { label: "Reset", onClick: () => { loop.stop(); init(); draw(); } }] },
+}, (key) => { loop.stop(); if (key === "off") { st.qfix = null; if (ui.v.off) st.qfix = cap(st.f).Q; } if (key === "mat") st.f = 1; draw(); });
+let st = null, before = null;
+function init() { st = { f: 1, qfix: null }; if (ui.v.off) st.qfix = cap(1).Q; }
+function cap(f) {   // state with a covered fraction f of the insulator
+  const A = ui.v.A * 1e-4, d = ui.v.d * 1e-3, kap = MAT[ui.v.mat][1], C = EPS0 * A / d * (1 + (kap - 1) * f);
+  const fixed = ui.v.off && st && st.qfix != null, Q = fixed ? st.qfix : C * ui.v.V, V = Q / C, E = V / d;
+  return { A, d, kap, C, Q, V, E, U: 0.5 * Q * V, sigVac: EPS0 * E, sigDiel: kap * EPS0 * E, fixed };
+}
+const PRE = [[1e-12, "p"], [1e-9, "n"], [1e-6, "μ"], [1e-3, "m"], [1, ""], [1e3, "k"], [1e6, "M"]];
+function si(v, unit, dig = 3) {   // 0.0000000885 F -> "88.5 pF"
+  if (v === 0) return "0 " + unit; const a = Math.abs(v); let [m, p] = PRE[0]; for (const q of PRE) if (a >= q[0] * 0.9995) [m, p] = q;
+  return String(+(v / m).toPrecision(dig)) + " " + p + unit;
+}
+function nice(x) { const e = Math.pow(10, Math.floor(Math.log10(x))), m = x / e; return (m < 1.5 ? 1 : m < 3.5 ? 2 : m < 7.5 ? 5 : 10) * e; }
+function draw() {
+  const s = cap(st.f), kap = s.kap, f = st.f;
+  P.clear();
+  const x0 = 2.2, x1 = 9.6, yt = 7.6, yb = 2.4, xs = x0 + (x1 - x0) * f;   // plates; the insulator covers x0..xs
+  if (kap > 1.0001 && f > 0) {
+    P.rect(x0, yb, xs, yt, { fill: L.col("s4"), alpha: 0.28, stroke: L.col("s4"), width: 1 });
+    const nd = Math.max(1, Math.round((xs - x0) / 0.75));
+    for (let i = 0; i < nd; i++) for (let j = 0; j < 4; j++) { const cx = x0 + (i + 0.5) * (xs - x0) / nd, cy = yb + 1.15 + j * 1.05, sh = s.V > 0 ? Math.min(0.32, 0.08 + 0.05 * Math.log10(kap + 1) * 3) : 0;
+      P.dot(cx, cy - sh, { r: 3, color: L.col("s8") }); P.dot(cx, cy + sh, { r: 3, color: L.col("s1") }); }   // + shifted along the field (down), − against it
+    if (s.V > 0) for (let i = 0; i < nd; i++) { const cx = x0 + (i + 0.5) * (xs - x0) / nd; P.text("−", cx, yt - 0.35, { size: 12, color: L.col("ink"), align: "center" }); P.text("+", cx, yb + 0.35, { size: 12, color: L.col("ink"), align: "center" }); }
+  }
+  // field lines: arrows from + plate (top) to − plate (bottom), spacing set by a nice unit
+  const eUnit = nice(Math.max(s.E, 1e-9) / 6), nl = s.E > 0 ? Math.min(14, Math.max(1, Math.round(s.E / eUnit))) : 0;
+  for (let i = 0; i < nl; i++) { const x = x0 + (i + 0.5) * (x1 - x0) / nl; P.arrow(x, yt - 0.25, x, yb + 0.25, { color: L.col("s3"), width: 1.6, head: 8, alpha: 0.85 }); }
+  P.rect(x0 - 0.1, yt, x1 + 0.1, yt + 0.4, { fill: L.col("s8"), alpha: 0.9 }); P.rect(x0 - 0.1, yb - 0.4, x1 + 0.1, yb, { fill: L.col("s1"), alpha: 0.9 });
+  // free charge symbols, density in each region in proportion to its charge per area
+  const qUnit = nice(Math.max(s.Q, 1e-30) / 12), A = s.A, qD = s.sigDiel * A * f, qV = s.sigVac * A * (1 - f);
+  const nD = Math.round(qD / qUnit), nV = Math.round(qV / qUnit);
+  const row = (n, a, b, y, sym, col) => { for (let i = 0; i < n; i++) P.text(sym, a + (i + 0.5) * (b - a) / n, y, { size: 13, weight: "bold", color: col, align: "center", halo: false }); };
+  row(Math.min(40, nD), x0, xs, yt + 0.85, "+", L.col("s8")); row(Math.min(40, nV), xs, x1, yt + 0.85, "+", L.col("s8"));
+  row(Math.min(40, nD), x0, xs, yb - 0.85, "−", L.col("s1")); row(Math.min(40, nV), xs, x1, yb - 0.85, "−", L.col("s1"));
+  // battery and wires
+  const bx = 1.0, on = !ui.v.off;
+  P.line([bx, bx, x0], [5.6, yt + 0.2, yt + 0.2], { color: L.col(on ? "ink" : "ink2"), width: 2, dash: on ? null : [4, 4] });
+  P.line([bx, bx, x0], [4.4, yb - 0.2, yb - 0.2], { color: L.col(on ? "ink" : "ink2"), width: 2, dash: on ? null : [4, 4] });
+  P.rect(bx - 0.55, 5.45, bx + 0.55, 5.6, { fill: L.col("ink") }); P.rect(bx - 0.3, 4.4, bx + 0.3, 4.6, { fill: L.col("ink") });
+  P.text(on ? ui.v.V + " V" : "off", bx + 0.7, 5.0, { size: 12, weight: "bold", color: L.col("ink"), align: "left" });
+  P.text("+" + si(s.Q, "C"), x1, 9.25, { size: 12, weight: "bold", color: L.col("ink"), align: "right" });
+  P.text("each + is " + si(qUnit, "C") + ";  each field line " + si(eUnit, "V/m", 2), x0, 9.25, { size: 11, color: L.col("ink2"), align: "left" });
+  P.text("gap " + ui.v.d.toFixed(1) + " mm (not to scale)" + (kap > 1.0001 ? ",  " + MAT[ui.v.mat][0] + " " + Math.round(100 * f) + " % in" : ""), x0, 0.75, { size: 11, color: L.col("ink2"), align: "left" });
+  if (s.E > EBD && (ui.v.mat === "air" || ui.v.mat === "vac")) P.text(ui.v.mat === "air" ? "above 3 MV/m: air breaks down and sparks" : "above air's breakdown field (vacuum gap)", 5.9, 5.0, { size: 13, weight: "bold", color: L.col("ink"), align: "center" });
+  // voltage against charge: the energy is the triangle under the line
+  const vac = EPS0 * s.A / s.d, qmax = Math.max(s.Q, vac * ui.v.V, 1e-15) * 1.25, vmax = Math.max(s.V, ui.v.V, 1) * 1.25, qs = qmax > 0 ? Math.pow(10, 3 * Math.floor(Math.log10(qmax) / 3)) : 1;
+  const qn = { 1e-12: "pC", 1e-9: "nC", 1e-6: "μC", 1e-3: "mC", 1: "C" }[qs] || "C";
+  G.setLimits([0, qmax / qs], [0, vmax]);
+  G.clear().axes({ xlabel: "charge Q (" + qn + ")", ylabel: "voltage V (V)" });
+  G.area([0, s.Q / qs], [0, s.V], { base: 0, color: L.col("s3"), alpha: 0.3 });
+  G.fn((q) => q * qs / vac, { from: 0, to: qmax / qs, color: L.col("ink2"), width: 1.2, dash: [4, 4] });
+  G.line([0, qmax / qs], [0, qmax / s.C], { color: L.col("s2"), width: 2.5 });
+  G.dot(s.Q / qs, s.V, { r: 6, color: L.col("s2") });
+  G.text("U = " + si(s.U, "J"), s.Q / qs * 0.62, s.V * 0.3, { size: 12, weight: "bold", color: L.col("ink"), align: "center" });
+  L.readout("#ro", {
+    "capacitance C": si(s.C, "F"),
+    "charge Q": si(s.Q, "C") + " (" + (s.Q / QE).toExponential(2) + " electrons)",
+    "voltage V": si(s.V, "V"),
+    "field E in the gap": si(s.E, "V/m"),
+    "stored energy U": si(s.U, "J"),
+    "energy density ½κε₀E²": si(0.5 * (f > 0 ? kap : 1) * EPS0 * s.E ** 2, "J/m³"),
+    "battery": s.fixed ? "disconnected (Q fixed)" : "connected (V fixed)",
+  });
+}
+P.ondraw = draw; G.ondraw = draw;
+L.legend("#leg", [{ label: "positive plate", color: L.col("s8"), kind: "box" }, { label: "negative plate", color: L.col("s1"), kind: "box" }, { label: "field lines", color: L.col("s3"), kind: "line" }, { label: "insulator (its molecules polarised)", color: L.col("s4"), kind: "box" }]);
+L.legend("#leg2", [{ label: "this capacitor: V = Q/C", color: L.col("s2"), kind: "line" }, { label: "same plates in vacuum", color: L.col("ink2"), kind: "dash" }, { label: "stored energy = area", color: L.col("s3"), kind: "box" }]);
+const loop = L.loop((dt) => { st.f = Math.min(1, st.f + dt / 3); draw(); if (st.f >= 1) return false; });
+L.playButton(ui.els.play, loop, ["▶ Slide the insulator in", "⏸ Pause"]);
+const play0 = ui.els.play.onclick; ui.els.play.onclick = () => { if (!loop.running && st.f >= 1) st.f = 0; play0(); };   // each run starts with the insulator outside
+
+// mechanism flow: charging 100 cm² plates 1 mm apart from a 12 V battery, then adding paper
+(() => {
+  const C0 = EPS0 * 0.01 / 0.001, V0 = 12, Q0 = C0 * V0, Qp = 3.5 * Q0;
+  const scene = (g, q, o = {}) => {   // battery on the left, plates on the right; q = charge fraction drawn
+    const px0 = g.W * 0.38, px1 = g.W - 30, yt = g.H * 0.3, yb = g.H * 0.66, bx = 60;
+    if (o.diel) g.box(px0, yt + 6, (px1 - px0) * o.diel, yb - yt - 12, { fill: g.a("s4", 0.3), stroke: "s4", r: 2 });
+    if (!o.noBat) { g.line([[bx, g.H * 0.45], [bx, yt], [px0, yt]], { color: "ink", lw: 2 }); g.line([[bx, g.H * 0.53], [bx, yb], [px0, yb]], { color: "ink", lw: 2 });
+    g.box(bx - 22, g.H * 0.45, 44, 8, { fill: "ink", stroke: "ink", r: 1 }); g.box(bx - 12, g.H * 0.53 - 4, 24, 8, { fill: "ink", stroke: "ink", r: 1 }); g.text(bx + 30, g.H * 0.49, "12 V", { size: 12, bold: true, align: "left" }); }
+    g.box(px0, yt - 6, px1 - px0, 6, { fill: "s8", stroke: "s8", r: 1 }); g.box(px0, yb, px1 - px0, 6, { fill: "s1", stroke: "s1", r: 1 });
+    const n = Math.round(12 * q);
+    for (let i = 0; i < n; i++) { const x = px0 + (i + 0.5) * (px1 - px0) / n; g.text(x, yt - 16, "+", { size: 14, bold: true, color: "s8" }); g.text(x, yb + 18, "−", { size: 14, bold: true, color: "s1" }); }
+    return { px0, px1, yt, yb, bx };
+  };
+  const steps = [
+    { how: 0, title: "Plates, gap, battery", dur: 3.5,
+      text: "Two metal plates of 100 cm² face each other 1 mm apart, with vacuum between them. A 12 V battery is connected, but no charge has moved yet.",
+      draw(g, p) { const z = scene(g, 0); g.chip((z.px0 + z.px1) / 2, (z.yt + z.yb) / 2, "A = 100 cm², d = 1 mm", { tone: "s7", alpha: g.seg(p, 0.2, 0.6) }); } },
+    { how: 1, title: "Electrons are moved round", dur: 5,
+      text: "The battery pulls electrons off the top plate and pushes them onto the bottom one through the wires. None crosses the gap. The plates end up with $+1.06$ nC and $-1.06$ nC: $6.6 \\times 10^9$ electrons moved.",
+      draw(g, p) { const z = scene(g, g.seg(p, 0.1, 0.95)); const path = [[z.px0 + 40, z.yt], [z.bx, z.yt], [z.bx, z.yb], [z.px0 + 40, z.yb]];
+        for (let k = 0; k < 6; k++) { const [x, y] = g.along(path, (k / 6 + p * 1.2) % 1); g.dot(x, y, 5, { tone: "s1" }); }
+        g.chip((z.px0 + z.px1) / 2, 22, "Q = " + (Q0 * 1e9 * g.seg(p, 0.1, 0.95)).toFixed(2) + " nC", { tone: "s2" }); } },
+    { how: 2, title: "Field builds until it balances", dur: 4.5,
+      text: "The separated charges fill the gap with a uniform field. When the plates' voltage reaches the battery's 12 V the current stops: $E = V/d = 12$ kV/m and $Q = CV$ with $C = 88.5$ pF.",
+      draw(g, p) { const z = scene(g, 1); const n = Math.round(1 + 6 * g.seg(p, 0, 0.6));
+        for (let i = 0; i < n; i++) { const x = z.px0 + (i + 0.5) * (z.px1 - z.px0) / n; g.arrow(x, z.yt + 4, x, z.yb - 4, { color: "s3", lw: 1.8 }); }
+        g.chip((z.px0 + z.px1) / 2, 22, "plates: " + (12 * g.seg(p, 0, 0.8)).toFixed(1) + " V", { tone: "s3" }); if (p > 0.85) g.chip(z.bx + 4, g.H - 24, "current stops", { tone: "s7", align: "left" }); } },
+    { how: 3, title: "An insulator lets more in", dur: 5,
+      text: "Slide paper ($\\kappa = 3.5$) into the gap. Its molecules polarise and their faces carry bound charge that cancels part of the field, so the battery can push in more: the charge rises to 3.72 nC at the same 12 V.",
+      draw(g, p) { const f = g.seg(p, 0, 0.7), z = scene(g, 1 + 2.5 * f * 0.36, { diel: f });
+        for (let i = 0; i < 7; i++) { const x = z.px0 + (i + 0.5) * (z.px1 - z.px0) / 7; g.arrow(x, z.yt + 4, x, z.yb - 4, { color: "s3", lw: 1.8, alpha: 0.7 }); }
+        for (let i = 0; i < Math.round(10 * f); i++) { const x = z.px0 + (i + 0.5) * (z.px1 - z.px0) / 10; g.dot(x, (z.yt + z.yb) / 2 + 6, 3.5, { tone: "s8" }); g.dot(x, (z.yt + z.yb) / 2 - 6, 3.5, { tone: "s1" }); }
+        g.chip((z.px0 + z.px1) / 2, 22, "Q = " + ((Q0 + (Qp - Q0) * f) * 1e9).toFixed(2) + " nC", { tone: "s2" }); } },
+    { how: 4, title: "Energy stored in the field", dur: 4.5,
+      text: "With paper the capacitor (310 pF) stores $U = \\tfrac12 CV^2 = 22.3$ nJ, against 6.38 nJ in vacuum. Connected to a lamp, it would give it all back in a brief flash.",
+      draw(g, p) { const z = scene(g, 1, { diel: 1, noBat: true }); const x0 = 26, y0 = g.H - 30, w = g.W * 0.28, h = g.H * 0.55;
+        g.line([[x0, y0 - h - 6], [x0, y0], [x0 + w, y0]], { color: "axis", lw: 1.2 }); const u = g.seg(p, 0, 0.7);
+        g.line([[x0, y0], [x0 + w * u, y0 - h * u], [x0 + w * u, y0]], { color: "s3", lw: 1, fill: g.a("s3", 0.3), close: true }); g.line([[x0, y0], [x0 + w * u, y0 - h * u]], { color: "s2", lw: 2.5 });
+        g.text(x0 + w / 2, y0 + 12, "charge", { size: 10.5, color: "ink2" }); g.text(x0 + 4, y0 - h - 14, "voltage", { size: 10.5, color: "ink2", align: "left" });
+        if (p > 0.6) g.chip(x0 + w * 0.62, y0 - h * 0.2, "U = 22.3 nJ", { tone: "s3" }); } },
+  ];
+  L.flow({ title: "Watch the capacitor charge", steps, height: (w) => Math.max(280, Math.min(340, w * 0.52)) });
+})();
+init(); draw();
+</script>
+</body></html>
